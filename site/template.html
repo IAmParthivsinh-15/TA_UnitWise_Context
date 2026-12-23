@@ -32,6 +32,14 @@ details>summary{cursor:pointer;font-weight:600;padding:4px 0}
 .res{text-align:center}.res .big{font-size:2.2rem;font-weight:700;color:var(--pri)}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);padding:10px 0;display:flex;gap:8px;justify-content:center;border-top:1px solid var(--line)}
 .sticky button{padding:11px 22px;font-size:.95rem;border-radius:6px;border:0}.pg{color:var(--mut);font-size:.85rem}
+.seg{display:flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:10px}
+.seg button{flex:1;padding:8px 6px;border:0;background:var(--card);color:var(--mut);font-weight:600;font-size:.92rem;cursor:pointer}
+.seg button small{display:block;font-weight:400;font-size:.72rem}
+.seg button.on{background:var(--pri);color:var(--onpri)}.seg button+button{border-left:1px solid var(--line)}
+.ghost{background:var(--card);color:var(--pri);border:1px solid var(--pri)!important;font-weight:600}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9;display:flex;align-items:flex-end;justify-content:center}
+.ov.hide{display:none}.sheet{width:100%;max-width:560px;max-height:85vh;overflow:auto;margin:0;border-radius:12px 12px 0 0}
+.mt{border-collapse:collapse;width:100%;font-size:.85rem}.mt th,.mt td{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left}.mt td:nth-child(n+2),.mt th:nth-child(n+2){text-align:right;white-space:nowrap}
 .hide{display:none}
 #fm{flex:1 1 100%;max-width:100%;min-width:0}
 .q pre{background:var(--bg);padding:8px;border-radius:6px;overflow-x:auto;font-size:.85rem;white-space:pre}
@@ -40,48 +48,64 @@ body{overflow-x:clip}
 #quiz{padding-bottom:80px}
 </style></head><body>
 <header><a href="index.html">← All chapters</a><h1>__TITLE__</h1>
-<div class="tabs"><button id="tN" class="on">Notes</button><button id="tQ">Practice Quiz</button></div></header>
+<div class="tabs"><button id="tN" class="on">Notes</button><button id="tQ">Quiz</button></div></header>
 <main>
 <section id="notes"></section>
 <section id="quiz" class="hide">
-<div class="card"><div class="bar"><select id="fm"></select><select id="fs"><option value="20">20 / page</option><option value="50">50 / page</option><option value="9999">All</option></select>
+<div class="card"><div class="seg" id="mode"><button data-m="practice">Practice<small>answer shown on tap</small></button><button data-m="exam">Exam<small>answers at the end</small></button></div>
+<div class="bar"><select id="fm"></select><select id="fv"><option value="all">All questions</option><option value="todo">Not attempted</option><option value="wrong">Wrong only</option></select><select id="fs"><option value="20">20 / page</option><option value="50">50 / page</option><option value="9999">All</option></select>
 <button id="rs">Reset</button><span class="pg" id="cnt"></span></div></div>
 <div id="res"></div><div id="list"></div>
 <div class="bar" style="justify-content:center"><button id="pv">‹ Prev</button><span class="pg" id="pn"></span><button id="nx">Next ›</button></div>
-<div class="sticky"><span class="pg" id="ans" style="align-self:center"></span><button class="btn" id="sub">Submit & see score</button></div>
+<div class="sticky"><span class="pg" id="ans" style="align-self:center"></span><button id="sc" class="ghost">Score</button><button class="btn" id="sub">Finish</button></div>
+<div id="ov" class="ov hide"><div class="card sheet"><div id="ovb"></div><button class="btn" id="ovc" style="width:100%;margin-top:12px;padding:11px;border-radius:6px">Continue</button></div></div>
 </section></main>
 <script>
 const D=__DATA__;const KEY="gsssb_"+D.id;
 const $=s=>document.querySelector(s);
 $("#notes").innerHTML=D.modules.map(m=>`<div class="card mod"><details ${D.modules.length<4?"open":""}><summary><b>${m.id} — ${m.title}</b></summary>${m.html}</details></div>`).join("");
-const Q=D.questions;let st=JSON.parse(localStorage.getItem(KEY)||"null")||{a:{},done:false};
-let page=0,mod="all";
+const Q=D.questions;let st=Object.assign({a:{},done:false,mode:"practice"},JSON.parse(localStorage.getItem(KEY)||"null")||{});
+let page=0,mod="all",view="all";
 const save=()=>localStorage.setItem(KEY,JSON.stringify(st));
+const ex=()=>st.mode=="exam";
 $("#fm").innerHTML='<option value="all">All modules</option>'+D.modules.map(m=>`<option value="${m.id}">${m.id} ${m.title}</option>`).join("");
 function show(t){$("#notes").classList.toggle("hide",t!="N");$("#quiz").classList.toggle("hide",t!="Q");$("#tN").classList.toggle("on",t=="N");$("#tQ").classList.toggle("on",t=="Q");scrollTo(0,0)}
 $("#tN").onclick=()=>show("N");$("#tQ").onclick=()=>show("Q");
+function tally(ids){let r=0,w=0;for(const i of ids){const a=st.a[i];if(a===undefined)continue;if(a==Q[i].a)r++;else w++}return{r,w,n:r+w,t:ids.length}}
 function render(){
- const sz=+$("#fs").value;const idx=Q.map((_,i)=>i).filter(i=>mod=="all"||Q[i].m==mod);
+ document.querySelectorAll("#mode button").forEach(b=>b.classList.toggle("on",b.dataset.m==st.mode));
+ const canWrong=!ex()||st.done;$("#fv").options[2].disabled=!canWrong;if(!canWrong&&view=="wrong")view="all";$("#fv").value=view;
+ const sz=+$("#fs").value;const idx=Q.map((_,i)=>i).filter(i=>(mod=="all"||Q[i].m==mod)&&(view=="all"||(view=="todo"?st.a[i]===undefined:st.a[i]!==undefined&&st.a[i]!=Q[i].a)));
  const pages=Math.max(1,Math.ceil(idx.length/sz));page=Math.min(page,pages-1);
  $("#list").className=st.done?"done":"";
- $("#list").innerHTML=idx.slice(page*sz,page*sz+sz).map(i=>{const q=Q[i];const a=st.a[i];
-  const sh=st.done||a!==undefined;
+ $("#list").innerHTML=idx.length?idx.slice(page*sz,page*sz+sz).map(i=>{const q=Q[i];const a=st.a[i];
+  const sh=st.done||(!ex()&&a!==undefined);
   return `<div class="card q${sh?" locked":""}"><div class="n">Q${i+1} · ${q.m}</div><div class="qt">${q.q}</div>`+q.o.map((o,k)=>{
-   let c="opt";if(sh){if(k==q.a)c+=" right";else if(k===a)c+=" wrong"}
+   let c="opt";if(sh){if(k==q.a)c+=" right";else if(k===a)c+=" wrong"}else if(k===a)c+=" sel";
    return `<div class="${c}" data-i="${i}" data-k="${k}"><span class="dot"></span><span>${o}</span></div>`}).join("")+
-   (sh?`<div class="exp">${a===undefined?"⚠ Not attempted. ":a==q.a?'<b class="okt">✓ Correct!</b> ':'<b class="badt">✗ Wrong.</b> '}<b>Answer: ${"ABCD"[q.a]}.</b> ${q.e}</div>`:"")+`</div>`}).join("");
+   (sh?`<div class="exp">${a===undefined?"⚠ Not attempted. ":a==q.a?'<b class="okt">✓ Correct!</b> ':'<b class="badt">✗ Wrong.</b> '}<b>Answer: ${"ABCD"[q.a]}.</b> ${q.e}</div>`:"")+`</div>`}).join(""):'<div class="card pg" style="text-align:center">No questions here.</div>';
  $("#pn").textContent=`Page ${page+1}/${pages}`;$("#pv").disabled=page==0;$("#nx").disabled=page>=pages-1;
  $("#cnt").textContent=`${idx.length} questions`;
- {let r=0,w=0;for(const i in st.a){if(st.a[i]==Q[i].a)r++;else w++}$("#ans").innerHTML=st.done?"":`<span class="okt">✓ ${r}</span> · <span class="badt">✗ ${w}</span> · ${r+w}/${Q.length}`}
- $("#sub").textContent=st.done?"Retake test":"Finish & see score";
- if(st.done){let r=0,w=0;Q.forEach((q,i)=>{if(st.a[i]===undefined);else if(st.a[i]==q.a)r++;else w++});
-  const u=Q.length-r-w;$("#res").innerHTML=`<div class="card res"><div>Your score</div><div class="big">${r} / ${Q.length}</div><div>${(100*r/Q.length).toFixed(1)}% · ✓ ${r} correct · ✗ ${w} wrong · ${u} skipped</div></div>`}else $("#res").innerHTML="";
+ const T=tally(Q.map((_,i)=>i));
+ $("#ans").innerHTML=st.done?"":ex()?`Answered ${T.n}/${Q.length}`:`<span class="okt">✓ ${T.r}</span> · <span class="badt">✗ ${T.w}</span> · ${T.n}/${Q.length}`;
+ $("#sub").textContent=st.done?"Retake":"Finish";$("#sc").classList.toggle("hide",st.done);
+ $("#res").innerHTML=st.done?`<div class="card res"><div>Final score · ${ex()?"Exam":"Practice"} mode</div><div class="big">${T.r} / ${Q.length}</div><div>${(100*T.r/Q.length).toFixed(1)}% · ✓ ${T.r} correct · ✗ ${T.w} wrong · ${Q.length-T.n} skipped</div></div>`+modTable():"";
 }
+function modTable(){const rows=D.modules.map(m=>[m,tally(Q.map((_,i)=>i).filter(i=>Q[i].m==m.id))]).filter(([m,s])=>s.n);if(!rows.length)return"";
+ return `<div class="card"><table class="mt"><tr><th>Module</th><th>Done</th><th>Correct</th><th>%</th></tr>`+rows.map(([m,s])=>`<tr><td>${m.id} ${m.title}</td><td>${s.n}/${s.t}</td><td>${s.r}</td><td>${Math.round(100*s.r/s.n)}%</td></tr>`).join("")+`</table></div>`}
+function scoreBox(){const T=tally(Q.map((_,i)=>i));
+ $("#ovb").innerHTML=`<div class="res"><div class="pg">Score so far · test continues</div><div class="big">${T.r} / ${T.n}</div><div>${T.n?(100*T.r/T.n).toFixed(1):0}% of attempted · ${(100*T.r/Q.length).toFixed(1)}% of all ${Q.length}</div>
+ <div style="margin-top:6px"><span class="okt">✓ ${T.r} correct</span> · <span class="badt">✗ ${T.w} wrong</span> · ${Q.length-T.n} left</div>`+(ex()?`<div class="pg" style="margin-top:6px">Exam mode: answers and the module breakdown stay hidden until you finish.</div>`:"")+`</div>`+(ex()?"":modTable());
+ $("#ov").classList.remove("hide")}
+$("#sc").onclick=scoreBox;$("#ovc").onclick=()=>$("#ov").classList.add("hide");$("#ov").onclick=e=>{if(e.target.id=="ov")$("#ov").classList.add("hide")};
+$("#mode").onclick=e=>{const b=e.target.closest("button");if(!b||b.dataset.m==st.mode)return;
+ if(Object.keys(st.a).length&&!confirm("Switching mode starts this chapter's test again. Continue?"))return;
+ st={a:{},done:false,mode:b.dataset.m};save();page=0;render()};
 $("#list").addEventListener("click",e=>{const o=e.target.closest(".opt");if(!o||st.done)return;const i=+o.dataset.i,k=+o.dataset.k;
- if(st.a[i]!==undefined)return;st.a[i]=k;save();render()});
-$("#fm").onchange=e=>{mod=e.target.value;page=0;render()};$("#fs").onchange=()=>{page=0;render()};
+ if(ex()){if(st.a[i]===k)delete st.a[i];else st.a[i]=k}else{if(st.a[i]!==undefined)return;st.a[i]=k}save();render()});
+$("#fm").onchange=e=>{mod=e.target.value;page=0;render()};$("#fv").onchange=e=>{view=e.target.value;page=0;render()};$("#fs").onchange=()=>{page=0;render()};
 $("#pv").onclick=()=>{page--;render();scrollTo(0,0)};$("#nx").onclick=()=>{page++;render();scrollTo(0,0)};
-$("#sub").onclick=()=>{if(st.done){st={a:{},done:false}}else{const n=Q.length-Object.keys(st.a).length;if(n&&!confirm(n+" question(s) not attempted. Finish anyway?"))return;st.done=true}save();render();scrollTo(0,0)};
-$("#rs").onclick=()=>{if(confirm("Clear all answers?")){st={a:{},done:false};save();render()}};
+$("#sub").onclick=()=>{if(st.done){st={a:{},done:false,mode:st.mode}}else{const n=Q.length-Object.keys(st.a).length;if(n&&!confirm(n+" question(s) not attempted. Finish anyway?"))return;st.done=true}save();page=0;render();scrollTo(0,0)};
+$("#rs").onclick=()=>{if(confirm("Clear all answers?")){st={a:{},done:false,mode:st.mode};save();render()}};
 render();
 </script></body></html>
