@@ -26,7 +26,7 @@ details>summary{cursor:pointer;font-weight:600;padding:4px 0}
 .opt .dot{flex:none;width:22px;height:22px;border:2px solid var(--mut);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700}
 .opt.sel{border-color:var(--pri);background:var(--pribg)}.opt.sel .dot{background:var(--pri);border-color:var(--pri);color:var(--onpri)}
 .opt.sel .dot::after{content:"✓"}
-.done .opt{cursor:default}.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .dot{background:var(--ok);border-color:var(--ok);color:var(--onpri)}.opt.right .dot::after{content:"✓"}
+.done .opt,.locked .opt{cursor:default}.okt{color:var(--ok)}.badt{color:var(--bad)}.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .dot{background:var(--ok);border-color:var(--ok);color:var(--onpri)}.opt.right .dot::after{content:"✓"}
 .opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .dot{background:var(--bad);border-color:var(--bad);color:var(--onpri)}.opt.wrong .dot::after{content:"✗"}
 .exp{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--bg);font-size:.9rem}
 .res{text-align:center}.res .big{font-size:2.2rem;font-weight:700;color:var(--pri)}
@@ -65,22 +65,23 @@ function render(){
  const pages=Math.max(1,Math.ceil(idx.length/sz));page=Math.min(page,pages-1);
  $("#list").className=st.done?"done":"";
  $("#list").innerHTML=idx.slice(page*sz,page*sz+sz).map(i=>{const q=Q[i];const a=st.a[i];
-  return `<div class="card q"><div class="n">Q${i+1} · ${q.m}</div><div class="qt">${q.q}</div>`+q.o.map((o,k)=>{
-   let c="opt";if(st.done){if(k==q.a)c+=" right";else if(k===a)c+=" wrong"}else if(k===a)c+=" sel";
+  const sh=st.done||a!==undefined;
+  return `<div class="card q${sh?" locked":""}"><div class="n">Q${i+1} · ${q.m}</div><div class="qt">${q.q}</div>`+q.o.map((o,k)=>{
+   let c="opt";if(sh){if(k==q.a)c+=" right";else if(k===a)c+=" wrong"}
    return `<div class="${c}" data-i="${i}" data-k="${k}"><span class="dot"></span><span>${o}</span></div>`}).join("")+
-   (st.done?`<div class="exp">${a===undefined?"⚠ Not attempted. ":""}<b>Answer: ${"ABCD"[q.a]}.</b> ${q.e}</div>`:"")+`</div>`}).join("");
+   (sh?`<div class="exp">${a===undefined?"⚠ Not attempted. ":a==q.a?'<b class="okt">✓ Correct!</b> ':'<b class="badt">✗ Wrong.</b> '}<b>Answer: ${"ABCD"[q.a]}.</b> ${q.e}</div>`:"")+`</div>`}).join("");
  $("#pn").textContent=`Page ${page+1}/${pages}`;$("#pv").disabled=page==0;$("#nx").disabled=page>=pages-1;
  $("#cnt").textContent=`${idx.length} questions`;
- $("#ans").textContent=st.done?"":`Answered ${Object.keys(st.a).length}/${Q.length}`;
- $("#sub").textContent=st.done?"Retake test":"Submit & see score";
+ {let r=0,w=0;for(const i in st.a){if(st.a[i]==Q[i].a)r++;else w++}$("#ans").innerHTML=st.done?"":`<span class="okt">✓ ${r}</span> · <span class="badt">✗ ${w}</span> · ${r+w}/${Q.length}`}
+ $("#sub").textContent=st.done?"Retake test":"Finish & see score";
  if(st.done){let r=0,w=0;Q.forEach((q,i)=>{if(st.a[i]===undefined);else if(st.a[i]==q.a)r++;else w++});
   const u=Q.length-r-w;$("#res").innerHTML=`<div class="card res"><div>Your score</div><div class="big">${r} / ${Q.length}</div><div>${(100*r/Q.length).toFixed(1)}% · ✓ ${r} correct · ✗ ${w} wrong · ${u} skipped</div></div>`}else $("#res").innerHTML="";
 }
 $("#list").addEventListener("click",e=>{const o=e.target.closest(".opt");if(!o||st.done)return;const i=+o.dataset.i,k=+o.dataset.k;
- if(st.a[i]===k)delete st.a[i];else st.a[i]=k;save();render()});
+ if(st.a[i]!==undefined)return;st.a[i]=k;save();render()});
 $("#fm").onchange=e=>{mod=e.target.value;page=0;render()};$("#fs").onchange=()=>{page=0;render()};
 $("#pv").onclick=()=>{page--;render();scrollTo(0,0)};$("#nx").onclick=()=>{page++;render();scrollTo(0,0)};
-$("#sub").onclick=()=>{if(st.done){st={a:{},done:false}}else{const n=Q.length-Object.keys(st.a).length;if(n&&!confirm(n+" question(s) unanswered. Submit anyway?"))return;st.done=true}save();render();scrollTo(0,0)};
+$("#sub").onclick=()=>{if(st.done){st={a:{},done:false}}else{const n=Q.length-Object.keys(st.a).length;if(n&&!confirm(n+" question(s) not attempted. Finish anyway?"))return;st.done=true}save();render();scrollTo(0,0)};
 $("#rs").onclick=()=>{if(confirm("Clear all answers?")){st={a:{},done:false};save();render()}};
 render();
 </script></body></html>
