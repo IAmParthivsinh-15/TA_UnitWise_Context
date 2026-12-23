@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In a three-tier application, which server executes the business logic between the web tier and the database tier?",
+  "o": [
+   "DNS server",
+   "Application server",
+   "Print server",
+   "File server"
+  ],
+  "a": 1,
+  "e": "Web server handles HTTP, application server runs logic, database server stores data.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which of the following is NOT one of NIST's five essential characteristics of cloud computing?",
+  "o": [
+   "Rapid elasticity",
+   "Long-term fixed hardware ownership by the user",
+   "On-demand self-service",
+   "Measured service"
+  ],
+  "a": 1,
+  "e": "The other two are broad network access and resource pooling.",
+  "m": "8.6"
+ },
+ {
+  "q": "A mantrap at a data-centre entrance is:",
+  "o": [
+   "Two interlocked doors passing one person at a time",
+   "A fire-rated server cabinet with a single lock",
+   "A logical firewall rule that blocks entry ports",
+   "A motion-activated CCTV camera at the main gate"
+  ],
+  "a": 0,
+  "e": "Mantraps prevent tailgating/piggybacking.",
+  "m": "8.1"
+ },
+ {
+  "q": "Edge computing means:",
+  "o": [
+   "Printing data at the outer edge of a printed page",
+   "Using only mainframes for all processing workloads",
+   "Storing all data only in one central data centre",
+   "Processing data close to where it is created"
+  ],
+  "a": 3,
+  "e": "It reduces latency and backhaul bandwidth.",
+  "m": "8.9"
+ },
+ {
+  "q": "iSCSI transports:",
+  "o": [
+   "SATA signals over USB",
+   "NFS file requests over Fibre Channel",
+   "HTTP requests over SCSI cables",
+   "SCSI commands over TCP/IP networks"
+  ],
+  "a": 3,
+  "e": "iSCSI lets ordinary Ethernet carry block storage traffic.",
+  "m": "8.2"
+ },
+ {
+  "q": "A virtual switch (vSwitch) in a hypervisor:",
+  "o": [
+   "Changes the hypervisor from Type 1 to Type 2",
+   "Switches users between different guest OSs",
+   "Connects VMs to each other and the network",
+   "Switches power between UPS units in the rack"
+  ],
+  "a": 2,
+  "e": "It works like a software Layer 2 switch.",
+  "m": "8.5"
+ },
+ {
+  "q": "In the IaaS model, which layer does the provider manage?",
+  "o": [
+   "Guest OS, middleware and applications",
+   "User accounts inside the application",
+   "Hardware, storage, network and virtualisation",
+   "Application data and its classification"
+  ],
+  "a": 2,
+  "e": "The customer manages everything from the OS upward.",
+  "m": "8.6"
+ },
+ {
+  "q": "Moving an application to the cloud without changing its architecture is known as:",
+  "o": [
+   "Retiring",
+   "Repurchasing",
+   "Rehosting (lift and shift)",
+   "Refactoring"
+  ],
+  "a": 2,
+  "e": "Refactoring redesigns the app for cloud-native services.",
+  "m": "8.6"
+ },
+ {
+  "q": "Which technologies are used as high-speed interconnects in AI GPU clusters?",
+  "o": [
+   "NVLink and InfiniBand",
+   "USB 2.0 and Bluetooth",
+   "SATA and PATA",
+   "VGA and HDMI"
+  ],
+  "a": 0,
+  "e": "AI training needs very fast GPU-to-GPU communication.",
+  "m": "8.9"
+ },
+ {
+  "q": "Under the Digital Personal Data Protection (DPDP) Act, 2023, cross-border transfer of personal data is:",
+  "o": [
+   "Completely banned for all categories of personal data",
+   "Allowed only to the USA under a bilateral agreement",
+   "Allowed only after case-by-case approval from the RBI",
+   "Permitted, except to centrally notified restricted countries"
+  ],
+  "a": 3,
+  "e": "The Act follows a negative-list approach (Section 16).",
+  "m": "8.7"
+ },
+ {
+  "q": "Which UPS type provides zero transfer time by continuously converting AC to DC and back to AC?",
+  "o": [
+   "Offline (standby) UPS",
+   "Line-interactive UPS",
+   "Online (double-conversion) UPS",
+   "Ferroresonant standby UPS"
+  ],
+  "a": 2,
+  "e": "Online UPS always runs the load from the inverter, so there is no switchover gap.",
+  "m": "8.1"
+ },
+ {
+  "q": "How many usable VLAN IDs does IEEE 802.1Q provide?",
+  "o": [
+   "16 million",
+   "256",
+   "4094",
+   "1024"
+  ],
+  "a": 2,
+  "e": "12-bit ID gives 4096 values, with 0 and 4095 reserved.",
+  "m": "8.5"
+ },
+ {
+  "q": "A developer uploads code and the platform automatically handles runtime, scaling and OS patches. This is:",
+  "o": [
+   "PaaS",
+   "Colocation",
+   "IaaS",
+   "On-premises hosting"
+  ],
+  "a": 0,
+  "e": "PaaS abstracts servers away from the developer.",
+  "m": "8.6"
+ },
+ {
+  "q": "Which statement about private cloud is correct?",
+  "o": [
+   "It is shared with the general public",
+   "It must always be built on-premises",
+   "It serves one organisation, on-premises or hosted",
+   "It cannot use virtualisation at all"
+  ],
+  "a": 2,
+  "e": "Ownership and location are independent of exclusivity.",
+  "m": "8.6"
+ },
+ {
+  "q": "Approximately how much downtime per year does 99.99% availability allow?",
+  "o": [
+   "About 5.26 minutes",
+   "About 52.6 minutes",
+   "About 26 seconds",
+   "About 8.76 hours"
+  ],
+  "a": 1,
+  "e": "0.01% of 525,600 minutes ≈ 52.6 minutes.",
+  "m": "8.4"
+ },
+ {
+  "q": "Data sovereignty refers to:",
+  "o": [
+   "The colour coding used to label files by sensitivity",
+   "Data being subject to the laws governing it",
+   "Storing all data on magnetic tape for long-term archival",
+   "The total size of the data held, measured in petabytes"
+  ],
+  "a": 1,
+  "e": "Sovereignty is wider than location.",
+  "m": "8.7"
+ },
+ {
+  "q": "With a full backup on Sunday and differential backups daily, the server fails on Thursday after Wednesday's backup. Which sets are needed?",
+  "o": [
+   "Wednesday differential only",
+   "Sunday full + Monday, Tuesday and Wednesday differentials",
+   "Sunday full + Wednesday differential",
+   "Monday differential + Wednesday differential"
+  ],
+  "a": 2,
+  "e": "The latest differential already contains all changes since the full.",
+  "m": "8.3"
+ },
+ {
+  "q": "The MeghRaj (GI Cloud) policy was released by the Government of India in which year?",
+  "o": [
+   "2006",
+   "2023",
+   "2019",
+   "2014"
+  ],
+  "a": 3,
+  "e": "DeitY (now MeitY) released the GI Cloud/MeghRaj policy in 2014.",
+  "m": "8.7"
+ },
+ {
+  "q": "MeghRaj is the name of:",
+  "o": [
+   "A Gujarat land-records portal for citizens",
+   "An Indian satellite navigation system",
+   "A national payment gateway run by banks",
+   "Government of India's cloud initiative (GI Cloud)"
+  ],
+  "a": 3,
+  "e": "MeghRaj aims to accelerate e-Governance using cloud.",
+  "m": "8.7"
+ },
+ {
+  "q": "Parity in RAID 5 is calculated using which logical operation?",
+  "o": [
+   "NOT",
+   "XOR",
+   "NAND",
+   "AND"
+  ],
+  "a": 1,
+  "e": "XOR lets any one missing block be reconstructed.",
+  "m": "8.2"
+ },
+ {
+  "q": "A Power Distribution Unit (PDU) in a rack is used to:",
+  "o": [
+   "Store backup energy in batteries for the whole rack",
+   "Distribute electrical power to rack equipment",
+   "Generate electricity from diesel during an outage",
+   "Route network packets between the servers in a rack"
+  ],
+  "a": 1,
+  "e": "PDUs are power strips (often metered/switched) feeding rack equipment.",
+  "m": "8.1"
+ },
+ {
+  "q": "Business Impact Analysis (BIA) is used to:",
+  "o": [
+   "Design the company logo and brand identity guidelines",
+   "Choose the RAID level for each laptop in the office",
+   "Find critical functions and set RTO/RPO",
+   "Install and update antivirus software on all servers"
+  ],
+  "a": 2,
+  "e": "BIA drives recovery priorities.",
+  "m": "8.4"
+ },
+ {
+  "q": "A Type 1 hypervisor:",
+  "o": [
+   "Runs as an application on a host OS",
+   "Runs directly on the hardware",
+   "Requires two host operating systems",
+   "Runs only inside a modern web browser"
+  ],
+  "a": 1,
+  "e": "It is also called a bare-metal hypervisor.",
+  "m": "8.5"
+ },
+ {
+  "q": "Google Cloud's virtual machine service is called:",
+  "o": [
+   "App Engine",
+   "Compute Engine",
+   "Cloud Storage",
+   "BigQuery"
+  ],
+  "a": 1,
+  "e": "App Engine is PaaS; BigQuery is a data warehouse.",
+  "m": "8.8"
+ },
+ {
+  "q": "'Broad network access' means cloud services are:",
+  "o": [
+   "Accessible only by administrators, never by end users",
+   "Accessible only from inside the provider's own data centre",
+   "Reachable over the network from varied devices",
+   "Available only through dedicated leased lines from the provider"
+  ],
+  "a": 2,
+  "e": "Phones, laptops and workstations can all reach services.",
+  "m": "8.6"
+ },
+ {
+  "q": "FCoE stands for:",
+  "o": [
+   "Fibre Channel over Ethernet",
+   "Fibre Cable optical Extension",
+   "File Copy over Ethernet",
+   "Fast Cache on Edge"
+  ],
+  "a": 0,
+  "e": "FCoE carries FC frames on lossless Ethernet.",
+  "m": "8.2"
+ },
+ {
+  "q": "Which metric is most critical for a video-streaming server reading large files sequentially?",
+  "o": [
+   "CPU cache hit ratio",
+   "IOPS for 4 KB random writes",
+   "Throughput (MB/s)",
+   "Number of user accounts"
+  ],
+  "a": 2,
+  "e": "Large sequential workloads are bandwidth-bound.",
+  "m": "8.3"
+ },
+ {
+  "q": "A tabletop exercise in DR testing is:",
+  "o": [
+   "A discussion-based walk-through of the plan by the team",
+   "A hardware burn-in test performed on new servers only",
+   "Replacing all tables in the production database at once",
+   "A full shutdown of the production data centre for testing"
+  ],
+  "a": 0,
+  "e": "It finds gaps without touching systems.",
+  "m": "8.4"
+ },
+ {
+  "q": "The key difference between NAS and SAN is that:",
+  "o": [
+   "NAS serves files; SAN serves raw blocks",
+   "NAS uses Fibre Channel while SAN uses SMB",
+   "NAS is always faster than SAN in every case",
+   "SAN cannot be used to host databases at all"
+  ],
+  "a": 0,
+  "e": "NAS = file-level; SAN = block-level.",
+  "m": "8.2"
+ },
+ {
+  "q": "Amazon EC2 provides:",
+  "o": [
+   "Email marketing",
+   "Virtual server instances (compute)",
+   "DNS service only",
+   "Object storage"
+  ],
+  "a": 1,
+  "e": "EC2 = Elastic Compute Cloud.",
+  "m": "8.8"
+ },
+ {
+  "q": "Why should a VM snapshot NOT be treated as a backup?",
+  "o": [
+   "It depends on the source disk; if that fails, it is lost",
+   "Snapshots cannot be reverted once they have been created",
+   "Taking a snapshot erases the VM's current virtual disk",
+   "Snapshots are always written directly to offsite tape"
+  ],
+  "a": 0,
+  "e": "Long-lived snapshots also degrade performance.",
+  "m": "8.5"
+ },
+ {
+  "q": "Returning operations from the DR site back to the repaired primary site is called:",
+  "o": [
+   "Fallthrough",
+   "Failback",
+   "Fail-open",
+   "Failover"
+  ],
+  "a": 1,
+  "e": "Failover moves to standby; failback returns.",
+  "m": "8.4"
+ },
+ {
+  "q": "The Gujarat State Data Centre (GSDC) is located at:",
+  "o": [
+   "Rajkot",
+   "Surat",
+   "Gandhinagar",
+   "Vadodara"
+  ],
+  "a": 2,
+  "e": "GSDC hosts state government applications.",
+  "m": "8.7"
+ },
+ {
+  "q": "An air-gapped backup is one that:",
+  "o": [
+   "Is isolated from the production network",
+   "Is stored in a room with plenty of airflow and cooling",
+   "Uses air cooling for tape drives instead of liquid cooling",
+   "Is transmitted wirelessly over the air to another site"
+  ],
+  "a": 0,
+  "e": "Isolation prevents attackers from reaching the backup.",
+  "m": "8.3"
+ },
+ {
+  "q": "The size of a daily differential backup during the week generally:",
+  "o": [
+   "Grows each day until the next full backup",
+   "Shrinks each day as fewer files are changed",
+   "Is always larger than the full backup it is based on",
+   "Stays exactly the same size every single day"
+  ],
+  "a": 0,
+  "e": "It accumulates all changes since the full.",
+  "m": "8.3"
+ },
+ {
+  "q": "A site uses 2,000,000 litres of water annually and its IT equipment uses 1,000,000 kWh. Its WUE is:",
+  "o": [
+   "2,000 L/kWh",
+   "1 L/kWh",
+   "2 L/kWh",
+   "0.5 L/kWh"
+  ],
+  "a": 2,
+  "e": "WUE = 2,000,000 / 1,000,000.",
+  "m": "8.9"
+ },
+ {
+  "q": "VMware NSX is a product for:",
+  "o": [
+   "Network virtualisation and security",
+   "Database management",
+   "Object storage",
+   "Email hosting"
+  ],
+  "a": 0,
+  "e": "NSX provides software-defined networking.",
+  "m": "8.8"
+ },
+ {
+  "q": "Cloud Service Providers offering services to Indian government departments are empanelled by MeitY after audit by:",
+  "o": [
+   "TRAI",
+   "STQC",
+   "SEBI",
+   "ISRO"
+  ],
+  "a": 1,
+  "e": "STQC audits CSP compliance against MeitY requirements.",
+  "m": "8.7"
+ },
+ {
+  "q": "In 2016, Google reported that DeepMind's machine learning reduced the energy used for cooling its data centres by up to:",
+  "o": [
+   "5%",
+   "100%",
+   "40%",
+   "90%"
+  ],
+  "a": 2,
+  "e": "This is a widely cited example of AI for DC efficiency.",
+  "m": "8.9"
+ },
+ {
+  "q": "Object storage stores data as:",
+  "o": [
+   "Files in a nested folder hierarchy accessed only over SMB",
+   "Rows and columns in a relational table with fixed schema",
+   "Objects with metadata and a unique ID, flat namespace",
+   "Fixed-size blocks addressed by LUN through a SAN switch"
+  ],
+  "a": 2,
+  "e": "Object stores are accessed through HTTP APIs, e.g., S3.",
+  "m": "8.2"
+ },
+ {
+  "q": "Recovery Point Objective (RPO) defines:",
+  "o": [
+   "The number of DR sites the organisation must keep",
+   "The maximum tolerable data loss, measured in time",
+   "The maximum time allowed to restore the service",
+   "The total financial cost of the recovery effort"
+  ],
+  "a": 1,
+  "e": "RPO looks backward from the disaster.",
+  "m": "8.4"
+ },
+ {
+  "q": "Which Uptime Institute tier is described as 'fault tolerant'?",
+  "o": [
+   "Tier II",
+   "Tier I",
+   "Tier III",
+   "Tier IV"
+  ],
+  "a": 3,
+  "e": "Tier IV can withstand any single unplanned component or path failure without impacting IT load.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which practice confirms that backups are actually usable?",
+  "o": [
+   "Disabling backup logs",
+   "Increasing backup frequency only",
+   "Buying larger disks",
+   "Regular test restores"
+  ],
+  "a": 3,
+  "e": "An untested backup is not a reliable backup.",
+  "m": "8.3"
+ },
+ {
+  "q": "Which backup type is usually fastest to perform each day?",
+  "o": [
+   "Full",
+   "Differential",
+   "Incremental",
+   "Synthetic full"
+  ],
+  "a": 2,
+  "e": "It copies the least amount of data.",
+  "m": "8.3"
+ },
+ {
+  "q": "Why is replication alone not a replacement for backup?",
+  "o": [
+   "Replication cannot send data across a wide-area network",
+   "Replication only copies metadata and never the actual data",
+   "It also copies deletions, corruption and ransomware",
+   "Replication is always much slower than writing to tape"
+  ],
+  "a": 2,
+  "e": "Backups keep older versions you can roll back to.",
+  "m": "8.3"
+ },
+ {
+  "q": "In VMware resource management, a 'reservation' guarantees:",
+  "o": [
+   "A fixed IP address assigned to the VM's vNIC",
+   "A daily backup schedule for the VM's disks",
+   "The maximum CPU or memory a VM may ever use",
+   "A minimum amount of CPU or memory for a VM"
+  ],
+  "a": 3,
+  "e": "Limits cap usage; shares set priority.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which is the correct practice for handling visitors in a data centre?",
+  "o": [
+   "Allow free access as long as they show any ID card",
+   "Log, issue temporary badges and escort them at all times",
+   "Let them in only at night when staff traffic is low",
+   "Share a staff member's access card with them for the day"
+  ],
+  "a": 1,
+  "e": "Visitor controls include registration, badges and escort.",
+  "m": "8.1"
+ },
+ {
+  "q": "Two redundant components, each 99% available, are connected in parallel (either can serve). The overall availability is about:",
+  "o": [
+   "99.99%",
+   "99.5%",
+   "99%",
+   "98.01%"
+  ],
+  "a": 0,
+  "e": "1 − (0.01 × 0.01) = 0.9999.",
+  "m": "8.4"
+ },
+ {
+  "q": "'Free cooling' in a data centre means:",
+  "o": [
+   "Using cool outside air or water instead of chillers",
+   "Turning off all cooling equipment during the night shift",
+   "Using free open-source software to lower CPU temperatures",
+   "Cooling provided at no electricity cost by the government"
+  ],
+  "a": 0,
+  "e": "Economisers cut chiller energy.",
+  "m": "8.9"
+ },
+ {
+  "q": "Data localisation means:",
+  "o": [
+   "Translating government data into local languages",
+   "A legal mandate to store data within the country",
+   "Deleting all data that originated in foreign countries",
+   "Storing data on local laptops only, never on servers"
+  ],
+  "a": 1,
+  "e": "Laws or regulators impose localisation.",
+  "m": "8.7"
+ }
+]

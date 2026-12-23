@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which algorithm finds single-source shortest paths when some edge weights are negative (and can detect negative cycles)?",
+  "o": [
+   "Dijkstra",
+   "Bellman-Ford",
+   "Prim",
+   "Kruskal"
+  ],
+  "a": 1,
+  "e": "Bellman-Ford relaxes all edges V − 1 times in O(V·E).",
+  "m": "1.9"
+ },
+ {
+  "q": "Prim's algorithm builds a minimum spanning tree by:",
+  "o": [
+   "Relaxing all edges V − 1 times",
+   "Sorting all edges and joining forests",
+   "Growing one tree from a start vertex, repeatedly adding the cheapest edge leaving the tree",
+   "Removing in-degree-0 vertices"
+  ],
+  "a": 2,
+  "e": "Prim grows a single tree; Kruskal merges forests.",
+  "m": "1.9"
+ },
+ {
+  "q": "What is the length of the list produced by \"a,b,,c\".split(\",\") in Python?",
+  "o": [
+   "3",
+   "4",
+   "2",
+   "5"
+  ],
+  "a": 1,
+  "e": "Splitting gives ['a', 'b', '', 'c']; the empty string between the two commas counts.",
+  "m": "1.4"
+ },
+ {
+  "q": "Which sorting algorithm performs the fewest swaps (at most n − 1)?",
+  "o": [
+   "Quick sort",
+   "Selection sort",
+   "Insertion sort",
+   "Bubble sort"
+  ],
+  "a": 1,
+  "e": "Selection sort does one swap per pass, useful when writes are expensive.",
+  "m": "1.10"
+ },
+ {
+  "q": "In design by contract, a condition that must be true before a function is called is a:",
+  "o": [
+   "Invariant of the loop counter",
+   "Precondition",
+   "Return type",
+   "Postcondition"
+  ],
+  "a": 1,
+  "e": "Preconditions are caller obligations; postconditions are guarantees after the call.",
+  "m": "1.3"
+ },
+ {
+  "q": "In an if-else-if chain without braces, an else is matched with:",
+  "o": [
+   "Whichever if has the same indentation",
+   "The first if in the function",
+   "The nearest preceding unmatched if",
+   "The outermost if"
+  ],
+  "a": 2,
+  "e": "This 'dangling else' rule pairs else with the closest unmatched if; indentation is ignored by the compiler.",
+  "m": "1.2"
+ },
+ {
+  "q": "Dijkstra's algorithm may give wrong results when the graph has:",
+  "o": [
+   "Undirected edges",
+   "More than 1000 vertices",
+   "Negative edge weights",
+   "Cycles"
+  ],
+  "a": 2,
+  "e": "Dijkstra assumes a finalised vertex's distance can never decrease, which negative edges violate.",
+  "m": "1.9"
+ },
+ {
+  "q": "Which programming paradigm emphasises pure functions, immutable data and avoiding side effects?",
+  "o": [
+   "Procedural",
+   "Functional",
+   "Imperative object-oriented",
+   "Event-driven"
+  ],
+  "a": 1,
+  "e": "Functional programming (Haskell, Lisp) builds programs from pure functions without shared mutable state.",
+  "m": "1.1"
+ },
+ {
+  "q": "A method createShape(\"circle\") returns a Circle object typed as Shape, and createShape(\"square\") returns a Square. Which pattern is this?",
+  "o": [
+   "Adapter",
+   "Factory",
+   "Singleton",
+   "Observer"
+  ],
+  "a": 1,
+  "e": "Object creation is centralised and the client depends only on the Shape interface.",
+  "m": "1.10"
+ },
+ {
+  "q": "Which feature is NOT characteristic of procedural programming?",
+  "o": [
+   "Top-down step-by-step design",
+   "Data passed between functions as parameters",
+   "Programs divided into procedures/functions",
+   "Data and methods bundled into objects related through inheritance"
+  ],
+  "a": 3,
+  "e": "Bundling data with methods and inheritance are object-oriented features, not procedural ones.",
+  "m": "1.1"
+ },
+ {
+  "q": "In Java, a method declared final:",
+  "o": [
+   "Must be static",
+   "Cannot be called",
+   "Cannot be overloaded",
+   "Cannot be overridden in a subclass"
+  ],
+  "a": 3,
+  "e": "final methods cannot be overridden; final classes cannot be extended.",
+  "m": "1.5"
+ },
+ {
+  "q": "What is printed?<pre>int i = 10;\ndo {\n    i++;\n} while (i &lt; 5);\nprintf(\"%d\", i);</pre>",
+  "o": [
+   "11",
+   "10",
+   "5",
+   "6"
+  ],
+  "a": 0,
+  "e": "The do-while body runs once (i becomes 11) before the false condition is checked.",
+  "m": "1.2"
+ },
+ {
+  "q": "Attempting to pop from an empty stack is called:",
+  "o": [
+   "Deadlock",
+   "Collision",
+   "Underflow",
+   "Overflow"
+  ],
+  "a": 2,
+  "e": "Overflow is pushing onto a full (array-based) stack.",
+  "m": "1.7"
+ },
+ {
+  "q": "Tree: root A; A's left child B, right child C; B's left child D, right child E. What is the postorder traversal?",
+  "o": [
+   "D E B C A",
+   "A B D E C",
+   "E D B C A",
+   "D B E A C"
+  ],
+  "a": 0,
+  "e": "Postorder visits Left, Right, Root; the root comes last.",
+  "m": "1.8"
+ },
+ {
+  "q": "In a circular singly linked list:",
+  "o": [
+   "The first node's next pointer is NULL",
+   "Every node points to itself",
+   "There is no head node at all",
+   "The last node's next pointer points to the first node"
+  ],
+  "a": 3,
+  "e": "There is no NULL at the end; traversal must stop when it returns to the start.",
+  "m": "1.7"
+ },
+ {
+  "q": "In C99 and later, what is the value of the expression -7 % 3 ?",
+  "o": [
+   "-2",
+   "1",
+   "2",
+   "-1"
+  ],
+  "a": 3,
+  "e": "C99 truncates division toward zero (-7/3 = -2), so the remainder -7 - (-2*3) = -1 takes the sign of the dividend.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which property makes UTF-8 popular on the web?",
+  "o": [
+   "It cannot represent emoji",
+   "It is backward compatible with ASCII",
+   "It supports only European languages",
+   "It uses a fixed 4 bytes per character"
+  ],
+  "a": 1,
+  "e": "Any valid ASCII text is also valid UTF-8, and UTF-8 covers all Unicode.",
+  "m": "1.4"
+ },
+ {
+  "q": "Which data structure does a system use to manage recursive function calls?",
+  "o": [
+   "Queue",
+   "Stack",
+   "Heap",
+   "Hash table"
+  ],
+  "a": 1,
+  "e": "Each call pushes a frame; returning pops it (LIFO).",
+  "m": "1.6"
+ },
+ {
+  "q": "Which is a commonly cited drawback of the Singleton pattern?",
+  "o": [
+   "It always creates too many objects",
+   "It introduces global state and makes unit testing harder",
+   "It requires multiple inheritance",
+   "It cannot be used for loggers"
+  ],
+  "a": 1,
+  "e": "Hidden global dependencies make code harder to test and mock; lazy versions also need thread safety.",
+  "m": "1.10"
+ },
+ {
+  "q": "A binary tree in which every level except possibly the last is completely filled and the last level is filled from left to right is:",
+  "o": [
+   "Perfect binary tree",
+   "Complete binary tree",
+   "Full binary tree",
+   "Skewed binary tree"
+  ],
+  "a": 1,
+  "e": "Binary heaps are complete binary trees, which allows compact array storage.",
+  "m": "1.8"
+ },
+ {
+  "q": "What is the postfix form of A * (B + C) / D?",
+  "o": [
+   "A B C * + D /",
+   "A B C + D / *",
+   "A B + C * D /",
+   "A B C + * D /"
+  ],
+  "a": 3,
+  "e": "B + C → B C +; times A → A B C + *; divided by D → A B C + * D /.",
+  "m": "1.7"
+ },
+ {
+  "q": "A queue implemented with two stacks supports enqueue and dequeue in:",
+  "o": [
+   "O(n²) per operation",
+   "O(log n) per operation always",
+   "Amortised O(1) time per operation",
+   "It is impossible to implement"
+  ],
+  "a": 2,
+  "e": "Elements are moved from the input stack to the output stack only when the output stack is empty.",
+  "m": "1.7"
+ },
+ {
+  "q": "Kahn's algorithm for topological sorting repeatedly removes vertices with:",
+  "o": [
+   "Maximum degree",
+   "Minimum edge weight",
+   "In-degree zero",
+   "Out-degree zero"
+  ],
+  "a": 2,
+  "e": "Vertices with no remaining prerequisites are output first.",
+  "m": "1.9"
+ },
+ {
+  "q": "Why is a circular queue preferred over a simple linear array queue?",
+  "o": [
+   "It reuses slots freed at the front, avoiding wasted space",
+   "It keeps elements sorted",
+   "It allows random access to any element",
+   "It allows insertion at both ends"
+  ],
+  "a": 0,
+  "e": "In a linear queue, dequeued positions at the front cannot be reused without shifting.",
+  "m": "1.7"
+ },
+ {
+  "q": "What is printed?<pre>printf(\"%c\", 'a' - 32);</pre>",
+  "o": [
+   "A",
+   "65",
+   "Z",
+   "a"
+  ],
+  "a": 0,
+  "e": "'a' is 97; 97 − 32 = 65, which is 'A'.",
+  "m": "1.4"
+ },
+ {
+  "q": "What is the range of a 32-bit signed two's-complement integer?",
+  "o": [
+   "−32,768 to 32,767",
+   "−2,147,483,647 to 2,147,483,647",
+   "−2,147,483,648 to 2,147,483,647",
+   "0 to 4,294,967,295"
+  ],
+  "a": 2,
+  "e": "An n-bit signed integer ranges from −2^(n−1) to 2^(n−1)−1; 0 to 4,294,967,295 is the unsigned range.",
+  "m": "1.1"
+ },
+ {
+  "q": "Building a binary heap from an unsorted array of n elements using bottom-up heapify takes:",
+  "o": [
+   "O(log n)",
+   "O(n²)",
+   "O(n log n)",
+   "O(n)"
+  ],
+  "a": 3,
+  "e": "Most nodes are near the bottom and sift down only a little; the total work sums to O(n).",
+  "m": "1.8"
+ },
+ {
+  "q": "What is printed?<pre>int x = 2;\nswitch (x) {\n case 1: printf(\"A\");\n case 2: printf(\"B\");\n case 3: printf(\"C\");\n default: printf(\"D\");\n}</pre>",
+  "o": [
+   "BCD",
+   "ABCD",
+   "BC",
+   "B"
+  ],
+  "a": 0,
+  "e": "With no break statements, execution falls through from case 2 into case 3 and default.",
+  "m": "1.2"
+ },
+ {
+  "q": "Finding the maximum sum of any k consecutive elements of an array in O(n) is best done using:",
+  "o": [
+   "Recursion without memoisation",
+   "Sliding window",
+   "Bubble sort",
+   "Binary search"
+  ],
+  "a": 1,
+  "e": "Add the incoming element and subtract the outgoing one as the window slides.",
+  "m": "1.4"
+ },
+ {
+  "q": "Which task is better served by a BST than by a binary heap?",
+  "o": [
+   "Implementing a priority queue",
+   "Printing all keys in sorted order",
+   "Getting the minimum in O(1)",
+   "Repeatedly removing the maximum element"
+  ],
+  "a": 1,
+  "e": "BST inorder gives sorted order in O(n); heaps only guarantee the root is min/max.",
+  "m": "1.8"
+ },
+ {
+  "q": "Evaluate the postfix expression: 2 3 4 * +",
+  "o": [
+   "14",
+   "20",
+   "24",
+   "9"
+  ],
+  "a": 0,
+  "e": "3 × 4 = 12, then 2 + 12 = 14.",
+  "m": "1.7"
+ },
+ {
+  "q": "During DFS on a directed graph, finding an edge to a vertex that is still on the current recursion stack (a back edge) indicates:",
+  "o": [
+   "A bipartite graph",
+   "A minimum spanning tree",
+   "A disconnected graph",
+   "A cycle"
+  ],
+  "a": 3,
+  "e": "A back edge closes a loop to an ancestor.",
+  "m": "1.9"
+ },
+ {
+  "q": "What is the time complexity of this loop?<pre>for (i = 1; i &lt; n; i = i * 2)\n    count++;</pre>",
+  "o": [
+   "O(√n)",
+   "O(log n)",
+   "O(n)",
+   "O(n log n)"
+  ],
+  "a": 1,
+  "e": "i doubles each time, so the loop runs about log₂ n times.",
+  "m": "1.10"
+ },
+ {
+  "q": "A Department holds references to Teacher objects that continue to exist if the department is closed. This is:",
+  "o": [
+   "Aggregation",
+   "Composition",
+   "Encapsulation",
+   "Inheritance"
+  ],
+  "a": 0,
+  "e": "Aggregation is a weak has-a: parts have independent lifetimes.",
+  "m": "1.5"
+ },
+ {
+  "q": "Which statement about heap sort is TRUE?",
+  "o": [
+   "It runs in O(n log n) in all cases, sorts in place and is not stable",
+   "It is stable and needs O(n) extra space",
+   "It requires the input to be already a BST",
+   "Its worst case is O(n²)"
+  ],
+  "a": 0,
+  "e": "Heap sort: build heap O(n) + n deletions O(log n) each; swaps break stability.",
+  "m": "1.8"
+ },
+ {
+  "q": "A pointer that still refers to memory that has already been freed is called a:",
+  "o": [
+   "Wild card pointer",
+   "Null pointer",
+   "Void pointer",
+   "Dangling pointer"
+  ],
+  "a": 3,
+  "e": "Using a dangling pointer is undefined behaviour; set pointers to NULL after free.",
+  "m": "1.1"
+ },
+ {
+  "q": "What is the essential precondition for binary search?",
+  "o": [
+   "The data must be stored in a linked list",
+   "The data must be sorted",
+   "The number of elements must be a power of 2",
+   "The data must contain no duplicates"
+  ],
+  "a": 1,
+  "e": "Binary search discards half the range by comparing with the middle element, which only works on ordered data.",
+  "m": "1.10"
+ },
+ {
+  "q": "Two modules communicate by sharing the same global variables. This is called:",
+  "o": [
+   "Common coupling",
+   "Functional cohesion",
+   "Data coupling",
+   "Stamp coupling"
+  ],
+  "a": 0,
+  "e": "Common (global) coupling: modules depend on shared global data, making changes risky.",
+  "m": "1.3"
+ },
+ {
+  "q": "The recurrence T(n) = 2T(n/2) + n (as in merge sort) solves to:",
+  "o": [
+   "O(n)",
+   "O(n log n)",
+   "O(log n)",
+   "O(n²)"
+  ],
+  "a": 1,
+  "e": "log n levels, each doing O(n) work.",
+  "m": "1.10"
+ },
+ {
+  "q": "Quicksort shows its worst-case O(n²) behaviour when:",
+  "o": [
+   "The array size is a power of two",
+   "The input is random",
+   "All elements are distinct",
+   "The pivot is always the smallest or largest element, e.g., sorted input with first-element pivot"
+  ],
+  "a": 3,
+  "e": "Unbalanced partitions of size n−1 and 0 give n + (n−1) + … = O(n²).",
+  "m": "1.10"
+ },
+ {
+  "q": "With 4-byte int, what is sizeof(arr) for int arr[10]?",
+  "o": [
+   "10",
+   "40",
+   "4",
+   "44"
+  ],
+  "a": 1,
+  "e": "sizeof an array gives total bytes: 10 × 4 = 40.",
+  "m": "1.4"
+ },
+ {
+  "q": "How many moves are needed to solve the Tower of Hanoi with 4 disks?",
+  "o": [
+   "31",
+   "16",
+   "8",
+   "15"
+  ],
+  "a": 3,
+  "e": "Minimum moves = 2^n − 1 = 16 − 1 = 15.",
+  "m": "1.6"
+ },
+ {
+  "q": "Which sorting algorithm is usually best for a small array that is already nearly sorted?",
+  "o": [
+   "Selection sort",
+   "Quick sort with first-element pivot",
+   "Heap sort",
+   "Insertion sort"
+  ],
+  "a": 3,
+  "e": "Insertion sort is adaptive: O(n) when few elements are out of place.",
+  "m": "1.10"
+ },
+ {
+  "q": "Prolog, based on facts, rules and queries, belongs to which paradigm?",
+  "o": [
+   "Object-oriented programming",
+   "Logic programming",
+   "Functional programming",
+   "Procedural programming"
+  ],
+  "a": 1,
+  "e": "Prolog is the classic logic-programming language: the program is a set of facts and rules, and execution answers queries.",
+  "m": "1.1"
+ },
+ {
+  "q": "In a flowchart, which symbol represents a decision (yes/no branch)?",
+  "o": [
+   "Diamond",
+   "Parallelogram",
+   "Oval",
+   "Rectangle"
+  ],
+  "a": 0,
+  "e": "Diamond = decision; parallelogram = input/output; rectangle = process; oval = start/stop.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which call correctly swaps x and y in C, given void swap(int *a, int *b)?",
+  "o": [
+   "swap(*x, *y);",
+   "swap(&amp;&amp;x, &amp;&amp;y);",
+   "swap(x, y);",
+   "swap(&amp;x, &amp;y);"
+  ],
+  "a": 3,
+  "e": "Passing addresses lets the function modify the caller's variables through pointers.",
+  "m": "1.3"
+ },
+ {
+  "q": "What is the time complexity of this code?<pre>for (i = 0; i &lt; n; i++)\n    for (j = i; j &lt; n; j++)\n        count++;</pre>",
+  "o": [
+   "O(n²)",
+   "O(n log n)",
+   "O(n)",
+   "O(log n)"
+  ],
+  "a": 0,
+  "e": "Total iterations n + (n−1) + … + 1 = n(n+1)/2.",
+  "m": "1.10"
+ },
+ {
+  "q": "Why does 0.1 + 0.2 == 0.3 evaluate to false in most languages?",
+  "o": [
+   "The compiler converts the values to integers",
+   "Floating-point addition is not commutative",
+   "0.1 and 0.2 cannot be represented exactly in binary floating point",
+   "The + operator has lower precedence than =="
+  ],
+  "a": 2,
+  "e": "IEEE 754 binary fractions can only approximate 0.1 and 0.2, so their sum is 0.30000000000000004.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which array represents a valid max-heap?",
+  "o": [
+   "[80, 90, 70, 50, 60, 40]",
+   "[90, 70, 80, 75, 60, 40]",
+   "[90, 80, 70, 50, 60, 40]",
+   "[90, 80, 70, 50, 60, 75]"
+  ],
+  "a": 2,
+  "e": "Check each parent: 90 ≥ 80,70; 80 ≥ 50,60; 70 ≥ 40. The others have a child larger than its parent.",
+  "m": "1.8"
+ },
+ {
+  "q": "An Abstract Data Type (ADT) specifies:",
+  "o": [
+   "The exact memory layout of the data",
+   "A specific array-based implementation",
+   "Data and operations by their behaviour, independent of implementation",
+   "Only the programming language used"
+  ],
+  "a": 2,
+  "e": "An ADT is a logical model; arrays or linked lists are possible implementations.",
+  "m": "1.6"
+ }
+]

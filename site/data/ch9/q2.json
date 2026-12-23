@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Compromising a website frequently visited by a target group so that visitors get infected is called a:",
+  "o": [
+   "Whaling attack",
+   "Watering hole attack",
+   "Dictionary attack on accounts",
+   "Smurf attack"
+  ],
+  "a": 1,
+  "e": "Watering hole attacks infect sites the victims trust and visit.",
+  "m": "9.2"
+ },
+ {
+  "q": "A Security Operations Centre (SOC) is primarily responsible for:",
+  "o": [
+   "Continuous monitoring, detection, triage and response to security incidents",
+   "Developing and maintaining payroll software for the organisation",
+   "Purchasing and maintaining hardware for all departments",
+   "Designing and hosting the organisation's public website"
+  ],
+  "a": 0,
+  "e": "A SOC provides 24x7 security monitoring and incident handling.",
+  "m": "9.6"
+ },
+ {
+  "q": "A warning banner 'Unauthorised access is punishable under the IT Act' on a login screen is primarily a:",
+  "o": [
+   "Corrective control",
+   "Detective control",
+   "Deterrent control",
+   "Compensating control"
+  ],
+  "a": 2,
+  "e": "It discourages attackers rather than technically stopping them – deterrent.",
+  "m": "9.1"
+ },
+ {
+  "q": "The 'harvest now, decrypt later' threat motivates organisations to:",
+  "o": [
+   "Begin migrating to quantum-resistant algorithms early",
+   "Stop encrypting sensitive data until quantum computers arrive",
+   "Shorten all passwords to reduce storage needs",
+   "Use only DES because it is older and well studied"
+  ],
+  "a": 0,
+  "e": "Adversaries may store encrypted data today and decrypt it once quantum computers mature.",
+  "m": "9.3"
+ },
+ {
+  "q": "The Biba model is designed mainly to protect:",
+  "o": [
+   "Confidentiality",
+   "Availability",
+   "Integrity",
+   "Anonymity"
+  ],
+  "a": 2,
+  "e": "Biba (no read down, no write up) preserves data integrity.",
+  "m": "9.4"
+ },
+ {
+  "q": "The portal for citizens to report cybercrime online in India is:",
+  "o": [
+   "cert-in.org.in/report",
+   "mygov.in",
+   "uidai.gov.in",
+   "cybercrime.gov.in"
+  ],
+  "a": 3,
+  "e": "The National Cyber Crime Reporting Portal is run by I4C, MHA.",
+  "m": "9.8"
+ },
+ {
+  "q": "Which is the correct sequence of the digital forensics process?",
+  "o": [
+   "Reporting → Analysis → Acquisition → Preservation → Examination",
+   "Examination → Reporting → Acquisition → Analysis → Preservation",
+   "Analysis → Acquisition → Reporting → Examination → Preservation",
+   "Acquisition → Preservation → Examination → Analysis → Reporting"
+  ],
+  "a": 3,
+  "e": "Evidence is acquired and preserved before examination, analysis and reporting.",
+  "m": "9.7"
+ },
+ {
+  "q": "MITRE ATT&amp;CK is best described as:",
+  "o": [
+   "An antivirus product sold to government agencies",
+   "An Indian cyber law notified under the IT Act",
+   "A knowledge base of adversary tactics and techniques based on real-world observations",
+   "A brand of next-generation firewall appliance"
+  ],
+  "a": 2,
+  "e": "ATT&amp;CK catalogues TTPs used by attackers for detection and defence planning.",
+  "m": "9.6"
+ },
+ {
+  "q": "Anomaly-based detection generally produces:",
+  "o": [
+   "More false positives but can detect new attacks",
+   "No false positives, since it only matches signatures",
+   "Detection only of known signatures and nothing new",
+   "No alerts at all unless an administrator requests them"
+  ],
+  "a": 0,
+  "e": "Deviation from a baseline catches unknown attacks but also flags unusual legitimate behaviour.",
+  "m": "9.5"
+ },
+ {
+  "q": "In business continuity, RPO (Recovery Point Objective) refers to:",
+  "o": [
+   "The maximum acceptable downtime of a system",
+   "The time taken to detect an incident",
+   "The total cost of recovering from a disaster",
+   "The maximum acceptable amount of data loss measured in time"
+  ],
+  "a": 3,
+  "e": "RPO governs backup frequency; RTO is maximum downtime.",
+  "m": "9.7"
+ },
+ {
+  "q": "The Indian Cyber Crime Coordination Centre (I4C) functions under:",
+  "o": [
+   "MeitY",
+   "Ministry of Home Affairs",
+   "Ministry of Law",
+   "NITI Aayog (planning body)"
+  ],
+  "a": 1,
+  "e": "I4C is an MHA initiative to coordinate law enforcement against cybercrime.",
+  "m": "9.8"
+ },
+ {
+  "q": "A video call in which a fraudster uses AI-generated face and voice of the company director to order a fund transfer is an example of:",
+  "o": [
+   "SQL injection",
+   "Deepfake impersonation",
+   "Rootkit installation on PC",
+   "Pharming"
+  ],
+  "a": 1,
+  "e": "Deepfakes use AI-synthesised audio/video to impersonate trusted people.",
+  "m": "9.2"
+ },
+ {
+  "q": "Why does a MAC NOT provide non-repudiation?",
+  "o": [
+   "It uses the receiver's public key, which anyone can obtain",
+   "It does not use any key, so anyone can recompute it",
+   "It encrypts the entire message, hiding the sender's identity",
+   "Both sender and receiver share the same secret key, so either could have created it"
+  ],
+  "a": 3,
+  "e": "Since the key is shared, a third party cannot prove which party generated the MAC.",
+  "m": "9.3"
+ },
+ {
+  "q": "Phishing carried out through SMS text messages is known as:",
+  "o": [
+   "Vishing",
+   "Smishing",
+   "Whaling",
+   "Spoofing"
+  ],
+  "a": 1,
+  "e": "SMS + phishing = smishing.",
+  "m": "9.2"
+ },
+ {
+  "q": "Trying one common password such as 'Welcome@123' against thousands of different user accounts is called:",
+  "o": [
+   "Brute force on a single account",
+   "Password spraying",
+   "Credential stuffing",
+   "Rainbow table attack"
+  ],
+  "a": 1,
+  "e": "Spraying uses few passwords across many accounts to avoid lockout.",
+  "m": "9.2"
+ },
+ {
+  "q": "A user changes the URL from /account?id=101 to /account?id=102 and views another user's data. This is an example of:",
+  "o": [
+   "Cryptographic Failure",
+   "Denial of Service",
+   "Broken Access Control (IDOR)",
+   "Phishing via email links"
+  ],
+  "a": 2,
+  "e": "Insecure Direct Object Reference is a classic access-control failure.",
+  "m": "9.10"
+ },
+ {
+  "q": "Which combination is TRUE multi-factor authentication?",
+  "o": [
+   "Password and PIN",
+   "Password and security question",
+   "Password and OTP from a mobile app",
+   "Two different passwords entered one after another"
+  ],
+  "a": 2,
+  "e": "MFA needs factors from different categories; password + PIN are both knowledge factors.",
+  "m": "9.4"
+ },
+ {
+  "q": "Software that secretly records every key pressed by a user is called a:",
+  "o": [
+   "Keylogger",
+   "Adware",
+   "Ransomware",
+   "Rootkit"
+  ],
+  "a": 0,
+  "e": "Keyloggers (a type of spyware) capture keystrokes to steal passwords.",
+  "m": "9.2"
+ },
+ {
+  "q": "The IT Act, 2000 is based on the:",
+  "o": [
+   "Budapest Convention on Cybercrime, 2001",
+   "EU General Data Protection Regulation, 2018",
+   "UNCITRAL Model Law on Electronic Commerce, 1996",
+   "Indian Telegraph Act, 1885"
+  ],
+  "a": 2,
+  "e": "The UN model law on e-commerce guided India's IT Act.",
+  "m": "9.9"
+ },
+ {
+  "q": "The standard format used for digital certificates on the internet is:",
+  "o": [
+   "X.25",
+   "X.509",
+   "IEEE 802.11",
+   "ISO 9001"
+  ],
+  "a": 1,
+  "e": "X.509 defines the public-key certificate format.",
+  "m": "9.3"
+ },
+ {
+  "q": "When two different inputs produce the same hash value, it is called a:",
+  "o": [
+   "Collision",
+   "Avalanche",
+   "Salt",
+   "Padding"
+  ],
+  "a": 0,
+  "e": "Collision resistance is a key property of secure hash functions.",
+  "m": "9.3"
+ },
+ {
+  "q": "ML-KEM (derived from CRYSTALS-Kyber), standardised by NIST in August 2024 as FIPS 203, is a:",
+  "o": [
+   "Quantum-resistant symmetric stream cipher",
+   "Post-quantum key-encapsulation mechanism",
+   "Post-quantum hashing algorithm",
+   "Quantum-safe Wi-Fi encryption protocol"
+  ],
+  "a": 1,
+  "e": "ML-KEM is NIST's primary post-quantum key establishment standard.",
+  "m": "9.3"
+ },
+ {
+  "q": "Which statement about secure remote access is correct?",
+  "o": [
+   "A single shared password for all staff is sufficient",
+   "A VPN alone removes the need for MFA and device checks",
+   "It should combine MFA, device compliance checks and logging",
+   "Logging remote sessions is not permitted by law"
+  ],
+  "a": 2,
+  "e": "Secure remote access layers identity, device posture and monitoring.",
+  "m": "9.5"
+ },
+ {
+  "q": "A key risk of Single Sign-On is that:",
+  "o": [
+   "Users must remember more passwords than before",
+   "It disables encryption on all connected applications",
+   "It cannot be combined with MFA under any circumstances at all",
+   "Compromise of one credential may give access to many systems"
+  ],
+  "a": 3,
+  "e": "SSO creates a single point of compromise, so it should be paired with MFA.",
+  "m": "9.4"
+ },
+ {
+  "q": "Which control best defends against credential stuffing?",
+  "o": [
+   "Multi-factor authentication",
+   "Longer session timeouts",
+   "Disabling HTTPS on the login page",
+   "Allowing password reuse across sites"
+  ],
+  "a": 0,
+  "e": "MFA blocks login even when a reused password is valid.",
+  "m": "9.2"
+ },
+ {
+  "q": "The Budapest Convention on Cybercrime (2001) is an international treaty. India's status regarding it is:",
+  "o": [
+   "India is not a party to it",
+   "India drafted and ratified it in 2001",
+   "India ratified it in 2013",
+   "India is its secretariat"
+  ],
+  "a": 0,
+  "e": "India has not signed the Council of Europe's Budapest Convention.",
+  "m": "9.9"
+ },
+ {
+  "q": "CERT-In functions under which ministry?",
+  "o": [
+   "Ministry of Home Affairs",
+   "Ministry of Defence",
+   "Ministry of Electronics and Information Technology (MeitY)",
+   "Ministry of Finance"
+  ],
+  "a": 2,
+  "e": "CERT-In is an office of MeitY.",
+  "m": "9.8"
+ },
+ {
+  "q": "An extra monitoring control used on a legacy system that cannot be patched is called a:",
+  "o": [
+   "Deterrent control",
+   "Directive control",
+   "Compensating control",
+   "Corrective recovery control"
+  ],
+  "a": 2,
+  "e": "Compensating controls provide alternative protection when the primary control is not feasible.",
+  "m": "9.1"
+ },
+ {
+  "q": "Mandatory vacation and job rotation policies mainly help to:",
+  "o": [
+   "Detect fraud by having others do a person's duties",
+   "Increase network speed during peak hours",
+   "Encrypt data at rest on employee laptops",
+   "Reduce software licence costs for the office"
+  ],
+  "a": 0,
+  "e": "Fraud concealed by one person may surface when someone else does the job.",
+  "m": "9.4"
+ },
+ {
+  "q": "Proactively searching for hidden threats that have not triggered any alert is called:",
+  "o": [
+   "Patch management",
+   "Threat hunting",
+   "Load balancing",
+   "Backup rotation"
+  ],
+  "a": 1,
+  "e": "Threat hunting assumes compromise and looks for undetected activity.",
+  "m": "9.6"
+ },
+ {
+  "q": "Why should system administrators NOT have rights to delete audit logs of their own activities?",
+  "o": [
+   "Because logs are not useful for audits",
+   "To save disk space on the log server",
+   "Because logs are encrypted and unreadable",
+   "To maintain accountability and separation of duties"
+  ],
+  "a": 3,
+  "e": "Independent, protected audit trails keep privileged users accountable.",
+  "m": "9.10"
+ },
+ {
+  "q": "A penetration test simulating an external attacker with no prior knowledge of the system is:",
+  "o": [
+   "White-box testing",
+   "Grey-box testing",
+   "Black-box testing",
+   "Unit testing"
+  ],
+  "a": 2,
+  "e": "Black-box testers start with no internal information.",
+  "m": "9.7"
+ },
+ {
+  "q": "Transparent Data Encryption (TDE) in a database primarily protects:",
+  "o": [
+   "Data in transit",
+   "Data in use",
+   "Email headers",
+   "Data at rest"
+  ],
+  "a": 3,
+  "e": "TDE encrypts database files stored on disk.",
+  "m": "9.10"
+ },
+ {
+  "q": "DMARC allows a domain owner to:",
+  "o": [
+   "Specify a policy (none, quarantine, reject) for mail failing SPF/DKIM and receive reports",
+   "Encrypt all email end-to-end between sender and recipient",
+   "Assign IP addresses to mail servers dynamically",
+   "Scan for viruses on every endpoint that receives mail"
+  ],
+  "a": 0,
+  "e": "DMARC builds on SPF and DKIM with alignment, policy and reporting.",
+  "m": "9.5"
+ },
+ {
+  "q": "In the OWASP Top 10:2025, the category ranked A01 is:",
+  "o": [
+   "Injection",
+   "Broken Access Control",
+   "Cryptographic Failures",
+   "Security Misconfiguration"
+  ],
+  "a": 1,
+  "e": "Broken Access Control remains #1, as in 2021, and now includes SSRF.",
+  "m": "9.10"
+ },
+ {
+  "q": "Which is the correct order of the security awareness lifecycle?",
+  "o": [
+   "Train → Improve → Plan → Measure → Reinforce",
+   "Measure → Plan → Improve → Train → Reinforce",
+   "Plan → Train → Reinforce → Measure → Improve",
+   "Improve → Measure → Train → Reinforce → Plan"
+  ],
+  "a": 2,
+  "e": "Awareness is a continuous cycle that ends in improvement and repeats.",
+  "m": "9.10"
+ },
+ {
+  "q": "Restoring systems from clean backups and monitoring them before returning to normal operation is part of:",
+  "o": [
+   "Detection",
+   "Eradication",
+   "Preparation",
+   "Recovery"
+  ],
+  "a": 3,
+  "e": "Recovery returns systems to normal operation safely.",
+  "m": "9.7"
+ },
+ {
+  "q": "Storing logs on WORM (Write Once Read Many) media mainly helps to:",
+  "o": [
+   "Preserve log integrity by preventing alteration or deletion",
+   "Increase network speed for log transfer",
+   "Encrypt user passwords stored on servers",
+   "Reduce the number of logs that are generated"
+  ],
+  "a": 0,
+  "e": "WORM storage makes logs tamper-evident and reliable for audits.",
+  "m": "9.10"
+ },
+ {
+  "q": "The National Cyber Coordination Centre (NCCC) mainly provides:",
+  "o": [
+   "Cyber security training for school teachers across the country",
+   "Licences for Certifying Authorities issuing digital signatures",
+   "Banking ombudsman services for online payment complaints",
+   "Real-time situational awareness of cyber threats by scanning national cyberspace metadata"
+  ],
+  "a": 3,
+  "e": "NCCC, implemented by CERT-In, generates macro-level situational awareness.",
+  "m": "9.8"
+ },
+ {
+  "q": "The recommended default rule at the end of a firewall rule-set is:",
+  "o": [
+   "Deny all traffic not explicitly allowed",
+   "Allow all traffic not explicitly denied",
+   "Allow only ICMP and block everything else",
+   "Log nothing to improve firewall speed"
+  ],
+  "a": 0,
+  "e": "Default-deny (implicit deny) is the secure baseline.",
+  "m": "9.5"
+ },
+ {
+  "q": "WPA3-Personal replaces the pre-shared key handshake with:",
+  "o": [
+   "TKIP (Temporal Key Integrity Protocol)",
+   "SAE (Simultaneous Authentication of Equals)",
+   "Static WEP keys shared by all users",
+   "MAC address filtering"
+  ],
+  "a": 1,
+  "e": "SAE (Dragonfly) resists offline dictionary attacks and provides forward secrecy.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which property is TRUE for a cryptographic hash function?",
+  "o": [
+   "It can be decrypted back to the input with the right key",
+   "Its output length always equals the input length",
+   "It produces a fixed-length output and is one-way",
+   "It requires a public key to compute the digest"
+  ],
+  "a": 2,
+  "e": "Hashes are fixed-length, one-way digests used for integrity.",
+  "m": "9.3"
+ },
+ {
+  "q": "Why does TLS use a hybrid of asymmetric and symmetric cryptography?",
+  "o": [
+   "Symmetric crypto is used only for certificates, not for data",
+   "Asymmetric crypto is faster for bulk data than symmetric crypto",
+   "Asymmetric crypto securely exchanges a key; fast symmetric crypto encrypts bulk data",
+   "To avoid using any keys during the session after the handshake"
+  ],
+  "a": 2,
+  "e": "Hybrid design combines secure key exchange with efficient bulk encryption.",
+  "m": "9.3"
+ },
+ {
+  "q": "MDM (Mobile Device Management) helps an organisation to:",
+  "o": [
+   "Increase mobile data speed on the office network",
+   "Enforce policies such as screen lock, encryption and remote wipe on mobile devices",
+   "Bypass app store controls to install any application",
+   "Disable all security updates to avoid compatibility issues"
+  ],
+  "a": 1,
+  "e": "MDM manages and secures mobile endpoints.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which mechanism allows a browser to check in real time whether a certificate has been revoked?",
+  "o": [
+   "CSR",
+   "SAN",
+   "DHCP",
+   "OCSP"
+  ],
+  "a": 3,
+  "e": "Online Certificate Status Protocol gives real-time revocation status; CRL is a periodically published list.",
+  "m": "9.3"
+ },
+ {
+  "q": "Which category is NEW in the OWASP Top 10:2025 list?",
+  "o": [
+   "Injection",
+   "Broken Access Control",
+   "Cryptographic Failures (data)",
+   "Mishandling of Exceptional Conditions"
+  ],
+  "a": 3,
+  "e": "A10:2025 Mishandling of Exceptional Conditions and A03:2025 Software Supply Chain Failures are new.",
+  "m": "9.10"
+ },
+ {
+  "q": "How many core functions are there in NIST CSF 2.0?",
+  "o": [
+   "Five",
+   "Six",
+   "Four",
+   "Seven"
+  ],
+  "a": 1,
+  "e": "Govern was added to the original five functions.",
+  "m": "9.8"
+ },
+ {
+  "q": "Diffie-Hellman is primarily used for:",
+  "o": [
+   "Hashing passwords before storing them in a database",
+   "Digitally signing certificates issued by a Certifying Authority",
+   "Compressing data before it is sent across a network",
+   "Securely agreeing a shared secret key over an insecure channel"
+  ],
+  "a": 3,
+  "e": "DH is a key-exchange/agreement protocol, not a bulk encryption algorithm.",
+  "m": "9.3"
+ },
+ {
+  "q": "Single Sign-On (SSO) allows a user to:",
+  "o": [
+   "Use a different password for each application",
+   "Log in once and access multiple applications",
+   "Avoid authentication entirely",
+   "Share passwords with colleagues"
+  ],
+  "a": 1,
+  "e": "SSO uses one authentication session across many trusted systems.",
+  "m": "9.4"
+ },
+ {
+  "q": "CVE stands for:",
+  "o": [
+   "Common Vulnerabilities and Exposures",
+   "Critical Virus Engine",
+   "Cyber Verification Entity",
+   "Central Vulnerability Encryption list"
+  ],
+  "a": 0,
+  "e": "CVE provides unique identifiers for publicly known vulnerabilities.",
+  "m": "9.6"
+ }
+]

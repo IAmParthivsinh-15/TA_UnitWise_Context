@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which four MMPs were added to NeGP in 2011?",
+  "o": [
+   "e-Courts, e-Procurement, e-Biz and India Portal",
+   "Health, Education, PDS and Posts",
+   "Land Records, Treasuries, Agriculture and Police",
+   "Passport, MCA21, Income Tax and Banking"
+  ],
+  "a": 1,
+  "e": "In 2011 Health, Education, PDS and Posts were added, raising MMPs from 27 to 31.",
+  "m": "11.1"
+ },
+ {
+  "q": "The key idea of UMANG is:",
+  "o": [
+   "One mobile app for many central, state and local services",
+   "A government cloud for hosting central and state applications",
+   "A payment system that lets merchants accept UPI and card payments",
+   "A national optical fibre network connecting all gram panchayats"
+  ],
+  "a": 0,
+  "e": "UMANG gives single mobile access to multiple government services.",
+  "m": "11.2"
+ },
+ {
+  "q": "The RoW Gujarat portal deals with:",
+  "o": [
+   "Road accident compensation claims filed with the transport department",
+   "Right of Way permissions for telecom fibre and towers",
+   "Railway reservation quota permissions for government officers",
+   "Rights of tribal communities over forest land under the FRA"
+  ],
+  "a": 1,
+  "e": "RoW = Right of Way for laying telecom infrastructure.",
+  "m": "11.3"
+ },
+ {
+  "q": "UMANG stands for:",
+  "o": [
+   "Universal Mobile Access for National Governance",
+   "Unified Mobile Application for New-age Governance",
+   "Union Mobile App for New Governance",
+   "Unified Ministry Application for National Grievances"
+  ],
+  "a": 1,
+  "e": "UMANG = Unified Mobile Application for New-age Governance.",
+  "m": "11.2"
+ },
+ {
+  "q": "An audit trail in a government application is used to:",
+  "o": [
+   "Design user interfaces",
+   "Record who did what and when, for accountability",
+   "Encrypt Aadhaar numbers",
+   "Speed up internet"
+  ],
+  "a": 1,
+  "e": "Audit trails log actions for transparency and accountability.",
+  "m": "11.6"
+ },
+ {
+  "q": "Digital Seva Setu in Gujarat brings Digital Gujarat services to:",
+  "o": [
+   "Gram Panchayat level",
+   "Only district headquarters",
+   "Only Gandhinagar Sachivalaya",
+   "Only urban municipal corporations"
+  ],
+  "a": 0,
+  "e": "Digital Seva Setu delivers services at village (Gram Panchayat) level.",
+  "m": "11.3"
+ },
+ {
+  "q": "Arrange in correct chronological order: (i) e-Kranti approved (ii) NeGP approved (iii) NeGD created",
+  "o": [
+   "(iii), (ii), (i)",
+   "(ii), (i), (iii)",
+   "(i), (ii), (iii)",
+   "(ii), (iii), (i)"
+  ],
+  "a": 3,
+  "e": "NeGP 2006, NeGD 2009, e-Kranti 2015.",
+  "m": "11.1"
+ },
+ {
+  "q": "In eSarkar, 'e-Tappal' refers to:",
+  "o": [
+   "Electronic payment of state taxes and fees",
+   "Land mutation",
+   "Electronic handling of inward letters/dak",
+   "Telecom permission"
+  ],
+  "a": 2,
+  "e": "e-Tappal is the module for letters (dak).",
+  "m": "11.3"
+ },
+ {
+  "q": "A key advantage of hosting department applications in GSDC is:",
+  "o": [
+   "Free mobile phones for citizens who apply online for services",
+   "No need for any network connectivity between offices and the centre",
+   "Automatic land mutation without any revenue officer approval",
+   "Shared security, backup and infrastructure"
+  ],
+  "a": 3,
+  "e": "Data centres consolidate infrastructure and security.",
+  "m": "11.6"
+ },
+ {
+  "q": "IFMS in Gujarat belongs to which department?",
+  "o": [
+   "Panchayat Department",
+   "Health Department",
+   "Finance Department",
+   "Science & Technology Department"
+  ],
+  "a": 2,
+  "e": "The Finance Department owns IFMS.",
+  "m": "11.3"
+ },
+ {
+  "q": "Under Digital Seva Setu, scrutiny of applications and document verification is done at village level by:",
+  "o": [
+   "UIDAI",
+   "VCE / Talati",
+   "District Collector only",
+   "Chief Minister's Office"
+  ],
+  "a": 1,
+  "e": "VCE or Talati verifies documents locally, avoiding taluka visits.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which of the following is a function covered by Gujarat's IFMS?",
+  "o": [
+   "Farmer subsidy lottery",
+   "Birth and death registration",
+   "Treasury, pension and provident fund management",
+   "Telecom right-of-way approvals"
+  ],
+  "a": 2,
+  "e": "IFMS covers budget, treasury, pension, PF and cyber treasury.",
+  "m": "11.3"
+ },
+ {
+  "q": "Gujarat STI Policy 2026-31 aims to develop how many highly skilled research professionals by 2031?",
+  "o": [
+   "1 lakh",
+   "10,000",
+   "10 lakh",
+   "1 crore"
+  ],
+  "a": 0,
+  "e": "Target: 1 lakh skilled research professionals by 2031.",
+  "m": "11.4"
+ },
+ {
+  "q": "Jan Seva Kendra differs from an eGram centre mainly in:",
+  "o": [
+   "It is run by the central government",
+   "It does not serve citizens",
+   "It handles only land records",
+   "Its location at taluka/district level rather than village level"
+  ],
+  "a": 3,
+  "e": "eGram serves villages; JSK serves at taluka/district offices.",
+  "m": "11.3"
+ },
+ {
+  "q": "'Integrated services, not individual services' is a principle of:",
+  "o": [
+   "ONDC",
+   "Aadhaar Act",
+   "e-Kranti",
+   "Gujarat Semiconductor Policy"
+  ],
+  "a": 2,
+  "e": "It is one of e-Kranti's key principles.",
+  "m": "11.1"
+ },
+ {
+  "q": "Which pair is a common exam trap because the names look similar but roles differ?",
+  "o": [
+   "GSWAN (network) and GSDC (data centre)",
+   "MeitY and DeitY (unrelated bodies)",
+   "UPI and NPCI (both are banks)",
+   "NIC and NICNET (both are ministries)"
+  ],
+  "a": 0,
+  "e": "GSWAN connects; GSDC hosts.",
+  "m": "11.7"
+ },
+ {
+  "q": "In e-Governance interoperability, APIs mainly help to:",
+  "o": [
+   "Replace all government databases with shared spreadsheets",
+   "Print paper certificates faster at counters",
+   "Let different government systems exchange data securely",
+   "Increase electricity duty collection automatically"
+  ],
+  "a": 2,
+  "e": "APIs enable system-to-system data exchange.",
+  "m": "11.6"
+ },
+ {
+  "q": "CSC 2.0 was approved in:",
+  "o": [
+   "August 2015",
+   "July 2016",
+   "May 2006",
+   "November 2017"
+  ],
+  "a": 0,
+  "e": "CSC 2.0 was approved in August 2015.",
+  "m": "11.6"
+ },
+ {
+  "q": "The aim of BharatNet is to provide broadband connectivity to:",
+  "o": [
+   "Only government offices in Delhi",
+   "Only schools",
+   "Only metro cities",
+   "All Gram Panchayats"
+  ],
+  "a": 3,
+  "e": "BharatNet connects gram panchayats with optical fibre.",
+  "m": "11.2"
+ },
+ {
+  "q": "A government officer wants to forward a digital file to a senior officer. The system used is:",
+  "o": [
+   "eSarkar",
+   "AnyROR",
+   "eOlakh",
+   "iKhedut"
+  ],
+  "a": 0,
+  "e": "eSarkar handles e-File movement.",
+  "m": "11.3"
+ },
+ {
+  "q": "State-level SWAGAT, where the CM hears grievances, is held on:",
+  "o": [
+   "Every Saturday",
+   "The first Monday of every month",
+   "The last day of each quarter",
+   "The fourth Thursday of every month"
+  ],
+  "a": 3,
+  "e": "SWAGAT is held on the fourth Thursday of every month.",
+  "m": "11.3"
+ },
+ {
+  "q": "OPEX support under Gujarat IT/ITeS Policy 2022-27 for normal projects is:",
+  "o": [
+   "25% of annual OPEX up to Rs 50 crore per year",
+   "5% of annual OPEX with no upper cap at all",
+   "15% of annual OPEX up to Rs 40 crore per year",
+   "15% of annual OPEX up to Rs 20 crore per year"
+  ],
+  "a": 3,
+  "e": "Category I: 15% opex up to Rs 20 crore a year for five years.",
+  "m": "11.4"
+ },
+ {
+  "q": "Documents in DigiLocker that are legally deemed at par with original physical documents are:",
+  "o": [
+   "Documents issued (pushed) by issuer departments",
+   "Only photographs",
+   "Documents sent by email",
+   "Any document scanned and uploaded by the user"
+  ],
+  "a": 0,
+  "e": "Only issued documents are at par with originals; self-uploaded scans are not.",
+  "m": "11.2"
+ },
+ {
+  "q": "VCEs in eGram centres work on which model?",
+  "o": [
+   "Public-Private Partnership (PPP)",
+   "Fully salaried permanent government cadre",
+   "Cooperative society model only",
+   "Foreign direct investment"
+  ],
+  "a": 0,
+  "e": "VCEs operate on a PPP/entrepreneur model.",
+  "m": "11.3"
+ },
+ {
+  "q": "UMANG was launched at which event?",
+  "o": [
+   "Vibrant Gujarat Global Summit, Gandhinagar",
+   "G20 Digital Economy Ministers Meeting, Bengaluru",
+   "Digital India Week launch event, Delhi",
+   "Global Conference on Cyber Space, New Delhi"
+  ],
+  "a": 3,
+  "e": "UMANG was launched at the 5th Global Conference on Cyber Space in New Delhi in 2017.",
+  "m": "11.2"
+ },
+ {
+  "q": "Gujarat Informatics Limited was established as the nodal agency for IT in Gujarat in:",
+  "o": [
+   "February 1999",
+   "May 2006",
+   "December 2004",
+   "July 2016"
+  ],
+  "a": 0,
+  "e": "GIL became the nodal IT agency in February 1999.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which of the following is primarily a policy ministry rather than an implementation agency?",
+  "o": [
+   "NIC",
+   "GIL",
+   "CSC SPV",
+   "MeitY"
+  ],
+  "a": 3,
+  "e": "MeitY frames policy; NIC, GIL and CSC SPV implement.",
+  "m": "11.1"
+ },
+ {
+  "q": "The Innovation Fund announced under Gujarat STI Policy 2026-31 is:",
+  "o": [
+   "Rs 100 crore",
+   "Rs 1,000 crore",
+   "Rs 50 crore",
+   "Rs 10,000 crore"
+  ],
+  "a": 1,
+  "e": "A Rs 1,000 crore Innovation Fund supports research and startups.",
+  "m": "11.4"
+ },
+ {
+  "q": "GIL acts on behalf of DST, Gujarat for operating:",
+  "o": [
+   "GSWAN and GSDC",
+   "PARAM supercomputers",
+   "UPI and AePS",
+   "ONDC"
+  ],
+  "a": 0,
+  "e": "GIL manages GSWAN and GSDC projects for DST.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which is a functionality of eSarkar?",
+  "o": [
+   "Fibre laying approvals",
+   "e-File movement, tracking and search",
+   "UPI payments",
+   "Aadhaar enrolment and biometric update"
+  ],
+  "a": 1,
+  "e": "eSarkar supports e-File movement, tracking and search.",
+  "m": "11.3"
+ },
+ {
+  "q": "In the DPI ecosystem, UPI belongs to which layer?",
+  "o": [
+   "Connectivity",
+   "Payments",
+   "Data storage",
+   "Identity"
+  ],
+  "a": 1,
+  "e": "UPI is the payments layer of India's DPI.",
+  "m": "11.2"
+ },
+ {
+  "q": "ONDC is an initiative of:",
+  "o": [
+   "Ministry of Rural Development",
+   "MeitY",
+   "RBI",
+   "DPIIT, Ministry of Commerce and Industry"
+  ],
+  "a": 3,
+  "e": "ONDC is a DPIIT initiative.",
+  "m": "11.2"
+ },
+ {
+  "q": "DigiLocker was launched for the public on:",
+  "o": [
+   "4 February 2014",
+   "29 September 2010",
+   "23 November 2017",
+   "1 July 2015"
+  ],
+  "a": 3,
+  "e": "DigiLocker was launched on 1 July 2015, after a beta in February 2015.",
+  "m": "11.2"
+ },
+ {
+  "q": "Electricity duty under the Gujarat IT/ITeS Policy 2022-27 is:",
+  "o": [
+   "Charged double",
+   "Not covered",
+   "100% reimbursed for five years",
+   "50% reimbursed for two years"
+  ],
+  "a": 2,
+  "e": "Full electricity duty reimbursement for five years.",
+  "m": "11.4"
+ },
+ {
+  "q": "IT City/Township developers under the Gujarat IT/ITeS Policy 2022-27 can get CAPEX support up to:",
+  "o": [
+   "Rs 100 crore",
+   "Rs 1,000 crore",
+   "Rs 10 crore",
+   "Rs 500 crore"
+  ],
+  "a": 0,
+  "e": "25% of eligible capex capped at Rs 100 crore.",
+  "m": "11.4"
+ },
+ {
+  "q": "The financial outlay of the IndiaAI Mission is:",
+  "o": [
+   "Rs 10,371.92 crore",
+   "Rs 1,03,719.20 crore",
+   "Rs 6,003.65 crore",
+   "Rs 4,500 crore"
+  ],
+  "a": 0,
+  "e": "IndiaAI Mission has an outlay of Rs 10,371.92 crore over five years.",
+  "m": "11.4"
+ },
+ {
+  "q": "What feature of Gujarat's IT/ITeS Policy 2022-27 was described as a first in India's IT policies?",
+  "o": [
+   "Mandatory work from home",
+   "Free land for all IT firms",
+   "Combined CAPEX-OPEX support model",
+   "Zero income tax"
+  ],
+  "a": 2,
+  "e": "The CAPEX-OPEX model was introduced for the first time in an Indian IT policy.",
+  "m": "11.4"
+ },
+ {
+  "q": "Under e-Kranti, Government Process Re-engineering (GPR) is:",
+  "o": [
+   "Mandatory for every MMP",
+   "Not part of e-Kranti",
+   "Optional for state MMPs only",
+   "Required only for central MMPs"
+  ],
+  "a": 0,
+  "e": "e-Kranti makes GPR mandatory in all new MMPs to avoid simply automating inefficient processes.",
+  "m": "11.1"
+ },
+ {
+  "q": "ONDC stands for:",
+  "o": [
+   "Online Network for Direct Commerce",
+   "Online National Digital Commerce",
+   "Open National Data Centre",
+   "Open Network for Digital Commerce"
+  ],
+  "a": 3,
+  "e": "ONDC = Open Network for Digital Commerce.",
+  "m": "11.2"
+ },
+ {
+  "q": "The central portal for Right of Way applications launched by DoT on 14 May 2022 is:",
+  "o": [
+   "UMANG",
+   "API Setu",
+   "PM GatiShakti Sanchar portal",
+   "ONDC"
+  ],
+  "a": 2,
+  "e": "GatiShakti Sanchar is the centralised RoW portal, integrated with state portals.",
+  "m": "11.3"
+ },
+ {
+  "q": "Micron's semiconductor ATMP facility approved in June 2023 is located at:",
+  "o": [
+   "Sanand, Gujarat",
+   "Morigaon, Assam",
+   "Dholera, Gujarat",
+   "Pune, Maharashtra"
+  ],
+  "a": 0,
+  "e": "Micron's ATMP unit is in Sanand.",
+  "m": "11.4"
+ },
+ {
+  "q": "Single-window RoW permissions for telecom infrastructure in Gujarat were provided under:",
+  "o": [
+   "Gujarat IT/ITeS Policy 2016-21 (earlier policy)",
+   "Gujarat Telecom Infrastructure Policy 2022",
+   "Gujarat Semiconductor Policy 2022-27",
+   "Gujarat STI Policy 2026-31"
+  ],
+  "a": 1,
+  "e": "The 2022 telecom infrastructure policy set up single-window clearance.",
+  "m": "11.3"
+ },
+ {
+  "q": "MeitY became a separate ministry in which year?",
+  "o": [
+   "2009",
+   "2012",
+   "2019",
+   "2016"
+  ],
+  "a": 3,
+  "e": "In July 2016 the Ministry of Communications & IT was split, creating MeitY.",
+  "m": "11.1"
+ },
+ {
+  "q": "The National e-Governance Division (NeGD) was created in which year?",
+  "o": [
+   "2015",
+   "2009",
+   "2006",
+   "2016"
+  ],
+  "a": 1,
+  "e": "NeGD was created in 2009 by the IT ministry.",
+  "m": "11.1"
+ },
+ {
+  "q": "STPI was registered as an autonomous society on 5 June 1991 under:",
+  "o": [
+   "Societies Registration Act, 1860",
+   "Companies Act, 1956 (as a company)",
+   "Information Technology Act, 2000",
+   "Aadhaar Act, 2016 (statutory body)"
+  ],
+  "a": 0,
+  "e": "STPI is an autonomous society registered under the 1860 Act.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which of the following is NOT under MeitY?",
+  "o": [
+   "Department of Science and Technology",
+   "Software Technology Parks of India",
+   "National Informatics Centre",
+   "Indian Computer Emergency Response Team"
+  ],
+  "a": 0,
+  "e": "DST is under the Ministry of Science and Technology.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which agency developed UMANG?",
+  "o": [
+   "NPCI",
+   "NeGD, MeitY",
+   "C-DAC, Pune",
+   "UIDAI"
+  ],
+  "a": 1,
+  "e": "UMANG was developed by the National e-Governance Division of MeitY.",
+  "m": "11.2"
+ },
+ {
+  "q": "The Gujarat IT/ITeS Policy 2022-27 is valid until:",
+  "o": [
+   "31 March 2026",
+   "31 December 2025",
+   "31 March 2030",
+   "31 March 2027"
+  ],
+  "a": 3,
+  "e": "The policy runs for five years till 31 March 2027.",
+  "m": "11.4"
+ },
+ {
+  "q": "India's first indigenous supercomputer PARAM 8000 was unveiled by C-DAC in:",
+  "o": [
+   "2004",
+   "1991",
+   "1976",
+   "2015"
+  ],
+  "a": 1,
+  "e": "PARAM 8000 was unveiled in 1991.",
+  "m": "11.5"
+ },
+ {
+  "q": "Gujarat became India's first state to have a dedicated policy for:",
+  "o": [
+   "Cloud computing",
+   "Drone delivery",
+   "Blockchain",
+   "Semiconductors"
+  ],
+  "a": 3,
+  "e": "Gujarat Semiconductor Policy 2022-27 was the first dedicated state semiconductor policy.",
+  "m": "11.4"
+ }
+]

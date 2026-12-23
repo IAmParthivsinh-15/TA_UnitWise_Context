@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In which year was the National e-Governance Plan (NeGP) approved by the Government of India?",
+  "o": [
+   "2009",
+   "2003",
+   "2006",
+   "2015"
+  ],
+  "a": 2,
+  "e": "NeGP was approved on 18 May 2006.",
+  "m": "11.1"
+ },
+ {
+  "q": "ONDC was incorporated as a non-profit Section 8 company on:",
+  "o": [
+   "31 December 2021",
+   "4 February 2014",
+   "1 July 2015",
+   "7 March 2024"
+  ],
+  "a": 0,
+  "e": "PIB states ONDC was incorporated on 31 December 2021.",
+  "m": "11.2"
+ },
+ {
+  "q": "CAPEX assistance under the Gujarat IT/ITeS Policy 2022-27 is disbursed in:",
+  "o": [
+   "One lump sum",
+   "20 equal quarterly instalments",
+   "60 monthly instalments",
+   "5 annual instalments of different size"
+  ],
+  "a": 1,
+  "e": "Capex support is paid in 20 equal quarterly instalments.",
+  "m": "11.4"
+ },
+ {
+  "q": "How many Mission Mode Projects are covered under e-Kranti?",
+  "o": [
+   "52",
+   "31",
+   "27",
+   "44"
+  ],
+  "a": 3,
+  "e": "e-Kranti expanded the MMP portfolio from 31 to 44.",
+  "m": "11.1"
+ },
+ {
+  "q": "iKhedut portal belongs to which Gujarat department?",
+  "o": [
+   "Industries & Mines Department",
+   "Agriculture, Farmers Welfare & Co-operation Department",
+   "Panchayats, Rural Housing & Rural Development Department",
+   "Revenue Department"
+  ],
+  "a": 1,
+  "e": "iKhedut is run by the Agriculture, Farmers Welfare & Co-operation Department.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which statement best differentiates GSWAN and GSDC?",
+  "o": [
+   "GSWAN hosts applications and data; GSDC is the network",
+   "Both are payment systems",
+   "Both are citizen portals",
+   "GSWAN is the network; GSDC hosts applications and data"
+  ],
+  "a": 3,
+  "e": "GSWAN connects offices; GSDC hosts compute and storage.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which of the following is one of the three vision areas of Digital India?",
+  "o": [
+   "Make in India for Defence and Aerospace Manufacturing",
+   "Smart Cities for All Urban Local Bodies",
+   "Digital Infrastructure as a Utility to Every Citizen",
+   "Ease of Doing Business for Large Industries only"
+  ],
+  "a": 2,
+  "e": "The three vision areas are digital infrastructure as a utility, governance & services on demand, and digital empowerment.",
+  "m": "11.2"
+ },
+ {
+  "q": "eGram Vishwagram is managed through:",
+  "o": [
+   "eGram Vishwagram Society",
+   "NIC Gujarat unit only",
+   "CSC SPV",
+   "Gujarat Informatics Ltd as sole owner"
+  ],
+  "a": 0,
+  "e": "The eGram Vishwagram Society under the Panchayat Department runs it.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which of the following is an implementing body rather than a policy-making ministry?",
+  "o": [
+   "MeitY",
+   "Ministry of Science and Technology",
+   "Gujarat Informatics Limited",
+   "Ministry of Communications"
+  ],
+  "a": 2,
+  "e": "GIL implements; ministries make policy.",
+  "m": "11.7"
+ },
+ {
+  "q": "A farmer wants a subsidy for drip irrigation. The appropriate portal is:",
+  "o": [
+   "SWAGAT",
+   "eOlakh",
+   "iKhedut",
+   "AnyROR"
+  ],
+  "a": 2,
+  "e": "Farmer subsidy applications are made on iKhedut.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which of the following is a valid Aadhaar authentication mode?",
+  "o": [
+   "OTP sent to registered mobile",
+   "PAN card scan",
+   "Voter ID barcode",
+   "Passport MRZ reading"
+  ],
+  "a": 0,
+  "e": "Aadhaar authentication uses demographic, OTP, biometric (fingerprint/iris) or face modes.",
+  "m": "11.2"
+ },
+ {
+  "q": "The National e-Governance Division and the IndiaAI Independent Business Division both operate under:",
+  "o": [
+   "NIC",
+   "Digital India Corporation",
+   "STPI",
+   "C-DAC"
+  ],
+  "a": 1,
+  "e": "Both are Independent Business Divisions of Digital India Corporation.",
+  "m": "11.5"
+ },
+ {
+  "q": "A farmer wants to check whether a mutation entry on his land is pending. He should use:",
+  "o": [
+   "AnyROR",
+   "UMANG only",
+   "iKhedut",
+   "IFMS"
+  ],
+  "a": 0,
+  "e": "AnyROR shows land records and mutation entry status.",
+  "m": "11.3"
+ },
+ {
+  "q": "Aadhaar is NOT proof of:",
+  "o": [
+   "Citizenship",
+   "Possession of a UIDAI-issued number",
+   "Identity of the holder",
+   "Uniqueness of the enrolled person"
+  ],
+  "a": 0,
+  "e": "Aadhaar proves identity of a resident; it does not confer citizenship.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which schemes does STPI implement?",
+  "o": [
+   "Direct Benefit Transfer (DBT) and Public Distribution System schemes",
+   "PM-KISAN income support and MGNREGA rural employment schemes",
+   "Aadhaar enrolment and Unified Payments Interface (UPI) schemes",
+   "STP and EHTP schemes"
+  ],
+  "a": 3,
+  "e": "STPI runs the STP and EHTP schemes.",
+  "m": "11.5"
+ },
+ {
+  "q": "Before becoming MeitY, the department was known as:",
+  "o": [
+   "Department of Electronics and IT (DeitY)",
+   "Department of Telecommunications (DoT) under Communications",
+   "Ministry of Science and Technology (Department of S&T)",
+   "Department of Administrative Reforms and Public Grievances"
+  ],
+  "a": 0,
+  "e": "DeitY became the Ministry of Electronics and Information Technology in 2016.",
+  "m": "11.1"
+ },
+ {
+  "q": "Which pairing is correct?",
+  "o": [
+   "UMANG – unified mobile service app",
+   "ONDC – government cloud",
+   "MeghRaj – e-commerce network",
+   "API Setu – rural broadband project"
+  ],
+  "a": 0,
+  "e": "UMANG gives one-app access to government services.",
+  "m": "11.2"
+ },
+ {
+  "q": "iORA in Gujarat refers to:",
+  "o": [
+   "Internet Operated Registration Authority",
+   "Integrated Online Rural Agriculture",
+   "Indian Online Records Archive",
+   "Integrated Online Revenue Applications"
+  ],
+  "a": 3,
+  "e": "iORA is the Revenue Department's online application system.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which of these is a core role of NIC?",
+  "o": [
+   "Issuing currency and managing digital payments for the Government",
+   "Regulating telecom tariffs and spectrum for service providers",
+   "Licensing certifying authorities and eSign service providers",
+   "Building government ICT networks and e-Gov applications"
+  ],
+  "a": 3,
+  "e": "NIC is a prime builder of e-Government applications and networks.",
+  "m": "11.5"
+ },
+ {
+  "q": "The export growth targeted by the Gujarat IT/ITeS Policy 2022-27 is roughly:",
+  "o": [
+   "Two-fold",
+   "Twenty-fold",
+   "Fifty percent",
+   "Eight-fold"
+  ],
+  "a": 3,
+  "e": "Rs 3,000 crore to Rs 25,000 crore is about an eight-fold rise.",
+  "m": "11.4"
+ },
+ {
+  "q": "AnyROR stands for:",
+  "o": [
+   "Automated Rural Ownership Records",
+   "Any Record Of Rights Anywhere",
+   "Any Revenue Online Register",
+   "All Records Of Revenue"
+  ],
+  "a": 1,
+  "e": "AnyROR = Any Record of Rights, Anywhere in Gujarat.",
+  "m": "11.3"
+ },
+ {
+  "q": "GSWAN primarily provides:",
+  "o": [
+   "Farmer subsidy applications",
+   "Secure network connectivity for government offices",
+   "Citizen land records",
+   "Hosting servers"
+  ],
+  "a": 1,
+  "e": "GSWAN is the government communication network.",
+  "m": "11.3"
+ },
+ {
+  "q": "eSign is an online electronic signature service that authenticates the signer using:",
+  "o": [
+   "PAN verification",
+   "A hardware USB token only",
+   "Aadhaar-based e-KYC",
+   "Bank OTP"
+  ],
+  "a": 2,
+  "e": "eSign uses Aadhaar e-KYC to identify the signer.",
+  "m": "11.2"
+ },
+ {
+  "q": "Assisted service centres like CSC, eGram and Jan Seva Kendra mainly help citizens who:",
+  "o": [
+   "Lack devices, connectivity or digital literacy",
+   "Already use only private banking and UPI apps",
+   "Want to avoid all government services",
+   "Live abroad as non-resident Indians"
+  ],
+  "a": 0,
+  "e": "Assisted delivery bridges the digital divide.",
+  "m": "11.6"
+ },
+ {
+  "q": "Which records can a citizen view on AnyROR?",
+  "o": [
+   "Birth and death certificates of the family",
+   "Scholarship application status",
+   "7/12 and 8-A land record extracts",
+   "Treasury bills and pension slips"
+  ],
+  "a": 2,
+  "e": "AnyROR shows 7/12, 8-A and other Record of Rights.",
+  "m": "11.3"
+ },
+ {
+  "q": "e-Kranti is also known as:",
+  "o": [
+   "e-Governance Policy 2012",
+   "National IT Policy 2.0",
+   "Digital India 2.0",
+   "NeGP 2.0"
+  ],
+  "a": 3,
+  "e": "e-Kranti is the National e-Governance Plan 2.0.",
+  "m": "11.1"
+ },
+ {
+  "q": "In the CSC model, VLE stands for:",
+  "o": [
+   "Virtual Learning Environment",
+   "Village Level Entrepreneur",
+   "Village Loan Evaluator",
+   "Village Land Executive"
+  ],
+  "a": 1,
+  "e": "VLEs run Common Services Centres.",
+  "m": "11.6"
+ },
+ {
+  "q": "Aadhaar e-KYC means:",
+  "o": [
+   "UIDAI shares the resident's verified demographic data and photo with consent",
+   "Issuing a new Aadhaar number",
+   "Linking Aadhaar to a mobile operator only",
+   "Uploading a scanned Aadhaar copy"
+  ],
+  "a": 0,
+  "e": "e-KYC gives verified identity data electronically, with the resident's consent.",
+  "m": "11.2"
+ },
+ {
+  "q": "AIKosh is the IndiaAI Mission's:",
+  "o": [
+   "GPU cluster",
+   "Cyber security agency",
+   "Datasets platform",
+   "Startup fund"
+  ],
+  "a": 2,
+  "e": "AIKosh is the IndiaAI Datasets Platform.",
+  "m": "11.4"
+ },
+ {
+  "q": "API Setu is best described as:",
+  "o": [
+   "A rural broadband project for connecting gram panchayats",
+   "A payment gateway for collecting government fees and taxes",
+   "A citizen grievance portal for complaints against departments",
+   "A platform to publish, discover and reuse government APIs"
+  ],
+  "a": 3,
+  "e": "API Setu is an open API platform of MeitY.",
+  "m": "11.2"
+ },
+ {
+  "q": "eSign derives legal validity from:",
+  "o": [
+   "The Aadhaar Act, 2016",
+   "The Indian Contract Act, 1872 alone",
+   "The Telecommunications Act, 2023 of India",
+   "The Information Technology Act, 2000"
+  ],
+  "a": 3,
+  "e": "Electronic signatures including eSign are recognised under the IT Act, 2000.",
+  "m": "11.2"
+ },
+ {
+  "q": "The main objective of STPI has been:",
+  "o": [
+   "Collecting land revenue",
+   "Issuing digital signature certificates",
+   "Cyber incident response",
+   "Promotion of software exports"
+  ],
+  "a": 3,
+  "e": "STPI was set up to promote software exports.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which of the following is a Gujarat state initiative rather than a central one?",
+  "o": [
+   "API Setu",
+   "DigiLocker",
+   "SWAGAT",
+   "MeghRaj"
+  ],
+  "a": 2,
+  "e": "SWAGAT is Gujarat's grievance system.",
+  "m": "11.7"
+ },
+ {
+  "q": "eSarkar builds upon which earlier Gujarat system launched in 2005?",
+  "o": [
+   "IFMS",
+   "e-Dhara",
+   "GSWAN",
+   "IWDMS"
+  ],
+  "a": 3,
+  "e": "eSarkar integrates with the IWDMS launched in 2005.",
+  "m": "11.3"
+ },
+ {
+  "q": "Direct Benefit Transfer (DBT) in India started on:",
+  "o": [
+   "1 January 2013",
+   "1 July 2015",
+   "1 April 2016",
+   "26 January 2010"
+  ],
+  "a": 0,
+  "e": "DBT started on 1 January 2013.",
+  "m": "11.6"
+ },
+ {
+  "q": "SWAGAT was started by:",
+  "o": [
+   "Anandiben Patel as Chief Minister",
+   "Narendra Modi as Chief Minister of Gujarat",
+   "The Union Home Minister",
+   "Bhupendra Patel as Chief Minister"
+  ],
+  "a": 1,
+  "e": "Narendra Modi started SWAGAT in 2003 as CM.",
+  "m": "11.3"
+ },
+ {
+  "q": "'Universal Access to Mobile Connectivity' is a:",
+  "o": [
+   "Pillar of Digital India",
+   "Principle of MeghRaj",
+   "Component of Aadhaar",
+   "Vision area of e-Kranti"
+  ],
+  "a": 0,
+  "e": "It is one of Digital India's nine pillars.",
+  "m": "11.2"
+ },
+ {
+  "q": "A small shop wants to sell through multiple buyer apps without joining one big marketplace. The relevant initiative is:",
+  "o": [
+   "ONDC",
+   "UMANG",
+   "eSign",
+   "API Setu"
+  ],
+  "a": 0,
+  "e": "ONDC enables interoperable digital commerce.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which SPV was set up to execute BharatNet?",
+  "o": [
+   "RailTel Corporation of India alone",
+   "CSC e-Governance Services India Ltd",
+   "National Payments Corporation of India (NPCI)",
+   "Bharat Broadband Network Limited (BBNL)"
+  ],
+  "a": 3,
+  "e": "BBNL was incorporated in February 2012 as the SPV for NOFN/BharatNet.",
+  "m": "11.2"
+ },
+ {
+  "q": "AnyROR is managed by which Gujarat department?",
+  "o": [
+   "Finance Department",
+   "Revenue Department",
+   "Agriculture Department",
+   "Panchayat Department"
+  ],
+  "a": 1,
+  "e": "AnyROR is the Revenue Department's land record portal.",
+  "m": "11.3"
+ },
+ {
+  "q": "Digital Gujarat portal was launched in which year?",
+  "o": [
+   "2016",
+   "2003",
+   "2008",
+   "2022"
+  ],
+  "a": 0,
+  "e": "Gujarat's DST launched Digital Gujarat in 2016.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which of the following is a data-exchange / document layer of India's DPI?",
+  "o": [
+   "PARAM",
+   "DigiLocker",
+   "SWAGAT",
+   "BharatNet"
+  ],
+  "a": 1,
+  "e": "DigiLocker enables consent-based document sharing.",
+  "m": "11.2"
+ },
+ {
+  "q": "How many programme support components were part of the original NeGP?",
+  "o": [
+   "10",
+   "12",
+   "5",
+   "8"
+  ],
+  "a": 3,
+  "e": "NeGP had 27 MMPs and 8 support components.",
+  "m": "11.1"
+ },
+ {
+  "q": "Arrange in chronological order of establishment: (i) C-DAC (ii) NIC (iii) STPI",
+  "o": [
+   "(i), (ii), (iii)",
+   "(ii), (iii), (i)",
+   "(iii), (ii), (i)",
+   "(ii), (i), (iii)"
+  ],
+  "a": 3,
+  "e": "NIC 1976, C-DAC 1988, STPI 1991.",
+  "m": "11.5"
+ },
+ {
+  "q": "A key benefit of IFMS is:",
+  "o": [
+   "Online grievance hearings with the Chief Minister every month",
+   "Real-time financial position of the State",
+   "Faster land mutation through online entry of revenue records",
+   "Free internet connectivity to every village gram panchayat"
+  ],
+  "a": 1,
+  "e": "IFMS gives a live view of the State's finances.",
+  "m": "11.3"
+ },
+ {
+  "q": "The latest Gujarat Science, Technology & Innovation (STI) Policy covers the period:",
+  "o": [
+   "2030-2035",
+   "2016-2021",
+   "2026-2031",
+   "2022-2027"
+  ],
+  "a": 2,
+  "e": "Gujarat's STI Policy 2026-31 was launched in March 2026.",
+  "m": "11.4"
+ },
+ {
+  "q": "A student wants a verified digital copy of a CBSE marksheet that colleges can accept. The best platform is:",
+  "o": [
+   "BharatNet",
+   "MeghRaj",
+   "DigiLocker",
+   "ONDC"
+  ],
+  "a": 2,
+  "e": "CBSE issues marksheets into DigiLocker as issued documents.",
+  "m": "11.2"
+ },
+ {
+  "q": "The nodal agency for the Gujarat Semiconductor Policy is:",
+  "o": [
+   "Gujarat Informatics Limited (GIL)",
+   "GSWAN",
+   "Gujarat State Electronics Mission (GSEM)",
+   "Gujarat Council on Science and Technology"
+  ],
+  "a": 2,
+  "e": "GSEM is the nodal agency.",
+  "m": "11.4"
+ },
+ {
+  "q": "Gujarat's Finance Department began automating core processes under IFMS around:",
+  "o": [
+   "2015-16",
+   "2022-23",
+   "1995-96",
+   "2008-09"
+  ],
+  "a": 3,
+  "e": "Automation of core processes started in 2008-09.",
+  "m": "11.3"
+ },
+ {
+  "q": "In Gujarat's BharatNet arrangement, the Amended BharatNet Programme is implemented under:",
+  "o": [
+   "The CSC SPV only",
+   "The State-led model through GFGNL",
+   "The ONDC network",
+   "A purely private model by one telecom company"
+  ],
+  "a": 1,
+  "e": "Gujarat follows the state-led model via GFGNL.",
+  "m": "11.6"
+ }
+]

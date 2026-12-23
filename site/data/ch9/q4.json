@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A vulnerability that is exploited before the vendor has released a patch is called a:",
+  "o": [
+   "Legacy bug",
+   "False positive",
+   "Zero-day",
+   "Honeypot"
+  ],
+  "a": 2,
+  "e": "Zero-day means the vendor has had zero days to fix it.",
+  "m": "9.2"
+ },
+ {
+  "q": "The time an attacker remains undetected inside a network is called:",
+  "o": [
+   "Uptime",
+   "Dwell time",
+   "Latency",
+   "Lead time"
+  ],
+  "a": 1,
+  "e": "Reducing dwell time limits damage.",
+  "m": "9.6"
+ },
+ {
+  "q": "Critical Information Infrastructure (CII) is defined as a computer resource whose incapacitation would have a debilitating impact on:",
+  "o": [
+   "Only private company profits and share prices",
+   "National security, economy, public health or safety",
+   "Social media rankings and online popularity",
+   "Personal gaming accounts and entertainment applications"
+  ],
+  "a": 1,
+  "e": "This is the definition in the Explanation to Sec 70 of the IT Act.",
+  "m": "9.8"
+ },
+ {
+  "q": "SMS-based OTP is considered weaker than app-based authenticators mainly because of:",
+  "o": [
+   "SIM-swap and SMS interception risks",
+   "Its dependence on biometric sensors",
+   "Its ability to work completely offline",
+   "Its reliance on physical hardware keys"
+  ],
+  "a": 0,
+  "e": "Attackers can hijack SMS via SIM swap or SS7 interception.",
+  "m": "9.4"
+ },
+ {
+  "q": "Under the DPDP Act, 2023, a 'child' means a person who has not completed:",
+  "o": [
+   "18 years",
+   "13 years",
+   "16 years",
+   "21 years"
+  ],
+  "a": 0,
+  "e": "Verifiable parental consent is required for under-18s.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which secure coding practice is the PRIMARY defence against SQL injection?",
+  "o": [
+   "Hiding the database server name",
+   "Using longer and more complex table names",
+   "Displaying detailed SQL errors to users",
+   "Parameterised queries (prepared statements)"
+  ],
+  "a": 3,
+  "e": "Parameterisation separates code from data so input cannot change the query.",
+  "m": "9.10"
+ },
+ {
+  "q": "Cyber terrorism under Section 66F of the IT Act is punishable with:",
+  "o": [
+   "A fine of ₹1,000 only",
+   "Imprisonment which may extend to life",
+   "Imprisonment up to 3 months only",
+   "A written warning only"
+  ],
+  "a": 1,
+  "e": "Sec 66F prescribes imprisonment up to life.",
+  "m": "9.9"
+ },
+ {
+  "q": "An asset is worth ₹10 lakh and a fire would destroy 40% of it. The Single Loss Expectancy (SLE) is:",
+  "o": [
+   "₹4 lakh",
+   "₹10 lakh",
+   "₹40 lakh",
+   "₹6 lakh"
+  ],
+  "a": 0,
+  "e": "SLE = Asset Value x Exposure Factor = 10 lakh x 0.4 = ₹4 lakh.",
+  "m": "9.1"
+ },
+ {
+  "q": "A Next-Generation Firewall (NGFW) typically adds which capability over a traditional firewall?",
+  "o": [
+   "Only basic port blocking based on fixed rules",
+   "Printing services and print queue management",
+   "Application awareness and integrated intrusion prevention",
+   "DHCP address allocation for internal clients"
+  ],
+  "a": 2,
+  "e": "NGFWs combine filtering with app identification, IPS and user awareness.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which fire-suppression method is preferred in server rooms to avoid damaging equipment?",
+  "o": [
+   "Ordinary water sprinklers only",
+   "Sand buckets kept near each rack",
+   "Clean-agent gas systems such as FM-200 or Novec 1230",
+   "Foam extinguishers for electrical fires"
+  ],
+  "a": 2,
+  "e": "Clean agents suppress fire without leaving residue or conducting electricity.",
+  "m": "9.10"
+ },
+ {
+  "q": "How many keys are needed for 10 users to communicate privately in pairs using only symmetric encryption?",
+  "o": [
+   "20",
+   "45",
+   "10",
+   "100"
+  ],
+  "a": 1,
+  "e": "n(n-1)/2 = 10 x 9 / 2 = 45 keys.",
+  "m": "9.3"
+ },
+ {
+  "q": "The main difference between hashing and encryption is:",
+  "o": [
+   "Hashing needs two keys, while encryption needs only one",
+   "Encryption is one-way; hashing is reversible with a key",
+   "Hashing is one-way; encryption is reversible with a key",
+   "Both are always reversible if the algorithm is known"
+  ],
+  "a": 2,
+  "e": "Encrypted data can be decrypted; a hash cannot be reversed.",
+  "m": "9.3"
+ },
+ {
+  "q": "The document that defines what a penetration tester may and may not do, timings and contacts is called:",
+  "o": [
+   "Chain of custody",
+   "Rules of Engagement",
+   "Privacy notice",
+   "Certificate policy document"
+  ],
+  "a": 1,
+  "e": "RoE sets the boundaries and conditions of authorised testing.",
+  "m": "9.7"
+ },
+ {
+  "q": "Which algorithm is the MOST suitable for storing user passwords?",
+  "o": [
+   "Plain MD5",
+   "bcrypt or Argon2 with a salt",
+   "AES with the key stored next to the data",
+   "Base64 encoding"
+  ],
+  "a": 1,
+  "e": "Slow, salted password-hashing functions resist brute force; Base64 is not security at all.",
+  "m": "9.3"
+ },
+ {
+  "q": "The main difference between a Vulnerability Assessment (VA) and a Penetration Test (PT) is that PT:",
+  "o": [
+   "Actively attempts to exploit vulnerabilities to demonstrate real impact",
+   "Only lists vulnerabilities without attempting any exploitation",
+   "Is always fully automated and needs no human tester",
+   "Is performed without any authorisation from the owner"
+  ],
+  "a": 0,
+  "e": "VA identifies and ranks weaknesses; PT exploits them to prove risk.",
+  "m": "9.7"
+ },
+ {
+  "q": "An access model that uses security labels such as Top Secret, Secret and Confidential, enforced by the system, is:",
+  "o": [
+   "Mandatory Access Control (MAC)",
+   "Discretionary Access Control",
+   "Role-Based Access Control",
+   "Attribute-Based Access Control"
+  ],
+  "a": 0,
+  "e": "MAC uses classification labels and clearances; users cannot change them.",
+  "m": "9.4"
+ },
+ {
+  "q": "A small room with two interlocking doors, where the second opens only after the first closes, used at data-centre entrances is a:",
+  "o": [
+   "Mantrap (access control vestibule)",
+   "DMZ",
+   "Faraday cage",
+   "Hot aisle"
+  ],
+  "a": 0,
+  "e": "Mantraps prevent tailgating into secure areas.",
+  "m": "9.10"
+ },
+ {
+  "q": "Which is NOT a typical DDoS mitigation measure?",
+  "o": [
+   "Rate limiting",
+   "Traffic scrubbing services",
+   "Disabling the organisation's backups",
+   "Content Delivery Network (CDN) caching"
+  ],
+  "a": 2,
+  "e": "Backups do not mitigate DDoS; rate limiting, scrubbing and CDNs absorb or filter traffic.",
+  "m": "9.2"
+ },
+ {
+  "q": "Which is a limitation of security KPIs?",
+  "o": [
+   "They can never be measured accurately",
+   "They are not permitted under Indian law",
+   "They can be gamed and may not reflect the true security posture",
+   "They replace the need for all other controls"
+  ],
+  "a": 2,
+  "e": "Metrics need context; focusing on numbers alone can mislead.",
+  "m": "9.6"
+ },
+ {
+  "q": "The IAM identity lifecycle for employees is commonly described as:",
+  "o": [
+   "Plan – Do – Check",
+   "Joiner – Mover – Leaver",
+   "Detect – Contain – Recover",
+   "Encrypt – Sign – Verify"
+  ],
+  "a": 1,
+  "e": "Access is provisioned on joining, modified on role change, and removed on exit.",
+  "m": "9.4"
+ },
+ {
+  "q": "Which statement correctly distinguishes a framework from a statute?",
+  "o": [
+   "Both are legally binding laws passed by Parliament",
+   "A framework is passed by Parliament, a statute is not",
+   "A framework is voluntary guidance, while a statute is a legally binding law",
+   "A statute is optional guidance; a framework is binding"
+  ],
+  "a": 2,
+  "e": "NIST CSF is voluntary; the IT Act and DPDP Act are binding statutes.",
+  "m": "9.8"
+ },
+ {
+  "q": "Server-Side Request Forgery (SSRF), a separate category (A10) in OWASP Top 10:2021, is placed in the 2025 edition under:",
+  "o": [
+   "Insecure Design",
+   "Injection",
+   "Authentication Failures",
+   "Broken Access Control"
+  ],
+  "a": 3,
+  "e": "OWASP 2025 merged SSRF into A01 Broken Access Control.",
+  "m": "9.10"
+ },
+ {
+  "q": "Under the Bharatiya Sakshya Adhiniyam, 2023, admissibility of electronic records (earlier Sec 65B of the Indian Evidence Act) is governed by:",
+  "o": [
+   "Section 63",
+   "Section 66F",
+   "Section 43A",
+   "Section 79"
+  ],
+  "a": 0,
+  "e": "Sec 63 of BSA 2023 replaces Sec 65B and requires a certificate for electronic evidence.",
+  "m": "9.7"
+ },
+ {
+  "q": "Large-scale quantum computers running Shor's algorithm threaten mainly which type of cryptography?",
+  "o": [
+   "Physical locks",
+   "One-time pads",
+   "Hash-based checksums used for file names",
+   "Public-key algorithms like RSA and ECC"
+  ],
+  "a": 3,
+  "e": "Shor's algorithm efficiently factors integers and solves discrete logs, breaking RSA/ECC.",
+  "m": "9.3"
+ },
+ {
+  "q": "Which practice is recommended for key management?",
+  "o": [
+   "Saving keys in the same folder as the encrypted data for convenience",
+   "Storing encryption keys separately from the encrypted data and rotating them periodically",
+   "Emailing keys in plain text to all administrators",
+   "Never changing keys once they have been generated"
+  ],
+  "a": 1,
+  "e": "Separation and rotation limit damage if data or keys are exposed.",
+  "m": "9.10"
+ },
+ {
+  "q": "A documented record showing who collected, handled and transferred evidence, and when, is called:",
+  "o": [
+   "Order of volatility",
+   "Rules of engagement",
+   "Service level agreement",
+   "Chain of custody"
+  ],
+  "a": 3,
+  "e": "Chain of custody proves evidence integrity in court.",
+  "m": "9.7"
+ },
+ {
+  "q": "NCIIPC is designated under which section of the IT Act?",
+  "o": [
+   "Section 70A",
+   "Section 70B",
+   "Section 69A",
+   "Section 72"
+  ],
+  "a": 0,
+  "e": "Sec 70A empowers the Government to designate a national nodal agency for CII protection.",
+  "m": "9.8"
+ },
+ {
+  "q": "The Digital Personal Data Protection Act received Presidential assent on:",
+  "o": [
+   "11 August 2023",
+   "17 October 2000",
+   "26 January 2024",
+   "14 November 2025"
+  ],
+  "a": 0,
+  "e": "DPDP Act 2023 was assented on 11 August 2023; its Rules were notified on 14 November 2025.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which of the following is an application-layer (Layer 7) DDoS attack?",
+  "o": [
+   "SYN flood",
+   "HTTP flood",
+   "UDP amplification",
+   "ICMP flood"
+  ],
+  "a": 1,
+  "e": "HTTP floods target web applications at Layer 7; the others are network/transport layer.",
+  "m": "9.2"
+ },
+ {
+  "q": "A policy 'Allow access to payroll only for Finance staff, from office network, between 9 AM and 6 PM' best fits:",
+  "o": [
+   "Discretionary Access Control (DAC)",
+   "Mandatory Access Control (MAC)",
+   "Attribute-Based Access Control (ABAC)",
+   "Role-Based Access Control only (RBAC)"
+  ],
+  "a": 2,
+  "e": "ABAC evaluates user, resource and environment attributes like time and location.",
+  "m": "9.4"
+ },
+ {
+  "q": "According to the order of volatility, which should be collected FIRST?",
+  "o": [
+   "Archived backup tapes",
+   "Data on the hard disk drive",
+   "Printed documents and reports",
+   "CPU registers, cache and RAM contents"
+  ],
+  "a": 3,
+  "e": "Most volatile data is lost first, so it is captured first.",
+  "m": "9.7"
+ },
+ {
+  "q": "The National Cyber Security Policy of India was released in:",
+  "o": [
+   "2000",
+   "2013",
+   "2008",
+   "2023"
+  ],
+  "a": 1,
+  "e": "MeitY (then DeitY) released the National Cyber Security Policy in July 2013.",
+  "m": "9.9"
+ },
+ {
+  "q": "The Information Technology Act, 2000 came into force on:",
+  "o": [
+   "17 October 2000",
+   "9 June 2000",
+   "15 August 2000",
+   "1 January 2001"
+  ],
+  "a": 0,
+  "e": "It received assent on 9 June 2000 and came into force on 17 October 2000.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which security service is NOT provided by a digital signature alone?",
+  "o": [
+   "Confidentiality",
+   "Integrity",
+   "Authenticity",
+   "Non-repudiation"
+  ],
+  "a": 0,
+  "e": "A signature does not encrypt the message, so it does not provide confidentiality.",
+  "m": "9.3"
+ },
+ {
+  "q": "Under the DPDP Act, 2023, the individual to whom personal data relates is called the:",
+  "o": [
+   "Data Fiduciary",
+   "Data Processor",
+   "Data Principal",
+   "Consent Manager"
+  ],
+  "a": 2,
+  "e": "The data subject is called the Data Principal.",
+  "m": "9.9"
+ },
+ {
+  "q": "An alert is generated but investigation shows no actual attack occurred. This is a:",
+  "o": [
+   "False negative",
+   "True positive",
+   "True negative",
+   "False positive"
+  ],
+  "a": 3,
+  "e": "False positives waste analyst time and cause alert fatigue.",
+  "m": "9.6"
+ },
+ {
+  "q": "Which VPN protocol is considered obsolete and insecure?",
+  "o": [
+   "IPsec with IKEv2",
+   "PPTP",
+   "WireGuard",
+   "OpenVPN"
+  ],
+  "a": 1,
+  "e": "PPTP uses weak MS-CHAPv2-based security.",
+  "m": "9.5"
+ },
+ {
+  "q": "WPA2 uses which encryption mechanism?",
+  "o": [
+   "AES-CCMP",
+   "RC4 only",
+   "DES",
+   "No encryption"
+  ],
+  "a": 0,
+  "e": "WPA2 mandates AES-based CCMP.",
+  "m": "9.5"
+ },
+ {
+  "q": "A Web Application Firewall (WAF) is mainly designed to block:",
+  "o": [
+   "Power failures and voltage fluctuations in the server room area",
+   "Physical theft of servers from the data centre",
+   "Wi-Fi jamming and radio interference near the office",
+   "Attacks such as SQL injection and XSS against web applications"
+  ],
+  "a": 3,
+  "e": "A WAF inspects HTTP/HTTPS traffic to protect web apps.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which tool category automates incident response actions through playbooks?",
+  "o": [
+   "DHCP",
+   "CDN",
+   "SOAR",
+   "RAID"
+  ],
+  "a": 2,
+  "e": "Security Orchestration, Automation and Response executes automated playbooks.",
+  "m": "9.6"
+ },
+ {
+  "q": "Which of the following is NOT contained in an X.509 digital certificate?",
+  "o": [
+   "Serial number",
+   "Issuer distinguished name",
+   "The subject's private key",
+   "Validity period (not before/not after)"
+  ],
+  "a": 2,
+  "e": "Certificates carry the public key; the private key is never included.",
+  "m": "9.3"
+ },
+ {
+  "q": "Forensic investigators calculate SHA-256 hash values of disk images in order to:",
+  "o": [
+   "Encrypt the evidence for transfer",
+   "Compress the disk image to save space",
+   "Recover deleted passwords from the drive",
+   "Prove the evidence has not been altered"
+  ],
+  "a": 3,
+  "e": "Matching hashes before and after analysis demonstrate integrity.",
+  "m": "9.7"
+ },
+ {
+  "q": "A department stops offering an insecure online service entirely because the risk is too high. This is:",
+  "o": [
+   "Risk transfer",
+   "Risk acceptance",
+   "Risk sharing",
+   "Risk avoidance"
+  ],
+  "a": 3,
+  "e": "Discontinuing the risky activity eliminates exposure – risk avoidance.",
+  "m": "9.1"
+ },
+ {
+  "q": "Which of the following is NOT an authentication factor category?",
+  "o": [
+   "Something you know",
+   "Something you have (token)",
+   "Something you are",
+   "Something you encrypt"
+  ],
+  "a": 3,
+  "e": "The three classic categories are knowledge, possession and inherence.",
+  "m": "9.4"
+ },
+ {
+  "q": "Which is NOT a principle of Zero Trust?",
+  "o": [
+   "Verify explicitly",
+   "Use least-privilege access",
+   "Assume breach",
+   "Implicit trust for all devices on the internal network"
+  ],
+  "a": 3,
+  "e": "Zero Trust rejects implicit trust based on network location.",
+  "m": "9.5"
+ },
+ {
+  "q": "In the OWASP Top 10:2025, 'Software Supply Chain Failures' is ranked:",
+  "o": [
+   "A03",
+   "A01",
+   "A07",
+   "A10"
+  ],
+  "a": 0,
+  "e": "It expands the 2021 'Vulnerable and Outdated Components' category and is new at A03.",
+  "m": "9.10"
+ },
+ {
+  "q": "A fraudster creates a fake profile impersonating a bank officer and cheats people of money online. The most relevant IT Act section is:",
+  "o": [
+   "Section 66E",
+   "Section 67B",
+   "Section 66D",
+   "Section 43A"
+  ],
+  "a": 2,
+  "e": "Sec 66D covers cheating by personation using a computer resource.",
+  "m": "9.9"
+ },
+ {
+  "q": "A fingerprint scan belongs to which authentication factor?",
+  "o": [
+   "Something you know (knowledge)",
+   "Something you are (inherence)",
+   "Something you have (possession)",
+   "Somewhere you are"
+  ],
+  "a": 1,
+  "e": "Biometrics are inherence factors.",
+  "m": "9.4"
+ },
+ {
+  "q": "MTTD in security metrics stands for:",
+  "o": [
+   "Maximum Time To Delete",
+   "Minimum Threat To Defend",
+   "Mean Traffic Transfer Delay",
+   "Mean Time To Detect"
+  ],
+  "a": 3,
+  "e": "MTTD measures average time to identify an incident; lower is better.",
+  "m": "9.6"
+ },
+ {
+  "q": "CIS Critical Security Controls version 8 contains:",
+  "o": [
+   "93 controls",
+   "10 controls",
+   "6 controls",
+   "18 controls"
+  ],
+  "a": 3,
+  "e": "CIS Controls v8 lists 18 prioritised safeguards groups.",
+  "m": "9.8"
+ }
+]

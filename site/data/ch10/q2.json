@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which type of matter is generally NOT taken up for redress on CPGRAMS?",
+  "o": [
+   "Sub-judice cases pending in a court",
+   "Delay in issuing a passport",
+   "Non-receipt of a pension instalment",
+   "Poor service at a post office"
+  ],
+  "a": 0,
+  "e": "Sub-judice matters, RTI matters, personal/family disputes and religious matters are excluded.",
+  "m": "10.4"
+ },
+ {
+  "q": "Under the RTI Act, 2005, information concerning the life or liberty of a person must be supplied within:",
+  "o": [
+   "7 days",
+   "48 hours",
+   "15 days",
+   "30 days"
+  ],
+  "a": 1,
+  "e": "The normal limit is 30 days. Life or liberty cases need a reply within 48 hours.",
+  "m": "10.4"
+ },
+ {
+  "q": "Under NDSAP, each ministry or department designates an officer to manage its open data contributions, called the:",
+  "o": [
+   "Chief Vigilance Officer",
+   "Chief Information Commissioner",
+   "Chief Data Officer",
+   "Nodal Grievance Officer"
+  ],
+  "a": 2,
+  "e": "CDOs oversee dataset publication from their ministries.",
+  "m": "10.8"
+ },
+ {
+  "q": "eSanjeevani, India's national telemedicine service, was developed by:",
+  "o": [
+   "IIT Bombay",
+   "NPCI",
+   "C-DAC Mohali",
+   "ISRO"
+  ],
+  "a": 2,
+  "e": "eSanjeevani was developed by C-DAC Mohali for MoHFW.",
+  "m": "10.6"
+ },
+ {
+  "q": "Bhuvan is the geoportal of:",
+  "o": [
+   "NIC Gujarat",
+   "Survey of India only",
+   "ISRO (NRSC)",
+   "Google"
+  ],
+  "a": 2,
+  "e": "Bhuvan is ISRO's Indian geo-platform developed by NRSC.",
+  "m": "10.6"
+ },
+ {
+  "q": "The main objective of G2B e-Governance is:",
+  "o": [
+   "Easing business compliance",
+   "Training government employees",
+   "Selling products to consumers",
+   "Settling civil disputes"
+  ],
+  "a": 0,
+  "e": "G2B aims at simpler registration, licensing, tax and procurement for businesses.",
+  "m": "10.2"
+ },
+ {
+  "q": "The GIS platform for the PM Gati Shakti National Master Plan was developed by:",
+  "o": [
+   "NRSC, Hyderabad",
+   "BISAG-N, Gandhinagar",
+   "IIT Delhi",
+   "C-DAC, Pune"
+  ],
+  "a": 1,
+  "e": "BISAG-N (Bhaskaracharya National Institute for Space Applications and Geo-informatics), Gandhinagar, built the Gati Shakti platform.",
+  "m": "10.6"
+ },
+ {
+  "q": "Which of the following is NOT one of the six COBIT 2019 principles for a governance system?",
+  "o": [
+   "Maximise the IT budget",
+   "Provide stakeholder value",
+   "Holistic approach",
+   "Governance distinct from management"
+  ],
+  "a": 0,
+  "e": "The six principles are stakeholder value, holistic approach, dynamic governance system, governance distinct from management, tailored to enterprise needs, and end-to-end governance system.",
+  "m": "10.5"
+ },
+ {
+  "q": "A vendor submitting a bid on a government e-tender portal, described from the vendor's perspective, is:",
+  "o": [
+   "B2C",
+   "G2C",
+   "C2G",
+   "B2G"
+  ],
+  "a": 3,
+  "e": "When the direction is from business to government, the model is B2G.",
+  "m": "10.2"
+ },
+ {
+  "q": "To perform an AePS transaction, a customer needs:",
+  "o": [
+   "Aadhaar number, bank IIN and biometric",
+   "PAN card and an OTP sent by e-mail",
+   "Cheque book and signature specimen",
+   "Debit card and four-digit ATM PIN"
+  ],
+  "a": 0,
+  "e": "AePS uses Aadhaar, the bank's IIN and fingerprint/iris authentication.",
+  "m": "10.7"
+ },
+ {
+  "q": "Replacing citizens' names with random tokens while keeping a separate key that can re-link them is called:",
+  "o": [
+   "Encryption at rest only",
+   "Data deletion",
+   "Anonymisation",
+   "Pseudonymisation"
+  ],
+  "a": 3,
+  "e": "Pseudonymised data can be re-identified with the key, so it is still personal data.",
+  "m": "10.8"
+ },
+ {
+  "q": "Filing a GST return by a company through the GST portal is an example of:",
+  "o": [
+   "G2B",
+   "B2C",
+   "G2C",
+   "G2E"
+  ],
+  "a": 0,
+  "e": "Tax compliance services for businesses are G2B.",
+  "m": "10.2"
+ },
+ {
+  "q": "The Government of India's Policy on Open Standards for e-Governance was notified in:",
+  "o": [
+   "2006",
+   "2010",
+   "2015",
+   "2019"
+  ],
+  "a": 1,
+  "e": "The Policy on Open Standards for e-Governance was released in November 2010.",
+  "m": "10.3"
+ },
+ {
+  "q": "The National Digital Library of India (NDLI) was developed by:",
+  "o": [
+   "NIC Gujarat",
+   "IISc Bengaluru",
+   "IIT Kharagpur",
+   "IIT Madras"
+  ],
+  "a": 2,
+  "e": "NDLI is a Ministry of Education initiative developed at IIT Kharagpur.",
+  "m": "10.7"
+ },
+ {
+  "q": "The body that reviews and advises on proposed changes in ITSM is the:",
+  "o": [
+   "Change Advisory Board (CAB)",
+   "Problem Board",
+   "Audit Committee of Parliament",
+   "Service Desk"
+  ],
+  "a": 0,
+  "e": "The CAB assesses risk and impact before approving changes.",
+  "m": "10.5"
+ },
+ {
+  "q": "IndEA was developed under the aegis of:",
+  "o": [
+   "Reserve Bank of India",
+   "MeitY",
+   "Ministry of Commerce",
+   "Ministry of Home Affairs"
+  ],
+  "a": 1,
+  "e": "MeitY developed the IndEA framework.",
+  "m": "10.9"
+ },
+ {
+  "q": "The Sevottam model of DARPG has which three modules?",
+  "o": [
+   "Citizen's Charter, Grievance Redress, Service Delivery Capability",
+   "Planning, Budgeting and Internal Audit of Service Delivery",
+   "Identity Proofing, Digital Payment, Data Exchange Capability",
+   "Citizen's Charter, Right to Information, e-Procurement Capability"
+  ],
+  "a": 0,
+  "e": "Sevottam (seva + uttam) combines the Citizen's Charter, grievance redress and service delivery capability.",
+  "m": "10.4"
+ },
+ {
+  "q": "An audit trail in an e-Governance system primarily strengthens:",
+  "o": [
+   "Consensus",
+   "Participation",
+   "Rule of majority",
+   "Accountability"
+  ],
+  "a": 3,
+  "e": "Logs of who did what and when make officials accountable.",
+  "m": "10.1"
+ },
+ {
+  "q": "Computerising an existing paper-based process without changing its steps is best described as:",
+  "o": [
+   "Horizontal integration",
+   "Automation",
+   "Transformation",
+   "Process re-engineering"
+  ],
+  "a": 1,
+  "e": "Digitising the same steps is automation. Transformation requires redesigning processes and services.",
+  "m": "10.1"
+ },
+ {
+  "q": "The maximum penalty under the DPDP Act, 2023 for a single instance of breach can go up to:",
+  "o": [
+   "Rs 50 lakh",
+   "Rs 1,000 crore",
+   "Rs 5 crore",
+   "Rs 250 crore"
+  ],
+  "a": 3,
+  "e": "The Schedule provides penalties up to Rs 250 crore.",
+  "m": "10.8"
+ },
+ {
+  "q": "Agreement on common protocols such as HTTPS and common formats such as XML/JSON ensures:",
+  "o": [
+   "Political interoperability",
+   "Organisational interoperability",
+   "Legal interoperability",
+   "Technical interoperability"
+  ],
+  "a": 3,
+  "e": "Technical interoperability covers connectivity, protocols, interfaces and formats.",
+  "m": "10.3"
+ },
+ {
+  "q": "Which of the following is a limitation or challenge of e-Governance rather than a benefit?",
+  "o": [
+   "Reduced transaction cost",
+   "Faster processing",
+   "24x7 availability of services",
+   "Digital divide among citizens"
+  ],
+  "a": 3,
+  "e": "The digital divide can exclude people without access or skills.",
+  "m": "10.1"
+ },
+ {
+  "q": "CSCs were one of the core infrastructure pillars under:",
+  "o": [
+   "NeGP",
+   "Smart Cities Mission",
+   "Swachh Bharat Mission",
+   "Make in India"
+  ],
+  "a": 0,
+  "e": "NeGP's core infrastructure: SWAN, SDC and CSC (along with the service delivery gateways).",
+  "m": "10.4"
+ },
+ {
+  "q": "Under ABDM, HPR and HFR are registries of:",
+  "o": [
+   "Patients and their health insurers",
+   "Health ministers and health secretaries",
+   "Hospitals and private pharmacies only",
+   "Health professionals and health facilities"
+  ],
+  "a": 3,
+  "e": "HPR = Healthcare Professionals Registry. HFR = Health Facility Registry.",
+  "m": "10.6"
+ },
+ {
+  "q": "MDDS stands for:",
+  "o": [
+   "Multi-Department Data Sharing",
+   "Mobile Digital Delivery Service",
+   "Master Database Design System",
+   "Metadata and Data Standards"
+  ],
+  "a": 3,
+  "e": "MDDS = Metadata and Data Standards.",
+  "m": "10.9"
+ },
+ {
+  "q": "Which pair correctly matches the concept and its focus?",
+  "o": [
+   "e-Government – citizen participation only, no automation",
+   "Governance – how decisions are made and implemented",
+   "e-Governance – manual record keeping in registers",
+   "Governance – only the IT hardware used by government"
+  ],
+  "a": 1,
+  "e": "Governance is about the process of decision-making and implementation.",
+  "m": "10.1"
+ },
+ {
+  "q": "REST APIs commonly exchange data in which lightweight format?",
+  "o": [
+   "BMP",
+   "JSON",
+   "MP4",
+   "DOCX"
+  ],
+  "a": 1,
+  "e": "REST APIs usually use JSON, and sometimes XML.",
+  "m": "10.3"
+ },
+ {
+  "q": "Which mapping is correct?",
+  "o": [
+   "IndEA – architecture; MDDS – data meaning; Open API – connection; ServicePlus – delivery",
+   "IndEA – delivery; MDDS – connection; Open API – data meaning; ServicePlus – architecture",
+   "IndEA – data standards; MDDS – architecture; Open API – delivery; ServicePlus – connection",
+   "IndEA – payment switch; MDDS – grievance portal; Open API – cloud; ServicePlus – identity"
+  ],
+  "a": 0,
+  "e": "Each component plays a distinct role in interoperable service delivery.",
+  "m": "10.9"
+ },
+ {
+  "q": "Entity Locker was announced in the Union Budget of:",
+  "o": [
+   "2019-20",
+   "2016-17",
+   "2023-24",
+   "2014-15"
+  ],
+  "a": 2,
+  "e": "Entity Locker was announced in Budget 2023-24.",
+  "m": "10.7"
+ },
+ {
+  "q": "Public procurement through GeM, seen from the government's side, is primarily which model?",
+  "o": [
+   "G2E",
+   "G2C",
+   "G2B",
+   "C2C"
+  ],
+  "a": 2,
+  "e": "Government transacting with businesses (sellers) is G2B.",
+  "m": "10.2"
+ },
+ {
+  "q": "Which of the following is a collaborative digital platform used for internal government file work?",
+  "o": [
+   "FASTag",
+   "BHIM",
+   "Bhuvan",
+   "e-Office"
+  ],
+  "a": 3,
+  "e": "e-Office supports shared workflow and electronic file movement across departments.",
+  "m": "10.3"
+ },
+ {
+  "q": "Identifying and removing the root cause of recurring incidents is the task of:",
+  "o": [
+   "Capacity planning",
+   "Incident management",
+   "Service catalogue management",
+   "Problem management"
+  ],
+  "a": 3,
+  "e": "Problem management finds root causes and records known errors.",
+  "m": "10.5"
+ },
+ {
+  "q": "Which of the following is one of the three vision areas of Digital India?",
+  "o": [
+   "Early harvest programmes",
+   "Electronics manufacturing",
+   "Digital empowerment of citizens",
+   "Broadband highways"
+  ],
+  "a": 2,
+  "e": "The three vision areas are digital infrastructure as a utility, governance and services on demand, and digital empowerment of citizens. The other options are pillars.",
+  "m": "10.7"
+ },
+ {
+  "q": "The IndEA Security Reference Model mainly addresses:",
+  "o": [
+   "Deployment of guards at office buildings",
+   "Enterprise-wide security architecture and controls",
+   "Registration of citizen grievances",
+   "Electronic toll collection on highways"
+  ],
+  "a": 1,
+  "e": "It defines security principles and controls applicable across layers.",
+  "m": "10.9"
+ },
+ {
+  "q": "IndEA recommends that each ministry or state build its own enterprise architecture aligned to the national framework. This approach is:",
+  "o": [
+   "Ad hoc",
+   "Federated",
+   "Fully centralised single system",
+   "Vendor-defined"
+  ],
+  "a": 1,
+  "e": "IndEA follows a federated model: common principles with local architectures.",
+  "m": "10.9"
+ },
+ {
+  "q": "The National Career Service (NCS) portal is run by:",
+  "o": [
+   "Ministry of Defence and Veterans",
+   "Ministry of Education and Literacy",
+   "Ministry of Finance and Revenue",
+   "Ministry of Labour and Employment"
+  ],
+  "a": 3,
+  "e": "NCS (2015) is a job-matching portal of the Ministry of Labour and Employment.",
+  "m": "10.6"
+ },
+ {
+  "q": "FASTag became mandatory for vehicles at national highway toll plazas from:",
+  "o": [
+   "January 2017",
+   "February 2021",
+   "October 2023",
+   "April 2019"
+  ],
+  "a": 1,
+  "e": "FASTag was made mandatory nationwide from mid-February 2021.",
+  "m": "10.7"
+ },
+ {
+  "q": "The OGD Platform India is developed and managed by:",
+  "o": [
+   "NIC",
+   "ISRO",
+   "UIDAI",
+   "NPCI"
+  ],
+  "a": 0,
+  "e": "NIC built and runs data.gov.in.",
+  "m": "10.8"
+ },
+ {
+  "q": "UPI 123PAY is designed for:",
+  "o": [
+   "Only iPhone users",
+   "International remittances only",
+   "Corporate bulk payments only",
+   "Feature phone users"
+  ],
+  "a": 3,
+  "e": "UPI 123PAY (2022) enables UPI on feature phones through IVR, missed call and other methods.",
+  "m": "10.7"
+ },
+ {
+  "q": "eSign generates the signer's key pair and certificate after authentication using:",
+  "o": [
+   "A notary's seal",
+   "A physical rubber stamp",
+   "Aadhaar e-KYC (OTP or biometric)",
+   "A scanned photograph"
+  ],
+  "a": 2,
+  "e": "eSign uses Aadhaar e-KYC to identify the signer before issuing a one-time certificate.",
+  "m": "10.7"
+ },
+ {
+  "q": "Matching payments received in the bank with the corresponding online applications is called:",
+  "o": [
+   "Escalation",
+   "Encryption",
+   "Registration",
+   "Reconciliation"
+  ],
+  "a": 3,
+  "e": "Reconciliation ensures every payment matches a receipt and an application.",
+  "m": "10.4"
+ },
+ {
+  "q": "SWAYAM is India's platform for:",
+  "o": [
+   "Massive Open Online Courses (MOOCs)",
+   "Online agricultural trading",
+   "Telemedicine",
+   "Unorganised worker registration"
+  ],
+  "a": 0,
+  "e": "SWAYAM provides free online courses from school to post-graduate level.",
+  "m": "10.6"
+ },
+ {
+  "q": "UPI is developed and operated by:",
+  "o": [
+   "RBI directly",
+   "UIDAI",
+   "SBI",
+   "NPCI"
+  ],
+  "a": 3,
+  "e": "NPCI developed UPI, launched in 2016.",
+  "m": "10.7"
+ },
+ {
+  "q": "Which service is NOT offered through AePS?",
+  "o": [
+   "Buying shares on a stock exchange",
+   "Mini statement of recent transactions",
+   "Balance enquiry of linked account",
+   "Cash withdrawal at a micro-ATM"
+  ],
+  "a": 0,
+  "e": "AePS offers basic banking: withdrawal, deposit, balance enquiry, mini statement and Aadhaar-to-Aadhaar transfer.",
+  "m": "10.7"
+ },
+ {
+  "q": "The Government of India's Policy on Open Application Programming Interfaces (APIs) was notified in:",
+  "o": [
+   "2020",
+   "2011",
+   "2015",
+   "2006"
+  ],
+  "a": 2,
+  "e": "The Open API Policy was notified in 2015.",
+  "m": "10.9"
+ },
+ {
+  "q": "PRAGATI, a multi-purpose platform for grievance redressal and project monitoring chaired by the Prime Minister, was launched in:",
+  "o": [
+   "2018",
+   "2020",
+   "2015",
+   "2010"
+  ],
+  "a": 2,
+  "e": "PRAGATI (Pro-Active Governance And Timely Implementation) was launched in March 2015.",
+  "m": "10.3"
+ },
+ {
+  "q": "The authority that licenses and regulates Certifying Authorities in India is the:",
+  "o": [
+   "TRAI",
+   "RBI",
+   "CERT-In",
+   "CCA"
+  ],
+  "a": 3,
+  "e": "The CCA under MeitY licenses CAs and runs the Root CA of India.",
+  "m": "10.7"
+ },
+ {
+  "q": "Which COBIT 2019 domain is the governance domain?",
+  "o": [
+   "EDM – Evaluate, Direct and Monitor",
+   "APO – Align, Plan and Organise",
+   "MEA – Monitor, Evaluate and Assess",
+   "DSS – Deliver, Service and Support"
+  ],
+  "a": 0,
+  "e": "Only EDM holds governance objectives. The other four are management domains.",
+  "m": "10.5"
+ },
+ {
+  "q": "Which HTTP method is conventionally used in REST to retrieve data without changing it?",
+  "o": [
+   "PATCH",
+   "GET",
+   "DELETE",
+   "POST"
+  ],
+  "a": 1,
+  "e": "GET is a safe, read-only method.",
+  "m": "10.3"
+ },
+ {
+  "q": "COBIT 2019 contains how many governance and management objectives?",
+  "o": [
+   "40",
+   "34",
+   "26",
+   "37"
+  ],
+  "a": 0,
+  "e": "COBIT 2019 has 40 objectives (COBIT 5 had 37 processes).",
+  "m": "10.5"
+ }
+]

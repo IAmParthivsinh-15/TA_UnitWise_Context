@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In redundancy notation, 'N+1' means:",
+  "o": [
+   "The required capacity plus one spare component",
+   "Two complete, fully independent duplicate systems",
+   "Exactly the required capacity with no spare",
+   "One component serving N separate data centres"
+  ],
+  "a": 0,
+  "e": "N is the need; +1 adds a single backup unit.",
+  "m": "8.1"
+ },
+ {
+  "q": "What is the minimum number of disks required for RAID 5?",
+  "o": [
+   "2",
+   "5",
+   "4",
+   "3"
+  ],
+  "a": 3,
+  "e": "Two data stripes plus parity need at least three disks.",
+  "m": "8.2"
+ },
+ {
+  "q": "Power Usage Effectiveness (PUE) is calculated as:",
+  "o": [
+   "Water used ÷ IT energy",
+   "Cooling energy ÷ lighting energy",
+   "Total facility energy ÷ IT equipment energy",
+   "IT equipment energy ÷ total facility energy"
+  ],
+  "a": 2,
+  "e": "A lower PUE means less overhead energy.",
+  "m": "8.9"
+ },
+ {
+  "q": "The 3-2-1 backup rule means:",
+  "o": [
+   "3 servers, 2 separate sites and 1 administrator",
+   "3 copies, 2 different media, 1 copy offsite",
+   "3 backups per day, 2 per week and 1 per month",
+   "3 full backups, 2 differentials and 1 incremental"
+  ],
+  "a": 1,
+  "e": "It protects against media failure and site disaster.",
+  "m": "8.3"
+ },
+ {
+  "q": "A hot spare in a RAID array is:",
+  "o": [
+   "A cache memory module that speeds up writes to the controller",
+   "An idle disk that auto-replaces a failed disk",
+   "A disk that stores only the parity information of the array",
+   "A disk used only to boot the operating system of the server"
+  ],
+  "a": 1,
+  "e": "Hot spares shorten the time the array stays degraded.",
+  "m": "8.2"
+ },
+ {
+  "q": "What distinguishes Tier II from Tier I?",
+  "o": [
+   "Removal of the need for any UPS system",
+   "Multiple active distribution paths serving the IT load",
+   "Redundant capacity parts on a single path",
+   "Full fault tolerance against any single failure"
+  ],
+  "a": 2,
+  "e": "Tier II adds redundant capacity components (e.g., extra UPS modules) but still has a single path.",
+  "m": "8.1"
+ },
+ {
+  "q": "RAID 0 uses:",
+  "o": [
+   "Single distributed parity",
+   "Striping, no redundancy",
+   "Mirroring of each disk",
+   "Double distributed parity"
+  ],
+  "a": 1,
+  "e": "RAID 0 maximises speed and capacity but any disk failure loses all data.",
+  "m": "8.2"
+ },
+ {
+  "q": "An immutable backup is valuable mainly because:",
+  "o": [
+   "It never needs to be tested because it cannot be changed",
+   "It replaces the need for any offsite or offline copy at all",
+   "It cannot be altered or deleted, even by ransomware",
+   "It compresses backup data to nearly zero size on disk"
+  ],
+  "a": 2,
+  "e": "WORM/immutable storage defeats attackers who try to destroy backups.",
+  "m": "8.3"
+ },
+ {
+  "q": "Which statement about DAS is NOT true?",
+  "o": [
+   "Its scalability is limited compared with a SAN",
+   "It is easily shared by many servers over a network",
+   "It connects directly to one host via SATA or SAS",
+   "It is simple to deploy and relatively low cost"
+  ],
+  "a": 1,
+  "e": "Sharing over a network is a NAS/SAN feature.",
+  "m": "8.2"
+ },
+ {
+  "q": "Maximum Tolerable Downtime (MTD) and RTO are related as follows:",
+  "o": [
+   "RTO and MTD are unrelated",
+   "RTO must be greater than MTD",
+   "MTD is measured in megabytes",
+   "RTO must be less than or equal to MTD"
+  ],
+  "a": 3,
+  "e": "Recovery must finish before the business suffers unacceptable harm.",
+  "m": "8.4"
+ },
+ {
+  "q": "Which organisation operates the 'National Cloud' for government departments under MeghRaj?",
+  "o": [
+   "NIC (National Informatics Centre)",
+   "NPCI",
+   "CERT-In",
+   "BSNL"
+  ],
+  "a": 0,
+  "e": "NIC National Cloud offers IaaS/PaaS to government users.",
+  "m": "8.7"
+ },
+ {
+  "q": "Backups are taken every 6 hours. If a failure happens just before the next backup, the worst-case data loss is:",
+  "o": [
+   "12 hours",
+   "3 hours",
+   "0 hours",
+   "6 hours"
+  ],
+  "a": 3,
+  "e": "All changes since the last backup, up to 6 hours, are lost.",
+  "m": "8.4"
+ },
+ {
+  "q": "The PUE and WUE metrics were developed by:",
+  "o": [
+   "W3C",
+   "Uptime Institute",
+   "The Green Grid",
+   "ISO"
+  ],
+  "a": 2,
+  "e": "The Green Grid is an industry consortium on DC efficiency.",
+  "m": "8.9"
+ },
+ {
+  "q": "Very low humidity in a server room mainly increases the risk of:",
+  "o": [
+   "Electrostatic discharge (ESD)",
+   "Water leakage",
+   "Corrosion of connectors",
+   "Condensation on circuit boards"
+  ],
+  "a": 0,
+  "e": "Dry air allows static charge to build up and damage components.",
+  "m": "8.1"
+ },
+ {
+  "q": "Thin provisioning allocates storage:",
+  "o": [
+   "Only in RAM",
+   "Only on tape",
+   "Fully at creation time",
+   "Only when data is actually written"
+  ],
+  "a": 3,
+  "e": "It saves space but risks running out if over-subscribed.",
+  "m": "8.5"
+ },
+ {
+  "q": "A service has an RTO of 2 hours. An outage starts at 10:00 and the service is restored at 11:30. Was the RTO met?",
+  "o": [
+   "Yes, because recovery took 1.5 hours",
+   "Cannot be decided without the RPO",
+   "No, RTO is about data loss",
+   "No, because recovery took 2.5 hours"
+  ],
+  "a": 0,
+  "e": "Recovery time 1 h 30 min is within the 2-hour objective.",
+  "m": "8.4"
+ },
+ {
+  "q": "Google Cloud's unified platform for building and deploying ML/AI models is:",
+  "o": [
+   "Persistent Disk",
+   "Cloud Run",
+   "Cloud DNS",
+   "Vertex AI"
+  ],
+  "a": 3,
+  "e": "Vertex AI covers training, deployment and generative AI tooling.",
+  "m": "8.8"
+ },
+ {
+  "q": "A cold DR site provides:",
+  "o": [
+   "Space, power and cooling only; no equipment",
+   "Real-time synchronous replication from the primary",
+   "Fully running replicated servers with live data",
+   "Automatic failover of all services within seconds"
+  ],
+  "a": 0,
+  "e": "Recovery from a cold site takes days to weeks.",
+  "m": "8.4"
+ },
+ {
+  "q": "STQC stands for:",
+  "o": [
+   "Secure Transmission Quality Control",
+   "State Technical Quality Committee",
+   "Standardisation Testing and Quality Certification",
+   "System Testing and Quantum Computing"
+  ],
+  "a": 2,
+  "e": "STQC is a directorate under MeitY.",
+  "m": "8.7"
+ },
+ {
+  "q": "Which storage medium is volatile?",
+  "o": [
+   "Magnetic tape",
+   "SSD",
+   "HDD",
+   "RAM"
+  ],
+  "a": 3,
+  "e": "RAM loses its contents when power is removed.",
+  "m": "8.2"
+ },
+ {
+  "q": "An incremental backup copies data that has changed since:",
+  "o": [
+   "The last full backup only",
+   "The last successful restore job",
+   "The last backup of any type",
+   "The system was first installed"
+  ],
+  "a": 2,
+  "e": "Incrementals are small and fast.",
+  "m": "8.3"
+ },
+ {
+  "q": "Zoning in a Fibre Channel SAN is used to:",
+  "o": [
+   "Compress data on disks to save capacity across the array",
+   "Schedule backup jobs so that they run outside peak hours",
+   "Encrypt files on a NAS before they are sent to clients",
+   "Control which fabric devices can talk to each other"
+  ],
+  "a": 3,
+  "e": "Zoning is configured on FC switches.",
+  "m": "8.2"
+ },
+ {
+  "q": "The operating system installed inside a virtual machine is called the:",
+  "o": [
+   "Firmware OS",
+   "Kernel OS",
+   "Host OS",
+   "Guest OS"
+  ],
+  "a": 3,
+  "e": "The host is the physical machine or underlying OS.",
+  "m": "8.5"
+ },
+ {
+  "q": "Recovery Time Objective (RTO) defines:",
+  "o": [
+   "The amount of data that can be lost, measured in time",
+   "The age of the oldest backup kept in the tape library",
+   "The time interval between two successive backup jobs",
+   "The target time to restore service after an outage"
+  ],
+  "a": 3,
+  "e": "RTO looks forward from the disaster.",
+  "m": "8.4"
+ },
+ {
+  "q": "Compared with traditional racks, AI training racks typically have:",
+  "o": [
+   "No network connections",
+   "Lower power density",
+   "No need for cooling",
+   "Much higher power density per rack"
+  ],
+  "a": 3,
+  "e": "They can draw tens to over a hundred kW per rack.",
+  "m": "8.9"
+ },
+ {
+  "q": "The practice of managing and optimising cloud costs across finance and engineering teams is called:",
+  "o": [
+   "FinOps",
+   "Six Sigma",
+   "ITIL",
+   "DevSecOps"
+  ],
+  "a": 0,
+  "e": "FinOps brings financial accountability to cloud spending.",
+  "m": "8.6"
+ },
+ {
+  "q": "Live migration (such as VMware vMotion) allows:",
+  "o": [
+   "Converting a running VM into a Docker container",
+   "Upgrading the guest OS automatically to a new version",
+   "Moving a running VM to another host without downtime",
+   "Copying a powered-off VM to tape for archival"
+  ],
+  "a": 2,
+  "e": "Memory state is copied while the VM keeps running.",
+  "m": "8.5"
+ },
+ {
+  "q": "Bring Your Own Key (BYOK) strengthens data sovereignty in cloud because:",
+  "o": [
+   "The customer controls the encryption keys",
+   "It removes the need for any access control on the data",
+   "The provider stores all customer keys in the public domain",
+   "Data is never encrypted, so no keys can be misused"
+  ],
+  "a": 0,
+  "e": "Controlling keys limits unauthorised provider or foreign access.",
+  "m": "8.7"
+ },
+ {
+  "q": "Which cooling approach is increasingly needed for very high-density AI racks?",
+  "o": [
+   "Room fans only",
+   "Opening windows",
+   "Direct liquid or immersion cooling",
+   "Reducing rack height"
+  ],
+  "a": 2,
+  "e": "Air cooling struggles beyond a few tens of kW per rack.",
+  "m": "8.9"
+ },
+ {
+  "q": "A differential backup copies data that has changed since:",
+  "o": [
+   "The last incremental backup",
+   "The last snapshot only",
+   "The last full backup",
+   "The previous differential backup"
+  ],
+  "a": 2,
+  "e": "Differentials grow each day until the next full.",
+  "m": "8.3"
+ },
+ {
+  "q": "Intel VT-x and AMD-V are examples of:",
+  "o": [
+   "Storage protocols used in SAN fabrics",
+   "Hardware-assisted virtualisation extensions",
+   "Backup formats for virtual machine images",
+   "Cooling technologies for high-density racks"
+  ],
+  "a": 1,
+  "e": "CPU extensions make virtualisation efficient.",
+  "m": "8.5"
+ },
+ {
+  "q": "The ideal (theoretical best) PUE value is:",
+  "o": [
+   "0",
+   "2.0",
+   "1.0",
+   "100"
+  ],
+  "a": 2,
+  "e": "1.0 means all energy goes to IT equipment.",
+  "m": "8.9"
+ },
+ {
+  "q": "Which server type is a stand-alone unit, similar to a desktop case, suitable for small offices?",
+  "o": [
+   "Mainframe partition",
+   "Rack server",
+   "Blade server",
+   "Tower server"
+  ],
+  "a": 3,
+  "e": "Tower servers need no rack and suit small deployments.",
+  "m": "8.1"
+ },
+ {
+  "q": "A Type 2 hypervisor:",
+  "o": [
+   "Cannot run more than one VM at the same time",
+   "Runs directly on bare metal without any OS",
+   "Runs on top of a host operating system",
+   "Is built permanently into the CPU microcode"
+  ],
+  "a": 2,
+  "e": "Type 2 is called a hosted hypervisor.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which is an example of IaaS?",
+  "o": [
+   "Salesforce CRM",
+   "Google App Engine",
+   "Gmail",
+   "Amazon EC2"
+  ],
+  "a": 3,
+  "e": "EC2 provides virtual machines.",
+  "m": "8.6"
+ },
+ {
+  "q": "Why is an SSD faster than an HDD for random reads?",
+  "o": [
+   "No moving parts, so no seek or rotational delay",
+   "It stores all data permanently inside the CPU cache only",
+   "It spins its platters at a much higher RPM than an HDD",
+   "It uses a small magnetic tape drive internally for reads"
+  ],
+  "a": 0,
+  "e": "HDD latency comes from head seek and platter rotation.",
+  "m": "8.2"
+ },
+ {
+  "q": "Which of the following is NOT a physical facility component of a data centre?",
+  "o": [
+   "Precision cooling unit",
+   "Diesel generator",
+   "Fire suppression system",
+   "Source-code compiler"
+  ],
+  "a": 3,
+  "e": "A compiler is software, not facility infrastructure.",
+  "m": "8.1"
+ },
+ {
+  "q": "The main reason to keep a backup copy offsite is to protect against:",
+  "o": [
+   "A site-wide disaster such as fire or flood",
+   "High CPU usage on the backup server at night",
+   "Users choosing slow or weak login passwords",
+   "A single disk failure in the primary RAID array"
+  ],
+  "a": 0,
+  "e": "Onsite copies can be destroyed with the primary data.",
+  "m": "8.3"
+ },
+ {
+  "q": "Which ministry is responsible for the MeghRaj initiative and empanelment of cloud service providers?",
+  "o": [
+   "Ministry of Electronics and Information Technology (MeitY)",
+   "Ministry of Rural Development",
+   "Ministry of Home Affairs",
+   "Ministry of Finance"
+  ],
+  "a": 0,
+  "e": "MeitY (earlier DeitY) drives government cloud policy.",
+  "m": "8.7"
+ },
+ {
+  "q": "An e-commerce site automatically adds servers during a festival sale and removes them afterwards. This demonstrates:",
+  "o": [
+   "Data sovereignty",
+   "Rapid elasticity",
+   "Cold-site recovery",
+   "Vendor lock-in"
+  ],
+  "a": 1,
+  "e": "Capacity follows demand automatically.",
+  "m": "8.6"
+ },
+ {
+  "q": "An application-consistent backup differs from a crash-consistent one because it:",
+  "o": [
+   "Is taken only after the server has crashed unexpectedly",
+   "Skips the database files entirely to avoid locking them",
+   "Quiesces the app so data is consistent before copying",
+   "Copies only the operating system and skips applications"
+  ],
+  "a": 2,
+  "e": "Tools like Windows VSS coordinate with applications for a clean copy.",
+  "m": "8.3"
+ },
+ {
+  "q": "In a parallel DR test:",
+  "o": [
+   "Only the written DR documents are reviewed on paper",
+   "Users are moved permanently to the DR site afterwards",
+   "DR systems are tested while production keeps running",
+   "Production is shut down completely and moved to DR"
+  ],
+  "a": 2,
+  "e": "It validates the DR site without stopping the business.",
+  "m": "8.4"
+ },
+ {
+  "q": "The write penalty (back-end I/Os per front-end write) for RAID 6 is:",
+  "o": [
+   "1",
+   "6",
+   "4",
+   "2"
+  ],
+  "a": 1,
+  "e": "RAID 6 reads and writes data plus two parity blocks: 6 I/Os.",
+  "m": "8.2"
+ },
+ {
+  "q": "Cryptographic erasure sanitises data by:",
+  "o": [
+   "Overwriting all data with zeros thirty-five times",
+   "Renaming all files so they cannot be located easily",
+   "Destroying the encryption keys of the data",
+   "Physically shredding every disk into small pieces"
+  ],
+  "a": 2,
+  "e": "Without the key, encrypted data is effectively unrecoverable.",
+  "m": "8.3"
+ },
+ {
+  "q": "A key objective of MeghRaj (GI Cloud) is to:",
+  "o": [
+   "Replace government employees with AI-based chat services",
+   "Sell anonymised government data to private cloud firms",
+   "Ban the use of cloud services by all state governments",
+   "Speed up e-services and optimise ICT spending"
+  ],
+  "a": 3,
+  "e": "Shared infrastructure and reusable apps reduce cost and time.",
+  "m": "8.7"
+ },
+ {
+  "q": "Which international standard specifies requirements for a Business Continuity Management System?",
+  "o": [
+   "ISO 8601",
+   "ISO 14001",
+   "ISO 22301",
+   "ISO 9001"
+  ],
+  "a": 2,
+  "e": "ISO 9001 is quality, 14001 environment, 8601 date formats.",
+  "m": "8.4"
+ },
+ {
+  "q": "Which NIST Special Publication gives the widely used definition of cloud computing?",
+  "o": [
+   "SP 800-61",
+   "SP 800-53",
+   "SP 800-30",
+   "SP 800-145"
+  ],
+  "a": 3,
+  "e": "SP 800-145 defines 5 characteristics, 3 service models and 4 deployment models.",
+  "m": "8.6"
+ },
+ {
+  "q": "Which statement about the environmental impact of AI data centres is correct?",
+  "o": [
+   "AI data centres have no measurable effect on the power grid",
+   "AI has eliminated the need for any cooling in data centres",
+   "AI raises electricity demand and cooling water use",
+   "AI workloads use no electricity once models are fully trained"
+  ],
+  "a": 2,
+  "e": "This is the core of the sustainability debate.",
+  "m": "8.9"
+ },
+ {
+  "q": "Why should a DR site be located at a geographically distant location?",
+  "o": [
+   "Because laws require it to be located in another country",
+   "So that a regional disaster does not affect both sites",
+   "To reduce the cost of electricity for the DR site only",
+   "To make synchronous replication between sites faster"
+  ],
+  "a": 1,
+  "e": "Separate seismic, flood and power zones reduce shared risk.",
+  "m": "8.4"
+ },
+ {
+  "q": "Which statement correctly distinguishes elasticity from scalability?",
+  "o": [
+   "Elasticity applies only to on-premises servers, never to cloud",
+   "Elasticity auto-scales both ways; scalability handles growth",
+   "Scalability only means shrinking resources when demand falls",
+   "They are opposites: elasticity shrinks while scalability grows"
+  ],
+  "a": 1,
+  "e": "Elastic systems scale both ways dynamically.",
+  "m": "8.6"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The CSS unit rem is relative to the font size of:",
+  "o": [
+   "The current element's line height",
+   "The parent element",
+   "The viewport width",
+   "The root (html) element"
+  ],
+  "a": 3,
+  "e": "rem = root em; em is relative to the parent or the element's own font size.",
+  "m": "3.2"
+ },
+ {
+  "q": "A Docker image is best described as:",
+  "o": [
+   "A screenshot of the application taken after it is deployed to production",
+   "A virtual machine's hard disk image including a full guest operating system",
+   "A running process with its own writable layer and network interface",
+   "A read-only template built from layers, used to create containers"
+  ],
+  "a": 3,
+  "e": "Containers are running instances of images.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which position value keeps an element in normal flow until a scroll threshold, then fixes it?",
+  "o": [
+   "relative",
+   "sticky",
+   "fixed",
+   "static"
+  ],
+  "a": 1,
+  "e": "position:sticky toggles between relative and fixed behaviour based on scroll.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which service delivers push notifications to Android apps?",
+  "o": [
+   "Simple Mail Transfer Protocol (SMTP)",
+   "Apple Push Notification service (APNs)",
+   "Web Real-Time Communication (WebRTC)",
+   "Firebase Cloud Messaging (FCM)"
+  ],
+  "a": 3,
+  "e": "APNs is Apple's service for iOS.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which data type is NOT natively supported in JSON?",
+  "o": [
+   "Date",
+   "Boolean",
+   "null",
+   "Array"
+  ],
+  "a": 0,
+  "e": "Dates are usually sent as ISO 8601 strings.",
+  "m": "3.4"
+ },
+ {
+  "q": "In Single Sign-On, the system that authenticates the user and vouches for them to other applications is the:",
+  "o": [
+   "CDN edge",
+   "Service Provider (SP)",
+   "Resource Owner",
+   "Identity Provider (IdP)"
+  ],
+  "a": 3,
+  "e": "Service providers trust assertions issued by the IdP.",
+  "m": "3.5"
+ },
+ {
+  "q": "GraphQL schemas are written using:",
+  "o": [
+   "WSDL",
+   "XSD",
+   "YAML only",
+   "Schema Definition Language (SDL)"
+  ],
+  "a": 3,
+  "e": "For example: type Student { id: ID! name: String }.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which statement about React, Angular and Vue is MOST accurate?",
+  "o": [
+   "Vue can only be used with TypeScript, while React and Angular require plain JavaScript",
+   "React is primarily a UI library, while Angular is a complete framework with routing, forms and DI built in",
+   "All three are back-end frameworks used mainly to build REST APIs on the server side",
+   "Angular has no component model and uses only server-rendered templates for every page"
+  ],
+  "a": 1,
+  "e": "React often needs extra libraries for routing/state; Angular ships them.",
+  "m": "3.2"
+ },
+ {
+  "q": "Redis is most commonly used in back-end systems as:",
+  "o": [
+   "A Java compiler that converts source code into JVM bytecode",
+   "An in-memory key-value store for caching, sessions and queues",
+   "A front-end UI framework for building single-page applications",
+   "A TLS certificate authority that issues certificates for servers"
+  ],
+  "a": 1,
+  "e": "Redis keeps data in memory for very fast access.",
+  "m": "3.3"
+ },
+ {
+  "q": "In GraphQL, which operation type is used to modify data?",
+  "o": [
+   "Fragment",
+   "Query",
+   "Mutation",
+   "Subscription"
+  ],
+  "a": 2,
+  "e": "Queries read, mutations write, subscriptions stream updates.",
+  "m": "3.4"
+ },
+ {
+  "q": "OAuth 2.0 is primarily a framework for:",
+  "o": [
+   "Network routing",
+   "Password hashing",
+   "Data compression",
+   "Delegated authorisation"
+  ],
+  "a": 3,
+  "e": "It lets an app access resources on a user's behalf without the user's password.",
+  "m": "3.5"
+ },
+ {
+  "q": "Who invented the World Wide Web, and where?",
+  "o": [
+   "Bob Kahn at Stanford",
+   "Marc Andreessen at NCSA",
+   "Tim Berners-Lee at CERN",
+   "Vint Cerf at DARPA"
+  ],
+  "a": 2,
+  "e": "Tim Berners-Lee proposed the Web at CERN in 1989.",
+  "m": "3.1"
+ },
+ {
+  "q": "Conway's Law states that:",
+  "o": [
+   "Larger and closer targets on a screen are faster for users to click or tap",
+   "More choices in a menu increase the time a user needs to make a decision",
+   "Transistor counts on a chip double roughly every two years, so systems get faster",
+   "A system's design mirrors the communication structure of the organisation that builds it"
+  ],
+  "a": 3,
+  "e": "Team boundaries often become service boundaries.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which provides STRONGER isolation between workloads by default?",
+  "o": [
+   "Threads in the same process",
+   "Processes in the same container",
+   "Virtual machines",
+   "Containers"
+  ],
+  "a": 2,
+  "e": "VMs are isolated at the hardware-virtualisation level.",
+  "m": "3.7"
+ },
+ {
+  "q": "Why are MD5 and SHA-1 unsuitable for password storage?",
+  "o": [
+   "They are very fast, so attackers can test billions of guesses per second",
+   "They require a TLS certificate on the server before they can be used for hashing",
+   "They cannot hash text, only binary files, so passwords must first be converted",
+   "They always produce the same output for every input, so all hashes would match"
+  ],
+  "a": 0,
+  "e": "Password hashes should be deliberately slow (bcrypt, scrypt, Argon2, PBKDF2).",
+  "m": "3.5"
+ },
+ {
+  "q": "Flutter packages are listed in which file and come from which repository?",
+  "o": [
+   "pubspec.yaml and pub.dev",
+   "package.json and npm",
+   "Podfile and CocoaPods only",
+   "build.gradle and Maven Central only"
+  ],
+  "a": 0,
+  "e": "Dependencies are added in pubspec.yaml and fetched from pub.dev.",
+  "m": "3.8"
+ },
+ {
+  "q": "Removing unused exported code from the final JavaScript bundle is called:",
+  "o": [
+   "Tree shaking",
+   "Polyfilling",
+   "Hoisting",
+   "Minification"
+  ],
+  "a": 0,
+  "e": "Bundlers use static ES module imports to drop dead code.",
+  "m": "3.2"
+ },
+ {
+  "q": "The SameSite cookie attribute mainly protects against which attack?",
+  "o": [
+   "SQL injection",
+   "Cross-Site Request Forgery (CSRF)",
+   "DNS spoofing",
+   "Brute-force password guessing"
+  ],
+  "a": 1,
+  "e": "SameSite limits when cookies are sent on cross-site requests.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which DNS record type maps a domain name to an IPv6 address?",
+  "o": [
+   "A",
+   "CNAME",
+   "AAAA",
+   "MX"
+  ],
+  "a": 2,
+  "e": "A = IPv4, AAAA = IPv6.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which is the correct order in access control?",
+  "o": [
+   "Authentication &rarr; Identification &rarr; Accounting &rarr; Authorisation",
+   "Authorisation &rarr; Authentication &rarr; Identification &rarr; Accounting",
+   "Identification &rarr; Authentication &rarr; Authorisation &rarr; Accounting",
+   "Accounting &rarr; Authorisation &rarr; Authentication &rarr; Identification"
+  ],
+  "a": 2,
+  "e": "Claim, prove, get permissions, then record activity.",
+  "m": "3.5"
+ },
+ {
+  "q": "In a design system, named values such as color-primary = #0B5FFF or spacing-2 = 8px are called:",
+  "o": [
+   "Resolvers",
+   "Cookies",
+   "Design tokens",
+   "Access tokens"
+  ],
+  "a": 2,
+  "e": "Tokens store visual decisions in a reusable, platform-neutral way.",
+  "m": "3.6"
+ },
+ {
+  "q": "Eloquent ORM and the Artisan command-line tool belong to which framework?",
+  "o": [
+   "Laravel (PHP)",
+   "Django (Python)",
+   "ASP.NET Core (C#)",
+   "Spring Boot (Java)"
+  ],
+  "a": 0,
+  "e": "Laravel uses Eloquent ORM, Blade templates and Artisan.",
+  "m": "3.3"
+ },
+ {
+  "q": "In a layered back-end, the controller's main job is to:",
+  "o": [
+   "Handle the HTTP request/response and delegate business logic to services",
+   "Store data directly in disk files and manage the database connection pool",
+   "Define CSS styles and HTML templates that are sent to the browser",
+   "Compile the application source code and package it for deployment"
+  ],
+  "a": 0,
+  "e": "Keeping controllers thin improves testability.",
+  "m": "3.3"
+ },
+ {
+  "q": "What is the relationship between Swagger and OpenAPI?",
+  "o": [
+   "Swagger is a newer version of OpenAPI that adds support for asynchronous event APIs",
+   "OpenAPI is the standard for GraphQL APIs, while Swagger is the standard for REST APIs",
+   "They are competing, incompatible standards created by rival companies for different API styles",
+   "The Swagger specification was renamed the OpenAPI Specification; Swagger now refers to tools such as Swagger UI"
+  ],
+  "a": 3,
+  "e": "SmartBear donated the spec to the OpenAPI Initiative, and it was renamed in 2016.",
+  "m": "3.4"
+ },
+ {
+  "q": "Web push notifications in a PWA require which two browser APIs together with a service worker?",
+  "o": [
+   "Geolocation API and Battery API",
+   "Push API and Notifications API",
+   "Fetch API and WebGL",
+   "History API and Clipboard API"
+  ],
+  "a": 1,
+  "e": "Push delivers the message; Notifications displays it.",
+  "m": "3.9"
+ },
+ {
+  "q": "How is the web app manifest connected to an HTML page?",
+  "o": [
+   "&lt;script src=\"/manifest.json\"&gt;",
+   "&lt;link rel=\"manifest\" href=\"/manifest.json\"&gt;",
+   "&lt;manifest src=\"/manifest.json\"&gt;",
+   "&lt;meta name=\"manifest\" content=\"json\"&gt;"
+  ],
+  "a": 1,
+  "e": "The manifest is a JSON file linked from the head.",
+  "m": "3.9"
+ },
+ {
+  "q": "What is printed by: console.log(1); setTimeout(()=&gt;console.log(2),0); Promise.resolve().then(()=&gt;console.log(3)); console.log(4);",
+  "o": [
+   "1 3 4 2",
+   "1 2 3 4",
+   "1 4 2 3",
+   "1 4 3 2"
+  ],
+  "a": 3,
+  "e": "Synchronous code first, then microtasks (promise), then macrotasks (setTimeout).",
+  "m": "3.2"
+ },
+ {
+  "q": "In the OWASP Top 10 (2021), which category is ranked #1?",
+  "o": [
+   "Broken Access Control",
+   "Cross-Site Scripting",
+   "Security Misconfiguration",
+   "Injection"
+  ],
+  "a": 0,
+  "e": "Broken Access Control moved to A01 in 2021; Injection is A03.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which status code should a server return when a client has exceeded its rate limit?",
+  "o": [
+   "429 Too Many Requests",
+   "423 Locked",
+   "413 Payload Too Large",
+   "408 Request Timeout"
+  ],
+  "a": 0,
+  "e": "429 tells the client to slow down, often with a Retry-After header.",
+  "m": "3.1"
+ },
+ {
+  "q": "The browser combines the DOM and the CSSOM to build the:",
+  "o": [
+   "Shadow DOM",
+   "Abstract syntax tree",
+   "Render tree",
+   "Call stack"
+  ],
+  "a": 2,
+  "e": "Render tree &rarr; layout &rarr; paint &rarr; composite.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which language is used to build Flutter apps?",
+  "o": [
+   "Kotlin",
+   "JavaScript",
+   "Swift",
+   "Dart"
+  ],
+  "a": 3,
+  "e": "Flutter uses Dart, also developed by Google.",
+  "m": "3.8"
+ },
+ {
+  "q": "The four principles of WCAG are summarised by the acronym:",
+  "o": [
+   "CRUD",
+   "POUR",
+   "ACID",
+   "SOLID"
+  ],
+  "a": 1,
+  "e": "Perceivable, Operable, Understandable, Robust.",
+  "m": "3.6"
+ },
+ {
+  "q": "Which endpoint design follows REST conventions?",
+  "o": [
+   "POST /deleteStudent/42",
+   "GET /students/42",
+   "GET /getStudentById?id=42",
+   "GET /students/42/delete"
+  ],
+  "a": 1,
+  "e": "Use nouns for resources and HTTP methods for actions.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which JWT claim identifies the intended recipient (the API) of the token?",
+  "o": [
+   "iss",
+   "aud",
+   "typ",
+   "sub"
+  ],
+  "a": 1,
+  "e": "aud = audience; iss = issuer; sub = subject (user).",
+  "m": "3.5"
+ },
+ {
+  "q": "Which service worker lifecycle event is typically used to pre-cache static assets?",
+  "o": [
+   "activate",
+   "fetch",
+   "sync",
+   "install"
+  ],
+  "a": 3,
+  "e": "Assets are cached during install; old caches are cleaned in activate.",
+  "m": "3.9"
+ },
+ {
+  "q": "During event propagation, the capturing phase travels:",
+  "o": [
+   "From window down to the target element",
+   "Randomly through the DOM, depending on the browser",
+   "From the target element up to the window object",
+   "Only between sibling elements at the same DOM level"
+  ],
+  "a": 0,
+  "e": "Capture goes down, bubbling goes up.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which task is a typical example of a background job?",
+  "o": [
+   "Rendering a button",
+   "Validating a password field while typing",
+   "Sending a confirmation email after registration",
+   "Parsing the URL path in the router"
+  ],
+  "a": 2,
+  "e": "Slow, non-critical tasks are pushed to a queue so the response stays fast.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which tool is primarily used for load/performance testing of APIs?",
+  "o": [
+   "Babel",
+   "Apache JMeter",
+   "Swagger Editor",
+   "ESLint"
+  ],
+  "a": 1,
+  "e": "JMeter, k6 and Gatling simulate many concurrent users.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which HTTP status code means 'Created' and is commonly returned after a successful POST?",
+  "o": [
+   "200",
+   "202",
+   "201",
+   "204"
+  ],
+  "a": 2,
+  "e": "201 Created signals a new resource was created.",
+  "m": "3.1"
+ },
+ {
+  "q": "What is the purpose of a refresh token?",
+  "o": [
+   "To obtain a new access token without asking the user to log in again",
+   "To reset the user's password after the access token has been stolen",
+   "To encrypt the access token so that it cannot be read in transit",
+   "To refresh the web page automatically when the access token expires"
+  ],
+  "a": 0,
+  "e": "Refresh tokens are long-lived and must be stored securely.",
+  "m": "3.5"
+ },
+ {
+  "q": "A 'Home &gt; Services &gt; Certificates' trail at the top of a page is called a:",
+  "o": [
+   "Toast",
+   "Breadcrumb",
+   "Modal",
+   "Hamburger menu"
+  ],
+  "a": 1,
+  "e": "Breadcrumbs show location in the hierarchy and allow quick navigation back.",
+  "m": "3.6"
+ },
+ {
+  "q": "A CDN improves performance mainly by:",
+  "o": [
+   "Replacing DNS so that domain names are resolved without any name servers",
+   "Running the application's business logic inside the user's own browser",
+   "Compressing the database tables so that queries return smaller results",
+   "Serving cached content from edge servers geographically close to users"
+  ],
+  "a": 3,
+  "e": "Shorter distance means lower latency and less load on the origin server.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which body organisation maintains the HTML Living Standard today?",
+  "o": [
+   "ECMA International",
+   "IETF",
+   "WHATWG",
+   "ISO"
+  ],
+  "a": 2,
+  "e": "WHATWG maintains the HTML Living Standard; W3C cooperates with it.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which framework/toolchain simplifies React Native development with managed builds and many ready-made APIs?",
+  "o": [
+   "Gradle-only",
+   "Expo",
+   "Xamarin",
+   "Laravel"
+  ],
+  "a": 1,
+  "e": "Expo provides tooling, SDK modules and cloud builds.",
+  "m": "3.8"
+ },
+ {
+  "q": "Adding more servers behind a load balancer to handle more traffic is called:",
+  "o": [
+   "Normalisation",
+   "Horizontal scaling (scale out)",
+   "Vertical scaling (scale up)",
+   "Vertical partitioning"
+  ],
+  "a": 1,
+  "e": "Vertical scaling means a bigger machine.",
+  "m": "3.7"
+ },
+ {
+  "q": "Where are Docker images stored and shared?",
+  "o": [
+   "In the browser's localStorage of each developer",
+   "Inside Git commit messages of the project repository",
+   "A container registry such as Docker Hub",
+   "On a DNS server as TXT records for each image tag"
+  ],
+  "a": 2,
+  "e": "Images are pushed to and pulled from registries (Docker Hub, ECR, GHCR).",
+  "m": "3.7"
+ },
+ {
+  "q": "Why must every remote call have a timeout?",
+  "o": [
+   "So a slow dependency cannot hold threads and resources indefinitely",
+   "Timeouts encrypt traffic so that slow responses cannot be intercepted",
+   "Timeouts make the network faster by compressing packets in transit",
+   "Timeouts are required by the HTML standard for all browser requests"
+  ],
+  "a": 0,
+  "e": "Without timeouts, failures cascade through the system.",
+  "m": "3.7"
+ },
+ {
+  "q": "A diagram showing a user's steps, touchpoints, emotions and pain points over time is a:",
+  "o": [
+   "Class diagram",
+   "Gantt chart",
+   "User journey map",
+   "Entity-relationship diagram"
+  ],
+  "a": 2,
+  "e": "Journey maps highlight where the experience breaks down.",
+  "m": "3.6"
+ },
+ {
+  "q": "Which is a commonly cited disadvantage of serverless?",
+  "o": [
+   "It cannot scale automatically when the number of requests suddenly rises",
+   "Vendor lock-in and harder local debugging",
+   "It cannot handle HTTP requests and only responds to scheduled timer events",
+   "You must buy and maintain the physical servers that run your functions"
+  ],
+  "a": 1,
+  "e": "Functions depend on provider-specific triggers and services.",
+  "m": "3.7"
+ },
+ {
+  "q": "Hick's Law suggests that:",
+  "o": [
+   "Colour contrast has no effect on how quickly users make decisions",
+   "Larger buttons always slow users down, so targets should be small",
+   "Users read every word on a page before choosing any menu option",
+   "Increasing the number of choices increases decision time"
+  ],
+  "a": 3,
+  "e": "Reduce or group options to speed decisions.",
+  "m": "3.6"
+ }
+]

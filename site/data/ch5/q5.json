@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A government office downloads a freeware PDF reader. Which right do they most likely NOT have?",
+  "o": [
+   "To modify and redistribute it as their own product",
+   "To update it to newer free versions from the publisher",
+   "To install it on office PCs as allowed by its terms",
+   "To use it for reading and printing PDF documents"
+  ],
+  "a": 0,
+  "e": "Freeware permits use, not modification/redistribution as one's own.",
+  "m": "5.1"
+ },
+ {
+  "q": "Copyleft means:",
+  "o": [
+   "Distributed derivative works must keep the same licence terms",
+   "Anyone can freely make the software closed source later",
+   "The software is released with no licence or conditions",
+   "Copyright of the software is transferred to every single user"
+  ],
+  "a": 0,
+  "e": "Copyleft keeps derivatives free by requiring the same licence.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which of the following is NOT typically granted by a proprietary EULA?",
+  "o": [
+   "The right to redistribute modified copies",
+   "The right to use the software for allowed purposes",
+   "The right to receive updates as per terms",
+   "The right to install the software"
+  ],
+  "a": 0,
+  "e": "Redistribution of modified copies is normally prohibited in proprietary EULAs.",
+  "m": "5.1"
+ },
+ {
+  "q": "Under the GPL, is it allowed to charge money for distributing copies?",
+  "o": [
+   "Only the FSF may charge",
+   "Yes, charging for distribution is permitted",
+   "Only non-profits may charge",
+   "No, GPL software must always be free of cost"
+  ],
+  "a": 1,
+  "e": "GPL allows selling copies; freedom is not about price.",
+  "m": "5.2"
+ },
+ {
+  "q": "A site licence allows:",
+  "o": [
+   "Use by all users at a specified location or organisation",
+   "Use only during a limited trial period before purchase",
+   "Use only of the source code, not of the compiled program",
+   "Use on only one computer chosen at the time of installation"
+  ],
+  "a": 0,
+  "e": "Site licences cover an entire site or organisation.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which licence is used by the Linux kernel?",
+  "o": [
+   "BSD 3-Clause",
+   "GPL version 2",
+   "MIT License",
+   "Apache License 2.0"
+  ],
+  "a": 1,
+  "e": "Linux is licensed under GPLv2 (GPL-2.0-only).",
+  "m": "5.2"
+ },
+ {
+  "q": "An author wants to ensure that anyone who distributes improved versions of the software must also share their source. Which licence should be chosen?",
+  "o": [
+   "MIT License",
+   "Apache License 2.0",
+   "BSD 2-Clause",
+   "GNU GPL"
+  ],
+  "a": 3,
+  "e": "Only copyleft licences like GPL enforce sharing of derivative source.",
+  "m": "5.2"
+ },
+ {
+  "q": "An OEM licence of Windows that came pre-installed on a laptop is generally:",
+  "o": [
+   "A public domain licence that allows unlimited redistribution",
+   "A volume licence covering the whole organisation's computers",
+   "Tied to that hardware and not transferable to another PC",
+   "Transferable to any number of computers the owner buys later"
+  ],
+  "a": 2,
+  "e": "OEM licences are bound to the original machine they were supplied with.",
+  "m": "5.1"
+ },
+ {
+  "q": "Which licence gives the least protection against a contributor later suing users over patents in the code?",
+  "o": [
+   "GNU GPLv3",
+   "Apache License 2.0",
+   "All give identical patent protection",
+   "MIT License"
+  ],
+  "a": 3,
+  "e": "MIT has no explicit patent grant or termination clause.",
+  "m": "5.2"
+ },
+ {
+  "q": "A \"derivative work\" in licensing terms means:",
+  "o": [
+   "A completely independent program written from scratch",
+   "A work based on or modified from the original software",
+   "A program's user manual written by a third party",
+   "A hardware device on which the software is installed"
+  ],
+  "a": 1,
+  "e": "Derivative works are built from or modify the original.",
+  "m": "5.2"
+ },
+ {
+  "q": "How did SBOMs help organisations during the Log4j (Log4Shell) vulnerability in 2021?",
+  "o": [
+   "They removed the licences from all Java products in the market",
+   "They automatically patched all servers running the Java library",
+   "They quickly showed which products had the vulnerable component",
+   "They blocked all internet traffic to vulnerable Java applications"
+  ],
+  "a": 2,
+  "e": "SBOM visibility lets teams find affected components fast.",
+  "m": "5.2"
+ },
+ {
+  "q": "\"Response time\" in an SLA means:",
+  "o": [
+   "Total time for which the system stays up in a month",
+   "Time taken to deliver new hardware after an order",
+   "Time within which the problem must be completely fixed",
+   "Time within which the provider must start acting on a complaint"
+  ],
+  "a": 3,
+  "e": "Response = start of action; resolution = fix.",
+  "m": "5.4"
+ },
+ {
+  "q": "The typical refresh cycle for office desktops and laptops is about:",
+  "o": [
+   "15 to 20 years",
+   "6 months",
+   "1 month",
+   "3 to 5 years"
+  ],
+  "a": 3,
+  "e": "Most organisations replace end-user PCs every 3-5 years.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which of the following is a SaaS product?",
+  "o": [
+   "A printer driver",
+   "Google Workspace",
+   "A locally installed perpetual copy of Office 2019",
+   "BIOS firmware"
+  ],
+  "a": 1,
+  "e": "Google Workspace is delivered over the internet by subscription.",
+  "m": "5.3"
+ },
+ {
+  "q": "Windows Setup shows \"Windows cannot be installed to this disk. The selected disk is of the GPT partition style\" while booted in legacy BIOS mode. The correct fix is:",
+  "o": [
+   "Boot the installer in UEFI mode (or convert the disk to MBR)",
+   "Install an MIT licence file on the target disk",
+   "Replace the CMOS battery and restart the setup program",
+   "Increase the RAM to at least 8 GB and retry setup"
+  ],
+  "a": 0,
+  "e": "Boot mode and partition style must match.",
+  "m": "5.5"
+ },
+ {
+  "q": "An EULA states the software may be installed on \"one primary computer and one portable device\". Installing it on three office PCs is:",
+  "o": [
+   "Allowed after 30 days",
+   "A licence violation (over-deployment)",
+   "Allowed because the user paid once",
+   "Allowed if the PCs are in the same building"
+  ],
+  "a": 1,
+  "e": "Installations beyond the licensed count breach the EULA.",
+  "m": "5.1"
+ },
+ {
+  "q": "GPL version 2 was released in:",
+  "o": [
+   "2007",
+   "1985",
+   "1991",
+   "2010"
+  ],
+  "a": 2,
+  "e": "GPLv2 dates from 1991.",
+  "m": "5.2"
+ },
+ {
+  "q": "Apache 2.0 requires that modified files carry:",
+  "o": [
+   "A newly registered trademark of the modifier",
+   "Prominent notices stating that you changed the files",
+   "The full source code of the whole original project",
+   "A GPL header that replaces the original Apache licence text"
+  ],
+  "a": 1,
+  "e": "Apache 2.0 Section 4(b) requires notices of modification in changed files.",
+  "m": "5.2"
+ },
+ {
+  "q": "\"Hardware root of trust\" refers to:",
+  "o": [
+   "The CMOS battery that keeps the firmware settings alive",
+   "A licence key printed on a sticker attached to the hardware casing",
+   "The first sector of the hard disk, where the boot code is stored",
+   "A trusted, tamper-resistant hardware part where the chain of trust starts"
+  ],
+  "a": 3,
+  "e": "Trust begins from immutable hardware like the TPM or boot ROM.",
+  "m": "5.5"
+ },
+ {
+  "q": "The GNU GPL was created by:",
+  "o": [
+   "Richard Stallman and the Free Software Foundation",
+   "Linus Torvalds and the Linux kernel developers",
+   "Microsoft and the Open Source Initiative jointly",
+   "The Apache Software Foundation board of directors"
+  ],
+  "a": 0,
+  "e": "Stallman wrote the GPL for the FSF's GNU Project.",
+  "m": "5.2"
+ },
+ {
+  "q": "CSM in UEFI firmware settings stands for:",
+  "o": [
+   "Central Security Manager, for managing Secure Boot keys",
+   "CMOS Setup Menu, for changing date and time settings",
+   "Core System Monitor, for checking CPU temperature and fans",
+   "Compatibility Support Module, for legacy BIOS-style booting"
+  ],
+  "a": 3,
+  "e": "CSM emulates legacy BIOS to boot MBR systems.",
+  "m": "5.5"
+ },
+ {
+  "q": "An organisation buys 100 Microsoft 365 seats but only 70 are assigned. The 30 unassigned seats represent:",
+  "o": [
+   "Warranty claims that can be raised with the hardware vendor",
+   "A copyleft obligation to publish the organisation's code",
+   "Unused paid capacity that could be reduced at renewal",
+   "A licence violation that must be reported to Microsoft"
+  ],
+  "a": 2,
+  "e": "Unassigned seats are paid but unused (shelfware); reduce or reassign them.",
+  "m": "5.3"
+ },
+ {
+  "q": "\"Five nines\" (99.999%) availability allows roughly how much downtime per year?",
+  "o": [
+   "52.6 minutes",
+   "8.76 hours",
+   "1 day",
+   "5.26 minutes"
+  ],
+  "a": 3,
+  "e": "0.001% of a year is about 5.26 minutes.",
+  "m": "5.4"
+ },
+ {
+  "q": "A perpetual software licence means:",
+  "o": [
+   "A one-time payment allows use of that version indefinitely",
+   "The user must pay every month to continue using the software",
+   "The licence expires automatically after one year of use",
+   "The software becomes public domain soon after its purchase"
+  ],
+  "a": 0,
+  "e": "Perpetual licences allow indefinite use of the purchased version; support may be bought separately.",
+  "m": "5.1"
+ },
+ {
+  "q": "GNU GPL stands for:",
+  "o": [
+   "General Purpose Licence",
+   "GNU General Public License",
+   "Government Public Licence",
+   "GNU Global Programming License"
+  ],
+  "a": 1,
+  "e": "GPL = GNU General Public License.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which statement about UEFI is correct?",
+  "o": [
+   "It supports only MBR disks of up to 2 TB in size",
+   "It cannot boot from the network or from USB devices",
+   "It runs in 32/64-bit mode and can offer a mouse-driven setup",
+   "It is limited to 16-bit real mode like the original IBM BIOS"
+  ],
+  "a": 2,
+  "e": "UEFI runs in protected/long mode and often has GUI setup.",
+  "m": "5.5"
+ },
+ {
+  "q": "An effective licence position (ELP) report compares:",
+  "o": [
+   "Licences owned (entitlements) against licences used",
+   "MIT-licensed components against GPL-licensed components",
+   "Hardware warranty periods against AMC contract periods",
+   "BIOS firmware versions against UEFI firmware versions"
+  ],
+  "a": 0,
+  "e": "ELP shows surplus or shortfall per product.",
+  "m": "5.3"
+ },
+ {
+  "q": "Service credits in an SLA are:",
+  "o": [
+   "Extra software licences given free with every hardware purchase",
+   "Compensation given to the customer when service levels are missed",
+   "Credits added to the account for replacing CMOS batteries",
+   "Reward points earned by engineers for closing tickets quickly"
+  ],
+  "a": 1,
+  "e": "Service credits penalise the provider for SLA breaches.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which projects are licensed under Apache 2.0?",
+  "o": [
+   "GNU Bash and GNU Coreutils",
+   "MySQL Community and MariaDB",
+   "Kubernetes and most of Android (AOSP)",
+   "The Linux kernel and its drivers"
+  ],
+  "a": 2,
+  "e": "Kubernetes and AOSP userspace use Apache 2.0.",
+  "m": "5.2"
+ },
+ {
+  "q": "The phrase \"the software is provided AS IS\" in an EULA is a:",
+  "o": [
+   "Copyleft clause",
+   "Patent grant",
+   "Trademark registration",
+   "Warranty disclaimer"
+  ],
+  "a": 3,
+  "e": "\"AS IS\" disclaims warranties about the software's quality or fitness.",
+  "m": "5.1"
+ },
+ {
+  "q": "An extended warranty is:",
+  "o": [
+   "Additional paid years beyond the standard warranty period",
+   "A software subscription bundled with the hardware purchase",
+   "The same as the standard free warranty, with a new name",
+   "A warranty that covers only consumables such as toner"
+  ],
+  "a": 0,
+  "e": "Extended warranties are purchased to prolong coverage.",
+  "m": "5.4"
+ },
+ {
+  "q": "What is the main difference between Secure Boot and Measured Boot?",
+  "o": [
+   "Secure Boot records hashes in TPM; Measured Boot blocks unsigned code",
+   "Secure Boot blocks unsigned code; Measured Boot records hashes in TPM",
+   "Both are identical names for the same UEFI signature check feature",
+   "Measured Boot is a legacy BIOS-only feature with no TPM involvement"
+  ],
+  "a": 1,
+  "e": "Secure Boot enforces; measured boot logs for attestation.",
+  "m": "5.5"
+ },
+ {
+  "q": "KMS-activated clients must renew activation with the KMS host periodically. The activation validity interval is:",
+  "o": [
+   "Lifetime",
+   "365 days",
+   "7 days",
+   "180 days"
+  ],
+  "a": 3,
+  "e": "KMS activations are valid for 180 days and renew automatically.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which statement about GPL is FALSE?",
+  "o": [
+   "GPL allows adding extra restrictions on recipients",
+   "GPL requires source availability for distributed binaries",
+   "GPL is a copyleft licence",
+   "GPL allows charging for copies"
+  ],
+  "a": 0,
+  "e": "GPL prohibits imposing further restrictions on recipients' rights.",
+  "m": "5.2"
+ },
+ {
+  "q": "Before disposing of an old computer, the most important security step is:",
+  "o": [
+   "Removing the keyboard and mouse from the system",
+   "Cleaning the screen and casing with a soft cloth",
+   "Securely sanitising or destroying the storage media",
+   "Updating the BIOS to the latest available version"
+  ],
+  "a": 2,
+  "e": "Data on disks must be sanitised to prevent leakage.",
+  "m": "5.5"
+ },
+ {
+  "q": "What is the SPDX identifier for the Apache License version 2.0?",
+  "o": [
+   "APL2",
+   "Apache-2.0",
+   "ASF-License-2",
+   "Apache_v2.0"
+  ],
+  "a": 1,
+  "e": "The official SPDX short identifier is Apache-2.0.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which of the following typically voids a hardware warranty?",
+  "o": [
+   "Breaking the warranty seal by an unauthorised person",
+   "Registering the product online with the manufacturer",
+   "Using the device only for its intended purpose",
+   "Installing the drivers supplied by the manufacturer"
+  ],
+  "a": 0,
+  "e": "Unauthorised tampering usually voids the warranty.",
+  "m": "5.4"
+ },
+ {
+  "q": "For cloud SaaS, availability commitments such as \"99.9% monthly uptime\" are part of the:",
+  "o": [
+   "Service Level Agreement",
+   "GPL",
+   "Trademark registration",
+   "EULA reverse-engineering clause"
+  ],
+  "a": 0,
+  "e": "Uptime commitments sit in the SLA.",
+  "m": "5.3"
+ },
+ {
+  "q": "MTBF stands for:",
+  "o": [
+   "Minimum Transfer Bandwidth Factor",
+   "Mean Time to Backup Files",
+   "Mean Time Between Failures",
+   "Maximum Time Before Fix"
+  ],
+  "a": 2,
+  "e": "MTBF measures average operating time between failures.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which form of intellectual property protects the source code of a computer program as written expression?",
+  "o": [
+   "Copyright",
+   "Trademark",
+   "Industrial design",
+   "Geographical indication"
+  ],
+  "a": 0,
+  "e": "Code is protected as a literary work under copyright.",
+  "m": "5.1"
+ },
+ {
+  "q": "On x86 systems, the address where the CPU fetches its first instruction after reset is called the:",
+  "o": [
+   "Interrupt mask",
+   "Reset vector",
+   "Boot signature",
+   "Partition table"
+  ],
+  "a": 1,
+  "e": "The reset vector points into the firmware ROM.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which licence contains an explicit patent grant from contributors?",
+  "o": [
+   "The MIT License",
+   "Apache License 2.0",
+   "BSD 2-Clause License",
+   "Public domain (CC0)"
+  ],
+  "a": 1,
+  "e": "Apache 2.0 Section 3 grants a patent licence; MIT has no explicit patent grant.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which document is the best proof of licence ownership during a software audit?",
+  "o": [
+   "A list of employee names who use the software regularly",
+   "The software installation folder copied from each computer",
+   "Purchase invoice / licence certificate with entitlement details",
+   "A screenshot of the installed software and its version number"
+  ],
+  "a": 2,
+  "e": "Auditors accept proof of purchase and licence entitlement records.",
+  "m": "5.1"
+ },
+ {
+  "q": "SPDX, used for SBOMs and licence identifiers, is a project of the:",
+  "o": [
+   "Linux Foundation",
+   "Free Software Foundation",
+   "Apache Software Foundation",
+   "Microsoft Corporation"
+  ],
+  "a": 0,
+  "e": "SPDX is hosted by the Linux Foundation.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which IP right comes into existence automatically when original work is created, without mandatory registration?",
+  "o": [
+   "Registered trademark",
+   "Registered design",
+   "Copyright",
+   "Patent"
+  ],
+  "a": 2,
+  "e": "Copyright arises on creation; registration is optional evidence.",
+  "m": "5.1"
+ },
+ {
+  "q": "A node-locked licence is tied to:",
+  "o": [
+   "Any machine connected to the internet at the time",
+   "A specific user's email address and login account",
+   "A specific machine, often identified by hardware ID",
+   "A shared licence server pool used by all employees"
+  ],
+  "a": 2,
+  "e": "Node-locked = locked to one machine.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which file must be included when redistributing Apache 2.0 software if the original contains it?",
+  "o": [
+   "CHANGELOG only",
+   "MAKEFILE",
+   "NOTICE",
+   "README"
+  ],
+  "a": 2,
+  "e": "Apache 2.0 requires carrying forward the NOTICE file contents.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which statement about open-source software and copyright is correct?",
+  "o": [
+   "Open-source software is copyrighted; the licence grants permissions",
+   "Open-source software is always placed in the public domain",
+   "Open-source software has no copyright owner of any kind",
+   "Open-source software can never be sold or charged for"
+  ],
+  "a": 0,
+  "e": "Open-source works remain copyrighted; the licence gives the freedoms.",
+  "m": "5.1"
+ },
+ {
+  "q": "Copyright protects the ____ of an idea, not the idea itself.",
+  "o": [
+   "Working method",
+   "Concept",
+   "Expression",
+   "Underlying theory"
+  ],
+  "a": 2,
+  "e": "The idea-expression dichotomy: only expression is protected.",
+  "m": "5.1"
+ },
+ {
+  "q": "An asset tag is:",
+  "o": [
+   "A BIOS password set by the IT department on each PC",
+   "A software licence key printed on the product packaging",
+   "A unique label (barcode/QR) attached to equipment for tracking",
+   "A type of extended warranty sold with new equipment"
+  ],
+  "a": 2,
+  "e": "Asset tags uniquely identify hardware in the inventory.",
+  "m": "5.4"
+ }
+]

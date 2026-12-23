@@ -1,0 +1,602 @@
+[
+ {
+  "q": "CERT-In's 2022 directions were issued under:",
+  "o": [
+   "Section 8 of the Companies Act",
+   "Rule 9A of DigiLocker Rules",
+   "Section 70B(6) of the IT Act",
+   "Section 9 of the Aadhaar Act"
+  ],
+  "a": 2,
+  "e": "The directions were issued under Section 70B(6).",
+  "m": "11.5"
+ },
+ {
+  "q": "Cyber Treasury is a module of:",
+  "o": [
+   "AnyROR",
+   "SWAGAT",
+   "IFMS",
+   "iKhedut"
+  ],
+  "a": 2,
+  "e": "Cyber Treasury is part of Gujarat's IFMS.",
+  "m": "11.3"
+ },
+ {
+  "q": "CERT-In functions under:",
+  "o": [
+   "RBI",
+   "Ministry of Defence",
+   "MeitY",
+   "DoT"
+  ],
+  "a": 2,
+  "e": "CERT-In is under MeitY.",
+  "m": "11.5"
+ },
+ {
+  "q": "eOlakh is integrated with which revenue application system to authenticate data of deceased persons?",
+  "o": [
+   "iORA",
+   "IFMS",
+   "SWAGAT",
+   "GSWAN"
+  ],
+  "a": 0,
+  "e": "eOlakh is integrated with iORA for deceased persons' data.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which of the following is a key principle of e-Kranti?",
+  "o": [
+   "Translation, not Transformation",
+   "Individual services, not integrated services",
+   "Paper first, digital later",
+   "Transformation, not Translation"
+  ],
+  "a": 3,
+  "e": "e-Kranti emphasises transforming processes rather than just digitising existing paper processes.",
+  "m": "11.1"
+ },
+ {
+  "q": "IFMS in Gujarat stands for:",
+  "o": [
+   "Integrated Farmer Management Scheme",
+   "Information Flow Monitoring System",
+   "Integrated File Movement System",
+   "Integrated Financial Management System"
+  ],
+  "a": 3,
+  "e": "IFMS = Integrated Financial Management System of the Finance Department.",
+  "m": "11.3"
+ },
+ {
+  "q": "The CSC SPV was set up in:",
+  "o": [
+   "2009",
+   "2015",
+   "2006",
+   "2020"
+  ],
+  "a": 0,
+  "e": "CSC e-Governance Services India Ltd was set up in 2009.",
+  "m": "11.6"
+ },
+ {
+  "q": "Which of the following is a central initiative rather than a Gujarat one?",
+  "o": [
+   "eOlakh",
+   "ONDC",
+   "iKhedut",
+   "GSWAN"
+  ],
+  "a": 1,
+  "e": "ONDC is a DPIIT initiative.",
+  "m": "11.7"
+ },
+ {
+  "q": "Which body issues Aadhaar numbers?",
+  "o": [
+   "Election Commission",
+   "NIC",
+   "UIDAI",
+   "NPCI"
+  ],
+  "a": 2,
+  "e": "Aadhaar numbers are issued by UIDAI.",
+  "m": "11.2"
+ },
+ {
+  "q": "UIDAI first came into being on 28 January 2009 as:",
+  "o": [
+   "A department of the Reserve Bank of India",
+   "An office attached to the Planning Commission",
+   "A statutory authority created under the Aadhaar Act, 2016",
+   "A not-for-profit Section 8 company under MeitY"
+  ],
+  "a": 1,
+  "e": "UIDAI began by executive order under the Planning Commission; it became statutory in 2016.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which of these is a typical service available through Digital Gujarat?",
+  "o": [
+   "Filing income tax returns",
+   "Viewing satellite weather data",
+   "Applying for income or caste certificates and scholarships",
+   "Booking railway tickets on IRCTC"
+  ],
+  "a": 2,
+  "e": "Digital Gujarat offers certificates, applications and scholarships.",
+  "m": "11.3"
+ },
+ {
+  "q": "MeitY was carved out of which ministry in 2016?",
+  "o": [
+   "Ministry of Science and Technology (Department of S&T)",
+   "Ministry of Communications and Information Technology",
+   "Ministry of Finance",
+   "Ministry of Home Affairs"
+  ],
+  "a": 1,
+  "e": "The Ministry of Communications & IT was bifurcated into Communications and MeitY.",
+  "m": "11.1"
+ },
+ {
+  "q": "Gujarat STI Policy 2026-31 was unveiled at which event in Gandhinagar?",
+  "o": [
+   "G20 Summit",
+   "Vibrant Gujarat Global Summit 2019",
+   "Navratri Festival",
+   "Semiconnect Conference"
+  ],
+  "a": 3,
+  "e": "It was unveiled at the Semiconnect Conference.",
+  "m": "11.4"
+ },
+ {
+  "q": "Which of these is a state-level implementation company?",
+  "o": [
+   "GIL",
+   "NIC",
+   "STPI",
+   "CERT-In"
+  ],
+  "a": 0,
+  "e": "GIL is a Gujarat government company.",
+  "m": "11.5"
+ },
+ {
+  "q": "A software developer in a state department wants to reuse a verified central API. The right platform is:",
+  "o": [
+   "SWAGAT",
+   "BharatNet",
+   "ONDC",
+   "API Setu"
+  ],
+  "a": 3,
+  "e": "API Setu hosts government APIs for discovery and reuse.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which of the following is a pillar of the IndiaAI Mission?",
+  "o": [
+   "IndiaAI FutureSkills",
+   "IndiaAI Broadband Highways",
+   "IndiaAI Land Records",
+   "IndiaAI Treasury"
+  ],
+  "a": 0,
+  "e": "FutureSkills is one of IndiaAI's seven pillars.",
+  "m": "11.4"
+ },
+ {
+  "q": "Which sectors' schemes are covered on iKhedut?",
+  "o": [
+   "Agriculture, horticulture, animal husbandry and fisheries",
+   "Railways, roads and ports infrastructure",
+   "Urban housing, slum redevelopment and municipal civic works",
+   "IT/ITeS, electronics and semiconductor units"
+  ],
+  "a": 0,
+  "e": "iKhedut covers agriculture and allied sectors.",
+  "m": "11.3"
+ },
+ {
+  "q": "The National Supercomputing Mission was initiated in April 2015 with an outlay of:",
+  "o": [
+   "Rs 6,003.65 crore",
+   "Rs 76,000 crore",
+   "Rs 10,371.92 crore",
+   "Rs 4,500 crore"
+  ],
+  "a": 3,
+  "e": "NSM had a Rs 4,500 crore outlay over seven years.",
+  "m": "11.5"
+ },
+ {
+  "q": "The first Aadhaar number was issued on 29 September 2010 in:",
+  "o": [
+   "Sanand, Ahmedabad (Gujarat)",
+   "Bengaluru Urban (Karnataka)",
+   "Pune city, Pune district (Maharashtra)",
+   "Tembhli, Nandurbar (Maharashtra)"
+  ],
+  "a": 3,
+  "e": "The first Aadhaar was issued at Tembhli village in Nandurbar district.",
+  "m": "11.2"
+ },
+ {
+  "q": "STPI functions under:",
+  "o": [
+   "Ministry of Commerce",
+   "DPIIT",
+   "MeitY",
+   "DST"
+  ],
+  "a": 2,
+  "e": "STPI is an autonomous society under MeitY.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which fact-sheet field answers 'who runs it'?",
+  "o": [
+   "Core services",
+   "Target users and beneficiaries",
+   "Ministry / department / agency",
+   "Official URL"
+  ],
+  "a": 2,
+  "e": "The owner field records the responsible agency.",
+  "m": "11.7"
+ },
+ {
+  "q": "'Governance and Services on Demand' is a:",
+  "o": [
+   "Pillar of NeGP 2006",
+   "Module of IFMS",
+   "Vision area of Digital India",
+   "Guiding principle of the ONDC network"
+  ],
+  "a": 2,
+  "e": "It is one of the three vision areas of Digital India.",
+  "m": "11.2"
+ },
+ {
+  "q": "Data centres under the Gujarat IT/ITeS Policy 2022-27 get a power tariff subsidy of:",
+  "o": [
+   "Rs 5 per unit for one year",
+   "Rs 0.10 per unit for ten years",
+   "Rs 1 per unit for five years",
+   "Free electricity forever"
+  ],
+  "a": 2,
+  "e": "Data centres and CLS get Rs 1/unit power subsidy for five years.",
+  "m": "11.4"
+ },
+ {
+  "q": "Which body developed the Digital Gujarat common services portal?",
+  "o": [
+   "C-DAC",
+   "STPI",
+   "CERT-In",
+   "NIC"
+  ],
+  "a": 3,
+  "e": "NIC developed the portal; GIL conceptualised it.",
+  "m": "11.5"
+ },
+ {
+  "q": "SWAGAT was started in:",
+  "o": [
+   "July 2015",
+   "April 2003",
+   "May 2006",
+   "April 2010"
+  ],
+  "a": 1,
+  "e": "SWAGAT was started in April 2003.",
+  "m": "11.3"
+ },
+ {
+  "q": "The Gujarat IT/ITeS Policy 2022-27 was announced in:",
+  "o": [
+   "December 2021",
+   "March 2024",
+   "July 2022",
+   "February 2022"
+  ],
+  "a": 3,
+  "e": "The policy was unveiled in February 2022.",
+  "m": "11.4"
+ },
+ {
+  "q": "How many Mission Mode Projects (MMPs) were included in the original NeGP of 2006?",
+  "o": [
+   "21",
+   "31",
+   "27",
+   "44"
+  ],
+  "a": 2,
+  "e": "NeGP 2006 comprised 27 MMPs and 8 programme support components.",
+  "m": "11.1"
+ },
+ {
+  "q": "SWAGAT won which international award in 2010?",
+  "o": [
+   "Nobel Peace Prize",
+   "United Nations Public Service Award",
+   "World Bank Doing Business Award",
+   "UNESCO Literacy Prize"
+  ],
+  "a": 1,
+  "e": "SWAGAT won the UN Public Service Award in 2010.",
+  "m": "11.3"
+ },
+ {
+  "q": "BharatNet Phase-II in Gujarat is implemented by:",
+  "o": [
+   "GIFT City authority",
+   "Gujarat Informatics Limited only",
+   "BSNL alone",
+   "Gujarat Fibre Grid Network Limited (GFGNL)"
+  ],
+  "a": 3,
+  "e": "GFGNL is the Gujarat SPV for BharatNet Phase-II.",
+  "m": "11.3"
+ },
+ {
+  "q": "MeitY initiated the API Setu project in:",
+  "o": [
+   "November 2017",
+   "March 2020",
+   "July 2015",
+   "May 2006"
+  ],
+  "a": 1,
+  "e": "API Setu was initiated in March 2020.",
+  "m": "11.2"
+ },
+ {
+  "q": "A family needs a death certificate to start a land inheritance process. Which pair of Gujarat systems is linked for this?",
+  "o": [
+   "iKhedut and IFMS",
+   "SWAGAT and GSWAN",
+   "RoW Gujarat and GSDC",
+   "eOlakh and iORA"
+  ],
+  "a": 3,
+  "e": "eOlakh's death data integrates with the iORA revenue applications.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which R&D spending target is set by the Gujarat STI Policy 2026-31?",
+  "o": [
+   "0.1% of Gujarat's GSDP",
+   "10% of Gujarat's GSDP",
+   "1% of Gujarat's GSDP",
+   "5% of India's national GDP"
+  ],
+  "a": 2,
+  "e": "It targets R&D expenditure of 1% of GSDP.",
+  "m": "11.4"
+ },
+ {
+  "q": "e-Procurement, e-Courts and e-Biz are examples of:",
+  "o": [
+   "Digital India pillars",
+   "Integrated MMPs",
+   "State MMPs only",
+   "Central MMPs only"
+  ],
+  "a": 1,
+  "e": "Integrated MMPs involve multiple ministries/departments and states.",
+  "m": "11.1"
+ },
+ {
+  "q": "Which of these is NOT one of the three core infrastructure pillars of NeGP?",
+  "o": [
+   "SWAN",
+   "SDC",
+   "UMANG",
+   "CSC"
+  ],
+  "a": 2,
+  "e": "SWAN, SDC and CSC are NeGP's core infrastructure; UMANG is a 2017 mobile app.",
+  "m": "11.1"
+ },
+ {
+  "q": "AePS stands for:",
+  "o": [
+   "Aadhaar e-Pension Scheme",
+   "Advanced Electronic Payment Switch",
+   "Aadhaar Enabled Payment System",
+   "Automated e-Payment Service"
+  ],
+  "a": 2,
+  "e": "AePS = Aadhaar Enabled Payment System.",
+  "m": "11.6"
+ },
+ {
+  "q": "GSDC has been operational since:",
+  "o": [
+   "2016",
+   "2008",
+   "2001",
+   "2022"
+  ],
+  "a": 1,
+  "e": "GSDC has been operational since 2008.",
+  "m": "11.3"
+ },
+ {
+  "q": "A citizen of Ahmedabad has a long-pending grievance against a department and wants CM-level attention. The relevant system is:",
+  "o": [
+   "eSarkar",
+   "GSDC",
+   "SWAGAT",
+   "AnyROR"
+  ],
+  "a": 2,
+  "e": "SWAGAT addresses grievances up to CM level.",
+  "m": "11.3"
+ },
+ {
+  "q": "Digital India Corporation is set up under which provision?",
+  "o": [
+   "Aadhaar Act, 2016",
+   "Societies Registration Act, 1860 only",
+   "Section 8 of the Companies Act, 2013",
+   "Section 70B of the IT Act, 2000"
+  ],
+  "a": 2,
+  "e": "Digital India Corporation is a not-for-profit Section 8 company set up by MeitY.",
+  "m": "11.1"
+ },
+ {
+  "q": "e-Dhara Kendras in Gujarat are associated with:",
+  "o": [
+   "Birth and death registration at taluka offices",
+   "Computerised land records with taluka-level counters",
+   "Telecom tower permissions under the right-of-way policy",
+   "Semiconductor project approvals under state policy"
+  ],
+  "a": 1,
+  "e": "e-Dhara is the back-end land record system with taluka counters.",
+  "m": "11.3"
+ },
+ {
+  "q": "GIL stands for:",
+  "o": [
+   "Government IT Laboratory",
+   "Gujarat Internet Limited",
+   "Gujarat Informatics Limited",
+   "Gujarat Industrial Logistics"
+  ],
+  "a": 2,
+  "e": "GIL = Gujarat Informatics Limited.",
+  "m": "11.5"
+ },
+ {
+  "q": "An iKhedut application may need land details, but iKhedut itself:",
+  "o": [
+   "Registers property sale deeds",
+   "Does not change land records",
+   "Completes land mutation",
+   "Issues 7/12 certified copies"
+  ],
+  "a": 1,
+  "e": "Land records are changed only through the revenue process.",
+  "m": "11.6"
+ },
+ {
+  "q": "A citizen wants to sign a rental agreement online without a physical USB token. The suitable service is:",
+  "o": [
+   "UMANG",
+   "BharatNet",
+   "eSign",
+   "DigiLocker"
+  ],
+  "a": 2,
+  "e": "eSign enables online signing with Aadhaar e-KYC.",
+  "m": "11.2"
+ },
+ {
+  "q": "UMANG was dedicated to the nation on:",
+  "o": [
+   "1 July 2015",
+   "23 November 2017",
+   "31 December 2021",
+   "4 February 2014"
+  ],
+  "a": 1,
+  "e": "The PM launched UMANG on 23 November 2017.",
+  "m": "11.2"
+ },
+ {
+  "q": "STPI stands for:",
+  "o": [
+   "State Technology Promotion Institute",
+   "Software Technology Parks of India",
+   "Science and Technology Policy Institute",
+   "Secure Telecom Protocol of India"
+  ],
+  "a": 1,
+  "e": "STPI = Software Technology Parks of India.",
+  "m": "11.5"
+ },
+ {
+  "q": "CSC 2.0 is implemented by:",
+  "o": [
+   "GIL",
+   "STPI",
+   "CSC e-Governance Services India Limited (CSC SPV)",
+   "UIDAI"
+  ],
+  "a": 2,
+  "e": "The CSC SPV implements CSC 2.0.",
+  "m": "11.6"
+ },
+ {
+  "q": "Which statement correctly describes ONDC?",
+  "o": [
+   "An open, interoperable network allowing buyers and sellers on different apps to transact",
+   "A single government-owned shopping website",
+   "A courier company",
+   "A payment bank"
+  ],
+  "a": 0,
+  "e": "ONDC is a network/protocol, not a marketplace or app.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which mission is anchored by the central DST?",
+  "o": [
+   "National Quantum Mission",
+   "Digital India",
+   "BharatNet",
+   "UMANG"
+  ],
+  "a": 0,
+  "e": "NQM is implemented by DST.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which pairing is INCORRECT?",
+  "o": [
+   "DigiLocker – digital document wallet",
+   "BharatNet – digital document wallet",
+   "eSign – online electronic signature",
+   "API Setu – API platform"
+  ],
+  "a": 1,
+  "e": "BharatNet is rural broadband, not a document wallet.",
+  "m": "11.2"
+ },
+ {
+  "q": "Under which ministry does UIDAI currently function?",
+  "o": [
+   "Ministry of Home Affairs (Registrar General of India)",
+   "Ministry of Electronics and Information Technology",
+   "Ministry of Finance (Department of Revenue)",
+   "NITI Aayog (formerly the Planning Commission)"
+  ],
+  "a": 1,
+  "e": "UIDAI functions under MeitY.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which of the following was launched first?",
+  "o": [
+   "ONDC",
+   "UMANG",
+   "API Setu",
+   "MeghRaj National Cloud"
+  ],
+  "a": 3,
+  "e": "MeghRaj 2014, UMANG 2017, API Setu 2020, ONDC 2021.",
+  "m": "11.2"
+ }
+]

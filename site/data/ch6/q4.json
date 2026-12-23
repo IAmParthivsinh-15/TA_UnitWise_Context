@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which DNS record identifies the mail server for a domain?",
+  "o": [
+   "CNAME",
+   "SOA",
+   "NS",
+   "MX"
+  ],
+  "a": 3,
+  "e": "Mail Exchanger records point to the domain's mail servers.",
+  "m": "6.6"
+ },
+ {
+  "q": "In a typical IoT architecture, the device that aggregates sensor data from local protocols and forwards it to the cloud is the:",
+  "o": [
+   "Hub",
+   "Repeater",
+   "DNS server",
+   "IoT gateway"
+  ],
+  "a": 3,
+  "e": "Gateways translate local protocols and connect to the Internet.",
+  "m": "6.9"
+ },
+ {
+  "q": "Which application is best suited to UDP?",
+  "o": [
+   "Sending an email",
+   "Live voice over IP calls",
+   "Downloading a software installer",
+   "Secure remote login"
+  ],
+  "a": 1,
+  "e": "Real-time voice prefers low latency over retransmission.",
+  "m": "6.6"
+ },
+ {
+  "q": "In SDN, the protocol commonly used between the controller and switches (southbound interface) is:",
+  "o": [
+   "BGP",
+   "SNMP traps only",
+   "SMTP",
+   "OpenFlow"
+  ],
+  "a": 3,
+  "e": "OpenFlow is the classic southbound SDN protocol.",
+  "m": "6.9"
+ },
+ {
+  "q": "The popular mnemonic 'All People Seem To Need Data Processing' lists OSI layers in which order?",
+  "o": [
+   "Only upper layers",
+   "Only TCP/IP layers",
+   "Layer 1 to Layer 7",
+   "Layer 7 to Layer 1"
+  ],
+  "a": 3,
+  "e": "A-P-S-T-N-D-P = Application down to Physical.",
+  "m": "6.4"
+ },
+ {
+  "q": "FTP uses which ports for data and control respectively?",
+  "o": [
+   "20 and 21",
+   "25 and 110",
+   "21 and 20",
+   "22 and 23"
+  ],
+  "a": 0,
+  "e": "Port 21 = control commands; port 20 = data in active mode.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which protocol belongs to the OSI Application layer?",
+  "o": [
+   "HTTP",
+   "TCP",
+   "Ethernet",
+   "IP"
+  ],
+  "a": 0,
+  "e": "HTTP is an Application-layer protocol.",
+  "m": "6.4"
+ },
+ {
+  "q": "A bridge operates at which layer and uses which address?",
+  "o": [
+   "Network layer, IP address",
+   "Physical layer, no address",
+   "Data Link layer, MAC address",
+   "Transport layer, port number"
+  ],
+  "a": 2,
+  "e": "Bridges filter frames between segments using MAC addresses.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which devices split collision domains but NOT broadcast domains?",
+  "o": [
+   "Modems",
+   "Switches and bridges",
+   "Routers",
+   "Hubs and repeaters"
+  ],
+  "a": 1,
+  "e": "Layer 2 devices isolate collisions per port but forward broadcasts.",
+  "m": "6.2"
+ },
+ {
+  "q": "TCP flow control is implemented using:",
+  "o": [
+   "Sliding window (receiver window size)",
+   "Time To Live",
+   "Checksum only",
+   "Port mirroring"
+  ],
+  "a": 0,
+  "e": "The receiver advertises a window limiting unacknowledged data.",
+  "m": "6.6"
+ },
+ {
+  "q": "A hub is often described as a:",
+  "o": [
+   "Protocol converter",
+   "Multiport repeater",
+   "Layer 3 switch",
+   "Multiport bridge"
+  ],
+  "a": 1,
+  "e": "A hub repeats bits to all ports like a repeater with many ports.",
+  "m": "6.2"
+ },
+ {
+  "q": "A /24 network is divided into /27 subnets. How many subnets are created?",
+  "o": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "a": 1,
+  "e": "3 bits borrowed: 2^3 = 8 subnets.",
+  "m": "6.5"
+ },
+ {
+  "q": "A tree topology is best described as:",
+  "o": [
+   "A single loop of nodes",
+   "A hierarchy of star networks connected to a root",
+   "Every node linked to every other node",
+   "Nodes on one coaxial backbone without hierarchy"
+  ],
+  "a": 1,
+  "e": "Tree topology is a hierarchical combination of star segments.",
+  "m": "6.1"
+ },
+ {
+  "q": "A client asks its local resolver for a full answer, and the resolver then queries root, TLD and authoritative servers itself. The client's query is:",
+  "o": [
+   "Reverse",
+   "Zone transfer",
+   "Recursive",
+   "Iterative"
+  ],
+  "a": 2,
+  "e": "The resolver does all the work for the client in a recursive query.",
+  "m": "6.6"
+ },
+ {
+  "q": "GSM was originally standardised by:",
+  "o": [
+   "Wi-Fi Alliance",
+   "ETSI",
+   "IETF",
+   "IEEE"
+  ],
+  "a": 1,
+  "e": "ETSI developed GSM in Europe; 3GPP now maintains it.",
+  "m": "6.8"
+ },
+ {
+  "q": "The IEEE standard for VLAN tagging is:",
+  "o": [
+   "802.1X",
+   "802.11",
+   "802.3",
+   "802.1Q"
+  ],
+  "a": 3,
+  "e": "802.1Q inserts a 4-byte tag in Ethernet frames.",
+  "m": "6.6"
+ },
+ {
+  "q": "An eSIM differs from a physical SIM because it:",
+  "o": [
+   "Works only on Wi-Fi",
+   "Cannot store subscriber identity",
+   "Is used only in 2G phones",
+   "Is embedded in the device and its operator profile is downloaded"
+  ],
+  "a": 3,
+  "e": "eSIM is soldered in; profiles are provisioned remotely.",
+  "m": "6.8"
+ },
+ {
+  "q": "A MAC address is written in which format?",
+  "o": [
+   "A 16-bit decimal number",
+   "Six pairs of hexadecimal digits, e.g. 00:1A:2B:3C:4D:5E",
+   "Four decimal octets, e.g. 192.168.1.1",
+   "Eight groups of four hex digits"
+  ],
+  "a": 1,
+  "e": "MAC addresses are 12 hex digits in 6 pairs.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which fibre type has a very thin core (about 8-10 micrometres) and is used for long-distance links?",
+  "o": [
+   "Step-index coaxial",
+   "Plastic optical fibre",
+   "Single-mode fibre",
+   "Multimode fibre"
+  ],
+  "a": 2,
+  "e": "Single-mode fibre carries one light path over many kilometres.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which device does NOT forward broadcast traffic by default?",
+  "o": [
+   "Router",
+   "Switch",
+   "Bridge",
+   "Hub"
+  ],
+  "a": 0,
+  "e": "Routers stop broadcasts; they separate broadcast domains.",
+  "m": "6.2"
+ },
+ {
+  "q": "A router with 3 active interfaces connected to 3 different LANs creates how many broadcast domains?",
+  "o": [
+   "0",
+   "6",
+   "3",
+   "1"
+  ],
+  "a": 2,
+  "e": "Each router interface is a separate broadcast domain.",
+  "m": "6.2"
+ },
+ {
+  "q": "IPv6 link-local addresses begin with:",
+  "o": [
+   "ff00::/8",
+   "2000::/3",
+   "fe80::/10",
+   "fc00::/7"
+  ],
+  "a": 2,
+  "e": "Link-local unicast uses fe80::/10.",
+  "m": "6.5"
+ },
+ {
+  "q": "The radio access technology of 5G is called:",
+  "o": [
+   "LTE-A",
+   "WiMAX",
+   "HSPA+",
+   "5G NR (New Radio)"
+  ],
+  "a": 3,
+  "e": "3GPP's 5G air interface is New Radio.",
+  "m": "6.8"
+ },
+ {
+  "q": "3G systems meet the ITU framework called:",
+  "o": [
+   "IMT-Advanced",
+   "IMT-2030",
+   "IMT-2020",
+   "IMT-2000"
+  ],
+  "a": 3,
+  "e": "IMT-2000 = 3G; IMT-Advanced = 4G; IMT-2020 = 5G; IMT-2030 = 6G.",
+  "m": "6.8"
+ },
+ {
+  "q": "Geostationary satellites orbit at roughly what altitude above the equator?",
+  "o": [
+   "About 36,000 km",
+   "About 2,000 km",
+   "About 500 km",
+   "About 384,000 km"
+  ],
+  "a": 0,
+  "e": "GEO orbit is about 35,786 km, giving high latency.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which protocol is used to SEND email from a client to a mail server?",
+  "o": [
+   "HTTP",
+   "POP3",
+   "SMTP",
+   "IMAP"
+  ],
+  "a": 2,
+  "e": "SMTP pushes mail; POP3/IMAP retrieve it.",
+  "m": "6.7"
+ },
+ {
+  "q": "Variation in packet delay that degrades VoIP call quality is called:",
+  "o": [
+   "Throughput",
+   "Attenuation",
+   "Bandwidth",
+   "Jitter"
+  ],
+  "a": 3,
+  "e": "Jitter is the variation of latency between packets.",
+  "m": "6.1"
+ },
+ {
+  "q": "A standard Ethernet twisted-pair cable contains how many wires?",
+  "o": [
+   "4",
+   "2",
+   "6",
+   "8"
+  ],
+  "a": 3,
+  "e": "It has 4 twisted pairs, i.e., 8 wires.",
+  "m": "6.3"
+ },
+ {
+  "q": "If a signal has a frequency of 10 Hz, its period is:",
+  "o": [
+   "1 second",
+   "0.1 second",
+   "10 seconds",
+   "0.01 second"
+  ],
+  "a": 1,
+  "e": "Period = 1/f = 1/10 = 0.1 s.",
+  "m": "6.3"
+ },
+ {
+  "q": "The VLAN ID field is 12 bits, giving a usable VLAN range of:",
+  "o": [
+   "1 to 1024",
+   "1 to 4094",
+   "1 to 256",
+   "1 to 65535"
+  ],
+  "a": 1,
+  "e": "12 bits = 4096 values; 0 and 4095 are reserved.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which IP address is NOT private?",
+  "o": [
+   "192.168.0.50",
+   "172.31.255.254",
+   "172.15.1.1",
+   "10.200.1.1"
+  ],
+  "a": 2,
+  "e": "172.15.x.x is outside 172.16.0.0/12, so it is public.",
+  "m": "6.5"
+ },
+ {
+  "q": "UMTS, a 3G technology, uses which air interface?",
+  "o": [
+   "GSM TDMA",
+   "AMPS",
+   "WCDMA",
+   "OFDMA only"
+  ],
+  "a": 2,
+  "e": "UMTS uses Wideband CDMA.",
+  "m": "6.8"
+ },
+ {
+  "q": "The HTTP status code 404 means:",
+  "o": [
+   "Not Found",
+   "Internal Server Error",
+   "Forbidden",
+   "Moved Permanently"
+  ],
+  "a": 0,
+  "e": "404 = requested resource not found (client error).",
+  "m": "6.7"
+ },
+ {
+  "q": "Which is the correct OSI order from layer 1 to layer 7?",
+  "o": [
+   "Physical, Data Link, Network, Transport, Session, Presentation, Application",
+   "Physical, Data Link, Network, Session, Transport, Presentation, Application",
+   "Physical, Network, Data Link, Transport, Session, Presentation, Application",
+   "Physical, Data Link, Transport, Network, Session, Presentation, Application"
+  ],
+  "a": 0,
+  "e": "Mnemonic bottom-up: Please Do Not Throw Sausage Pizza Away.",
+  "m": "6.4"
+ },
+ {
+  "q": "The NFV concept was initiated in 2012 by operators under which standards body?",
+  "o": [
+   "W3C",
+   "IEEE",
+   "IETF",
+   "ETSI"
+  ],
+  "a": 3,
+  "e": "ETSI's NFV Industry Specification Group led NFV.",
+  "m": "6.9"
+ },
+ {
+  "q": "A Content Delivery Network (CDN) improves performance mainly by:",
+  "o": [
+   "Caching content on edge servers close to users",
+   "Assigning private IPs",
+   "Replacing DNS",
+   "Encrypting emails"
+  ],
+  "a": 0,
+  "e": "CDNs serve content from nearby edge locations to cut latency.",
+  "m": "6.7"
+ },
+ {
+  "q": "Which mechanism does TCP use to put out-of-order segments back in order?",
+  "o": [
+   "TTL values",
+   "Sequence numbers",
+   "Checksums",
+   "MAC addresses"
+  ],
+  "a": 1,
+  "e": "Sequence numbers let the receiver reassemble data in order.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which address range is reserved for Carrier-Grade NAT (shared address space)?",
+  "o": [
+   "198.51.100.0/24",
+   "100.64.0.0/10",
+   "169.254.0.0/16",
+   "240.0.0.0/4"
+  ],
+  "a": 1,
+  "e": "RFC 6598 reserves 100.64.0.0/10 for CGNAT between ISP and customers.",
+  "m": "6.5"
+ },
+ {
+  "q": "In Go-Back-N ARQ, when a frame is lost the sender:",
+  "o": [
+   "Retransmits that frame and all frames sent after it",
+   "Retransmits only the lost frame",
+   "Sends the next frame only",
+   "Never retransmits"
+  ],
+  "a": 0,
+  "e": "Go-Back-N resends from the lost frame onward; Selective Repeat resends only the lost one.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which device would you use to divide a large LAN into separate broadcast domains without VLANs?",
+  "o": [
+   "Hub",
+   "Bridge",
+   "Router",
+   "Repeater"
+  ],
+  "a": 2,
+  "e": "Only Layer 3 devices like routers split broadcast domains.",
+  "m": "6.2"
+ },
+ {
+  "q": "What is the compressed form of 2001:0db8:0000:0000:0000:0000:0000:0001?",
+  "o": [
+   "2001:db8:1::",
+   "2001:db8::1",
+   "2001:db8:0:1",
+   "2001::db8::1"
+  ],
+  "a": 1,
+  "e": "Drop leading zeros and replace one run of zero groups with '::'.",
+  "m": "6.5"
+ },
+ {
+  "q": "Why are the wires in a twisted-pair cable twisted?",
+  "o": [
+   "To allow higher voltages",
+   "To increase cable weight for durability",
+   "To reduce crosstalk and electromagnetic interference",
+   "To carry light signals"
+  ],
+  "a": 2,
+  "e": "Twisting cancels induced noise and crosstalk between pairs.",
+  "m": "6.3"
+ },
+ {
+  "q": "Dialog control and synchronization with checkpoints are handled by the:",
+  "o": [
+   "Network layer",
+   "Transport layer",
+   "Presentation layer",
+   "Session layer"
+  ],
+  "a": 3,
+  "e": "Layer 5 sets up, manages and terminates sessions.",
+  "m": "6.4"
+ },
+ {
+  "q": "Which protocol provides encrypted remote command-line access to a server?",
+  "o": [
+   "Telnet",
+   "SNMP",
+   "SSH",
+   "TFTP"
+  ],
+  "a": 2,
+  "e": "SSH (port 22) encrypts remote sessions; Telnet (23) is plaintext.",
+  "m": "6.6"
+ },
+ {
+  "q": "A university network linking several buildings within one campus is called a:",
+  "o": [
+   "PAN",
+   "CAN",
+   "WLAN",
+   "SAN"
+  ],
+  "a": 1,
+  "e": "Campus Area Network connects multiple LANs across a campus.",
+  "m": "6.1"
+ },
+ {
+  "q": "A walkie-talkie, where both sides can talk but not at the same time, uses:",
+  "o": [
+   "Broadcast",
+   "Full-duplex",
+   "Simplex",
+   "Half-duplex"
+  ],
+  "a": 3,
+  "e": "Half-duplex allows two-way but alternating communication.",
+  "m": "6.3"
+ },
+ {
+  "q": "The subscriber identity stored on a SIM card is the:",
+  "o": [
+   "IMEI",
+   "ESN",
+   "MAC address",
+   "IMSI"
+  ],
+  "a": 3,
+  "e": "International Mobile Subscriber Identity is held in the SIM.",
+  "m": "6.8"
+ },
+ {
+  "q": "Which of the following is NOT a web server software?",
+  "o": [
+   "Apache HTTP Server",
+   "Nginx",
+   "Mozilla Firefox",
+   "Microsoft IIS"
+  ],
+  "a": 2,
+  "e": "Firefox is a browser (client), not a server.",
+  "m": "6.7"
+ },
+ {
+  "q": "A key feature of 4G LTE is that it is:",
+  "o": [
+   "An all-IP, packet-switched network",
+   "Circuit-switched for all data",
+   "Limited to SMS",
+   "Analog voice only"
+  ],
+  "a": 0,
+  "e": "LTE has no circuit-switched domain; voice uses VoLTE.",
+  "m": "6.8"
+ },
+ {
+  "q": "A CNAME record is used to:",
+  "o": [
+   "Map a name to an IPv4 address",
+   "Create an alias pointing to another canonical domain name",
+   "Store mail server priority",
+   "Define the zone's start of authority"
+  ],
+  "a": 1,
+  "e": "CNAME = canonical name alias.",
+  "m": "6.6"
+ }
+]

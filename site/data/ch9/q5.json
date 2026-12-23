@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Risk is most commonly expressed as a function of:",
+  "o": [
+   "Likelihood and impact",
+   "Cost and speed",
+   "Hardware and software",
+   "Users and passwords"
+  ],
+  "a": 0,
+  "e": "Risk = Likelihood x Impact of a threat exploiting a vulnerability.",
+  "m": "9.1"
+ },
+ {
+  "q": "EDR (Endpoint Detection and Response) differs from traditional antivirus because it:",
+  "o": [
+   "Only scans for known signatures once a week, without any telemetry",
+   "Continuously records endpoint activity and supports investigation and response such as isolating a host",
+   "Works only on routers and switches, not on laptops or servers",
+   "Replaces firewalls entirely, so network filtering is no longer needed"
+  ],
+  "a": 1,
+  "e": "EDR provides behavioural detection, telemetry and response actions.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which section of the IT Act empowers the Government to block public access to online content?",
+  "o": [
+   "Section 69A",
+   "Section 66B",
+   "Section 72",
+   "Section 43"
+  ],
+  "a": 0,
+  "e": "Sec 69A allows blocking in the interest of sovereignty, security, public order etc.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which of the following is a symmetric encryption algorithm?",
+  "o": [
+   "RSA",
+   "AES",
+   "ECC",
+   "Diffie-Hellman"
+  ],
+  "a": 1,
+  "e": "AES is a symmetric block cipher; the others are asymmetric.",
+  "m": "9.3"
+ },
+ {
+  "q": "A vulnerability with a CVSS v3 base score of 9.8 is rated:",
+  "o": [
+   "High",
+   "Critical",
+   "Medium",
+   "Low (informational)"
+  ],
+  "a": 1,
+  "e": "CVSS 9.0–10.0 is Critical.",
+  "m": "9.6"
+ },
+ {
+  "q": "A phishing email specifically crafted for the CFO of a company is called:",
+  "o": [
+   "Whaling",
+   "Vishing",
+   "Smishing",
+   "Pharming"
+  ],
+  "a": 0,
+  "e": "Whaling targets senior executives ('big fish').",
+  "m": "9.2"
+ },
+ {
+  "q": "Before starting VAPT on a government application, the MOST essential requirement is:",
+  "o": [
+   "Purchasing a new server for the test",
+   "Publishing the vulnerabilities online first",
+   "Disabling all logs during the testing",
+   "Written authorisation with a defined scope"
+  ],
+  "a": 3,
+  "e": "Testing without permission is illegal; scope prevents collateral damage.",
+  "m": "9.7"
+ },
+ {
+  "q": "Under the DPDP Act, an entity that determines the purpose and means of processing personal data is the:",
+  "o": [
+   "Data Principal",
+   "Data Fiduciary",
+   "Data Protection Board",
+   "Data Auditor"
+  ],
+  "a": 1,
+  "e": "The Data Fiduciary is equivalent to the 'controller' in GDPR.",
+  "m": "9.9"
+ },
+ {
+  "q": "A VPN connecting a branch office network to the head office network permanently is a:",
+  "o": [
+   "Remote-access VPN",
+   "Personal VPN",
+   "Site-to-site VPN",
+   "Clientless proxy"
+  ],
+  "a": 2,
+  "e": "Site-to-site VPNs link entire networks via gateways.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which of the following is an asymmetric algorithm?",
+  "o": [
+   "AES",
+   "3DES",
+   "Blowfish",
+   "RSA"
+  ],
+  "a": 3,
+  "e": "RSA uses public/private key pairs.",
+  "m": "9.3"
+ },
+ {
+  "q": "In quantitative risk analysis, Annualised Loss Expectancy (ALE) is calculated as:",
+  "o": [
+   "Asset Value x ARO",
+   "SLE / ARO",
+   "Exposure Factor x ARO",
+   "SLE x ARO"
+  ],
+  "a": 3,
+  "e": "ALE = Single Loss Expectancy x Annualised Rate of Occurrence.",
+  "m": "9.1"
+ },
+ {
+  "q": "Buying cyber insurance to cover losses from a breach is an example of which risk treatment?",
+  "o": [
+   "Risk avoidance",
+   "Risk acceptance",
+   "Risk mitigation",
+   "Risk transfer"
+  ],
+  "a": 3,
+  "e": "Insurance shifts the financial impact to a third party – risk transfer.",
+  "m": "9.1"
+ },
+ {
+  "q": "A malicious IP address, file hash or domain observed in an attack is an example of:",
+  "o": [
+   "Key Performance Indicator (KPI)",
+   "Recovery Point Objective",
+   "Indicator of Compromise (IOC)",
+   "Service Level Agreement"
+  ],
+  "a": 2,
+  "e": "IOCs are forensic artefacts indicating a possible intrusion.",
+  "m": "9.6"
+ },
+ {
+  "q": "The core principle of Zero Trust is:",
+  "o": [
+   "Never trust, always verify",
+   "Trust everything inside the firewall",
+   "Verify only once a year",
+   "Trust but never log"
+  ],
+  "a": 0,
+  "e": "Zero Trust removes implicit trust based on network location.",
+  "m": "9.5"
+ },
+ {
+  "q": "A Significant Data Fiduciary under the DPDP Act must, among other things:",
+  "o": [
+   "Stop collecting all personal data of Indian citizens",
+   "Register with CERT-In as an empanelled security auditor",
+   "Appoint a Data Protection Officer based in India and conduct periodic DPIA and audit",
+   "Store all personal data only on servers outside India"
+  ],
+  "a": 2,
+  "e": "SDFs have extra obligations: DPO, independent data auditor, DPIA.",
+  "m": "9.9"
+ },
+ {
+  "q": "The 3-2-1 backup rule means:",
+  "o": [
+   "3 copies of data, on 2 different media, with 1 copy offsite",
+   "3 backups per day, 2 per week and 1 per month, all kept onsite",
+   "3 servers, 2 firewalls, 1 router in every office",
+   "3 passwords, 2 factors and 1 hardware token per user"
+  ],
+  "a": 0,
+  "e": "3-2-1 ensures redundancy and an offsite copy for disaster/ransomware recovery.",
+  "m": "9.2"
+ },
+ {
+  "q": "Annex A of ISO/IEC 27001:2022 contains how many controls?",
+  "o": [
+   "114",
+   "18",
+   "93",
+   "10"
+  ],
+  "a": 2,
+  "e": "The 2022 revision reorganised controls into 93 across 4 themes (2013 had 114).",
+  "m": "9.8"
+ },
+ {
+  "q": "YARA rules are mainly used to:",
+  "o": [
+   "Configure Wi-Fi channels and signal strength",
+   "Back up databases on a fixed schedule",
+   "Identify and classify malware files by patterns",
+   "Manage IP address allocation across a network"
+  ],
+  "a": 2,
+  "e": "YARA describes malware families using textual/binary patterns.",
+  "m": "9.6"
+ },
+ {
+  "q": "Which of the following is NOT one of the CIA triad elements?",
+  "o": [
+   "Integrity",
+   "Availability",
+   "Authentication",
+   "Confidentiality"
+  ],
+  "a": 2,
+  "e": "Authentication is an additional security service, not part of CIA.",
+  "m": "9.1"
+ },
+ {
+  "q": "The four control themes of ISO/IEC 27001:2022 Annex A are:",
+  "o": [
+   "Identify, Protect, Detect, Respond",
+   "Organisational, People, Physical, Technological",
+   "Plan, Do, Check, Act",
+   "Hardware, Software, Network, Data"
+  ],
+  "a": 1,
+  "e": "Controls are grouped into these four themes.",
+  "m": "9.8"
+ },
+ {
+  "q": "Opening suspicious email attachments in an isolated environment to observe behaviour before delivery is called:",
+  "o": [
+   "Tailgating",
+   "Sandboxing",
+   "Phishing",
+   "Port forwarding"
+  ],
+  "a": 1,
+  "e": "Sandboxes detonate files safely to detect malware.",
+  "m": "9.5"
+ },
+ {
+  "q": "In a botnet, the server used by the attacker to send commands to infected machines is the:",
+  "o": [
+   "DHCP server",
+   "Command and Control (C2) server",
+   "Caching proxy server",
+   "Certificate Authority server"
+  ],
+  "a": 1,
+  "e": "Bots receive instructions from the C2 infrastructure.",
+  "m": "9.2"
+ },
+ {
+  "q": "Which is the correct sequence in access control?",
+  "o": [
+   "Authorisation → Identification → Authentication → Accounting",
+   "Authentication → Identification → Accounting → Authorisation",
+   "Identification → Authentication → Authorisation → Accounting",
+   "Accounting → Authorisation → Authentication → Identification"
+  ],
+  "a": 2,
+  "e": "A user first claims identity, proves it, gets permissions, and actions are logged.",
+  "m": "9.4"
+ },
+ {
+  "q": "An Intrusion Detection System (IDS) that only generates alerts is classified functionally as a:",
+  "o": [
+   "Preventive control",
+   "Detective control",
+   "Corrective control",
+   "Deterrent control"
+  ],
+  "a": 1,
+  "e": "IDS identifies incidents but does not stop them – detective.",
+  "m": "9.1"
+ },
+ {
+  "q": "The maximum penalty under the DPDP Act, 2023 for failure to take reasonable security safeguards to prevent a personal data breach is:",
+  "o": [
+   "₹250 crore",
+   "₹50 crore",
+   "₹500 crore",
+   "₹10,000"
+  ],
+  "a": 0,
+  "e": "The Schedule prescribes up to ₹250 crore for this breach.",
+  "m": "9.9"
+ },
+ {
+  "q": "ISO/IEC 27001 is an international standard for:",
+  "o": [
+   "Quality management of manufacturing processes",
+   "Environmental management in industries",
+   "Information Security Management Systems (ISMS)",
+   "Wi-Fi radio frequency allocation"
+  ],
+  "a": 2,
+  "e": "ISO 27001 specifies requirements for establishing and certifying an ISMS.",
+  "m": "9.8"
+ },
+ {
+  "q": "An IDS is typically connected to the network:",
+  "o": [
+   "Inline between the router and core switch only",
+   "Inside the CPU of every protected server",
+   "Out-of-band via a SPAN port or network tap",
+   "Through the power supply of the network rack"
+  ],
+  "a": 2,
+  "e": "IDS passively monitors a copy of traffic.",
+  "m": "9.5"
+ },
+ {
+  "q": "SAML 2.0 exchanges authentication assertions in which format?",
+  "o": [
+   "XML",
+   "JSON only",
+   "CSV",
+   "Binary EXE"
+  ],
+  "a": 0,
+  "e": "SAML assertions are XML documents exchanged between IdP and SP.",
+  "m": "9.4"
+ },
+ {
+  "q": "Dividing a network into VLANs and zones primarily helps to:",
+  "o": [
+   "Increase broadcast traffic across the network",
+   "Limit lateral movement of attackers",
+   "Remove the need for passwords on internal systems",
+   "Speed up the organisation's internet connection"
+  ],
+  "a": 1,
+  "e": "Segmentation contains breaches by restricting east-west movement.",
+  "m": "9.5"
+ },
+ {
+  "q": "The national helpline number for reporting financial cyber fraud, operated under I4C, is:",
+  "o": [
+   "100",
+   "1930",
+   "112",
+   "1098"
+  ],
+  "a": 1,
+  "e": "1930 is the cyber fraud helpline; complaints can also be filed on cybercrime.gov.in.",
+  "m": "9.8"
+ },
+ {
+  "q": "In Kerberos, the ticket used to request service tickets without re-entering a password is the:",
+  "o": [
+   "Certificate Revocation List (CRL)",
+   "Browser session cookie",
+   "Self-signed root certificate",
+   "Ticket Granting Ticket (TGT)"
+  ],
+  "a": 3,
+  "e": "The KDC issues a TGT, which the client presents to get service tickets.",
+  "m": "9.4"
+ },
+ {
+  "q": "Which security property ensures that a sender cannot later deny having sent a message?",
+  "o": [
+   "Availability",
+   "Confidentiality",
+   "Resilience",
+   "Non-repudiation"
+  ],
+  "a": 3,
+  "e": "Non-repudiation provides proof of origin, typically through digital signatures.",
+  "m": "9.1"
+ },
+ {
+  "q": "A signature-based IDS is weakest at detecting:",
+  "o": [
+   "Known malware families",
+   "Previously catalogued exploits from CVE lists",
+   "Common port scans by known tools",
+   "Zero-day attacks with no known pattern"
+  ],
+  "a": 3,
+  "e": "Signatures need a known pattern; new attacks are missed.",
+  "m": "9.5"
+ },
+ {
+  "q": "The WannaCry ransomware (2017) spread rapidly by exploiting a vulnerability in which Windows protocol?",
+  "o": [
+   "HTTP (web traffic)",
+   "DNS (name resolution)",
+   "SMTP (email relay)",
+   "SMBv1 (EternalBlue)"
+  ],
+  "a": 3,
+  "e": "WannaCry used the EternalBlue exploit for SMBv1, acting as a worm.",
+  "m": "9.2"
+ },
+ {
+  "q": "Using multiple layers of security so that failure of one does not compromise the whole system is called:",
+  "o": [
+   "Single sign-on",
+   "Security through obscurity",
+   "Defence in depth",
+   "Fail-open design"
+  ],
+  "a": 2,
+  "e": "Defence in depth (layered security) uses overlapping controls.",
+  "m": "9.1"
+ },
+ {
+  "q": "Which of the following is NOT typically a CII sector identified by NCIIPC?",
+  "o": [
+   "Power and energy",
+   "Banking, financial services and insurance",
+   "Telecom",
+   "Online gaming entertainment"
+  ],
+  "a": 3,
+  "e": "NCIIPC sectors include power, BFSI, telecom, transport, government, strategic and public enterprises.",
+  "m": "9.8"
+ },
+ {
+  "q": "Section 43A of the IT Act (compensation for failure to protect sensitive personal data) was:",
+  "o": [
+   "Strengthened by the DPDP Act to ₹500 crore",
+   "Struck down in 2015",
+   "Never part of the Act",
+   "Omitted by the DPDP Act, 2023"
+  ],
+  "a": 3,
+  "e": "Sec 44 of the DPDP Act, 2023 omits Sec 43A once commenced.",
+  "m": "9.9"
+ },
+ {
+  "q": "An HMAC provides which of the following?",
+  "o": [
+   "Integrity and authentication of the message using a shared secret key",
+   "Confidentiality of the message through encryption of its contents",
+   "Non-repudiation that can be proven to any independent third party later",
+   "Secure key exchange between two parties over an untrusted network"
+  ],
+  "a": 0,
+  "e": "HMAC verifies integrity and origin among key holders but does not encrypt or provide non-repudiation.",
+  "m": "9.3"
+ },
+ {
+  "q": "The key difference between DoS and DDoS is that DDoS:",
+  "o": [
+   "Targets only DNS servers of the victim",
+   "Is always legal when used for testing",
+   "Uses a single computer with a fast connection",
+   "Uses many distributed sources to send traffic"
+  ],
+  "a": 3,
+  "e": "Distributed DoS involves many attacking systems, often a botnet.",
+  "m": "9.2"
+ },
+ {
+  "q": "Unauthorised access to a computer system without permission, even 'for testing', is punishable in India under:",
+  "o": [
+   "Sections 43 and 66 of the IT Act, 2000",
+   "Section 79 of the IT Act",
+   "Section 3 of the DPDP Act",
+   "Article 370"
+  ],
+  "a": 0,
+  "e": "Sec 43 gives civil liability and Sec 66 makes dishonest/fraudulent acts criminal.",
+  "m": "9.7"
+ },
+ {
+  "q": "Unauthorised access to a notified 'protected system' under Section 70 of the IT Act is punishable with imprisonment up to:",
+  "o": [
+   "10 years",
+   "3 months",
+   "1 year",
+   "Life imprisonment"
+  ],
+  "a": 0,
+  "e": "Sec 70(3) provides imprisonment up to 10 years and fine.",
+  "m": "9.8"
+ },
+ {
+  "q": "The Mirai botnet (2016) mainly infected which type of devices?",
+  "o": [
+   "IoT devices with default passwords",
+   "Mainframes in banks",
+   "Air-gapped military control systems",
+   "Smart cards used for payments"
+  ],
+  "a": 0,
+  "e": "Mirai scanned for IoT devices (cameras, routers) with factory-default credentials.",
+  "m": "9.2"
+ },
+ {
+  "q": "Which is NOT an endpoint security measure?",
+  "o": [
+   "Host-based firewall",
+   "Full-disk encryption",
+   "BGP route filtering on the ISP backbone",
+   "Patch management for the operating system"
+  ],
+  "a": 2,
+  "e": "BGP filtering is a network/ISP control, not endpoint protection.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which is the correct order of incident-response activities?",
+  "o": [
+   "Detection → Recovery → Preparation → Eradication → Containment → Lessons learned",
+   "Containment → Preparation → Detection → Recovery → Eradication → Lessons learned",
+   "Eradication → Detection → Preparation → Containment → Recovery → Lessons learned",
+   "Preparation → Detection → Containment → Eradication → Recovery → Lessons learned"
+  ],
+  "a": 3,
+  "e": "This is the SANS PICERL sequence, consistent with NIST's lifecycle.",
+  "m": "9.7"
+ },
+ {
+  "q": "A virus differs from a worm mainly because a virus:",
+  "o": [
+   "Needs a host file and usually user action to spread",
+   "Spreads only through Wi-Fi and Bluetooth connections",
+   "Cannot damage or delete files on the infected computer",
+   "Always spreads by itself without any host program"
+  ],
+  "a": 0,
+  "e": "Viruses attach to host programs; worms are standalone and self-propagating.",
+  "m": "9.2"
+ },
+ {
+  "q": "Which three properties form the CIA triad of information security?",
+  "o": [
+   "Control, Identity, Authentication",
+   "Confidentiality, Identity, Accountability",
+   "Confidentiality, Integrity, Availability",
+   "Cryptography, Integrity, Authorisation"
+  ],
+  "a": 2,
+  "e": "CIA stands for Confidentiality, Integrity and Availability – the core goals of information security.",
+  "m": "9.1"
+ },
+ {
+  "q": "WPA2/WPA3-Enterprise authenticates users through:",
+  "o": [
+   "A single shared password for all users",
+   "IEEE 802.1X with a RADIUS server",
+   "MAC address filtering only",
+   "Bluetooth pairing with the access point"
+  ],
+  "a": 1,
+  "e": "Enterprise mode uses 802.1X/EAP and per-user credentials.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which management cycle forms the basis of continual improvement in ISO/IEC 27001?",
+  "o": [
+   "Joiner-Mover-Leaver",
+   "Plan-Do-Check-Act (PDCA)",
+   "Detect-Respond-Recover",
+   "Encrypt-Decrypt-Verify-Sign"
+  ],
+  "a": 1,
+  "e": "ISMS improvement follows PDCA.",
+  "m": "9.8"
+ },
+ {
+  "q": "Tampering with computer source code is an offence under which section?",
+  "o": [
+   "Section 65",
+   "Section 66E",
+   "Section 69",
+   "Section 70B"
+  ],
+  "a": 0,
+  "e": "Sec 65 penalises concealing, destroying or altering source code.",
+  "m": "9.9"
+ },
+ {
+  "q": "Responsible (coordinated) disclosure means a researcher should:",
+  "o": [
+   "Immediately publish full exploit code on social media for awareness",
+   "Privately report the vulnerability to the vendor and allow time to fix before public disclosure",
+   "Sell the vulnerability to the highest bidder on an online forum",
+   "Exploit it on the live system to demonstrate impact on real users"
+  ],
+  "a": 1,
+  "e": "Coordinated disclosure protects users while the fix is prepared.",
+  "m": "9.7"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The symbol (R) next to a product name indicates:",
+  "o": [
+   "A registered trademark",
+   "A work placed in the public domain",
+   "A patented invention",
+   "A copyrighted work"
+  ],
+  "a": 0,
+  "e": "(R) denotes a registered trademark; TM is used for unregistered marks.",
+  "m": "5.1"
+ },
+ {
+  "q": "Open-source software can be used commercially:",
+  "o": [
+   "Only after getting written permission from the FSF",
+   "No, open-source software can never be used commercially",
+   "Only if the software is released under the MIT License",
+   "Yes, open-source licences do not forbid commercial use"
+  ],
+  "a": 3,
+  "e": "The Open Source Definition forbids discrimination against fields of endeavour, including business.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which licensing model typically has the highest upfront cost but lowest ongoing mandatory cost?",
+  "o": [
+   "Monthly subscription",
+   "Perpetual licence",
+   "Trialware",
+   "Pay-as-you-go cloud"
+  ],
+  "a": 1,
+  "e": "Perpetual licences need a big one-time payment and optional later support fees.",
+  "m": "5.1"
+ },
+ {
+  "q": "An organisation with 25 network licences lets 60 users access the server application at once. This is:",
+  "o": [
+   "Hard-disk loading by dealers",
+   "Client-server overuse",
+   "Softlifting by users",
+   "Counterfeiting of media"
+  ],
+  "a": 1,
+  "e": "More simultaneous network users than licensed = client-server overuse.",
+  "m": "5.1"
+ },
+ {
+  "q": "By default, Windows supports how many partitions on a GPT disk?",
+  "o": [
+   "4",
+   "128",
+   "16",
+   "Unlimited"
+  ],
+  "a": 1,
+  "e": "Windows GPT allows 128 partition entries by default.",
+  "m": "5.5"
+ },
+ {
+  "q": "In an onsite warranty:",
+  "o": [
+   "The customer must ship the device to the factory for repair",
+   "No repair is provided; only a refund of the price is given",
+   "Only software issues are repaired; hardware is not covered",
+   "A service engineer visits the customer's location to repair it"
+  ],
+  "a": 3,
+  "e": "Onsite warranty brings service to the user's site.",
+  "m": "5.4"
+ },
+ {
+  "q": "Licences that were purchased but are never deployed or used are known as:",
+  "o": [
+   "Firmware",
+   "Shelfware",
+   "Malware",
+   "Middleware"
+  ],
+  "a": 1,
+  "e": "Shelfware is wasted spend on unused licences.",
+  "m": "5.3"
+ },
+ {
+  "q": "BYOL in cloud licensing means:",
+  "o": [
+   "Backup Your Online Logs - copying cloud logs to local disks",
+   "Buy Your Own Laptop - staff purchase their own office laptops",
+   "Bring Your Own Licence - reusing existing licences in the cloud",
+   "Boot Your OS Loader - loading the bootloader from the cloud"
+  ],
+  "a": 2,
+  "e": "BYOL lets customers apply licences they already own to cloud resources.",
+  "m": "5.3"
+ },
+ {
+  "q": "Legacy BIOS executes in which CPU mode at startup?",
+  "o": [
+   "16-bit real mode",
+   "Protected 32-bit mode only",
+   "Virtual 8086 mode only",
+   "64-bit long mode"
+  ],
+  "a": 0,
+  "e": "BIOS code runs in 16-bit real mode.",
+  "m": "5.5"
+ },
+ {
+  "q": "When an organisation ships a product containing third-party components, licence compliance requires it to:",
+  "o": [
+   "Remove all third-party copyright notices to avoid any confusion",
+   "Claim copyright over all components included in the product",
+   "Honour each component's licence obligations, such as notices",
+   "Ignore the licences of components that were downloaded free"
+  ],
+  "a": 2,
+  "e": "Every embedded component brings its own licence obligations.",
+  "m": "5.1"
+ },
+ {
+  "q": "Freeware is software that is:",
+  "o": [
+   "Free of copyright and placed in the public domain",
+   "Free of cost and always released with full source code",
+   "Paid software that offers a free 30-day evaluation",
+   "Free of cost but usually closed source and copyrighted"
+  ],
+  "a": 3,
+  "e": "Freeware costs nothing but the author retains copyright and usually withholds source code.",
+  "m": "5.1"
+ },
+ {
+  "q": "During a vendor's software licence audit, the organisation is typically asked to provide:",
+  "o": [
+   "BIOS passwords of all computers in the office",
+   "Deployment data and proof of licence purchases",
+   "Salary details of all employees using software",
+   "Source code of the vendor's licensed product"
+  ],
+  "a": 1,
+  "e": "Audits compare deployments with proof of entitlement.",
+  "m": "5.3"
+ },
+ {
+  "q": "Before signing a SaaS agreement, a government office should especially check:",
+  "o": [
+   "Whether the vendor uses MIT-licensed code internally",
+   "The number of fonts and templates available to users",
+   "Data location, data handling, exit/data export terms and SLA",
+   "The colour scheme and theme of the user interface"
+  ],
+  "a": 2,
+  "e": "Data protection, exit rights and uptime are key SaaS terms.",
+  "m": "5.3"
+ },
+ {
+  "q": "A company modifies GPL software and uses it only internally on its own servers without distributing it. Under GPLv2/v3:",
+  "o": [
+   "It must publish the source online immediately",
+   "It must pay a licence fee to the FSF",
+   "It is not required to release its modifications",
+   "It violates the GPL by modifying the code"
+  ],
+  "a": 2,
+  "e": "GPL obligations are triggered by distribution (conveying), not private use.",
+  "m": "5.2"
+ },
+ {
+  "q": "An escalation matrix in an SLA defines:",
+  "o": [
+   "The physical layout of servers and racks in the data centre",
+   "The order of devices the BIOS checks during startup",
+   "The types of software licences used by the organisation",
+   "Whom to contact at higher levels if an issue stays unresolved"
+  ],
+  "a": 3,
+  "e": "Escalation passes unresolved issues to higher authority levels.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which requirement exists in Apache 2.0 but NOT in MIT?",
+  "o": [
+   "Keeping the copyright notice in all copies of the software",
+   "Providing the software \"AS IS\" without any warranty at all",
+   "Stating changes in modified files and carrying the NOTICE file",
+   "Allowing commercial use, sale and sublicensing of the code"
+  ],
+  "a": 2,
+  "e": "Apache adds change notices and NOTICE handling; MIT only requires notice preservation.",
+  "m": "5.2"
+ },
+ {
+  "q": "In an SPDX licence expression \"MIT OR Apache-2.0\", the user:",
+  "o": [
+   "Cannot use the software",
+   "Must comply with both licences together",
+   "Must pay for Apache-2.0",
+   "May choose either licence"
+  ],
+  "a": 3,
+  "e": "OR = choice between licences; AND = both apply.",
+  "m": "5.2"
+ },
+ {
+  "q": "Offering the same software under both GPL and a paid commercial licence is called:",
+  "o": [
+   "Cross-licensing",
+   "Sublicensing",
+   "Dual licensing",
+   "Shrinkwrapping"
+  ],
+  "a": 2,
+  "e": "Dual licensing (e.g. MySQL, Qt) gives users a choice of licences.",
+  "m": "5.2"
+ },
+ {
+  "q": "The PSU signal that tells the motherboard that voltages are stable and the CPU may start is called:",
+  "o": [
+   "Boot Signature (0x55AA)",
+   "Power Good (PWR_OK)",
+   "Secure Boot signal",
+   "Reset Vector signal"
+  ],
+  "a": 1,
+  "e": "Power Good indicates stable power before the CPU leaves reset.",
+  "m": "5.5"
+ },
+ {
+  "q": "GRUB and Windows Boot Manager are examples of:",
+  "o": [
+   "Bootloaders",
+   "Asset tags",
+   "Licence servers",
+   "BIOS chips"
+  ],
+  "a": 0,
+  "e": "Bootloaders load the OS kernel.",
+  "m": "5.5"
+ },
+ {
+  "q": "Measurements of boot components in a TPM are stored in:",
+  "o": [
+   "CMOS RAM on the motherboard",
+   "The EFI System Partition (ESP)",
+   "The Master Boot Record (MBR)",
+   "Platform Configuration Registers (PCRs)"
+  ],
+  "a": 3,
+  "e": "PCRs hold hash chains of measured components.",
+  "m": "5.5"
+ },
+ {
+  "q": "When Windows is installed in UEFI mode, the system disk must be partitioned as:",
+  "o": [
+   "MBR",
+   "GPT",
+   "Dynamic MBR only",
+   "APM"
+  ],
+  "a": 1,
+  "e": "Windows on UEFI boots from GPT disks; legacy BIOS uses MBR.",
+  "m": "5.5"
+ },
+ {
+  "q": "Under a Non-comprehensive AMC:",
+  "o": [
+   "Spare parts are free, but labour is charged separately",
+   "Only software support is given; hardware is not covered",
+   "Labour is covered, but spare parts are charged separately",
+   "Everything is free, including replacement with new equipment"
+  ],
+  "a": 2,
+  "e": "Non-comprehensive AMC excludes parts cost.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which clause is commonly found in a proprietary EULA?",
+  "o": [
+   "Transfer of the software's copyright to the end user",
+   "Prohibition on reverse engineering or decompiling the software",
+   "Permission to rent or lease the software to other users",
+   "Requirement to publish all modified source code on request"
+  ],
+  "a": 1,
+  "e": "Proprietary EULAs typically forbid reverse engineering, renting and unauthorised copying.",
+  "m": "5.1"
+ },
+ {
+  "q": "Besides SPDX, another widely used SBOM format, from OWASP, is:",
+  "o": [
+   "SNMP MIB",
+   "COBIT 2019",
+   "SAML 2.0",
+   "CycloneDX"
+  ],
+  "a": 3,
+  "e": "CycloneDX is OWASP's SBOM standard.",
+  "m": "5.2"
+ },
+ {
+  "q": "\"End of Life/End of Sale\" (EOL) generally means:",
+  "o": [
+   "The vendor stops selling the product",
+   "The product's firmware becomes open source",
+   "The product can no longer be powered on",
+   "The product's stored data is erased"
+  ],
+  "a": 0,
+  "e": "EOL/end-of-sale marks the end of availability; support may continue for some time.",
+  "m": "5.5"
+ },
+ {
+  "q": "Software that stops working after 30 days unless a key is purchased is called:",
+  "o": [
+   "Public domain software",
+   "Trialware",
+   "Freeware",
+   "Open-source software"
+  ],
+  "a": 1,
+  "e": "Trialware/demo software is time-limited or feature-limited until purchase.",
+  "m": "5.1"
+ },
+ {
+  "q": "In the MBR, the partition table occupies:",
+  "o": [
+   "446 bytes (boot code area)",
+   "64 bytes (4 entries of 16 bytes)",
+   "512 bytes (whole sector)",
+   "2 bytes (boot signature)"
+  ],
+  "a": 1,
+  "e": "446 bytes boot code + 64 bytes table + 2-byte signature = 512.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which licence family is BSD 3-Clause in?",
+  "o": [
+   "Weak copyleft",
+   "Permissive",
+   "Proprietary",
+   "Strong copyleft"
+  ],
+  "a": 1,
+  "e": "BSD licences are permissive like MIT.",
+  "m": "5.2"
+ },
+ {
+  "q": "An EULA is an agreement between:",
+  "o": [
+   "Two end users sharing the same computer",
+   "The government and the authorised software dealer",
+   "The software publisher and the end user",
+   "The hardware maker and the internet provider"
+  ],
+  "a": 2,
+  "e": "The EULA binds the licensor (publisher) and licensee (end user).",
+  "m": "5.1"
+ },
+ {
+  "q": "Why should an organisation review licences before adding a new open-source dependency to its product?",
+  "o": [
+   "Open-source dependencies can never be updated after adding",
+   "Open-source code is always illegal to use in government projects",
+   "Licences directly change the execution speed of the code",
+   "The dependency's licence may impose obligations on the whole product"
+  ],
+  "a": 3,
+  "e": "Incompatible or copyleft licences can create obligations on the combined work.",
+  "m": "5.2"
+ },
+ {
+  "q": "EULA stands for:",
+  "o": [
+   "Enterprise Usage Licence Act",
+   "End Usage Limitation Agreement",
+   "Electronic User Legal Authorisation",
+   "End User License Agreement"
+  ],
+  "a": 3,
+  "e": "EULA = End User License Agreement.",
+  "m": "5.1"
+ },
+ {
+  "q": "The EFI System Partition is formatted with which file system?",
+  "o": [
+   "FAT32 (FAT family)",
+   "exFAT only (no FAT32)",
+   "ext4 (Linux extended FS)",
+   "NTFS (New Technology FS)"
+  ],
+  "a": 0,
+  "e": "UEFI requires a FAT-based file system on the ESP, typically FAT32.",
+  "m": "5.5"
+ },
+ {
+  "q": "Online portal used by Indian government departments for procuring IT hardware and AMC services is:",
+  "o": [
+   "CycloneDX (OWASP SBOM standard)",
+   "GitHub (code hosting platform)",
+   "SPDX (Software Package Data Exchange)",
+   "GeM (Government e-Marketplace)"
+  ],
+  "a": 3,
+  "e": "GeM is the national public procurement portal.",
+  "m": "5.4"
+ },
+ {
+  "q": "Software Asset Management (SAM) international standard series is:",
+  "o": [
+   "ISO/IEC 19770",
+   "ISO 14001",
+   "ISO/IEC 5962",
+   "ISO/IEC 27001"
+  ],
+  "a": 0,
+  "e": "ISO/IEC 19770 covers IT asset/software asset management.",
+  "m": "5.3"
+ },
+ {
+  "q": "99.99% availability (\"four nines\") allows downtime of about ____ per year.",
+  "o": [
+   "8.76 hours",
+   "3.65 days",
+   "5.26 minutes",
+   "52.6 minutes"
+  ],
+  "a": 3,
+  "e": "0.01% of 525,600 minutes is about 52.6 minutes.",
+  "m": "5.4"
+ },
+ {
+  "q": "Legacy BIOS uses which partitioning scheme for boot disks?",
+  "o": [
+   "GPT (GUID Partition Table)",
+   "APFS",
+   "NTFS",
+   "MBR (Master Boot Record)"
+  ],
+  "a": 3,
+  "e": "BIOS boots from MBR-partitioned disks.",
+  "m": "5.5"
+ },
+ {
+  "q": "An AMC is typically valid for:",
+  "o": [
+   "Lifetime of the equipment automatically",
+   "One year, renewable",
+   "Only during warranty",
+   "One month only"
+  ],
+  "a": 1,
+  "e": "Annual contracts are renewed yearly.",
+  "m": "5.4"
+ },
+ {
+  "q": "AMC can be provided by:",
+  "o": [
+   "Only a government department or agency",
+   "Only the end user's own IT staff",
+   "Only the original equipment manufacturer",
+   "The OEM or a third-party service provider"
+  ],
+  "a": 3,
+  "e": "Third-party vendors also offer AMC services.",
+  "m": "5.4"
+ },
+ {
+  "q": "To install Windows 11 with Secure Boot active, the CSM (legacy) option should generally be:",
+  "o": [
+   "Enabled with Secure Boot off",
+   "Removed by taking out the CMOS battery",
+   "Replaced with MBR mode",
+   "Disabled, with UEFI mode enabled"
+  ],
+  "a": 3,
+  "e": "Secure Boot requires native UEFI boot, so CSM is turned off.",
+  "m": "5.5"
+ },
+ {
+  "q": "In India, disposal of old computers and electronic equipment must follow the:",
+  "o": [
+   "E-Waste (Management) Rules",
+   "Indian Patents Act, 1970",
+   "Trade Marks Act, 1999",
+   "Copyright Act, 1957"
+  ],
+  "a": 0,
+  "e": "E-waste must go to authorised recyclers per the E-Waste Rules.",
+  "m": "5.5"
+ },
+ {
+  "q": "A hardware warranty is:",
+  "o": [
+   "A paid yearly maintenance contract signed with a third party",
+   "The manufacturer's assurance to fix defects for a fixed period",
+   "A software licence for the drivers supplied with the device",
+   "An insurance policy covering theft and accidental damage"
+  ],
+  "a": 1,
+  "e": "Warranty is the maker's promise covering defects for a stated term.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which IP right requires the invention to be novel, involve an inventive step, and be industrially applicable?",
+  "o": [
+   "Trade secret",
+   "Copyright",
+   "Patent",
+   "Trademark"
+  ],
+  "a": 2,
+  "e": "These three are the criteria for patentability.",
+  "m": "5.1"
+ },
+ {
+  "q": "Secure Boot mainly protects against:",
+  "o": [
+   "Licence over-deployment on office computers",
+   "Phishing emails sent to users' mailboxes",
+   "Bootkits and rootkits that load before the OS",
+   "Paper jams and faults in network printers"
+  ],
+  "a": 2,
+  "e": "By allowing only signed boot code, Secure Boot blocks pre-OS malware.",
+  "m": "5.5"
+ },
+ {
+  "q": "A developer uses an MIT-licensed library inside a closed-source commercial app. This is:",
+  "o": [
+   "Prohibited by MIT",
+   "Allowed only for non-commercial use",
+   "Allowed only if the whole app is open-sourced",
+   "Allowed, provided the MIT notice is retained"
+  ],
+  "a": 3,
+  "e": "MIT permits proprietary use with notice retention.",
+  "m": "5.2"
+ },
+ {
+  "q": "The names \"Windows\" and the Apple logo are protected primarily by:",
+  "o": [
+   "Trade secret",
+   "Copyright",
+   "Patent",
+   "Trademark"
+  ],
+  "a": 3,
+  "e": "Brand names and logos are trademarks.",
+  "m": "5.1"
+ },
+ {
+  "q": "SaaS pricing is most commonly based on:",
+  "o": [
+   "Per user per month/year subscription",
+   "Number of CPU fans in the server",
+   "Weight of the hardware delivered",
+   "One-time perpetual licence purchase"
+  ],
+  "a": 0,
+  "e": "Typical SaaS billing is per user per period.",
+  "m": "5.3"
+ },
+ {
+  "q": "The main obligation of the MIT License is to:",
+  "o": [
+   "Pay a small royalty to MIT for every commercial use of the code",
+   "Include a NOTICE file in every distribution made",
+   "Release the source code of every modified version",
+   "Include the copyright and permission notice in all copies"
+  ],
+  "a": 3,
+  "e": "MIT's only condition is preserving the copyright and permission notice.",
+  "m": "5.2"
+ },
+ {
+  "q": "A business model with an open-source core and paid proprietary add-ons is called:",
+  "o": [
+   "Open core",
+   "Public domain",
+   "Shareware",
+   "Copyleft"
+  ],
+  "a": 0,
+  "e": "Open core sells closed extensions on an open base.",
+  "m": "5.2"
+ },
+ {
+  "q": "A developer independently writes code that happens to perform the same function as a competitor's program, without copying. Under copyright law this is:",
+  "o": [
+   "Trademark infringement, because both programs serve one market",
+   "Generally not infringement, as copyright does not protect the function",
+   "Automatically a patent infringement under the Copyright Act",
+   "Always infringement, because the function of the program is the same"
+  ],
+  "a": 1,
+  "e": "Copyright protects expression; independent creation without copying is not infringement.",
+  "m": "5.1"
+ }
+]

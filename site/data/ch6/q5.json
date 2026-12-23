@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which is a key disadvantage of bus topology?",
+  "o": [
+   "A break in the backbone cable disrupts the entire network",
+   "It needs the most cable of all topologies",
+   "A central switch is mandatory",
+   "Each node needs n-1 ports"
+  ],
+  "a": 0,
+  "e": "The single backbone is a single point of failure in bus topology.",
+  "m": "6.1"
+ },
+ {
+  "q": "An Autonomous System (AS) is:",
+  "o": [
+   "A single computer with a public IP",
+   "A wireless standard",
+   "A type of DNS record",
+   "A group of IP networks under a single routing policy, identified by an ASN"
+  ],
+  "a": 3,
+  "e": "Each AS has an Autonomous System Number and its own routing policy.",
+  "m": "6.5"
+ },
+ {
+  "q": "Combining 192.168.0.0/24 and 192.168.1.0/24 into one route 192.168.0.0/23 is called:",
+  "o": [
+   "Tunnelling",
+   "Subnetting",
+   "Supernetting (route summarisation)",
+   "NAT"
+  ],
+  "a": 2,
+  "e": "Aggregating contiguous networks into a shorter prefix is supernetting.",
+  "m": "6.5"
+ },
+ {
+  "q": "FASTag toll collection on Indian highways uses which technology?",
+  "o": [
+   "Bluetooth",
+   "RFID",
+   "Infrared",
+   "NFC"
+  ],
+  "a": 1,
+  "e": "FASTag uses passive UHF RFID tags.",
+  "m": "6.8"
+ },
+ {
+  "q": "Which device is correctly matched with its OSI layer?",
+  "o": [
+   "Router - Network layer",
+   "Repeater - Network layer",
+   "Hub - Data Link layer",
+   "Switch - Physical layer"
+  ],
+  "a": 0,
+  "e": "Router is Layer 3; switch Layer 2; hub and repeater Layer 1.",
+  "m": "6.2"
+ },
+ {
+  "q": "A web server inside an office must always appear on the Internet with the same public IP. Which NAT type maps one private IP to one fixed public IP?",
+  "o": [
+   "PAT",
+   "Dynamic NAT pool",
+   "Static NAT",
+   "APIPA"
+  ],
+  "a": 2,
+  "e": "Static NAT is a permanent one-to-one mapping.",
+  "m": "6.5"
+ },
+ {
+  "q": "An IPv6 address is how many bits long?",
+  "o": [
+   "32",
+   "256",
+   "128",
+   "64"
+  ],
+  "a": 2,
+  "e": "IPv6 addresses are 128 bits.",
+  "m": "6.5"
+ },
+ {
+  "q": "Which OSI layer is responsible for segmentation, flow control and error recovery between end hosts?",
+  "o": [
+   "Presentation",
+   "Network",
+   "Transport",
+   "Physical"
+  ],
+  "a": 2,
+  "e": "Layer 4 provides reliable end-to-end delivery (e.g., TCP).",
+  "m": "6.4"
+ },
+ {
+  "q": "How long a DNS answer may be cached is controlled by its:",
+  "o": [
+   "MX priority",
+   "Port number",
+   "TTL value",
+   "Serial number of the client"
+  ],
+  "a": 2,
+  "e": "Time To Live in seconds sets the cache lifetime.",
+  "m": "6.6"
+ },
+ {
+  "q": "The correct order of DHCP messages is:",
+  "o": [
+   "Discover, Request, Offer, Acknowledge",
+   "Offer, Discover, Request, Acknowledge",
+   "Request, Offer, Discover, Acknowledge",
+   "Discover, Offer, Request, Acknowledge"
+  ],
+  "a": 3,
+  "e": "Remember DORA.",
+  "m": "6.6"
+ },
+ {
+  "q": "Why is the IPv6 address 2001:db8::5::1 invalid?",
+  "o": [
+   "IPv6 cannot contain letters",
+   "IPv6 addresses cannot start with 2001",
+   "The double colon '::' may appear only once",
+   "Groups must be exactly 8 hex digits"
+  ],
+  "a": 2,
+  "e": "Using '::' twice makes the address ambiguous.",
+  "m": "6.5"
+ },
+ {
+  "q": "Which generation introduced digital voice and SMS?",
+  "o": [
+   "3G",
+   "4G",
+   "1G",
+   "2G"
+  ],
+  "a": 3,
+  "e": "2G (GSM, IS-95 CDMA) was the first digital generation.",
+  "m": "6.8"
+ },
+ {
+  "q": "Voice calls over a 4G LTE network are carried using:",
+  "o": [
+   "GPRS",
+   "WAP",
+   "AMPS",
+   "VoLTE"
+  ],
+  "a": 3,
+  "e": "Voice over LTE carries voice as IP packets via IMS.",
+  "m": "6.8"
+ },
+ {
+  "q": "Network Functions Virtualisation (NFV) means:",
+  "o": [
+   "Separating control and data planes using OpenFlow",
+   "Splitting a cable into multiple wavelengths",
+   "Running network functions such as firewalls and routers as software on standard servers",
+   "Assigning IP addresses automatically"
+  ],
+  "a": 2,
+  "e": "NFV replaces dedicated appliances with VNFs on commodity hardware.",
+  "m": "6.9"
+ },
+ {
+  "q": "Which is NOT an advantage of optical fibre over copper?",
+  "o": [
+   "Immunity to EMI",
+   "Lower installation and splicing cost",
+   "Higher bandwidth",
+   "Lower attenuation over distance"
+  ],
+  "a": 1,
+  "e": "Fibre is costlier and harder to install/splice; the other options are genuine advantages.",
+  "m": "6.3"
+ },
+ {
+  "q": "Adding a new computer is easiest without disturbing others in which topology?",
+  "o": [
+   "Star",
+   "Bus",
+   "Full mesh",
+   "Ring"
+  ],
+  "a": 0,
+  "e": "In star, a new node just needs one cable to the central switch.",
+  "m": "6.1"
+ },
+ {
+  "q": "A modem's primary function is to:",
+  "o": [
+   "Learn MAC addresses",
+   "Assign IP addresses",
+   "Filter packets by port number",
+   "Convert digital signals to analog and back"
+  ],
+  "a": 3,
+  "e": "MOdulator-DEModulator converts between digital data and analog carrier.",
+  "m": "6.2"
+ },
+ {
+  "q": "A sending mail server finds the destination domain's mail server by querying DNS for the:",
+  "o": [
+   "A record of the sender",
+   "PTR record of the client",
+   "MX record",
+   "SOA record only"
+  ],
+  "a": 2,
+  "e": "MX records list mail exchangers for a domain.",
+  "m": "6.7"
+ },
+ {
+  "q": "The three key elements of a protocol are:",
+  "o": [
+   "Header, payload and trailer",
+   "Speed, size and cost",
+   "Syntax, semantics and timing",
+   "Source, destination and medium"
+  ],
+  "a": 2,
+  "e": "A protocol defines syntax (format), semantics (meaning) and timing (when/how fast).",
+  "m": "6.1"
+ },
+ {
+  "q": "HTTP 301 indicates:",
+  "o": [
+   "The resource has moved permanently",
+   "Service unavailable",
+   "Unauthorized access",
+   "Request successful"
+  ],
+  "a": 0,
+  "e": "301 is a permanent redirect.",
+  "m": "6.7"
+ },
+ {
+  "q": "Removing headers layer by layer at the receiver is called:",
+  "o": [
+   "Encapsulation",
+   "Decapsulation",
+   "Multiplexing",
+   "Segmentation"
+  ],
+  "a": 1,
+  "e": "The receiver strips headers going up: decapsulation.",
+  "m": "6.4"
+ },
+ {
+  "q": "In which topology are all devices connected to a single backbone cable with terminators at both ends?",
+  "o": [
+   "Ring",
+   "Mesh",
+   "Star",
+   "Bus"
+  ],
+  "a": 3,
+  "e": "Bus topology uses one shared backbone cable terminated at each end.",
+  "m": "6.1"
+ },
+ {
+  "q": "The loopback address commonly used to test a host's own TCP/IP stack is:",
+  "o": [
+   "127.0.0.1",
+   "169.254.0.1",
+   "0.0.0.0",
+   "192.168.0.1"
+  ],
+  "a": 0,
+  "e": "127.0.0.0/8 is reserved for loopback; 127.0.0.1 is localhost.",
+  "m": "6.5"
+ },
+ {
+  "q": "The precursor of today's Internet, started in 1969 by the US Department of Defense, was:",
+  "o": [
+   "ARPANET",
+   "ETHERNET",
+   "USENET",
+   "NSFNET"
+  ],
+  "a": 0,
+  "e": "ARPANET was funded by DARPA and linked its first nodes in 1969.",
+  "m": "6.7"
+ },
+ {
+  "q": "A VPN primarily provides:",
+  "o": [
+   "An encrypted tunnel over a public network",
+   "Automatic IP address assignment",
+   "Faster Internet speed by design",
+   "Domain name resolution"
+  ],
+  "a": 0,
+  "e": "VPN secures data in transit across untrusted networks.",
+  "m": "6.7"
+ },
+ {
+  "q": "Which device can translate between completely different protocol suites and may work up to the Application layer?",
+  "o": [
+   "Gateway",
+   "Repeater",
+   "Hub",
+   "Bridge"
+  ],
+  "a": 0,
+  "e": "A gateway converts protocols, e.g. email or VoIP gateways.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which statement about VPNs is TRUE?",
+  "o": [
+   "A VPN replaces the need for antivirus",
+   "A VPN makes phishing impossible",
+   "A VPN does not protect against malware already on the user's device",
+   "A VPN always increases bandwidth"
+  ],
+  "a": 2,
+  "e": "VPN encrypts transit traffic but does not secure an infected endpoint.",
+  "m": "6.7"
+ },
+ {
+  "q": "In CDMA, multiple users share the same frequency band at the same time and are separated by:",
+  "o": [
+   "Different SIM colours",
+   "Different time slots",
+   "Different antennas only",
+   "Unique spreading codes"
+  ],
+  "a": 3,
+  "e": "Code Division Multiple Access uses orthogonal/pseudo-random codes.",
+  "m": "6.8"
+ },
+ {
+  "q": "To allow hosts in VLAN 10 to communicate with hosts in VLAN 20 you need:",
+  "o": [
+   "A repeater",
+   "A longer cable",
+   "A hub",
+   "A router or Layer 3 switch"
+  ],
+  "a": 3,
+  "e": "Inter-VLAN routing requires a Layer 3 device.",
+  "m": "6.6"
+ },
+ {
+  "q": "A switch is often described as a:",
+  "o": [
+   "Multiport router",
+   "Multiport repeater",
+   "Multiport modem",
+   "Multiport bridge"
+  ],
+  "a": 3,
+  "e": "A switch performs bridging on many ports at hardware speed.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which body writes the technical specifications for LTE and 5G NR in numbered 'Releases'?",
+  "o": [
+   "3GPP",
+   "Wi-Fi Alliance",
+   "W3C",
+   "IEEE 802"
+  ],
+  "a": 0,
+  "e": "3GPP produces cellular specs; ITU sets requirements.",
+  "m": "6.9"
+ },
+ {
+  "q": "The subnet mask for /27 is:",
+  "o": [
+   "255.255.255.248",
+   "255.255.255.192",
+   "255.255.255.240",
+   "255.255.255.224"
+  ],
+  "a": 3,
+  "e": "27 bits = 24 + 3 bits: 128+64+32 = 224.",
+  "m": "6.5"
+ },
+ {
+  "q": "Soft handover, where the phone connects to the new cell before releasing the old one, is characteristic of:",
+  "o": [
+   "1G AMPS",
+   "Wi-Fi 4",
+   "GSM",
+   "CDMA/WCDMA (3G) systems"
+  ],
+  "a": 3,
+  "e": "CDMA-based systems support make-before-break handover; GSM uses hard handover.",
+  "m": "6.8"
+ },
+ {
+  "q": "The minimum TCP header size is:",
+  "o": [
+   "12 bytes",
+   "40 bytes",
+   "8 bytes",
+   "20 bytes"
+  ],
+  "a": 3,
+  "e": "TCP header is 20 bytes without options (up to 60).",
+  "m": "6.6"
+ },
+ {
+  "q": "Many devices in a home share one public IP using different source port numbers. This is:",
+  "o": [
+   "Subnetting",
+   "PAT (NAT overload)",
+   "Dynamic DNS",
+   "Static NAT"
+  ],
+  "a": 1,
+  "e": "Port Address Translation maps many private hosts to one public IP via ports.",
+  "m": "6.5"
+ },
+ {
+  "q": "The PDU of TCP at the Transport layer is called a:",
+  "o": [
+   "Segment",
+   "Packet",
+   "Frame",
+   "Bit"
+  ],
+  "a": 0,
+  "e": "TCP data units are segments; UDP's are datagrams.",
+  "m": "6.4"
+ },
+ {
+  "q": "The IP address 172.20.5.4 belongs to which class?",
+  "o": [
+   "Class D",
+   "Class A",
+   "Class C",
+   "Class B"
+  ],
+  "a": 3,
+  "e": "First octet 128-191 is Class B.",
+  "m": "6.5"
+ },
+ {
+  "q": "Which connector is used with Ethernet UTP cables?",
+  "o": [
+   "RJ-11",
+   "RJ-45",
+   "BNC",
+   "SC"
+  ],
+  "a": 1,
+  "e": "RJ-45 is the 8P8C connector for Ethernet; RJ-11 is for telephone.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which protocol exchanges routing information between Autonomous Systems on the Internet?",
+  "o": [
+   "BGP",
+   "ARP",
+   "RIP",
+   "OSPF"
+  ],
+  "a": 0,
+  "e": "Border Gateway Protocol is the inter-AS (exterior) routing protocol.",
+  "m": "6.5"
+ },
+ {
+  "q": "Which is an open-source SDN controller?",
+  "o": [
+   "OpenDaylight",
+   "Nginx",
+   "WireGuard",
+   "Apache Tomcat"
+  ],
+  "a": 0,
+  "e": "OpenDaylight and ONOS are well-known SDN controllers.",
+  "m": "6.9"
+ },
+ {
+  "q": "Remote surgery and autonomous vehicle control are use cases of which 5G category?",
+  "o": [
+   "URLLC",
+   "mMTC",
+   "FWA only",
+   "eMBB"
+  ],
+  "a": 0,
+  "e": "They need ultra-reliable low-latency communication.",
+  "m": "6.8"
+ },
+ {
+  "q": "The address 224.0.0.5 belongs to which class?",
+  "o": [
+   "Class E",
+   "Class C",
+   "Class D (multicast)",
+   "Class B"
+  ],
+  "a": 2,
+  "e": "224-239 is Class D, reserved for multicast.",
+  "m": "6.5"
+ },
+ {
+  "q": "The LTE downlink air interface uses:",
+  "o": [
+   "CDMA",
+   "TDMA only",
+   "FHSS",
+   "OFDMA"
+  ],
+  "a": 3,
+  "e": "OFDMA downlink; SC-FDMA uplink.",
+  "m": "6.8"
+ },
+ {
+  "q": "Token passing as an access method is traditionally associated with which topology?",
+  "o": [
+   "Mesh",
+   "Point-to-point",
+   "Ring",
+   "Bus"
+  ],
+  "a": 2,
+  "e": "Token Ring networks pass a token around the ring to control access.",
+  "m": "6.1"
+ },
+ {
+  "q": "A wireless access point mainly:",
+  "o": [
+   "Converts analog phone signals",
+   "Resolves domain names",
+   "Lets Wi-Fi clients join and bridges them to the wired LAN",
+   "Translates private IPs to public IPs by design"
+  ],
+  "a": 2,
+  "e": "An AP associates wireless clients and bridges to Ethernet at Layer 2.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which statement about UDP is FALSE?",
+  "o": [
+   "It has lower overhead than TCP",
+   "It is connectionless",
+   "It retransmits lost datagrams automatically",
+   "Applications must handle reliability themselves if needed"
+  ],
+  "a": 2,
+  "e": "UDP has no acknowledgement or retransmission.",
+  "m": "6.6"
+ },
+ {
+  "q": "Connecting a smartphone to a wireless earbud via Bluetooth forms which type of network?",
+  "o": [
+   "LAN",
+   "CAN",
+   "PAN",
+   "MAN"
+  ],
+  "a": 2,
+  "e": "A Personal Area Network covers about 10 m around one person's devices.",
+  "m": "6.1"
+ },
+ {
+  "q": "Which of the following is NOT a component of network latency?",
+  "o": [
+   "Bandwidth allocation policy",
+   "Queuing delay",
+   "Propagation delay",
+   "Transmission delay"
+  ],
+  "a": 0,
+  "e": "Latency = propagation + transmission + queuing + processing delay.",
+  "m": "6.1"
+ },
+ {
+  "q": "In a peer-to-peer network:",
+  "o": [
+   "A dedicated server controls all resources",
+   "Only one machine may share files",
+   "Clients cannot communicate directly",
+   "Every computer can act as both client and server"
+  ],
+  "a": 3,
+  "e": "P2P nodes are equal; each can share and request resources.",
+  "m": "6.1"
+ },
+ {
+  "q": "The IPv6 loopback address is:",
+  "o": [
+   "ff02::1",
+   "127.0.0.1",
+   "::1",
+   "fe80::1"
+  ],
+  "a": 2,
+  "e": "IPv6 loopback is ::1 (all zeros except the last bit).",
+  "m": "6.5"
+ }
+]

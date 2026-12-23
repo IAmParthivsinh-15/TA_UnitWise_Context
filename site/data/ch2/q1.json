@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which definition of software engineering is given by IEEE?",
+  "o": [
+   "Writing programs in a high-level language and compiling them into efficient machine code for execution",
+   "Application of a systematic, disciplined, quantifiable approach to development, operation and maintenance of software",
+   "Testing software for defects before release using automated tools and manual reviews",
+   "Managing the procurement and installation of hardware and licensed software packages"
+  ],
+  "a": 1,
+  "e": "IEEE Std 610.12 defines SE as a systematic, disciplined, quantifiable approach across the software lifecycle.",
+  "m": "2.1"
+ },
+ {
+  "q": "Which quality characteristic was newly added in ISO/IEC 25010:2011 compared with ISO 9126?",
+  "o": [
+   "Portability",
+   "Security",
+   "Reliability",
+   "Usability"
+  ],
+  "a": 1,
+  "e": "ISO 9126 had six characteristics; 25010 added Security and Compatibility as top-level characteristics.",
+  "m": "2.1"
+ },
+ {
+  "q": "Which was a typical symptom of the 'software crisis'?",
+  "o": [
+   "Projects running over budget, late and of poor quality",
+   "Excessive use of UML diagrams in small projects",
+   "Hardware becoming too cheap for software vendors to sell",
+   "Too many skilled programmers available in the market"
+  ],
+  "a": 0,
+  "e": "The crisis referred to late, over-budget, unreliable and unmaintainable software.",
+  "m": "2.1"
+ },
+ {
+  "q": "Which pair is correctly matched with ISO/IEC 25010 maintainability sub-characteristics?",
+  "o": [
+   "Modularity and testability",
+   "Learnability and operability",
+   "Confidentiality and integrity",
+   "Maturity and recoverability"
+  ],
+  "a": 0,
+  "e": "Maintainability: modularity, reusability, analysability, modifiability, testability. Maturity belongs to reliability.",
+  "m": "2.1"
+ },
+ {
+  "q": "Waterfall is most suitable when:",
+  "o": [
+   "Requirements are well understood and stable",
+   "Requirements are unclear and changing",
+   "Risk is very high and unknown",
+   "Customer wants working software every two weeks"
+  ],
+  "a": 0,
+  "e": "Waterfall assumes stable requirements since going back is expensive.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which feature distinguishes the V-model from the pure Waterfall model?",
+  "o": [
+   "It produces no documentation at any phase of development",
+   "It allows requirement changes at any time very cheaply",
+   "Test planning starts in parallel with each development phase",
+   "It delivers working increments to users every sprint"
+  ],
+  "a": 2,
+  "e": "Each left-side phase has a corresponding test level planned early.",
+  "m": "2.2"
+ },
+ {
+  "q": "Prototyping is most useful when:",
+  "o": [
+   "User requirements, especially UI, are unclear",
+   "Requirements are fully frozen",
+   "The system has no user interface and is fully specified",
+   "Strict regulatory documentation is the main need"
+  ],
+  "a": 0,
+  "e": "Prototypes help users discover and clarify needs.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which model is best for a large, high-risk project with uncertain technology?",
+  "o": [
+   "Spiral",
+   "Waterfall",
+   "Code-and-fix",
+   "Big-bang"
+  ],
+  "a": 0,
+  "e": "Spiral explicitly manages risk.",
+  "m": "2.2"
+ },
+ {
+  "q": "The 'Big-Bang' model is characterised by:",
+  "o": [
+   "Strong risk analysis carried out at the start of each cycle",
+   "Strict phase-by-phase reviews with documented sign-offs at each gate",
+   "Formal verification of each module before integration",
+   "Little or no planning; all resources put into coding at once"
+  ],
+  "a": 3,
+  "e": "Big-bang suits only tiny or academic projects.",
+  "m": "2.2"
+ },
+ {
+  "q": "'The system shall allow a clerk to print a salary slip' is a:",
+  "o": [
+   "Business goal",
+   "Constraint on hardware",
+   "Functional requirement",
+   "Non-functional requirement"
+  ],
+  "a": 2,
+  "e": "It describes a service/behaviour the system provides.",
+  "m": "2.3"
+ },
+ {
+  "q": "For gathering opinions from 10,000 farmers spread across Gujarat, which technique is most practical?",
+  "o": [
+   "One-to-one in-depth interviews",
+   "Direct observation",
+   "Questionnaire / survey",
+   "Joint workshop"
+  ],
+  "a": 2,
+  "e": "Surveys scale to large, dispersed user groups.",
+  "m": "2.3"
+ },
+ {
+  "q": "A condition that limits design choices, such as 'must use an Oracle database', is a:",
+  "o": [
+   "Constraint",
+   "Assumption",
+   "Acceptance criterion",
+   "Use case"
+  ],
+  "a": 0,
+  "e": "Constraints restrict the solution space.",
+  "m": "2.3"
+ },
+ {
+  "q": "An SRS should mainly describe:",
+  "o": [
+   "Detailed class designs and the algorithms used inside each module",
+   "The complete source code of the system",
+   "Database index tuning and query optimisation details",
+   "What the system must do, not how it will be implemented"
+  ],
+  "a": 3,
+  "e": "Design decisions belong in design documents, not the SRS.",
+  "m": "2.3"
+ },
+ {
+  "q": "Which of the following is NOT normally part of an SRS?",
+  "o": [
+   "Detailed algorithm pseudocode for each module",
+   "Purpose and scope of the system",
+   "Definitions, acronyms and abbreviations",
+   "Assumptions and constraints"
+  ],
+  "a": 0,
+  "e": "Algorithms belong in detailed design.",
+  "m": "2.3"
+ },
+ {
+  "q": "Software architecture mainly deals with:",
+  "o": [
+   "Variable naming conventions and indentation rules used across all the code",
+   "Loop optimisation inside an individual function",
+   "Major components, their relationships and system-wide quality trade-offs",
+   "Choice of code editor and IDE plugins for the team"
+  ],
+  "a": 2,
+  "e": "Architecture is high-level structure; detailed design handles internals.",
+  "m": "2.4"
+ },
+ {
+  "q": "Which is a characteristic of microservices architecture?",
+  "o": [
+   "Small services that are independently deployable and own their data",
+   "One shared database for all services is mandatory by design",
+   "The whole application is built as a single executable file",
+   "Services never communicate with each other over a network"
+  ],
+  "a": 0,
+  "e": "Microservices are independently deployable and loosely coupled.",
+  "m": "2.4"
+ },
+ {
+  "q": "Good modular design aims for:",
+  "o": [
+   "Low cohesion and low coupling",
+   "Low cohesion and high coupling",
+   "High cohesion and high coupling",
+   "High cohesion and low coupling"
+  ],
+  "a": 3,
+  "e": "Focused modules with minimal interdependence are easier to change and test.",
+  "m": "2.4"
+ },
+ {
+  "q": "Passing a flag that tells another module which logic path to execute is:",
+  "o": [
+   "Content coupling",
+   "Data coupling",
+   "Control coupling",
+   "Functional cohesion"
+  ],
+  "a": 2,
+  "e": "A control flag dictates the callee's behaviour.",
+  "m": "2.4"
+ },
+ {
+  "q": "Which pattern ensures a class has only one instance with a global access point?",
+  "o": [
+   "Observer",
+   "Decorator",
+   "Singleton",
+   "Adapter"
+  ],
+  "a": 2,
+  "e": "Singleton restricts instantiation to one object.",
+  "m": "2.4"
+ },
+ {
+  "q": "The 'triple constraint' (iron triangle) of project management consists of:",
+  "o": [
+   "People, process and tools",
+   "Design, code and test",
+   "Scope, time and cost",
+   "Risk, quality and security"
+  ],
+  "a": 2,
+  "e": "Changing one of scope, time or cost affects the others and quality.",
+  "m": "2.5"
+ },
+ {
+  "q": "Function Point Analysis was proposed by:",
+  "o": [
+   "Allan Albrecht (IBM)",
+   "Barry Boehm",
+   "Watts Humphrey",
+   "Tom DeMarco"
+  ],
+  "a": 0,
+  "e": "Albrecht introduced function points at IBM in 1979.",
+  "m": "2.5"
+ },
+ {
+  "q": "Wideband Delphi is an estimation technique based on:",
+  "o": [
+   "Gantt chart analysis of the current schedule",
+   "Historical defect density of the organisation",
+   "Counting lines of code in similar past systems",
+   "Anonymous expert estimates refined over several rounds"
+  ],
+  "a": 3,
+  "e": "Experts estimate independently and converge through discussion rounds.",
+  "m": "2.5"
+ },
+ {
+  "q": "Activities on the critical path have a total float (slack) of:",
+  "o": [
+   "Maximum",
+   "Negative always",
+   "Zero",
+   "One day"
+  ],
+  "a": 2,
+  "e": "Critical activities cannot be delayed without delaying the project.",
+  "m": "2.5"
+ },
+ {
+  "q": "What is the correct order of risk management steps?",
+  "o": [
+   "Analyse → Monitor → Identify → Prioritise → Plan response",
+   "Monitor → Identify → Plan response → Analyse → Prioritise",
+   "Plan response → Identify → Monitor → Prioritise → Analyse",
+   "Identify → Analyse → Prioritise → Plan response → Monitor"
+  ],
+  "a": 3,
+  "e": "Risks must be identified before they can be analysed and handled.",
+  "m": "2.5"
+ },
+ {
+  "q": "'Are we building the product right?' refers to:",
+  "o": [
+   "Validation",
+   "Acceptance testing",
+   "Verification",
+   "Deployment"
+  ],
+  "a": 2,
+  "e": "Verification checks conformance to specification (Boehm).",
+  "m": "2.6"
+ },
+ {
+  "q": "In top-down integration testing, missing lower-level modules are replaced by:",
+  "o": [
+   "Baselines",
+   "Drivers",
+   "Stubs",
+   "Mocks of the UI only"
+  ],
+  "a": 2,
+  "e": "Stubs simulate called modules; drivers simulate callers (used bottom-up).",
+  "m": "2.6"
+ },
+ {
+  "q": "Re-running tests after a code change to ensure existing features still work is:",
+  "o": [
+   "Exploratory testing",
+   "Regression testing",
+   "Smoke testing",
+   "Alpha testing"
+  ],
+  "a": 1,
+  "e": "Regression testing catches unintended side-effects.",
+  "m": "2.6"
+ },
+ {
+  "q": "Checking that a government web portal works correctly on Chrome, Firefox and mobile browsers is:",
+  "o": [
+   "Compatibility testing",
+   "Security penetration testing",
+   "Unit testing",
+   "Performance testing"
+  ],
+  "a": 0,
+  "e": "Compatibility testing covers browsers, OS and devices.",
+  "m": "2.6"
+ },
+ {
+  "q": "Valid input range is 1–100. Which set best represents boundary value analysis test inputs?",
+  "o": [
+   "1, 50, 100",
+   "10, 20, 30, 40",
+   "−100, 0, 1000",
+   "0, 1, 2, 99, 100, 101"
+  ],
+  "a": 3,
+  "e": "BVA tests just below, on and just above each boundary.",
+  "m": "2.6"
+ },
+ {
+  "q": "Which element is essential in every test case to decide pass or fail?",
+  "o": [
+   "Gantt chart",
+   "Developer's name",
+   "Project budget",
+   "Expected result"
+  ],
+  "a": 3,
+  "e": "Actual results are compared with expected results.",
+  "m": "2.6"
+ },
+ {
+  "q": "The 'test automation pyramid' recommends:",
+  "o": [
+   "Mostly UI end-to-end tests, fewer integration tests and very few unit tests",
+   "Equal numbers of each type of test",
+   "Only manual tests, with automation added after release",
+   "Many unit tests, fewer integration tests, and fewest UI end-to-end tests"
+  ],
+  "a": 3,
+  "e": "Unit tests are fast and cheap; UI tests are slow and brittle.",
+  "m": "2.6"
+ },
+ {
+  "q": "Checking that a baseline is complete and that the product matches its requirements and documentation is:",
+  "o": [
+   "Status accounting",
+   "Change request review",
+   "Branching",
+   "Configuration audit"
+  ],
+  "a": 3,
+  "e": "Functional and physical configuration audits verify the baseline.",
+  "m": "2.7"
+ },
+ {
+  "q": "A 'reproducible build' means:",
+  "o": [
+   "The same source and build environment always produce an identical artefact",
+   "The build is done manually by a developer each time a new release is needed",
+   "The binary output deliberately changes on every build",
+   "Builds are stored only on developers' personal PCs"
+  ],
+  "a": 0,
+  "e": "Reproducibility supports trust, debugging and supply-chain security.",
+  "m": "2.7"
+ },
+ {
+  "q": "Adding a new report requested by users and improving performance is:",
+  "o": [
+   "Preventive maintenance",
+   "Corrective maintenance",
+   "Adaptive maintenance",
+   "Perfective maintenance"
+  ],
+  "a": 3,
+  "e": "Perfective maintenance enhances functionality or performance.",
+  "m": "2.7"
+ },
+ {
+  "q": "Re-engineering a legacy system typically involves:",
+  "o": [
+   "Only deleting old code without replacing it",
+   "Only writing user manuals",
+   "Reverse engineering, restructuring and forward engineering",
+   "Only adding new hardware to the existing system"
+  ],
+  "a": 2,
+  "e": "Re-engineering recovers design, improves it and rebuilds.",
+  "m": "2.7"
+ },
+ {
+  "q": "Which is a structural (static) UML diagram?",
+  "o": [
+   "Use case diagram",
+   "Sequence diagram",
+   "Class diagram",
+   "Activity diagram"
+  ],
+  "a": 2,
+  "e": "Class diagrams show static structure.",
+  "m": "2.8"
+ },
+ {
+  "q": "For an «extend» relationship, the dashed arrow points:",
+  "o": [
+   "From the actor to the use case",
+   "From the base use case to the extending use case",
+   "In both directions",
+   "From the extending use case to the base use case"
+  ],
+  "a": 3,
+  "e": "For «include», the arrow points from base to included use case.",
+  "m": "2.8"
+ },
+ {
+  "q": "A House and its Rooms: if the house is destroyed, its rooms cease to exist. This is modelled as:",
+  "o": [
+   "Generalisation",
+   "Dependency",
+   "Aggregation (hollow diamond)",
+   "Composition (filled diamond)"
+  ],
+  "a": 3,
+  "e": "Composition is a strong whole-part relationship with shared lifetime.",
+  "m": "2.8"
+ },
+ {
+  "q": "A synchronous message in a sequence diagram is drawn as:",
+  "o": [
+   "Dotted line with no arrowhead",
+   "Dashed line with an open arrowhead pointing back",
+   "Solid line with an open (stick) arrowhead only",
+   "Solid line with a filled (solid) arrowhead"
+  ],
+  "a": 3,
+  "e": "The sender waits for a reply; reply messages are dashed.",
+  "m": "2.8"
+ },
+ {
+  "q": "In which year was the Agile Manifesto published?",
+  "o": [
+   "2005",
+   "1995",
+   "2001",
+   "1998"
+  ],
+  "a": 2,
+  "e": "It was written at Snowbird, Utah, in February 2001.",
+  "m": "2.9"
+ },
+ {
+  "q": "Which is NOT one of the five Scrum values?",
+  "o": [
+   "Hierarchy",
+   "Commitment",
+   "Openness",
+   "Courage"
+  ],
+  "a": 0,
+  "e": "Values: commitment, focus, openness, respect, courage.",
+  "m": "2.9"
+ },
+ {
+  "q": "What is the maximum length of a Sprint in Scrum?",
+  "o": [
+   "Two months",
+   "One month",
+   "One week",
+   "Six months"
+  ],
+  "a": 1,
+  "e": "Sprints are fixed-length events of one month or less.",
+  "m": "2.9"
+ },
+ {
+  "q": "The commitment associated with the Increment is the:",
+  "o": [
+   "Product Goal",
+   "Definition of Done",
+   "Sprint Goal",
+   "Velocity"
+  ],
+  "a": 1,
+  "e": "Product Backlog → Product Goal; Sprint Backlog → Sprint Goal; Increment → DoD.",
+  "m": "2.9"
+ },
+ {
+  "q": "Velocity in Scrum should primarily be used:",
+  "o": [
+   "To rank individual developers",
+   "To set salaries",
+   "As a planning aid for the same team's future Sprints",
+   "To compare productivity of different teams in the organisation"
+  ],
+  "a": 2,
+  "e": "Story points are team-relative, so cross-team comparison is meaningless.",
+  "m": "2.9"
+ },
+ {
+  "q": "Which command creates a local copy of a remote repository including its full history?",
+  "o": [
+   "git fork",
+   "git pull",
+   "git clone",
+   "git init"
+  ],
+  "a": 2,
+  "e": "git init creates an empty new repository.",
+  "m": "2.10"
+ },
+ {
+  "q": "Which command temporarily shelves uncommitted changes so you can switch branches?",
+  "o": [
+   "git reset --hard",
+   "git revert",
+   "git stash",
+   "git tag"
+  ],
+  "a": 2,
+  "e": "git stash pop restores them later.",
+  "m": "2.10"
+ },
+ {
+  "q": "GitHub Actions workflows are defined in YAML files located in:",
+  "o": [
+   ".github/workflows/",
+   "/etc/github/",
+   "src/main/",
+   ".git/hooks/"
+  ],
+  "a": 0,
+  "e": "Workflows run on events like push or pull_request.",
+  "m": "2.10"
+ },
+ {
+  "q": "Terraform and AWS CloudFormation are examples of:",
+  "o": [
+   "Bug tracking tools",
+   "Unit testing frameworks for Java",
+   "Infrastructure as Code tools",
+   "UML modelling tools"
+  ],
+  "a": 2,
+  "e": "IaC defines infrastructure in versioned code files.",
+  "m": "2.10"
+ },
+ {
+  "q": "Which STRIDE threat violates availability?",
+  "o": [
+   "Repudiation",
+   "Spoofing",
+   "Denial of service",
+   "Information disclosure"
+  ],
+  "a": 2,
+  "e": "DoS prevents legitimate use of a system.",
+  "m": "2.11"
+ },
+ {
+  "q": "Cross-site scripting (XSS) is primarily prevented by:",
+  "o": [
+   "Increasing server RAM",
+   "Compressing images and static files before serving them",
+   "Context-aware output encoding of untrusted data",
+   "Using SQL stored procedures only"
+  ],
+  "a": 2,
+  "e": "Encoding stops injected script from being executed by the browser.",
+  "m": "2.11"
+ }
+]

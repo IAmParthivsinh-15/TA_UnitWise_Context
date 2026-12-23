@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A UPS under warranty fails because its battery was deep-discharged repeatedly through misuse. Most warranty policies would treat this as:",
+  "o": [
+   "Not covered, because it results from misuse",
+   "Fully covered as a manufacturing defect",
+   "Covered under the copyleft clause of the GPL",
+   "Covered by the operating system's EULA terms"
+  ],
+  "a": 0,
+  "e": "Misuse and improper operation are standard exclusions.",
+  "m": "5.4"
+ },
+ {
+  "q": "A company sells a device with modified GPL software in it. It must:",
+  "o": [
+   "Change the licence of the GPL parts to the MIT License",
+   "Remove all copyright notices from the GPL components",
+   "Keep the modified source code secret as a trade secret",
+   "Provide the corresponding source of the GPL parts to recipients"
+  ],
+  "a": 3,
+  "e": "Distributing GPL binaries requires making corresponding source available.",
+  "m": "5.2"
+ },
+ {
+  "q": "A developer copies GPL-licensed code into a proprietary program and distributes the binary without source. This:",
+  "o": [
+   "Violates the GPL",
+   "Is allowed under fair use automatically",
+   "Is allowed if credit is given",
+   "Converts the program to MIT"
+  ],
+  "a": 0,
+  "e": "Distributing GPL-derived code without source and under a non-GPL licence breaches the GPL.",
+  "m": "5.2"
+ },
+ {
+  "q": "In India, computer programs are protected under copyright as:",
+  "o": [
+   "Cinematograph films",
+   "Literary works",
+   "Sound recordings",
+   "Artistic works"
+  ],
+  "a": 1,
+  "e": "The Copyright Act, 1957 treats computer programs as literary works.",
+  "m": "5.1"
+ },
+ {
+  "q": "\"Anti-tivoization\" provisions, requiring installation information for user products, were introduced in:",
+  "o": [
+   "Apache 2.0",
+   "MIT License",
+   "GPLv3",
+   "GPLv2"
+  ],
+  "a": 2,
+  "e": "GPLv3 added installation-information requirements against locked-down devices.",
+  "m": "5.2"
+ },
+ {
+  "q": "Both MIT and Apache 2.0 licences provide the software:",
+  "o": [
+   "With a 30-day refund policy",
+   "\"AS IS\" without warranty",
+   "With a one-year warranty",
+   "With guaranteed paid support"
+  ],
+  "a": 1,
+  "e": "Both include warranty disclaimers.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which licence is the shortest and simplest among the following?",
+  "o": [
+   "GNU GPLv3",
+   "GNU AGPLv3",
+   "Apache License 2.0",
+   "MIT License"
+  ],
+  "a": 3,
+  "e": "MIT is only a few paragraphs long.",
+  "m": "5.2"
+ },
+ {
+  "q": "A data \"exit clause\" in a SaaS contract defines:",
+  "o": [
+   "How customer data will be returned or deleted at contract end",
+   "How the software is uninstalled from local computers",
+   "How users log out of the application at the end of the day",
+   "How the BIOS exits its setup utility after changes"
+  ],
+  "a": 0,
+  "e": "Exit terms protect data portability at contract end.",
+  "m": "5.3"
+ },
+ {
+  "q": "BIOS settings such as date, time and boot order are stored in:",
+  "o": [
+   "The graphics card's video memory",
+   "CMOS memory powered by a small battery",
+   "The CPU's general-purpose registers",
+   "The hard disk's Master Boot Record"
+  ],
+  "a": 1,
+  "e": "CMOS RAM keeps settings, kept alive by the CMOS battery.",
+  "m": "5.5"
+ },
+ {
+  "q": "The GNU Project, for which the GPL was written, was announced in:",
+  "o": [
+   "1975",
+   "1983",
+   "1991",
+   "2001"
+  ],
+  "a": 1,
+  "e": "Stallman announced GNU in 1983.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which of these is typically excluded from both warranty and AMC?",
+  "o": [
+   "Damage caused by fire, flood or natural calamity",
+   "A defective power supply unit of the device",
+   "Routine repair of faults during normal use",
+   "A faulty motherboard component found during use"
+  ],
+  "a": 0,
+  "e": "Force majeure/calamity damage is normally excluded (covered by insurance).",
+  "m": "5.4"
+ },
+ {
+  "q": "In an SPDX expression, the operator \"WITH\" is used to:",
+  "o": [
+   "Attach a licence exception, e.g. a Classpath exception",
+   "Mark the file as dedicated to the public domain",
+   "Give the user a choice between two licences",
+   "Combine two licences that must both be followed"
+  ],
+  "a": 0,
+  "e": "WITH adds a named exception to a licence.",
+  "m": "5.2"
+ },
+ {
+  "q": "Software distributed free of cost that earns revenue by displaying advertisements is:",
+  "o": [
+   "Trialware",
+   "Adware",
+   "Shareware",
+   "Crippleware"
+  ],
+  "a": 1,
+  "e": "Adware is funded by ads shown to users.",
+  "m": "5.1"
+ },
+ {
+  "q": "Which of the following is an example of proprietary software?",
+  "o": [
+   "LibreOffice Writer",
+   "The Linux kernel",
+   "Adobe Photoshop",
+   "GIMP image editor"
+  ],
+  "a": 2,
+  "e": "Photoshop is closed-source commercial software; the others are open source.",
+  "m": "5.1"
+ },
+ {
+  "q": "A retail (Full Packaged Product) licence differs from an OEM licence mainly because the retail licence:",
+  "o": [
+   "Includes the full source code of the product",
+   "Can be installed on an unlimited number of PCs",
+   "Can usually be transferred to another computer",
+   "Is always provided free of cost by the retailer"
+  ],
+  "a": 2,
+  "e": "Retail/FPP licences are typically transferable, unlike OEM licences tied to the original device.",
+  "m": "5.1"
+ },
+ {
+  "q": "A seat limit in a software licence refers to:",
+  "o": [
+   "The number of physical chairs available in the computer lab",
+   "The maximum number of users or installations permitted",
+   "The minimum hardware requirement for installing the software",
+   "The number of software updates allowed in a single year"
+  ],
+  "a": 1,
+  "e": "Seats = number of permitted users/installations.",
+  "m": "5.1"
+ },
+ {
+  "q": "In legacy BIOS booting, the BIOS loads the MBR boot code into memory at address:",
+  "o": [
+   "0x7C00",
+   "0xB800",
+   "0xFFFF0000",
+   "0x0000"
+  ],
+  "a": 0,
+  "e": "BIOS loads the boot sector to 0000:7C00 and jumps to it.",
+  "m": "5.5"
+ },
+ {
+  "q": "Combining MIT-licensed code with GPL-licensed code and distributing the result:",
+  "o": [
+   "Is allowed; the combined work is distributed under GPL terms",
+   "Makes the entire combined result public domain",
+   "Is never allowed because MIT and GPL are incompatible",
+   "Makes the entire combined result MIT-licensed"
+  ],
+  "a": 0,
+  "e": "MIT is GPL-compatible; the combined work must follow GPL.",
+  "m": "5.2"
+ },
+ {
+  "q": "Return-to-base (RTB) warranty means:",
+  "o": [
+   "The faulty product is sent to the vendor's service base for repair",
+   "An engineer repairs the product at the customer's own office",
+   "The product cannot be repaired and is always replaced instead",
+   "The customer must repair the product themselves using spare kits"
+  ],
+  "a": 0,
+  "e": "RTB requires shipping to the service centre/base.",
+  "m": "5.4"
+ },
+ {
+  "q": "Concurrent licences are usually controlled by:",
+  "o": [
+   "A printed invoice kept in the purchase department",
+   "A licence server that checks licences out and back in",
+   "The BIOS boot order set on every workstation",
+   "A CMOS battery on each user's computer motherboard"
+  ],
+  "a": 1,
+  "e": "A licence manager/server tracks active sessions.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which of these is NOT normally part of an asset inventory record?",
+  "o": [
+   "Purchase date and vendor name",
+   "Serial number of the device",
+   "The employee's personal bank PIN",
+   "Location and custodian name"
+  ],
+  "a": 2,
+  "e": "Personal credentials are never part of asset records.",
+  "m": "5.4"
+ },
+ {
+  "q": "Firmware is best defined as:",
+  "o": [
+   "Software stored in non-volatile memory that controls hardware",
+   "A hardware warranty document supplied by the manufacturer",
+   "An application downloaded and installed from an app store",
+   "A type of computer virus that infects the boot sector"
+  ],
+  "a": 0,
+  "e": "Firmware is embedded low-level software for hardware.",
+  "m": "5.5"
+ },
+ {
+  "q": "A volume licensing agreement is mainly useful for:",
+  "o": [
+   "Organisations buying many licences with central management",
+   "Freeware developers distributing their programs online",
+   "Hardware buyers wanting longer warranties on devices",
+   "Home users buying a single copy for their own computer"
+  ],
+  "a": 0,
+  "e": "Volume licensing serves bulk enterprise purchases.",
+  "m": "5.3"
+ },
+ {
+  "q": "An SBOM is best described as:",
+  "o": [
+   "A firmware boot menu used to select the boot device at startup",
+   "A list of hardware spare parts kept in stock for an AMC",
+   "A list of components, versions and licences in a software product",
+   "A bill for software purchases sent by the vendor each year"
+  ],
+  "a": 2,
+  "e": "An SBOM is an inventory of software ingredients.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which of these is generally covered under a standard hardware warranty?",
+  "o": [
+   "A laptop screen broken after being dropped on the floor",
+   "Liquid spilled on the keyboard during office use",
+   "A motherboard failing due to a manufacturing defect",
+   "Damage caused by a lightning-induced power surge"
+  ],
+  "a": 2,
+  "e": "Warranties cover manufacturing defects, not accidents or external damage.",
+  "m": "5.4"
+ },
+ {
+  "q": "Under a Comprehensive AMC (CAMC), the service provider covers:",
+  "o": [
+   "Only one inspection visit, with no repairs",
+   "Only labour; spare parts are charged extra",
+   "Both labour and replacement of spare parts",
+   "Only consumables such as toner and ink"
+  ],
+  "a": 2,
+  "e": "Comprehensive AMC includes parts and service.",
+  "m": "5.4"
+ },
+ {
+  "q": "In Microsoft volume activation, MAK stands for:",
+  "o": [
+   "Managed Asset Key",
+   "Master Access Key",
+   "Machine Authentication Kernel",
+   "Multiple Activation Key"
+  ],
+  "a": 3,
+  "e": "MAK = Multiple Activation Key, activated online against Microsoft with a fixed count.",
+  "m": "5.3"
+ },
+ {
+  "q": "In government offices, durable non-consumable items such as computers and furniture are recorded in the:",
+  "o": [
+   "Cash book",
+   "Dead stock register",
+   "Attendance register",
+   "Service book"
+  ],
+  "a": 1,
+  "e": "The dead stock register records durable (non-consumable) assets.",
+  "m": "5.4"
+ },
+ {
+  "q": "A line \"SPDX-License-Identifier: MIT\" at the top of a source file indicates:",
+  "o": [
+   "The file has been placed in the public domain",
+   "The file is a Microsoft product with a EULA",
+   "The file is licensed under the MIT License",
+   "The file has no licence and cannot be reused"
+  ],
+  "a": 2,
+  "e": "The tag declares the file's licence in machine-readable form.",
+  "m": "5.2"
+ },
+ {
+  "q": "An EULA in which the user accepts terms by clicking an \"I Agree\" button is a:",
+  "o": [
+   "Shrinkwrap agreement",
+   "Clickwrap agreement",
+   "Escrow agreement",
+   "Browsewrap agreement"
+  ],
+  "a": 1,
+  "e": "Clickwrap = acceptance by clicking an on-screen button.",
+  "m": "5.1"
+ },
+ {
+  "q": "Which information is essential to raise a warranty claim with the manufacturer?",
+  "o": [
+   "The office Wi-Fi network name",
+   "The colour and weight of the device",
+   "Serial number and proof of purchase",
+   "The user's login password and PIN"
+  ],
+  "a": 2,
+  "e": "Vendors verify warranty status using serial number and invoice date.",
+  "m": "5.4"
+ },
+ {
+  "q": "Total Cost of Ownership (TCO) of hardware includes:",
+  "o": [
+   "Only the warranty and AMC fees paid during the asset's life",
+   "Purchase, operation, maintenance, support and disposal costs",
+   "Only the purchase price paid to the vendor at the time of buying",
+   "Only the electricity costs of running the hardware each year"
+  ],
+  "a": 1,
+  "e": "TCO covers all costs over the asset's life.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which pair of licences is compatible for combining code and distributing under GPL?",
+  "o": [
+   "GPL code into a proprietary product",
+   "Apache 2.0 code into a GPLv3 project",
+   "GPLv3 code into an MIT-only product",
+   "Apache 2.0 code into a GPLv2-only project"
+  ],
+  "a": 1,
+  "e": "The FSF considers Apache 2.0 compatible with GPLv3 but not GPLv2.",
+  "m": "5.2"
+ },
+ {
+  "q": "The concept of \"try before you buy\" is associated with:",
+  "o": [
+   "Firmware",
+   "Public domain software",
+   "Shareware",
+   "Copyleft software"
+  ],
+  "a": 2,
+  "e": "Shareware is distributed for evaluation, with payment expected for continued use.",
+  "m": "5.1"
+ },
+ {
+  "q": "An organisation where each employee uses a laptop, phone and home PC to access the server should generally prefer:",
+  "o": [
+   "Device CALs",
+   "User CALs",
+   "Per-core CALs",
+   "OEM licences"
+  ],
+  "a": 1,
+  "e": "User CALs cover one person on any number of devices.",
+  "m": "5.3"
+ },
+ {
+  "q": "Modern BIOS/UEFI firmware is usually stored in:",
+  "o": [
+   "Main system RAM (DDR modules)",
+   "The hard disk's first partition only",
+   "The CPU's L2 and L3 cache",
+   "Flash memory (EEPROM) on the motherboard"
+  ],
+  "a": 3,
+  "e": "Firmware lives in rewritable flash so it can be updated.",
+  "m": "5.5"
+ },
+ {
+  "q": "Under GPL, the \"corresponding source\" means:",
+  "o": [
+   "All source needed to generate, install and run the object code",
+   "Only the compiled binary file that is distributed",
+   "Only the source of the main function of the program",
+   "Only the documentation and user manual of the program"
+  ],
+  "a": 0,
+  "e": "GPL defines corresponding source broadly, including build scripts.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which statement about SaaS licensing is correct?",
+  "o": [
+   "The licence is always perpetual with a single upfront payment",
+   "The customer does not install it locally and pays for access",
+   "The customer receives the complete source code of the service",
+   "SaaS subscriptions never have any storage or usage limits"
+  ],
+  "a": 1,
+  "e": "SaaS delivers access over the internet as a service.",
+  "m": "5.3"
+ },
+ {
+  "q": "If power fails while flashing the BIOS, the most likely risk is:",
+  "o": [
+   "The operating system licence becomes perpetual",
+   "The motherboard may become unbootable (\"bricked\")",
+   "The hard disk is converted to the GPT partition style",
+   "The monitor resolution permanently becomes larger"
+  ],
+  "a": 1,
+  "e": "Interrupted firmware writes can corrupt the firmware.",
+  "m": "5.5"
+ },
+ {
+  "q": "TPM stands for:",
+  "o": [
+   "Trusted Program Manager",
+   "Temporary Partition Map",
+   "Trusted Platform Module",
+   "Total Power Management"
+  ],
+  "a": 2,
+  "e": "TPM = Trusted Platform Module.",
+  "m": "5.5"
+ },
+ {
+  "q": "Maximum disk size theoretically supported by GPT (with 512-byte sectors) is about:",
+  "o": [
+   "2 terabytes",
+   "256 terabytes",
+   "9.4 zettabytes",
+   "16 terabytes"
+  ],
+  "a": 2,
+  "e": "64-bit LBA x 512 bytes is about 9.4 ZB (8 ZiB).",
+  "m": "5.5"
+ },
+ {
+  "q": "Illegal duplication and sale of software with fake packaging that imitates the original is:",
+  "o": [
+   "Freeware sharing",
+   "Softlifting",
+   "Shareware distribution",
+   "Counterfeiting"
+  ],
+  "a": 3,
+  "e": "Counterfeiting reproduces software and packaging to look genuine.",
+  "m": "5.1"
+ },
+ {
+  "q": "Which of these is a strong copyleft licence?",
+  "o": [
+   "GNU GPL",
+   "Apache License 2.0",
+   "BSD 2-Clause",
+   "MIT License"
+  ],
+  "a": 0,
+  "e": "GPL is the classic strong copyleft licence.",
+  "m": "5.2"
+ },
+ {
+  "q": "A computer dealer installing unlicensed copies of software on new PCs to attract buyers is called:",
+  "o": [
+   "Shrinkwrapping",
+   "Hard-disk loading",
+   "Client-server overuse",
+   "Softlifting"
+  ],
+  "a": 1,
+  "e": "Hard-disk loading is pre-installing illegal copies on hardware sold.",
+  "m": "5.1"
+ },
+ {
+  "q": "Booting a computer over the network using a server is done through:",
+  "o": [
+   "POST (Power-On Self-Test)",
+   "CMOS (Complementary Metal Oxide Semiconductor)",
+   "SPDX (Software Package Data Exchange)",
+   "PXE (Preboot Execution Environment)"
+  ],
+  "a": 3,
+  "e": "PXE lets firmware load a boot image from the network.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which is the correct order of the hardware lifecycle?",
+  "o": [
+   "Disposal, procurement, deployment, operation and maintenance, retirement",
+   "Operation and maintenance, disposal, procurement, retirement, deployment",
+   "Deployment, procurement, retirement, disposal, operation and maintenance",
+   "Procurement, deployment, operation and maintenance, retirement, disposal"
+  ],
+  "a": 3,
+  "e": "Assets are acquired, deployed, used and maintained, then retired and disposed.",
+  "m": "5.5"
+ },
+ {
+  "q": "UEFI stands for:",
+  "o": [
+   "Unified Extensible Firmware Interface",
+   "Unified Electronic File Index",
+   "Universal External Firmware Integration",
+   "User Extended Function Interface"
+  ],
+  "a": 0,
+  "e": "UEFI = Unified Extensible Firmware Interface.",
+  "m": "5.5"
+ },
+ {
+  "q": "How many primary partitions can an MBR disk have?",
+  "o": [
+   "128 primary partitions",
+   "2 primary partitions",
+   "4 (or 3 primary + 1 extended)",
+   "Unlimited primary partitions"
+  ],
+  "a": 2,
+  "e": "The MBR partition table has four 16-byte entries.",
+  "m": "5.5"
+ },
+ {
+  "q": "A startup wants maximum freedom to build closed-source products from a library and also wants explicit patent protection. Which licence on that library suits it best?",
+  "o": [
+   "Apache License 2.0",
+   "The MIT License",
+   "GNU AGPL version 3",
+   "GNU GPL version 3"
+  ],
+  "a": 0,
+  "e": "Apache 2.0 is permissive and adds an explicit patent grant; MIT lacks the patent grant.",
+  "m": "5.2"
+ },
+ {
+  "q": "Firmware-based TPM implementations include:",
+  "o": [
+   "Linux GRUB and Windows bootmgr",
+   "Apache Tomcat and Apache Ant",
+   "Intel PTT and AMD fTPM",
+   "NVIDIA CUDA and AMD ROCm"
+  ],
+  "a": 2,
+  "e": "Intel PTT and AMD fTPM implement TPM 2.0 in firmware.",
+  "m": "5.5"
+ }
+]

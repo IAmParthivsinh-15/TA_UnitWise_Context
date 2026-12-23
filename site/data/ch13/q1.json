@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In 2025, a ministry releases draft rules and invites public comments. How should this be labelled in a current-affairs ledger?",
+  "o": [
+   "Proposed / under consultation",
+   "Operational for all citizens",
+   "Ratified by the Parliament",
+   "In force from the date of release"
+  ],
+  "a": 0,
+  "e": "Draft rules open for comments are only proposals; they become law only after final notification.",
+  "m": "13.1"
+ },
+ {
+  "q": "Which source is most authoritative for confirming the date on which an Indian rule came into force (2024–2026)?",
+  "o": [
+   "A popular technology blog post",
+   "An online encyclopaedia article",
+   "The official Gazette notification",
+   "An expert's social-media thread"
+  ],
+  "a": 2,
+  "e": "The Gazette notification legally fixes the commencement date; other sources only report it.",
+  "m": "13.1"
+ },
+ {
+  "q": "A country signed an international treaty in 2024 but has not ratified it. Which statement is correct?",
+  "o": [
+   "The treaty automatically enters into force for it",
+   "It must leave the treaty organisation within a year",
+   "It has shown intent but is not yet legally bound as a party",
+   "It is fully bound as a party from the date it signed"
+  ],
+  "a": 2,
+  "e": "Signature shows intent; a state becomes a party bound by the treaty only after ratification.",
+  "m": "13.1"
+ },
+ {
+  "q": "The Union Cabinet approved a semiconductor fab in 2024. What does this approval alone establish?",
+  "o": [
+   "The project and its incentives were sanctioned; production has not necessarily started",
+   "Chips from the fab are already being sold commercially in the Indian domestic market",
+   "The plant is fully operational and exporting finished wafers to customers abroad",
+   "The fab has already completed equipment installation, qualification and yield ramp-up"
+  ],
+  "a": 0,
+  "e": "Approval is not production; projects move through construction, installation and qualification first.",
+  "m": "13.1"
+ },
+ {
+  "q": "Only some sections of India's Telecommunications Act, 2023 were brought into force on 26 June 2024. This is an example of:",
+  "o": [
+   "Repeal of the Act",
+   "A pilot project",
+   "Treaty ratification",
+   "Phased commencement"
+  ],
+  "a": 3,
+  "e": "Indian Acts often commence section-wise through separate notifications.",
+  "m": "13.1"
+ },
+ {
+  "q": "A declaration adopted at a global AI summit between 2024 and 2026 is generally:",
+  "o": [
+   "A binding treaty enforceable in international courts",
+   "A domestic law of the country hosting the summit",
+   "An ISO technical standard with certification rules",
+   "A political commitment that is not legally binding"
+  ],
+  "a": 3,
+  "e": "Summit declarations (Bletchley, Seoul, Paris, New Delhi) are voluntary political statements.",
+  "m": "13.1"
+ },
+ {
+  "q": "Which of the following 2024 events is best classified as a 'standard publication'?",
+  "o": [
+   "Cabinet approving the IndiaAI Mission in March 2024",
+   "NIST releasing FIPS 203 in August 2024",
+   "The UN General Assembly's AI resolution in March 2024",
+   "The AI Seoul Summit in May 2024"
+  ],
+  "a": 1,
+  "e": "FIPS 203 is a published technical standard; the others are a funding approval, a summit and a resolution.",
+  "m": "13.1"
+ },
+ {
+  "q": "A university demonstrates a 6G testbed in 2025. The correct status label is:",
+  "o": [
+   "Research / pilot",
+   "Final ITU standard",
+   "Commercial 6G service",
+   "Spectrum auction"
+  ],
+  "a": 0,
+  "e": "As of 2025–26, 6G is in research and standardisation; demos are not commercial services.",
+  "m": "13.1"
+ },
+ {
+  "q": "For an organisation planning compliance with a new law in 2026, which date matters most?",
+  "o": [
+   "The date of the minister's first press conference",
+   "The commencement (in-force) date of each provision",
+   "The date a newspaper first reported the new law",
+   "The date the draft was first circulated for comment"
+  ],
+  "a": 1,
+  "e": "Obligations apply only from the commencement date notified for each provision.",
+  "m": "13.1"
+ },
+ {
+  "q": "Which of these is NOT a technical standards body?",
+  "o": [
+   "G20",
+   "IETF",
+   "IEEE",
+   "3GPP"
+  ],
+  "a": 0,
+  "e": "G20 is a political and economic forum; IETF, 3GPP and IEEE write technical standards.",
+  "m": "13.1"
+ },
+ {
+  "q": "What outlay did the Union Cabinet approve for the IndiaAI Mission in March 2024?",
+  "o": [
+   "₹76,000.00 crore",
+   "₹1,39,579 crore",
+   "₹10,371.92 crore",
+   "₹6,003.65 crore"
+  ],
+  "a": 2,
+  "e": "IndiaAI Mission was approved on 7 March 2024 with ₹10,371.92 crore over five years.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which ministry is the nodal ministry for the IndiaAI Mission (approved 2024)?",
+  "o": [
+   "Ministry of Electronics and Information Technology",
+   "Ministry of Education (Higher Education)",
+   "Department of Telecommunications, Ministry of Communications",
+   "Department of Science and Technology"
+  ],
+  "a": 0,
+  "e": "IndiaAI is run by MeitY through the IndiaAI Independent Business Division of Digital India Corporation.",
+  "m": "13.2"
+ },
+ {
+  "q": "AIKosh, launched under the IndiaAI Mission in 2025, is mainly a:",
+  "o": [
+   "Law fixing liability for AI harms",
+   "Platform for datasets and AI models",
+   "Venture fund for AI startups only",
+   "Plant for manufacturing AI GPUs"
+  ],
+  "a": 1,
+  "e": "AIKosh is the IndiaAI Datasets Platform pillar, giving access to datasets and models.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which of the following is NOT one of the pillars of the IndiaAI Mission approved in 2024?",
+  "o": [
+   "FutureSkills",
+   "Startup Financing",
+   "Safe & Trusted AI",
+   "National Quantum Hubs"
+  ],
+  "a": 3,
+  "e": "Quantum hubs belong to the National Quantum Mission, not IndiaAI.",
+  "m": "13.2"
+ },
+ {
+  "q": "On which date did the EU Artificial Intelligence Act enter into force?",
+  "o": [
+   "1 August 2024",
+   "12 July 2024",
+   "2 February 2025",
+   "13 March 2024"
+  ],
+  "a": 0,
+  "e": "It was published on 12 July 2024 and entered into force 20 days later, on 1 August 2024.",
+  "m": "13.2"
+ },
+ {
+  "q": "From which date did the EU AI Act's prohibitions on unacceptable-risk AI start to apply?",
+  "o": [
+   "2 August 2026",
+   "1 August 2024",
+   "2 August 2027",
+   "2 February 2025"
+  ],
+  "a": 3,
+  "e": "Prohibitions and AI-literacy duties applied six months after entry into force, on 2 February 2025.",
+  "m": "13.2"
+ },
+ {
+  "q": "Under the EU AI Act, obligations for general-purpose AI (GPAI) model providers began to apply on:",
+  "o": [
+   "2 December 2027",
+   "2 February 2025",
+   "2 August 2025",
+   "1 August 2024"
+  ],
+  "a": 2,
+  "e": "GPAI duties, governance and penalty provisions applied from 2 August 2025.",
+  "m": "13.2"
+ },
+ {
+  "q": "What is the maximum fine for using a prohibited AI practice under the EU AI Act (2024)?",
+  "o": [
+   "€35 million or 7% of global annual turnover",
+   "€10 million or 2% of global annual turnover",
+   "€20 million or 4% of global annual turnover",
+   "€50 million or 10% of global annual turnover"
+  ],
+  "a": 0,
+  "e": "The top tier of fines is €35 million or 7% of worldwide turnover, whichever is higher.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which AI practice is banned outright under the EU AI Act (prohibitions applying from 2025)?",
+  "o": [
+   "Recommendation systems that suggest movies to viewers",
+   "Social scoring of people by public or private actors",
+   "AI opponents and characters inside commercial video games",
+   "AI-based e-mail spam filtering used by service providers"
+  ],
+  "a": 1,
+  "e": "Social scoring is an 'unacceptable risk'; spam filters and games are minimal risk.",
+  "m": "13.2"
+ },
+ {
+  "q": "After the EU's 'Digital Omnibus on AI' adopted in 2026, from when do obligations for stand-alone Annex III high-risk AI systems apply?",
+  "o": [
+   "2 August 2026",
+   "1 January 2030",
+   "2 December 2027",
+   "2 February 2025"
+  ],
+  "a": 2,
+  "e": "The 2026 Omnibus moved Annex III high-risk obligations from August 2026 to 2 December 2027.",
+  "m": "13.2"
+ },
+ {
+  "q": "Under the 2026 EU Digital Omnibus on AI, high-risk AI embedded in products covered by Annex I legislation must comply from:",
+  "o": [
+   "2 December 2027",
+   "2 August 2025",
+   "2 August 2026",
+   "2 August 2028"
+  ],
+  "a": 3,
+  "e": "Annex I (product-embedded) high-risk obligations were pushed to 2 August 2028.",
+  "m": "13.2"
+ },
+ {
+  "q": "Why did the EU delay high-risk AI obligations through the Digital Omnibus in 2026?",
+  "o": [
+   "Harmonised standards and compliance guidance were not ready in time",
+   "The AI Act was repealed by the European Parliament and Council in 2026",
+   "A new UN treaty on AI overrode the EU's internal AI law for member states",
+   "General-purpose AI models were removed from the AI Act's scope entirely"
+  ],
+  "a": 0,
+  "e": "Lawmakers accepted that high-risk rules could not work without standards and guidance in place.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which EU body, set up under the AI Act (2024), supervises general-purpose AI models at EU level?",
+  "o": [
+   "The AI Office",
+   "Europol",
+   "ENISA",
+   "The European Data Protection Board"
+  ],
+  "a": 0,
+  "e": "The European Commission's AI Office oversees GPAI models; national authorities handle most other enforcement.",
+  "m": "13.2"
+ },
+ {
+  "q": "Why is the Council of Europe Framework Convention on AI, adopted on 17 May 2024, significant?",
+  "o": [
+   "It is a non-binding UN General Assembly resolution on AI governance",
+   "It is the first legally binding international treaty on AI",
+   "It is a voluntary code of conduct signed by leading AI companies",
+   "It is the European Union's internal AI regulation for all member states"
+  ],
+  "a": 1,
+  "e": "CETS No. 225 is the first binding international AI treaty, open to non-European states too.",
+  "m": "13.2"
+ },
+ {
+  "q": "In which city was the Council of Europe AI Convention opened for signature in September 2024?",
+  "o": [
+   "Geneva",
+   "Vilnius",
+   "Brussels",
+   "Strasbourg"
+  ],
+  "a": 1,
+  "e": "It opened for signature on 5 September 2024 in Vilnius, Lithuania.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which of these signed the Council of Europe Framework Convention on AI when it opened for signature in September 2024?",
+  "o": [
+   "Russian Federation",
+   "China",
+   "India",
+   "United States"
+  ],
+  "a": 3,
+  "e": "The US, UK, EU and several others signed on 5 September 2024; India did not.",
+  "m": "13.2"
+ },
+ {
+  "q": "The first global AI Safety Summit (November 2023), which produced the Bletchley Declaration, was held in:",
+  "o": [
+   "United Kingdom",
+   "India",
+   "France",
+   "South Korea"
+  ],
+  "a": 0,
+  "e": "It was held at Bletchley Park, UK, on 1–2 November 2023.",
+  "m": "13.2"
+ },
+ {
+  "q": "The AI Seoul Summit of May 2024 was co-hosted by:",
+  "o": [
+   "South Korea and Japan",
+   "United States and Canada",
+   "France and India",
+   "South Korea and the United Kingdom"
+  ],
+  "a": 3,
+  "e": "Seoul (21–22 May 2024) was co-hosted by the Republic of Korea and the UK, continuing the Bletchley process.",
+  "m": "13.2"
+ },
+ {
+  "q": "Who made the 'Frontier AI Safety Commitments' announced at the AI Seoul Summit in 2024?",
+  "o": [
+   "National parliaments",
+   "Leading AI companies",
+   "G20 finance ministers",
+   "ITU member states"
+  ],
+  "a": 1,
+  "e": "Frontier AI developers voluntarily committed to publish safety frameworks and manage severe risks.",
+  "m": "13.2"
+ },
+ {
+  "q": "The AI Action Summit held in Paris in February 2025 was co-chaired by France and:",
+  "o": [
+   "Canada",
+   "India",
+   "United States",
+   "United Kingdom"
+  ],
+  "a": 1,
+  "e": "Prime Minister Modi co-chaired the 10–11 February 2025 Paris summit with President Macron.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which two countries did not sign the final statement of the Paris AI Action Summit in February 2025?",
+  "o": [
+   "India and France",
+   "China and India",
+   "United States and United Kingdom",
+   "Germany and Japan"
+  ],
+  "a": 2,
+  "e": "The US and UK declined to sign the statement on inclusive and sustainable AI.",
+  "m": "13.2"
+ },
+ {
+  "q": "In which city was the India AI Impact Summit held in February 2026?",
+  "o": [
+   "Bengaluru",
+   "New Delhi",
+   "Mumbai",
+   "Gandhinagar"
+  ],
+  "a": 1,
+  "e": "The summit was held in New Delhi in February 2026.",
+  "m": "13.2"
+ },
+ {
+  "q": "What was the main outcome document of the India AI Impact Summit 2026?",
+  "o": [
+   "Bletchley Declaration on AI Safety",
+   "Global Digital Compact of the UN",
+   "Hiroshima AI Process Code of Conduct",
+   "New Delhi Declaration on AI Impact"
+  ],
+  "a": 3,
+  "e": "Around 88 countries and organisations endorsed the New Delhi Declaration on AI Impact.",
+  "m": "13.2"
+ },
+ {
+  "q": "What were the three guiding 'Sutras' of the India AI Impact Summit 2026?",
+  "o": [
+   "Trust, Safety, Security",
+   "Compute, Data, Talent",
+   "Innovation, Inclusion, Investment",
+   "People, Planet, Progress"
+  ],
+  "a": 3,
+  "e": "The summit was framed around People, Planet and Progress, with working tracks called Chakras.",
+  "m": "13.2"
+ },
+ {
+  "q": "What is the legal character of the New Delhi Declaration adopted at the AI Impact Summit in February 2026?",
+  "o": [
+   "Non-binding political declaration",
+   "Act of the Indian Parliament",
+   "Binding international treaty",
+   "Regulation directly applicable in the EU"
+  ],
+  "a": 0,
+  "e": "Like earlier summit declarations, it contains voluntary commitments only.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which country announced it will host the next global AI summit in 2027, after India's 2026 summit?",
+  "o": [
+   "Brazil",
+   "United Kingdom",
+   "Switzerland",
+   "Japan"
+  ],
+  "a": 2,
+  "e": "Switzerland announced it will host the summit in Geneva in 2027.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which is the correct chronological order of the global AI summit series (2023–2026)?",
+  "o": [
+   "Seoul → Bletchley → Paris → New Delhi",
+   "Paris → Seoul → Bletchley → New Delhi",
+   "Bletchley → Seoul → Paris → New Delhi",
+   "Bletchley → Paris → Seoul → New Delhi"
+  ],
+  "a": 2,
+  "e": "Bletchley (Nov 2023), Seoul (May 2024), Paris (Feb 2025), New Delhi (Feb 2026).",
+  "m": "13.2"
+ },
+ {
+  "q": "The UN General Assembly's first resolution on safe, secure and trustworthy AI, adopted in March 2024, was led by:",
+  "o": [
+   "European Union",
+   "United States",
+   "China",
+   "India"
+  ],
+  "a": 1,
+  "e": "The US-led resolution was adopted without a vote on 21 March 2024.",
+  "m": "13.2"
+ },
+ {
+  "q": "The UN Global Digital Compact, adopted in September 2024, forms an annex to the:",
+  "o": [
+   "Pact for the Future",
+   "Budapest Convention",
+   "Paris Agreement",
+   "Tunis Agenda"
+  ],
+  "a": 0,
+  "e": "It was adopted at the Summit of the Future on 22 September 2024 as an annex to the Pact for the Future.",
+  "m": "13.2"
+ },
+ {
+  "q": "What did the UN General Assembly create through its resolution of August 2025 on AI?",
+  "o": [
+   "An Independent International Scientific Panel on AI and a Global Dialogue on AI Governance",
+   "A binding global AI treaty that must be ratified by all 193 UN member states",
+   "A UN-owned frontier AI model to be shared free of cost with developing countries",
+   "A UN AI regulator empowered to fine companies that break global AI rules worldwide"
+  ],
+  "a": 0,
+  "e": "The panel gives scientific assessments; the Dialogue is a forum for governments and stakeholders.",
+  "m": "13.2"
+ },
+ {
+  "q": "How many experts did the UN General Assembly appoint to the Independent International Scientific Panel on AI in February 2026?",
+  "o": [
+   "100",
+   "193",
+   "40",
+   "15"
+  ],
+  "a": 2,
+  "e": "40 members were appointed on 12 February 2026 for a term ending in February 2029.",
+  "m": "13.2"
+ },
+ {
+  "q": "In which year did UNESCO member states adopt the Recommendation on the Ethics of Artificial Intelligence?",
+  "o": [
+   "2023",
+   "2016",
+   "2021",
+   "2019"
+  ],
+  "a": 2,
+  "e": "UNESCO adopted it in November 2021; it is the first global standard on AI ethics.",
+  "m": "13.2"
+ },
+ {
+  "q": "The OECD AI Principles, first adopted in 2019, were revised in:",
+  "o": [
+   "2024",
+   "2026",
+   "2021",
+   "2022"
+  ],
+  "a": 0,
+  "e": "The OECD updated its AI Principles in May 2024 to address generative AI and other developments.",
+  "m": "13.2"
+ },
+ {
+  "q": "What did the G7 Hiroshima AI Process produce in October 2023?",
+  "o": [
+   "The EU Artificial Intelligence Act with its risk-based rules for AI providers",
+   "A permanent G7 AI regulator with powers to license all frontier AI developers",
+   "International Guiding Principles and a voluntary Code of Conduct for advanced AI developers",
+   "A binding AI treaty that requires ratification by every G7 member's parliament"
+  ],
+  "a": 2,
+  "e": "The Hiroshima instruments are voluntary, not domestic law.",
+  "m": "13.2"
+ },
+ {
+  "q": "What approach do the India AI Governance Guidelines released by MeitY in November 2025 take?",
+  "o": [
+   "Ban all general-purpose AI models until a new national AI regulator is created",
+   "Enact an EU-style comprehensive AI Act immediately with risk tiers and heavy fines",
+   "Require a government licence before any AI model is trained or deployed in India",
+   "Rely on existing laws with targeted amendments instead of a new standalone AI law for now"
+  ],
+  "a": 3,
+  "e": "The guidelines favour a light-touch, principle-based approach using existing legal frameworks.",
+  "m": "13.2"
+ },
+ {
+  "q": "In February 2025, the UK's AI Safety Institute was renamed the:",
+  "o": [
+   "Frontier AI Agency",
+   "AI Security Institute",
+   "AI Standards Institute",
+   "Alan Turing Institute"
+  ],
+  "a": 1,
+  "e": "The renaming signalled a sharper focus on security risks such as misuse.",
+  "m": "13.2"
+ },
+ {
+  "q": "Roughly how many GPUs had been onboarded on the IndiaAI subsidised compute portal by 2025–26?",
+  "o": [
+   "About 10 lakh GPUs",
+   "More than 38,000",
+   "Exactly 500 GPUs",
+   "About 1,000 GPUs"
+  ],
+  "a": 1,
+  "e": "Government releases report over 38,000 GPUs from empanelled providers.",
+  "m": "13.2"
+ },
+ {
+  "q": "Which Indian company was among those whose sovereign AI models were launched at the India AI Impact Summit in February 2026?",
+  "o": [
+   "Anthropic",
+   "Sarvam AI",
+   "Mistral AI",
+   "OpenAI"
+  ],
+  "a": 1,
+  "e": "PIB reported models from Sarvam AI, BharatGen and Gnani launched at the summit.",
+  "m": "13.2"
+ },
+ {
+  "q": "In AI safety, 'red-teaming' a model means:",
+  "o": [
+   "Deliberately probing it to uncover harmful or unsafe behaviour",
+   "Encrypting its weights so attackers cannot copy them",
+   "Obtaining an ISO certificate before its public release",
+   "Training it only on images that are coloured red"
+  ],
+  "a": 0,
+  "e": "Red-teaming is adversarial testing before and after deployment.",
+  "m": "13.2"
+ },
+ {
+  "q": "What is the main purpose of watermarking and content-provenance tools for AI output?",
+  "o": [
+   "To improve model accuracy on benchmarks",
+   "To speed up model inference on GPUs",
+   "To help identify AI-generated or altered content",
+   "To compress model weights for phones"
+  ],
+  "a": 2,
+  "e": "Provenance and watermarks support labelling of synthetic content and fight deepfakes.",
+  "m": "13.2"
+ }
+]

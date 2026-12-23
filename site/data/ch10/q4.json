@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The Supreme Court declared the right to privacy a fundamental right in:",
+  "o": [
+   "Justice K.S. Puttaswamy v. Union of India (2017)",
+   "Maneka Gandhi v. Union of India (1978)",
+   "Kesavananda Bharati v. State of Kerala (1973)",
+   "Shreya Singhal v. Union of India (2015)"
+  ],
+  "a": 0,
+  "e": "A nine-judge bench in Puttaswamy (2017) held privacy to be a fundamental right.",
+  "m": "10.8"
+ },
+ {
+  "q": "The correct sequence in a grievance redressal lifecycle is:",
+  "o": [
+   "Register → Acknowledge → Assign → Resolve → Feedback",
+   "Resolve → Register → Assign → Acknowledge → Feedback",
+   "Assign → Appeal → Register → Resolve → Acknowledge",
+   "Acknowledge → Resolve → Register → Assign → Feedback"
+  ],
+  "a": 0,
+  "e": "The grievance is first registered and acknowledged, then assigned and resolved, with appeal and feedback at the end.",
+  "m": "10.4"
+ },
+ {
+  "q": "In COBIT 2019, APO stands for:",
+  "o": [
+   "Assess, Plan and Optimise",
+   "Acquire, Process and Operate",
+   "Analyse, Prepare and Organise",
+   "Align, Plan and Organise"
+  ],
+  "a": 3,
+  "e": "APO = Align, Plan and Organise.",
+  "m": "10.5"
+ },
+ {
+  "q": "Designing government services around events such as birth, marriage or retirement is called the:",
+  "o": [
+   "Waterfall approach",
+   "Top-down approach",
+   "Departmental silo approach",
+   "Life-event approach"
+  ],
+  "a": 3,
+  "e": "Life-event bundling hides departmental boundaries from citizens.",
+  "m": "10.6"
+ },
+ {
+  "q": "MyGov, the citizen engagement platform of the Government of India, was launched in:",
+  "o": [
+   "2014",
+   "2019",
+   "2016",
+   "2010"
+  ],
+  "a": 0,
+  "e": "MyGov was launched on 26 July 2014.",
+  "m": "10.1"
+ },
+ {
+  "q": "An online marketplace where individuals sell used goods to other individuals is:",
+  "o": [
+   "C2C",
+   "B2G",
+   "G2C",
+   "G2E"
+  ],
+  "a": 0,
+  "e": "Consumer-to-consumer trade is C2C.",
+  "m": "10.2"
+ },
+ {
+  "q": "The basic difference between governance and management is that governance:",
+  "o": [
+   "Is done only by external vendors, while management is done in-house",
+   "Evaluates, directs and monitors; management plans, builds and runs",
+   "Runs daily IT operations, while management only approves budgets",
+   "Writes program code, while management evaluates and directs it"
+  ],
+  "a": 1,
+  "e": "Governance sets direction. Management executes within it.",
+  "m": "10.5"
+ },
+ {
+  "q": "An agreement between the IT service provider and an internal support group of the same organisation is called:",
+  "o": [
+   "Service Level Agreement (SLA)",
+   "Operational Level Agreement (OLA)",
+   "Underpinning Contract (UC)",
+   "Memorandum of Understanding with a citizen"
+  ],
+  "a": 1,
+  "e": "An OLA is internal. An SLA is with the customer. A UC is with an external supplier.",
+  "m": "10.5"
+ },
+ {
+  "q": "API stands for:",
+  "o": [
+   "Application Protocol Internet",
+   "Applied Program Integration",
+   "Automated Process Interconnect",
+   "Application Programming Interface"
+  ],
+  "a": 3,
+  "e": "API = Application Programming Interface.",
+  "m": "10.3"
+ },
+ {
+  "q": "A private online retailer selling mobile phones to customers is an example of:",
+  "o": [
+   "G2C",
+   "B2B",
+   "B2C",
+   "G2B"
+  ],
+  "a": 2,
+  "e": "Business selling to consumers is B2C. Government is not a party.",
+  "m": "10.2"
+ },
+ {
+  "q": "Deleting personal data once the purpose is served, unless the law requires retention, reflects:",
+  "o": [
+   "Data maximisation",
+   "Open access",
+   "Storage (retention) limitation",
+   "Semantic interoperability"
+  ],
+  "a": 2,
+  "e": "Data should not be kept longer than necessary.",
+  "m": "10.8"
+ },
+ {
+  "q": "Electronic movement of files between two government departments through e-Office is an example of:",
+  "o": [
+   "G2C",
+   "G2G",
+   "B2C",
+   "G2B"
+  ],
+  "a": 1,
+  "e": "Interaction between government entities is G2G.",
+  "m": "10.2"
+ },
+ {
+  "q": "The governance model in ISO/IEC 38500 is:",
+  "o": [
+   "Identify – Protect – Detect",
+   "Build – Run – Retire",
+   "Plan – Do – Check – Act",
+   "Evaluate – Direct – Monitor"
+  ],
+  "a": 3,
+  "e": "ISO/IEC 38500 uses the Evaluate-Direct-Monitor cycle.",
+  "m": "10.5"
+ },
+ {
+  "q": "The Rapid Assessment System (RAS) of the Government of India is used to:",
+  "o": [
+   "Assess land revenue dues of farmers",
+   "Allocate IP addresses to departments",
+   "Test the speed of government internet",
+   "Collect citizen feedback on e-services"
+  ],
+  "a": 3,
+  "e": "RAS collects feedback (by SMS, e-mail or web) on the quality of government e-services.",
+  "m": "10.4"
+ },
+ {
+  "q": "A UPI payment is authorised by the payer by entering:",
+  "o": [
+   "PAN",
+   "Debit card CVV",
+   "Aadhaar number",
+   "UPI PIN"
+  ],
+  "a": 3,
+  "e": "The UPI PIN acts as the second factor for authorisation.",
+  "m": "10.7"
+ },
+ {
+  "q": "A village's land parcels with their boundaries are best stored in GIS as:",
+  "o": [
+   "Points",
+   "Polygons",
+   "Lines",
+   "Single pixels"
+  ],
+  "a": 1,
+  "e": "Area features with closed boundaries are polygons.",
+  "m": "10.6"
+ },
+ {
+  "q": "Bhashini supports citizen-centric digital services mainly by:",
+  "o": [
+   "Processing and settling UPI payments",
+   "Issuing digital signature certificates",
+   "Hosting official government e-mail",
+   "Indian-language translation and speech tools"
+  ],
+  "a": 3,
+  "e": "Bhashini (National Language Translation Mission) enables multilingual access.",
+  "m": "10.6"
+ },
+ {
+  "q": "iGOT Karmayogi, the online training platform for civil servants, belongs to which model?",
+  "o": [
+   "G2B",
+   "G2E",
+   "G2C",
+   "B2C"
+  ],
+  "a": 1,
+  "e": "Capacity building for government employees is G2E.",
+  "m": "10.2"
+ },
+ {
+  "q": "The first Indian state to enact a Right to Public Services (guarantee of service delivery) law was:",
+  "o": [
+   "Punjab",
+   "Gujarat",
+   "Madhya Pradesh",
+   "Kerala"
+  ],
+  "a": 2,
+  "e": "Madhya Pradesh enacted the Lok Sewaon Ke Pradan Ki Guarantee Adhiniyam in 2010.",
+  "m": "10.4"
+ },
+ {
+  "q": "Gujarat's IFMS (Integrated Financial Management System), used by treasury and departments for budget and bills, is mainly:",
+  "o": [
+   "G2G",
+   "G2B",
+   "C2C",
+   "B2C"
+  ],
+  "a": 0,
+  "e": "IFMS supports government financial operations between departments and treasury, so it is G2G.",
+  "m": "10.2"
+ },
+ {
+  "q": "NPCI was set up as an umbrella organisation for retail payments by:",
+  "o": [
+   "SEBI and the National Stock Exchange",
+   "MeitY and the UIDAI jointly",
+   "RBI and the Indian Banks' Association",
+   "Ministry of Finance and NABARD jointly"
+  ],
+  "a": 2,
+  "e": "NPCI was set up in 2008 by RBI and IBA under the Payment and Settlement Systems Act, 2007.",
+  "m": "10.7"
+ },
+ {
+  "q": "AePS stands for:",
+  "o": [
+   "All-India e-Payment Scheme",
+   "Aadhaar Enabled Payment System",
+   "Aadhaar e-Pension Service",
+   "Automated Electronic Payment Service"
+  ],
+  "a": 1,
+  "e": "AePS = Aadhaar Enabled Payment System, operated by NPCI.",
+  "m": "10.7"
+ },
+ {
+  "q": "The nodal ministry for the Smart Cities Mission is:",
+  "o": [
+   "Ministry of Housing and Urban Affairs",
+   "Ministry of Electronics and Information Technology",
+   "Ministry of Rural Development and Land Records",
+   "Ministry of Panchayati Raj and Rural Affairs"
+  ],
+  "a": 0,
+  "e": "MoHUA runs the Smart Cities Mission.",
+  "m": "10.6"
+ },
+ {
+  "q": "The four common views of an enterprise architecture are:",
+  "o": [
+   "Legal, Social, Political and Economic",
+   "Business, Data, Application and Technology",
+   "Front office, Back office, Canteen and Garage",
+   "Input, Output, Storage and Process"
+  ],
+  "a": 1,
+  "e": "EA traditionally has business, data, application and technology architectures.",
+  "m": "10.9"
+ },
+ {
+  "q": "Checking whether an applicant's income is below a scheme's limit is an example of:",
+  "o": [
+   "Authentication",
+   "Eligibility verification",
+   "Identity proofing",
+   "Encryption"
+  ],
+  "a": 1,
+  "e": "Eligibility checks whether the person qualifies for the benefit, not who they are.",
+  "m": "10.4"
+ },
+ {
+  "q": "IndEA is BEST described as:",
+  "o": [
+   "A mobile app for citizens to apply for services",
+   "A national data centre located in New Delhi",
+   "A payment gateway for government fee collection",
+   "A reference architecture framework for government"
+  ],
+  "a": 3,
+  "e": "IndEA is an architecture framework, not a product.",
+  "m": "10.9"
+ },
+ {
+  "q": "Which of the following is NOT one of the UNESCAP characteristics of good governance?",
+  "o": [
+   "Equity and inclusiveness",
+   "Consensus orientation",
+   "Rule of law",
+   "Centralisation"
+  ],
+  "a": 3,
+  "e": "Centralisation is not a good-governance characteristic. The other three are.",
+  "m": "10.1"
+ },
+ {
+  "q": "Skill India Digital Hub (SIDH) is associated with:",
+  "o": [
+   "Ministry of Culture",
+   "Ministry of Road Transport",
+   "Ministry of Skill Development",
+   "Ministry of Agriculture"
+  ],
+  "a": 2,
+  "e": "SIDH, launched in 2023 by MSDE, is a digital platform for skilling and job linkages.",
+  "m": "10.6"
+ },
+ {
+  "q": "A major problem that enterprise architecture frameworks such as IndEA aim to reduce is:",
+  "o": [
+   "Too many citizens using online services at once",
+   "Siloed, duplicated systems that cannot share data",
+   "Internet speeds in government offices being too high",
+   "Departments adopting open standards and open APIs"
+  ],
+  "a": 1,
+  "e": "EA reduces silos and duplication by promoting reuse and integration.",
+  "m": "10.9"
+ },
+ {
+  "q": "HTTP status 401 indicates:",
+  "o": [
+   "The request lacks valid authentication",
+   "The user is authenticated but not allowed",
+   "The requested resource was found and returned",
+   "The server crashed while processing it"
+  ],
+  "a": 0,
+  "e": "401 Unauthorized means not authenticated. 403 Forbidden means authenticated but not permitted.",
+  "m": "10.3"
+ },
+ {
+  "q": "An authenticated department user tries to access an API resource for which it has no permission. The correct HTTP response is:",
+  "o": [
+   "401 Unauthorized",
+   "201 Created",
+   "403 Forbidden",
+   "200 OK"
+  ],
+  "a": 2,
+  "e": "403 is used when the identity is known but access is not allowed.",
+  "m": "10.3"
+ },
+ {
+  "q": "MDDS standards for e-Governance were notified by the Government of India (DeitY) in:",
+  "o": [
+   "2002",
+   "2011",
+   "2021",
+   "2016"
+  ],
+  "a": 1,
+  "e": "The MDDS demographic standards were notified in 2011.",
+  "m": "10.9"
+ },
+ {
+  "q": "How many pillars does the Digital India programme have?",
+  "o": [
+   "12",
+   "9",
+   "7",
+   "3"
+  ],
+  "a": 1,
+  "e": "Digital India has 9 pillars and 3 vision areas.",
+  "m": "10.7"
+ },
+ {
+  "q": "Documents issued through DigiLocker are legally treated at par with original physical documents under rules framed under the:",
+  "o": [
+   "Right to Information Act, 2005",
+   "Aadhaar Act, 2016",
+   "Information Technology Act, 2000",
+   "Indian Evidence Act only, with no IT rules"
+  ],
+  "a": 2,
+  "e": "The IT (Digital Locker) Rules, 2016 (amended 2017) under the IT Act give issued documents this status.",
+  "m": "10.7"
+ },
+ {
+  "q": "Aligning business processes, roles and responsibilities between departments so that a joint service works is:",
+  "o": [
+   "Syntactic interoperability",
+   "Semantic interoperability",
+   "Organisational interoperability",
+   "Technical interoperability"
+  ],
+  "a": 2,
+  "e": "Organisational interoperability aligns processes and responsibilities across organisations.",
+  "m": "10.3"
+ },
+ {
+  "q": "SWAGAT in Gujarat stands for:",
+  "o": [
+   "Service Window for All Gujarat Applicants and Taxpayers",
+   "State Wide Attention on Grievances by Application of Technology",
+   "Single Window Application for Government Applications and Tenders",
+   "State Web Application for Grievance and Tracking"
+  ],
+  "a": 1,
+  "e": "SWAGAT = State Wide Attention on Grievances by Application of Technology.",
+  "m": "10.4"
+ },
+ {
+  "q": "The adjudicating body established under the DPDP Act, 2023 is the:",
+  "o": [
+   "Data Protection Authority of India",
+   "National Privacy Commission",
+   "Cyber Appellate Tribunal only",
+   "Data Protection Board of India"
+  ],
+  "a": 3,
+  "e": "The Act creates the Data Protection Board of India.",
+  "m": "10.8"
+ },
+ {
+  "q": "Limiting the number of API calls a client can make per minute is called:",
+  "o": [
+   "Caching",
+   "Serialization",
+   "Throttling",
+   "Tokenization"
+  ],
+  "a": 2,
+  "e": "Throttling (rate limiting) protects back-end services from overload and abuse.",
+  "m": "10.3"
+ },
+ {
+  "q": "Offering UPI through USSD (*99#) and feature-phone options is an example of designing for:",
+  "o": [
+   "Only serving government employees",
+   "Only high-income users with new phones",
+   "People without smartphones or mobile data",
+   "Only foreign nationals visiting India"
+  ],
+  "a": 2,
+  "e": "Feature-phone channels reduce exclusion caused by device or connectivity gaps.",
+  "m": "10.8"
+ },
+ {
+  "q": "Online booking of a government guest house by a private tourist is:",
+  "o": [
+   "B2B",
+   "G2C",
+   "G2E",
+   "G2G"
+  ],
+  "a": 1,
+  "e": "A government service used by a member of the public is G2C.",
+  "m": "10.2"
+ },
+ {
+  "q": "Which is NOT a dimension of the digital divide?",
+  "o": [
+   "Language and literacy",
+   "Server room temperature",
+   "Connectivity and geography",
+   "Device and affordability"
+  ],
+  "a": 1,
+  "e": "The digital divide concerns citizens' access, skills, language, cost and location.",
+  "m": "10.8"
+ },
+ {
+  "q": "The 11th Report of the Second Administrative Reforms Commission (2008) was titled:",
+  "o": [
+   "Promoting e-Governance – The SMART Way Forward",
+   "Citizen Centric Administration",
+   "Ethics in Governance",
+   "Right to Information – Master Key to Good Governance"
+  ],
+  "a": 0,
+  "e": "The 2nd ARC's 11th Report dealt with e-Governance and was titled 'Promoting e-Governance – The SMART Way Forward'.",
+  "m": "10.1"
+ },
+ {
+  "q": "Using data collected for scholarship processing to send political messages violates the principle of:",
+  "o": [
+   "Accessibility",
+   "Purpose limitation",
+   "Data accuracy",
+   "Storage security"
+  ],
+  "a": 1,
+  "e": "Data must be used only for the purpose for which it was collected.",
+  "m": "10.8"
+ },
+ {
+  "q": "Turnaround time (TAT) in service delivery measures:",
+  "o": [
+   "Number of staff in a department",
+   "Number of servers in a data centre",
+   "Time from application to delivery",
+   "Total fee revenue collected"
+  ],
+  "a": 2,
+  "e": "TAT measures speed of delivery.",
+  "m": "10.4"
+ },
+ {
+  "q": "The e-Shram portal, launched in 2021, creates a national database of:",
+  "o": [
+   "Unorganised workers",
+   "Registered companies",
+   "University students",
+   "Government employees"
+  ],
+  "a": 0,
+  "e": "e-Shram registers unorganised workers and gives each a UAN.",
+  "m": "10.6"
+ },
+ {
+  "q": "In the acronym SMART governance, the letter 'M' stands for:",
+  "o": [
+   "Measurable",
+   "Moral",
+   "Modern",
+   "Mobile"
+  ],
+  "a": 1,
+  "e": "SMART = Simple, Moral, Accountable, Responsive and Transparent.",
+  "m": "10.1"
+ },
+ {
+  "q": "How many cities were selected under the Smart Cities Mission?",
+  "o": [
+   "100",
+   "500",
+   "50",
+   "75"
+  ],
+  "a": 0,
+  "e": "100 cities were selected through the Smart City Challenge.",
+  "m": "10.6"
+ },
+ {
+  "q": "ServicePlus is BEST described as:",
+  "o": [
+   "A biometric enrolment device",
+   "A configurable e-service delivery framework",
+   "A satellite navigation system",
+   "A national retail payment switch"
+  ],
+  "a": 1,
+  "e": "ServicePlus lets states configure online services without fresh coding.",
+  "m": "10.9"
+ },
+ {
+  "q": "Which is one of the seven components of a governance system in COBIT 2019?",
+  "o": [
+   "Office furniture and fixtures",
+   "Marketing and advertising budget",
+   "Share price of the enterprise",
+   "Culture, ethics and behaviour"
+  ],
+  "a": 3,
+  "e": "The components include processes, organisational structures, policies, information, culture/ethics/behaviour, people/skills, and services/infrastructure/applications.",
+  "m": "10.5"
+ },
+ {
+  "q": "Managing incidents and service requests in COBIT 2019 falls under which domain?",
+  "o": [
+   "EDM",
+   "DSS",
+   "BAI",
+   "APO"
+  ],
+  "a": 1,
+  "e": "Deliver, Service and Support covers operations such as incidents and problems.",
+  "m": "10.5"
+ }
+]

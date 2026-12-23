@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A DSS that helps a group of officers reach a decision collaboratively is a",
+  "o": [
+   "Transaction Processing System",
+   "Factless fact",
+   "Group DSS (GDSS)",
+   "Data lake"
+  ],
+  "a": 2,
+  "e": "GDSS supports group decision making.",
+  "m": "7.7"
+ },
+ {
+  "q": "Ice-cream sales and drowning incidents both rise in summer. Concluding that ice-cream causes drowning ignores",
+  "o": [
+   "An inadequate sampling frame of beaches",
+   "Lack of standardisation of drowning reports",
+   "Data lineage",
+   "A confounding variable (temperature/season)"
+  ],
+  "a": 3,
+  "e": "A third factor drives both; correlation is not causation.",
+  "m": "7.3"
+ },
+ {
+  "q": "Find the range of 15, 3, 22, 9, 18.",
+  "o": [
+   "19",
+   "15",
+   "7",
+   "22"
+  ],
+  "a": 0,
+  "e": "Range = max - min = 22 - 3 = 19.",
+  "m": "7.3"
+ },
+ {
+  "q": "Last year's rainfall data used for today's flood alert decision mainly lacks",
+  "o": [
+   "Timeliness",
+   "Consistency",
+   "Uniqueness",
+   "Validity"
+  ],
+  "a": 0,
+  "e": "Data that is out of date for the decision lacks timeliness.",
+  "m": "7.1"
+ },
+ {
+  "q": "Forecasting next month's electricity demand using past consumption is",
+  "o": [
+   "Prescriptive analytics",
+   "Descriptive analytics",
+   "Predictive analytics",
+   "Diagnostic analytics"
+  ],
+  "a": 2,
+  "e": "Forecasting future values is predictive analytics.",
+  "m": "7.3"
+ },
+ {
+  "q": "The ultimate goal of extracting useful insights and benefits from Big Data corresponds to",
+  "o": [
+   "Variety",
+   "Value",
+   "Velocity",
+   "Volume"
+  ],
+  "a": 1,
+  "e": "Value is the usefulness derived from data.",
+  "m": "7.8"
+ },
+ {
+  "q": "Data that has been processed and organised so that it has meaning is called",
+  "o": [
+   "Raw data",
+   "Metadata",
+   "Information",
+   "Noise"
+  ],
+  "a": 2,
+  "e": "Information is processed data with context and meaning.",
+  "m": "7.1"
+ },
+ {
+  "q": "A map where districts are shaded according to literacy rate is a",
+  "o": [
+   "Gantt chart",
+   "Choropleth map",
+   "Box plot",
+   "Histogram"
+  ],
+  "a": 1,
+  "e": "Choropleth maps colour regions by a value.",
+  "m": "7.8"
+ },
+ {
+  "q": "In a positively (right) skewed distribution, generally",
+  "o": [
+   "Mean = Median = Mode",
+   "Mean > Median > Mode",
+   "Median > Mean > Mode",
+   "Mode > Median > Mean"
+  ],
+  "a": 1,
+  "e": "The long right tail pulls the mean above the median and mode.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which of the following is an UNSUPERVISED technique?",
+  "o": [
+   "Decision tree classification",
+   "Association rule mining",
+   "Naive Bayes",
+   "Linear regression"
+  ],
+  "a": 1,
+  "e": "Association mining needs no labelled target.",
+  "m": "7.6"
+ },
+ {
+  "q": "Compared with a star schema, a snowflake schema generally offers",
+  "o": [
+   "Less redundancy and storage",
+   "Simpler queries for business users",
+   "Fewer joins",
+   "Denormalised dimensions"
+  ],
+  "a": 0,
+  "e": "Normalising dimensions reduces duplicated data.",
+  "m": "7.5"
+ },
+ {
+  "q": "In a star schema with 4 dimension tables, how many foreign keys does the fact table typically have?",
+  "o": [
+   "1",
+   "8",
+   "2",
+   "4"
+  ],
+  "a": 3,
+  "e": "Each dimension is referenced by one foreign key in the fact table.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which trade-off is CORRECT for the snowflake schema?",
+  "o": [
+   "Speeds up all queries and saves storage at no cost",
+   "Removes the need for a fact table",
+   "Saves storage but increases query complexity",
+   "Increases redundancy but reduces joins"
+  ],
+  "a": 2,
+  "e": "Normalisation lowers redundancy at the cost of extra joins.",
+  "m": "7.5"
+ },
+ {
+  "q": "Before publishing government datasets as open data, personal data should be",
+  "o": [
+   "Deleted from all systems",
+   "Anonymised, with re-identification risk assessed",
+   "Published as is for transparency",
+   "Encrypted and published along with the decryption key"
+  ],
+  "a": 1,
+  "e": "Open data must protect privacy through anonymisation.",
+  "m": "7.8"
+ },
+ {
+  "q": "Which data-quality dimension is violated when a record's mandatory \"District\" field is blank?",
+  "o": [
+   "Uniqueness",
+   "Consistency",
+   "Timeliness",
+   "Completeness"
+  ],
+  "a": 3,
+  "e": "Missing required values reduce completeness.",
+  "m": "7.1"
+ },
+ {
+  "q": "MIS mainly supports which type of decisions?",
+  "o": [
+   "Random decisions",
+   "No decisions",
+   "Structured decisions",
+   "Unstructured decisions only"
+  ],
+  "a": 2,
+  "e": "MIS supports routine, well-defined decisions.",
+  "m": "7.7"
+ },
+ {
+  "q": "The default replication factor in HDFS is",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "5"
+  ],
+  "a": 1,
+  "e": "HDFS stores three copies of each block by default.",
+  "m": "7.8"
+ },
+ {
+  "q": "Mean = 50 and SD = 10. The coefficient of variation is",
+  "o": [
+   "500 percent",
+   "10 percent",
+   "20 percent",
+   "5 percent"
+  ],
+  "a": 2,
+  "e": "CV = SD/Mean x 100 = 10/50 x 100 = 20 percent.",
+  "m": "7.3"
+ },
+ {
+  "q": "Compared with a snowflake schema, a star schema generally offers",
+  "o": [
+   "Less redundancy",
+   "More normalised dimension hierarchies",
+   "More complex design",
+   "Faster queries due to fewer joins"
+  ],
+  "a": 3,
+  "e": "Fewer joins make star schemas faster and simpler.",
+  "m": "7.5"
+ },
+ {
+  "q": "The mean of 5 numbers is 20. If one number 40 is removed, the mean of remaining numbers is",
+  "o": [
+   "20",
+   "16",
+   "15",
+   "25"
+  ],
+  "a": 2,
+  "e": "Total = 100; remove 40 gives 60; 60/4 = 15.",
+  "m": "7.3"
+ },
+ {
+  "q": "How many phases does the EMC Data Analytics Lifecycle have?",
+  "o": [
+   "Seven",
+   "Four",
+   "Five",
+   "Six"
+  ],
+  "a": 3,
+  "e": "EMC lifecycle has six phases ending with Operationalize.",
+  "m": "7.2"
+ },
+ {
+  "q": "Gujarat's CM Dashboard is primarily an example of",
+  "o": [
+   "A programming language",
+   "An OLTP system for booking bus and railway tickets online",
+   "Monitoring department KPIs using data analytics",
+   "A data compression tool"
+  ],
+  "a": 2,
+  "e": "The CM Dashboard tracks performance indicators of departments for review.",
+  "m": "7.2"
+ },
+ {
+  "q": "Dimension tables primarily contain",
+  "o": [
+   "Transaction logs",
+   "Only numeric measures such as amount, quantity and count",
+   "Descriptive attributes such as name, category, location",
+   "Encrypted passwords"
+  ],
+  "a": 2,
+  "e": "Dimensions describe the context of facts.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which Indian law (2023) establishes principles such as consent and purpose limitation for personal data?",
+  "o": [
+   "Information Technology Act 2000 (original text)",
+   "Indian Evidence Act",
+   "Right to Information Act",
+   "Digital Personal Data Protection Act"
+  ],
+  "a": 3,
+  "e": "The DPDP Act 2023 governs processing of digital personal data.",
+  "m": "7.6"
+ },
+ {
+  "q": "A data lake follows",
+  "o": [
+   "Only star schema",
+   "Schema-on-write",
+   "No metadata at all",
+   "Schema-on-read"
+  ],
+  "a": 3,
+  "e": "Structure is applied when data is read for analysis.",
+  "m": "7.8"
+ },
+ {
+  "q": "If every value is multiplied by 3, the standard deviation is",
+  "o": [
+   "Multiplied by 9",
+   "Multiplied by 3",
+   "Divided by 3",
+   "Unchanged"
+  ],
+  "a": 1,
+  "e": "SD scales by the absolute value of the multiplier; variance would be multiplied by 9.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which of the following is an example of structured data in e-Governance?",
+  "o": [
+   "Scanned handwritten applications stored as image files",
+   "Citizen tweets about a scheme",
+   "Land records table with Survey No., Owner, Area columns",
+   "Recorded video of Gram Sabha meetings in the village"
+  ],
+  "a": 2,
+  "e": "A table with defined columns is structured data.",
+  "m": "7.1"
+ },
+ {
+  "q": "Keeping data for a legally prescribed period before disposal is known as",
+  "o": [
+   "Ingestion",
+   "Retention",
+   "Replication",
+   "Aggregation"
+  ],
+  "a": 1,
+  "e": "Retention policies define how long data must be kept.",
+  "m": "7.1"
+ },
+ {
+  "q": "A lift value less than 1 indicates",
+  "o": [
+   "A and B always occur together",
+   "Negative association between A and B",
+   "Strong positive association",
+   "Independence"
+  ],
+  "a": 1,
+  "e": "Lift below 1 means A makes B less likely.",
+  "m": "7.6"
+ },
+ {
+  "q": "Recommending the optimal allocation of ambulances to minimise response time is",
+  "o": [
+   "Prescriptive analytics",
+   "Descriptive analytics",
+   "Diagnostic analytics",
+   "Predictive analytics"
+  ],
+  "a": 0,
+  "e": "Optimisation that recommends actions under constraints is prescriptive.",
+  "m": "7.3"
+ },
+ {
+  "q": "Column names, data types and table schemas are examples of which kind of metadata?",
+  "o": [
+   "Business metadata",
+   "Operational metadata",
+   "Personal metadata",
+   "Technical metadata"
+  ],
+  "a": 3,
+  "e": "Technical metadata describes structure such as schema and data types.",
+  "m": "7.1"
+ },
+ {
+  "q": "Selecting every 10th application from a register after a random start is",
+  "o": [
+   "Cluster sampling",
+   "Systematic sampling",
+   "Convenience sampling",
+   "Stratified sampling"
+  ],
+  "a": 1,
+  "e": "Picking every k-th unit is systematic sampling.",
+  "m": "7.3"
+ },
+ {
+  "q": "Bringing data from source systems into a storage platform is called",
+  "o": [
+   "Data deletion",
+   "Data visualisation",
+   "Data ingestion",
+   "Data archival"
+  ],
+  "a": 2,
+  "e": "Ingestion is the process of importing data into a storage or processing system.",
+  "m": "7.1"
+ },
+ {
+  "q": "Classification is a type of",
+  "o": [
+   "Unsupervised learning",
+   "Data archival",
+   "Supervised learning",
+   "Reinforcement learning only"
+  ],
+  "a": 2,
+  "e": "Classification learns from labelled training data.",
+  "m": "7.6"
+ },
+ {
+  "q": "Which statement about predictive analytics is correct?",
+  "o": [
+   "It never uses historical data, only current-day figures",
+   "It only reports past totals",
+   "It guarantees the exact future outcome if data is large",
+   "It gives probabilities or estimates, not certainty"
+  ],
+  "a": 3,
+  "e": "Predictions carry uncertainty and are based on historical patterns.",
+  "m": "7.3"
+ },
+ {
+  "q": "Sensor readings from an IoT weather station sent as time-stamped JSON messages are",
+  "o": [
+   "Semi-structured data",
+   "Purely structured data",
+   "Metadata only",
+   "Unstructured data"
+  ],
+  "a": 0,
+  "e": "JSON messages carry keys and values without a rigid relational schema.",
+  "m": "7.1"
+ },
+ {
+  "q": "The confidence of rule A -> B is equivalent to",
+  "o": [
+   "P(A) + P(B)",
+   "P(A) x P(B)",
+   "P(B given A)",
+   "P(A given B)"
+  ],
+  "a": 2,
+  "e": "Confidence = support(A and B)/support(A) = P(B given A).",
+  "m": "7.6"
+ },
+ {
+  "q": "An MIS report produced on request whenever a manager asks is a",
+  "o": [
+   "Demand (ad hoc) report",
+   "Exception report",
+   "Scheduled report",
+   "Factless report"
+  ],
+  "a": 0,
+  "e": "Demand reports are generated on request.",
+  "m": "7.7"
+ },
+ {
+  "q": "Which of the following is NOT a measure of dispersion?",
+  "o": [
+   "Median",
+   "Range",
+   "Variance",
+   "Standard deviation"
+  ],
+  "a": 0,
+  "e": "Median is a measure of central tendency.",
+  "m": "7.3"
+ },
+ {
+  "q": "Why does sample variance divide by (n - 1) instead of n?",
+  "o": [
+   "To convert the variance into standard (z-score) units",
+   "Because the population mean is always larger than the sample mean",
+   "To make the value always zero",
+   "To give an unbiased estimate of population variance"
+  ],
+  "a": 3,
+  "e": "Bessel's correction removes bias when estimating from a sample.",
+  "m": "7.3"
+ },
+ {
+  "q": "\"Percentage of grievances resolved within 7 days\" is best described as a",
+  "o": [
+   "KPI",
+   "Metadata tag",
+   "Surrogate key",
+   "Dimension table"
+  ],
+  "a": 0,
+  "e": "It measures performance against a target.",
+  "m": "7.7"
+ },
+ {
+  "q": "Which is the correct sequence of a generic analytics lifecycle?",
+  "o": [
+   "Acquire data, define problem, model, clean, explore, deploy, evaluate",
+   "Define problem, acquire data, clean, explore, model, evaluate, deploy",
+   "Clean, deploy, model, acquire, explore",
+   "Define problem, model, acquire data, clean, explore, deploy, evaluate"
+  ],
+  "a": 1,
+  "e": "Problem framing comes first and deployment last, with EDA before modelling.",
+  "m": "7.2"
+ },
+ {
+  "q": "The temporary area where extracted data is cleaned and transformed before loading into the warehouse is the",
+  "o": [
+   "Apex cuboid",
+   "Data mart",
+   "Staging area",
+   "OLTP log"
+  ],
+  "a": 2,
+  "e": "Staging holds intermediate data during ETL.",
+  "m": "7.4"
+ },
+ {
+  "q": "The cuboid at the lowest level of summarisation containing all n dimensions is the",
+  "o": [
+   "Base cuboid",
+   "Apex cuboid",
+   "Lattice root",
+   "Top cuboid"
+  ],
+  "a": 0,
+  "e": "The base cuboid is the n-dimensional cuboid with least aggregation.",
+  "m": "7.4"
+ },
+ {
+  "q": "A numerical value describing a sample (such as sample mean) is called a",
+  "o": [
+   "Statistic",
+   "Parameter",
+   "Dimension",
+   "Fact"
+  ],
+  "a": 0,
+  "e": "Sample measures are statistics; population measures are parameters.",
+  "m": "7.3"
+ },
+ {
+  "q": "MIS mainly provides",
+  "o": [
+   "Routine, structured periodic reports for middle management",
+   "Interactive what-if modelling for unstructured problems",
+   "Only strategic forecasts for executives",
+   "Raw, unprocessed sensor streams for real-time device control"
+  ],
+  "a": 0,
+  "e": "MIS produces scheduled summary reports from transaction data.",
+  "m": "7.7"
+ },
+ {
+  "q": "\"Non-volatile\" in a data warehouse means",
+  "o": [
+   "Data is stored only in RAM and never written to disk",
+   "Once loaded, data is not routinely updated or deleted",
+   "Data cannot be read",
+   "Data is lost whenever the server loses electrical power"
+  ],
+  "a": 1,
+  "e": "Warehouse data is stable; it is appended and read for analysis.",
+  "m": "7.4"
+ },
+ {
+  "q": "If Q1 = 20 and Q3 = 50, the interquartile range is",
+  "o": [
+   "30",
+   "50",
+   "35",
+   "70"
+  ],
+  "a": 0,
+  "e": "IQR = Q3 - Q1 = 50 - 20 = 30.",
+  "m": "7.3"
+ },
+ {
+  "q": "In a star schema, the central table that stores numeric measures is the",
+  "o": [
+   "Staging table",
+   "Dimension table",
+   "Lookup table",
+   "Fact table"
+  ],
+  "a": 3,
+  "e": "The fact table at the centre holds measures and foreign keys.",
+  "m": "7.5"
+ },
+ {
+  "q": "The five-number summary shown in a box plot consists of",
+  "o": [
+   "Mean, Mode, Median, Range, SD",
+   "Q1, Q2, Q3, Mean, Variance",
+   "Minimum, Mean, Mode, Maximum, IQR",
+   "Minimum, Q1, Median, Q3, Maximum"
+  ],
+  "a": 3,
+  "e": "A box plot displays these five values.",
+  "m": "7.3"
+ }
+]

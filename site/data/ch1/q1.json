@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A major advantage of a doubly linked list over a singly linked list is:",
+  "o": [
+   "A given node can be deleted in O(1) and the list can be traversed in both directions",
+   "It uses less memory per node",
+   "It never needs a head pointer",
+   "It supports O(1) access by index"
+  ],
+  "a": 0,
+  "e": "The prev pointer gives direct access to the predecessor, at the cost of extra memory.",
+  "m": "1.7"
+ },
+ {
+  "q": "In C++, a class containing the declaration virtual void draw() = 0; is:",
+  "o": [
+   "A template class",
+   "An abstract class that cannot be instantiated",
+   "A class with a default implementation of draw",
+   "A final class"
+  ],
+  "a": 1,
+  "e": "= 0 marks a pure virtual function; such a class is abstract.",
+  "m": "1.5"
+ },
+ {
+  "q": "Repeatedly allocating heap memory and never releasing it, while losing all references to it, causes a:",
+  "o": [
+   "Memory leak",
+   "Buffer underflow",
+   "Stack overflow",
+   "Segmentation of the code area"
+  ],
+  "a": 0,
+  "e": "Unreachable but unreleased heap memory is a memory leak; it grows the process's memory use over time.",
+  "m": "1.1"
+ },
+ {
+  "q": "In a queue, insertion takes place at the ______ and deletion at the ______.",
+  "o": [
+   "front, rear",
+   "top, bottom",
+   "middle, front",
+   "rear, front"
+  ],
+  "a": 3,
+  "e": "Enqueue at rear, dequeue at front.",
+  "m": "1.7"
+ },
+ {
+  "q": "In a max-heap of n distinct elements, finding the minimum element takes:",
+  "o": [
+   "O(1)",
+   "O(n log n)",
+   "O(log n)",
+   "O(n), since the minimum can be any leaf"
+  ],
+  "a": 3,
+  "e": "Only the maximum (root) is directly available; the minimum is among ~n/2 leaves.",
+  "m": "1.8"
+ },
+ {
+  "q": "Inserting a new element at the beginning of an array of n elements (space available) takes:",
+  "o": [
+   "O(1) time",
+   "O(log n) time",
+   "O(n) time",
+   "O(n²) time"
+  ],
+  "a": 2,
+  "e": "All n existing elements must be shifted one position right.",
+  "m": "1.4"
+ },
+ {
+  "q": "What is the time complexity of inserting a node at the head of a singly linked list?",
+  "o": [
+   "O(1)",
+   "O(log n)",
+   "O(n log n)",
+   "O(n)"
+  ],
+  "a": 0,
+  "e": "Only the new node's next pointer and the head pointer change.",
+  "m": "1.7"
+ },
+ {
+  "q": "The depth of a node is defined as:",
+  "o": [
+   "The number of edges on the path from the root to that node",
+   "The total number of nodes in the tree",
+   "The number of edges on the longest path from the node to a leaf",
+   "The number of children of the node"
+  ],
+  "a": 0,
+  "e": "Height looks downward to the deepest leaf; depth looks upward to the root.",
+  "m": "1.8"
+ },
+ {
+  "q": "What is printed by g(3)?<pre>void g(int n) { if (n == 0) return; g(n - 1); printf(\"%d\", n); }</pre>",
+  "o": [
+   "321",
+   "3210",
+   "123",
+   "0123"
+  ],
+  "a": 2,
+  "e": "The print happens after the recursive call returns (while unwinding), giving increasing order.",
+  "m": "1.6"
+ },
+ {
+  "q": "Which representation checks whether an edge (u, v) exists in O(1) time?",
+  "o": [
+   "Linked list of vertices",
+   "Adjacency matrix",
+   "Adjacency list",
+   "Edge list"
+  ],
+  "a": 1,
+  "e": "Just read matrix[u][v].",
+  "m": "1.9"
+ },
+ {
+  "q": "In Java, s1.equals(s2) compares:",
+  "o": [
+   "Whether s1 and s2 refer to the same object",
+   "The character content of the two strings",
+   "Only the lengths of the strings",
+   "The memory addresses of the two strings"
+  ],
+  "a": 1,
+  "e": "== compares references; equals() compares contents.",
+  "m": "1.4"
+ },
+ {
+  "q": "Bundling data with the methods that operate on it, and restricting direct access to the data, is called:",
+  "o": [
+   "Inheritance",
+   "Encapsulation",
+   "Overloading",
+   "Polymorphism"
+  ],
+  "a": 1,
+  "e": "Encapsulation hides internal state behind methods, protecting invariants.",
+  "m": "1.5"
+ },
+ {
+  "q": "You need very fast insert and lookup by key and do not need the keys in sorted order. The best choice is:",
+  "o": [
+   "Stack",
+   "Singly linked list",
+   "Sorted array",
+   "Hash table"
+  ],
+  "a": 3,
+  "e": "Hash tables give average O(1) insert and search.",
+  "m": "1.6"
+ },
+ {
+  "q": "An inorder traversal of a binary search tree produces keys in:",
+  "o": [
+   "Random order",
+   "Insertion order",
+   "Ascending (sorted) order",
+   "Descending order"
+  ],
+  "a": 2,
+  "e": "Left &lt; root &lt; right, so L-Root-R yields sorted order.",
+  "m": "1.8"
+ },
+ {
+  "q": "How many elements does the array int a[3][4][5] contain?",
+  "o": [
+   "20",
+   "60",
+   "35",
+   "12"
+  ],
+  "a": 1,
+  "e": "Total = 3 × 4 × 5 = 60.",
+  "m": "1.4"
+ },
+ {
+  "q": "What happens when this Python code runs?<pre>s = \"hello\"\ns[0] = \"H\"</pre>",
+  "o": [
+   "s becomes \"Hello\"",
+   "A TypeError is raised because strings are immutable",
+   "s becomes \"Hhello\"",
+   "A new string \"H\" is assigned to s"
+  ],
+  "a": 1,
+  "e": "Python str objects do not support item assignment; build a new string instead.",
+  "m": "1.4"
+ },
+ {
+  "q": "What is printed?<pre>int i = 0;\nwhile (i &lt; 10)\n    i += 2;\nprintf(\"%d\", i);</pre>",
+  "o": [
+   "8",
+   "12",
+   "10",
+   "9"
+  ],
+  "a": 2,
+  "e": "i goes 0, 2, 4, 6, 8, 10; the loop stops when i = 10 and prints 10.",
+  "m": "1.2"
+ },
+ {
+  "q": "How many stacks are needed to evaluate a postfix expression?",
+  "o": [
+   "Two",
+   "Three",
+   "None; a queue is used",
+   "One (an operand stack)"
+  ],
+  "a": 3,
+  "e": "Operands are pushed; each operator pops two operands and pushes the result.",
+  "m": "1.7"
+ },
+ {
+  "q": "In Python 3, what does this print?<pre>s = \"€\"\nprint(len(s), len(s.encode(\"utf-8\")))</pre>",
+  "o": [
+   "1 3",
+   "2 3",
+   "1 1",
+   "3 3"
+  ],
+  "a": 0,
+  "e": "'€' (U+20AC) is one code point but needs 3 bytes in UTF-8.",
+  "m": "1.4"
+ },
+ {
+  "q": "When an inner block declares a variable with the same name as an outer variable, hiding the outer one within that block, it is called:",
+  "o": [
+   "Overloading",
+   "Shadowing",
+   "Aliasing",
+   "Casting"
+  ],
+  "a": 1,
+  "e": "Variable shadowing: the inner declaration hides the outer name inside its scope.",
+  "m": "1.1"
+ },
+ {
+  "q": "What is printed?<pre>class A { void show() { System.out.print(\"A\"); } }\nclass B extends A { void show() { System.out.print(\"B\"); } }\nA obj = new B();\nobj.show();</pre>",
+  "o": [
+   "A",
+   "AB",
+   "Compile-time error",
+   "B"
+  ],
+  "a": 3,
+  "e": "Instance methods are dispatched dynamically using the actual object type (B).",
+  "m": "1.5"
+ },
+ {
+  "q": "A recursive function in which the recursive call is the last operation performed is called:",
+  "o": [
+   "Indirectly recursive",
+   "Head recursive",
+   "Tree recursive",
+   "Tail recursive"
+  ],
+  "a": 3,
+  "e": "Tail calls can be optimised into loops because no work remains after the call.",
+  "m": "1.6"
+ },
+ {
+  "q": "Which of these errors will be reported by the compiler?",
+  "o": [
+   "Division by zero caused by user input",
+   "Using + where - was intended in a formula",
+   "A missing semicolon at the end of a C statement",
+   "An infinite loop caused by a wrong condition"
+  ],
+  "a": 2,
+  "e": "A missing semicolon is a syntax (compile-time) error; the others are runtime or logical errors.",
+  "m": "1.1"
+ },
+ {
+  "q": "A Square class inherits from Rectangle, but setting its width also changes its height, breaking code written for Rectangle. Which principle is violated?",
+  "o": [
+   "Dependency Inversion Principle",
+   "Open/Closed Principle",
+   "Interface Segregation Principle",
+   "Liskov Substitution Principle"
+  ],
+  "a": 3,
+  "e": "Subtypes must be substitutable for their base type without breaking expected behaviour.",
+  "m": "1.5"
+ },
+ {
+  "q": "Where are a function's local (automatic) variables normally stored during its execution?",
+  "o": [
+   "Stack",
+   "Heap",
+   "Static data segment",
+   "Code segment"
+  ],
+  "a": 0,
+  "e": "Each call gets a stack frame holding its locals, parameters and return address.",
+  "m": "1.1"
+ },
+ {
+  "q": "Tree: root A; A's left child B, right child C; B's left child D, right child E. What is the inorder traversal?",
+  "o": [
+   "A B D E C",
+   "D E B C A",
+   "B D E A C",
+   "D B E A C"
+  ],
+  "a": 3,
+  "e": "Inorder visits Left, Root, Right.",
+  "m": "1.8"
+ },
+ {
+  "q": "Tree: root A; A's left child B, right child C; B's left child D, right child E. What is the preorder traversal?",
+  "o": [
+   "A B C D E",
+   "A B D E C",
+   "D E B C A",
+   "D B E A C"
+  ],
+  "a": 1,
+  "e": "Preorder visits Root, Left subtree, Right subtree.",
+  "m": "1.8"
+ },
+ {
+  "q": "Inserting already-sorted keys 10, 20, 30, 40, 50 into an empty BST produces:",
+  "o": [
+   "A left-skewed tree",
+   "A perfectly balanced tree",
+   "A complete binary tree of height 2",
+   "A right-skewed tree of height 4"
+  ],
+  "a": 3,
+  "e": "Each new key is larger, so it always goes to the right child.",
+  "m": "1.8"
+ },
+ {
+  "q": "What is the array after the first pass of bubble sort (ascending) on [5, 1, 4, 2, 8]?",
+  "o": [
+   "[5, 1, 4, 2, 8]",
+   "[1, 4, 2, 5, 8]",
+   "[1, 5, 4, 2, 8]",
+   "[1, 2, 4, 5, 8]"
+  ],
+  "a": 1,
+  "e": "Adjacent swaps: 5↔1, 5↔4, 5↔2, 5 stays before 8; the largest reaches the end.",
+  "m": "1.10"
+ },
+ {
+  "q": "What is printed?<pre>void swap(int a, int b) { int t = a; a = b; b = t; }\nint main() { int x = 1, y = 2; swap(x, y); printf(\"%d %d\", x, y); }</pre>",
+  "o": [
+   "2 1",
+   "1 1",
+   "1 2",
+   "2 2"
+  ],
+  "a": 2,
+  "e": "C passes copies; swapping a and b does not touch x and y.",
+  "m": "1.3"
+ },
+ {
+  "q": "What is the worst-case time to search for a key in a binary search tree with n nodes (not necessarily balanced)?",
+  "o": [
+   "O(n log n)",
+   "O(n)",
+   "O(1)",
+   "O(log n)"
+  ],
+  "a": 1,
+  "e": "A skewed BST degenerates into a linked list of height n − 1.",
+  "m": "1.8"
+ },
+ {
+  "q": "Which C operator associates from right to left?",
+  "o": [
+   "= (assignment)",
+   "+ (addition)",
+   "&lt; (less than)",
+   "&amp;&amp; (logical AND)"
+  ],
+  "a": 0,
+  "e": "Assignment is right-associative: a = b = c assigns c to b and then b to a.",
+  "m": "1.1"
+ },
+ {
+  "q": "For a large sparse graph, the most space-efficient representation is usually:",
+  "o": [
+   "Adjacency matrix",
+   "Adjacency list",
+   "A 2-D array of all vertex pairs",
+   "Incidence matrix"
+  ],
+  "a": 1,
+  "e": "Adjacency lists store only existing edges.",
+  "m": "1.9"
+ },
+ {
+  "q": "What does this Python code print?<pre>def f(x):\n    x = x + 1\nn = 5\nf(n)\nprint(n)</pre>",
+  "o": [
+   "Error",
+   "6",
+   "5",
+   "None"
+  ],
+  "a": 2,
+  "e": "Rebinding x inside f creates a new int object locally; n is unchanged.",
+  "m": "1.3"
+ },
+ {
+  "q": "What does this Python statement print?<pre>print(-7 // 2)</pre>",
+  "o": [
+   "-4",
+   "-3.5",
+   "3",
+   "-3"
+  ],
+  "a": 0,
+  "e": "Python's // is floor division: floor(-3.5) = -4 (unlike C, which truncates to -3).",
+  "m": "1.1"
+ },
+ {
+  "q": "How many times does this loop execute?<pre>for (i = 1; i &lt; 100; i *= 2) { ... }</pre>",
+  "o": [
+   "50",
+   "6",
+   "7",
+   "100"
+  ],
+  "a": 2,
+  "e": "i takes 1, 2, 4, 8, 16, 32, 64 (7 values); 128 fails i &lt; 100.",
+  "m": "1.2"
+ },
+ {
+  "q": "How does divide and conquer differ from dynamic programming?",
+  "o": [
+   "Divide and conquer always stores results in a table",
+   "Dynamic programming cannot use recursion",
+   "Divide and conquer requires overlapping subproblems",
+   "In divide and conquer the subproblems are independent and do not overlap"
+  ],
+  "a": 3,
+  "e": "Merge sort's halves never share work; DP exploits shared subproblems.",
+  "m": "1.10"
+ },
+ {
+  "q": "What is printed by this C statement?<pre>printf(\"%d\", 7 / 2);</pre>",
+  "o": [
+   "3",
+   "3.0",
+   "3.5",
+   "4"
+  ],
+  "a": 0,
+  "e": "Both operands are integers, so integer division truncates 3.5 to 3.",
+  "m": "1.1"
+ },
+ {
+  "q": "In a 0-indexed array heap, the parent of the node at index 9 is at index:",
+  "o": [
+   "8",
+   "5",
+   "4",
+   "3"
+  ],
+  "a": 2,
+  "e": "Parent = ⌊(i − 1) / 2⌋ = ⌊8 / 2⌋ = 4.",
+  "m": "1.8"
+ },
+ {
+  "q": "DFS can be implemented iteratively using a:",
+  "o": [
+   "Queue",
+   "Priority queue",
+   "Stack",
+   "Hash table only"
+  ],
+  "a": 2,
+  "e": "DFS goes deep before backtracking, which is LIFO behaviour (the recursion call stack does the same).",
+  "m": "1.9"
+ },
+ {
+  "q": "Which type of coupling is the most desirable (loosest)?",
+  "o": [
+   "Content coupling",
+   "Common coupling",
+   "Data coupling",
+   "Control coupling"
+  ],
+  "a": 2,
+  "e": "Data coupling passes only the needed elementary data through parameters.",
+  "m": "1.3"
+ },
+ {
+  "q": "Primary clustering is a drawback of which collision-resolution method?",
+  "o": [
+   "Linear probing",
+   "Double hashing",
+   "Perfect hashing",
+   "Separate chaining"
+  ],
+  "a": 0,
+  "e": "Linear probing creates long runs of occupied slots that keep growing.",
+  "m": "1.10"
+ },
+ {
+  "q": "What is the space complexity of the recursive factorial function for input n?",
+  "o": [
+   "O(log n)",
+   "O(1)",
+   "O(n²)",
+   "O(n), due to the call stack"
+  ],
+  "a": 3,
+  "e": "n stack frames are active at the deepest point.",
+  "m": "1.6"
+ },
+ {
+  "q": "What is the default initial value of a static or global int variable in C that is not explicitly initialised?",
+  "o": [
+   "0",
+   "1",
+   "-1",
+   "Garbage (undefined)"
+  ],
+  "a": 0,
+  "e": "Objects with static storage duration are zero-initialised; automatic locals hold indeterminate values.",
+  "m": "1.3"
+ },
+ {
+  "q": "For an array of size n, which loop causes an off-by-one out-of-bounds access?",
+  "o": [
+   "for (i = 0; i &lt;= n; i++) a[i] = 0;",
+   "for (i = 1; i &lt; n; i++) a[i] = 0;",
+   "for (i = 0; i &lt; n; i++) a[i] = 0;",
+   "for (i = n - 1; i &gt;= 0; i--) a[i] = 0;"
+  ],
+  "a": 0,
+  "e": "With i &lt;= n the last iteration accesses a[n], one past the end.",
+  "m": "1.2"
+ },
+ {
+  "q": "An int array starts at address 1000 and each int occupies 4 bytes. What is the address of arr[3]?",
+  "o": [
+   "1004",
+   "1003",
+   "1012",
+   "1016"
+  ],
+  "a": 2,
+  "e": "Address = base + i × size = 1000 + 3 × 4 = 1012.",
+  "m": "1.4"
+ },
+ {
+  "q": "A Java member declared with no access modifier is accessible:",
+  "o": [
+   "Everywhere",
+   "Only within the same class",
+   "Only within the same package",
+   "Only in subclasses"
+  ],
+  "a": 2,
+  "e": "No modifier gives default (package-private) access.",
+  "m": "1.5"
+ },
+ {
+  "q": "Accessing a[10] for the declaration int a[10] in C results in:",
+  "o": [
+   "An ArrayIndexOutOfBoundsException",
+   "A compile-time error in every compiler",
+   "Undefined behaviour, because C does not check array bounds",
+   "Automatic resizing of the array"
+  ],
+  "a": 2,
+  "e": "C performs no bounds checking; Java would throw ArrayIndexOutOfBoundsException.",
+  "m": "1.4"
+ },
+ {
+  "q": "Keeping the user interface code, business rules and database-access code in separate modules illustrates:",
+  "o": [
+   "Separation of concerns",
+   "Function overloading",
+   "Coincidental cohesion",
+   "Content coupling"
+  ],
+  "a": 0,
+  "e": "Each module handles one concern, so changes in one area don't ripple into others.",
+  "m": "1.3"
+ },
+ {
+  "q": "Since Java 8, an interface may contain:",
+  "o": [
+   "Instance (non-static) mutable fields",
+   "Constructors",
+   "default and static methods with bodies",
+   "Private constructors only"
+  ],
+  "a": 2,
+  "e": "Java 8 added default and static methods; Java 9 added private methods.",
+  "m": "1.5"
+ }
+]

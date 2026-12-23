@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which statement about software is TRUE?",
+  "o": [
+   "Software wears out with physical use exactly like hardware does",
+   "Software follows the hardware bathtub failure curve exactly",
+   "Software is mass-manufactured in factories just like hardware items",
+   "Software does not wear out, but it can deteriorate due to changes"
+  ],
+  "a": 3,
+  "e": "Software has no physical wear; repeated changes introduce side-effects that cause deterioration.",
+  "m": "2.1"
+ },
+ {
+  "q": "The probability of failure-free operation of software for a specified time in a specified environment is:",
+  "o": [
+   "Availability",
+   "Usability",
+   "Efficiency",
+   "Reliability"
+  ],
+  "a": 3,
+  "e": "This is the classic definition of software reliability.",
+  "m": "2.1"
+ },
+ {
+  "q": "In Pressman's layered view of software engineering, which layer is the foundation (bedrock)?",
+  "o": [
+   "Tools",
+   "Process",
+   "Quality focus",
+   "Methods"
+  ],
+  "a": 2,
+  "e": "Pressman's layers from bottom: quality focus, process, methods, tools.",
+  "m": "2.1"
+ },
+ {
+  "q": "Which SDLC phase produces the Software Requirements Specification (SRS)?",
+  "o": [
+   "Design",
+   "Maintenance",
+   "Requirements analysis",
+   "Implementation"
+  ],
+  "a": 2,
+  "e": "The SRS is the main deliverable of the requirements/analysis phase.",
+  "m": "2.2"
+ },
+ {
+  "q": "In the V-model, acceptance testing corresponds to which development phase?",
+  "o": [
+   "Module (low-level) design",
+   "Architecture design",
+   "Coding",
+   "Requirements analysis"
+  ],
+  "a": 3,
+  "e": "Acceptance tests validate the user requirements captured at the top-left of the V.",
+  "m": "2.2"
+ },
+ {
+  "q": "Iterative development differs from incremental development mainly because iterative development:",
+  "o": [
+   "Repeatedly refines and reworks the same parts of the system",
+   "Delivers no working software until the very final release",
+   "Adds fully finished pieces one by one, never revisiting them",
+   "Has no feedback from users between cycles"
+  ],
+  "a": 0,
+  "e": "Iterative = repeat and refine; incremental = add pieces. Many models combine both.",
+  "m": "2.2"
+ },
+ {
+  "q": "The distinguishing feature of the Spiral model is:",
+  "o": [
+   "A single pass through all phases without revisiting",
+   "No planning is done before each development loop",
+   "Explicit risk analysis in every loop",
+   "Complete absence of prototypes in all of its loops"
+  ],
+  "a": 2,
+  "e": "Spiral is a risk-driven process model.",
+  "m": "2.2"
+ },
+ {
+  "q": "RAD (Rapid Application Development) is associated with:",
+  "o": [
+   "No user involvement at any point during development",
+   "Very short development cycles using reusable components and time-boxing",
+   "Long sequential phases with heavy documentation and sign-offs at each stage",
+   "Formal mathematical proofs of correctness for every module"
+  ],
+  "a": 1,
+  "e": "RAD (James Martin) emphasises speed via components and user involvement.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which is the correct order of classic Waterfall phases?",
+  "o": [
+   "Requirements → Testing → Design → Implementation → Deployment → Maintenance",
+   "Design → Requirements → Testing → Implementation → Deployment → Maintenance",
+   "Implementation → Design → Requirements → Testing → Deployment → Maintenance",
+   "Requirements → Design → Implementation → Testing → Deployment → Maintenance"
+  ],
+  "a": 3,
+  "e": "Waterfall phases flow sequentially from requirements to maintenance.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which of the following is a non-functional requirement?",
+  "o": [
+   "User can reset a forgotten password via OTP",
+   "All stored passwords shall be hashed",
+   "Admin can create a new user",
+   "System generates monthly report"
+  ],
+  "a": 1,
+  "e": "Hashing passwords is a security quality requirement; the others describe functions.",
+  "m": "2.3"
+ },
+ {
+  "q": "Which elicitation technique generates many ideas in a group without initial criticism?",
+  "o": [
+   "Structured interview",
+   "Brainstorming",
+   "Inspection",
+   "Document analysis"
+  ],
+  "a": 1,
+  "e": "Brainstorming defers judgement to encourage idea generation.",
+  "m": "2.3"
+ },
+ {
+  "q": "In MoSCoW prioritisation, 'W' stands for:",
+  "o": [
+   "Working feature",
+   "Won't have (this time)",
+   "Will have",
+   "Want to have"
+  ],
+  "a": 1,
+  "e": "MoSCoW = Must, Should, Could, Won't have this time.",
+  "m": "2.3"
+ },
+ {
+  "q": "An SRS where every stated requirement is one the software must actually meet is said to be:",
+  "o": [
+   "Correct",
+   "Consistent",
+   "Modifiable",
+   "Complete"
+  ],
+  "a": 0,
+  "e": "Correctness = every requirement represents a real need.",
+  "m": "2.3"
+ },
+ {
+  "q": "After a change request is raised, the next step before approval is:",
+  "o": [
+   "Releasing the change directly to the production environment",
+   "Deleting the old SRS and writing a completely new one",
+   "Immediate coding of the change by the available developer",
+   "Impact analysis of cost, schedule and affected components"
+  ],
+  "a": 3,
+  "e": "Impact analysis informs the change control board's decision.",
+  "m": "2.3"
+ },
+ {
+  "q": "Kruchten's 4+1 view model: what is the '+1' view?",
+  "o": [
+   "Security view",
+   "Cost view",
+   "Scenarios (use cases)",
+   "Database view"
+  ],
+  "a": 2,
+  "e": "The four views (logical, process, development, physical) are tied together by scenarios.",
+  "m": "2.4"
+ },
+ {
+  "q": "SOA (Service-Oriented Architecture) commonly uses which component for integration?",
+  "o": [
+   "Peer-to-peer torrent",
+   "Pipe and filter",
+   "Blackboard",
+   "Enterprise Service Bus (ESB)"
+  ],
+  "a": 3,
+  "e": "Classic SOA connects enterprise services via an ESB.",
+  "m": "2.4"
+ },
+ {
+  "q": "Which type of cohesion is the WORST?",
+  "o": [
+   "Communicational",
+   "Sequential",
+   "Functional",
+   "Coincidental"
+  ],
+  "a": 3,
+  "e": "Coincidental cohesion groups unrelated elements arbitrarily.",
+  "m": "2.4"
+ },
+ {
+  "q": "The principle of information hiding was introduced by:",
+  "o": [
+   "Edsger Dijkstra",
+   "Grady Booch",
+   "David Parnas",
+   "Kent Beck"
+  ],
+  "a": 2,
+  "e": "Parnas (1972) proposed hiding design decisions behind module interfaces.",
+  "m": "2.4"
+ },
+ {
+  "q": "Which pattern defines a one-to-many dependency so that dependents are notified when an object's state changes?",
+  "o": [
+   "Proxy",
+   "Builder",
+   "Observer",
+   "Prototype"
+  ],
+  "a": 2,
+  "e": "Observer is a behavioural pattern used in event/subscription systems.",
+  "m": "2.4"
+ },
+ {
+  "q": "The lowest level of a Work Breakdown Structure (WBS) is called a:",
+  "o": [
+   "Milestone",
+   "Epic",
+   "Project baseline",
+   "Work package"
+  ],
+  "a": 3,
+  "e": "Work packages can be estimated, scheduled and assigned.",
+  "m": "2.5"
+ },
+ {
+  "q": "A key advantage of function points over LOC is that function points are:",
+  "o": [
+   "Independent of the programming language",
+   "Measured only after coding is fully complete",
+   "Based on the number of developers in the team",
+   "Always exact, so they need no later re-estimation"
+  ],
+  "a": 0,
+  "e": "FP measures functionality from the user's view, so it can be estimated early.",
+  "m": "2.5"
+ },
+ {
+  "q": "Planning Poker is used in Agile teams to estimate:",
+  "o": [
+   "Exact hours per developer",
+   "Number of test cases",
+   "Relative size in story points",
+   "Project budget in rupees"
+  ],
+  "a": 2,
+  "e": "Team members reveal cards simultaneously to agree on relative size.",
+  "m": "2.5"
+ },
+ {
+  "q": "PERT expected time with optimistic = 2, most likely = 5, pessimistic = 14 days is:",
+  "o": [
+   "6 days",
+   "5 days",
+   "7 days",
+   "21 days"
+  ],
+  "a": 0,
+  "e": "(2 + 4×5 + 14)/6 = 36/6 = 6.",
+  "m": "2.5"
+ },
+ {
+  "q": "In earned value management, a CPI (EV/AC) of 0.8 means the project is:",
+  "o": [
+   "Under budget",
+   "Exactly on plan",
+   "Ahead of schedule",
+   "Over budget"
+  ],
+  "a": 3,
+  "e": "CPI below 1 means more cost spent than value earned.",
+  "m": "2.5"
+ },
+ {
+  "q": "Which is a static verification technique (no code execution)?",
+  "o": [
+   "System testing",
+   "Load testing",
+   "User acceptance testing",
+   "Code inspection"
+  ],
+  "a": 3,
+  "e": "Reviews, walkthroughs and inspections examine artefacts without running them.",
+  "m": "2.6"
+ },
+ {
+  "q": "Integrating all modules at once and then testing is called:",
+  "o": [
+   "Top-down integration",
+   "Sandwich integration",
+   "Incremental integration",
+   "Big-bang integration"
+  ],
+  "a": 3,
+  "e": "Big-bang makes fault localisation difficult.",
+  "m": "2.6"
+ },
+ {
+  "q": "Which statement correctly differentiates smoke and sanity testing?",
+  "o": [
+   "Smoke is broad and shallow; sanity is narrow and focused on specific fixes",
+   "Smoke is narrow and deep; sanity is broad and shallow across the whole build",
+   "Both are simply other names for full regression testing",
+   "Sanity testing is done only by customers after release"
+  ],
+  "a": 0,
+  "e": "Sanity tests verify a particular change works as intended.",
+  "m": "2.6"
+ },
+ {
+  "q": "Which is a white-box testing technique?",
+  "o": [
+   "Boundary value analysis",
+   "Equivalence partitioning",
+   "Branch coverage",
+   "Use-case testing"
+  ],
+  "a": 2,
+  "e": "Statement, branch and path coverage need knowledge of code structure.",
+  "m": "2.6"
+ },
+ {
+  "q": "A decision table with 4 independent binary conditions can have at most how many rules (columns)?",
+  "o": [
+   "8",
+   "16",
+   "32",
+   "4"
+  ],
+  "a": 1,
+  "e": "2^4 = 16 combinations.",
+  "m": "2.6"
+ },
+ {
+  "q": "In the defect lifecycle, if a fixed defect fails retesting, its status becomes:",
+  "o": [
+   "Closed",
+   "Deferred",
+   "Reopened",
+   "Rejected"
+  ],
+  "a": 2,
+  "e": "The defect goes back to the developer.",
+  "m": "2.6"
+ },
+ {
+  "q": "In Software Configuration Management, a 'configuration item' is:",
+  "o": [
+   "A developer's laptop and its installed tools and editors",
+   "Any work product placed under configuration control, such as SRS, code or test scripts",
+   "Only the final executable delivered to the customer after release",
+   "A bar in the project's Gantt chart"
+  ],
+  "a": 1,
+  "e": "CIs include documents, code, data and build scripts.",
+  "m": "2.7"
+ },
+ {
+  "q": "In version control, a 'tag' is typically used to:",
+  "o": [
+   "Store passwords",
+   "Mark a specific commit, such as a release version",
+   "Merge two repositories",
+   "Delete a branch"
+  ],
+  "a": 1,
+  "e": "Tags give permanent names like v2.1.0 to commits.",
+  "m": "2.7"
+ },
+ {
+  "q": "If a new release causes production failures, returning to the last known-good version is called:",
+  "o": [
+   "Rollback",
+   "Re-engineering",
+   "Refactoring",
+   "Rebasing"
+  ],
+  "a": 0,
+  "e": "Rollback restores a previous stable release.",
+  "m": "2.7"
+ },
+ {
+  "q": "Which maintenance category typically consumes the LARGEST share of maintenance effort?",
+  "o": [
+   "Corrective",
+   "Emergency",
+   "Preventive",
+   "Perfective"
+  ],
+  "a": 3,
+  "e": "Studies (e.g. Lientz &amp; Swanson) show enhancements dominate maintenance effort.",
+  "m": "2.7"
+ },
+ {
+  "q": "UML is best described as:",
+  "o": [
+   "A software process model",
+   "A programming language",
+   "A standard visual modelling language",
+   "A database management system"
+  ],
+  "a": 2,
+  "e": "UML is a notation; it does not prescribe a process.",
+  "m": "2.8"
+ },
+ {
+  "q": "In a use case diagram, an actor represents:",
+  "o": [
+   "A role played by a user or external system interacting with the system",
+   "A method call",
+   "A database table",
+   "A class inside the system that stores the data about its registered users"
+  ],
+  "a": 0,
+  "e": "Actors are outside the system boundary.",
+  "m": "2.8"
+ },
+ {
+  "q": "In a class diagram, the symbol '#' before an attribute indicates:",
+  "o": [
+   "Public visibility",
+   "Private visibility",
+   "Package-level visibility",
+   "Protected visibility"
+  ],
+  "a": 3,
+  "e": "+ public, - private, # protected, ~ package.",
+  "m": "2.8"
+ },
+ {
+  "q": "A class implementing an interface is shown by:",
+  "o": [
+   "Association – plain line",
+   "Composition – filled diamond",
+   "Realisation – dashed line with hollow triangle",
+   "Aggregation – hollow diamond"
+  ],
+  "a": 2,
+  "e": "Realisation links an implementing class to its interface.",
+  "m": "2.8"
+ },
+ {
+  "q": "The thin rectangle on a lifeline showing when an object is performing an action is called:",
+  "o": [
+   "Extension point",
+   "Activation bar (execution specification)",
+   "Swimlane",
+   "Package"
+  ],
+  "a": 1,
+  "e": "It shows the duration of an operation's execution.",
+  "m": "2.8"
+ },
+ {
+  "q": "How many principles accompany the Agile Manifesto?",
+  "o": [
+   "12",
+   "4",
+   "8",
+   "10"
+  ],
+  "a": 0,
+  "e": "There are 4 values and 12 principles.",
+  "m": "2.9"
+ },
+ {
+  "q": "Who is accountable for ordering the Product Backlog and maximising product value?",
+  "o": [
+   "Stakeholders",
+   "Scrum Master",
+   "Developers",
+   "Product Owner"
+  ],
+  "a": 3,
+  "e": "The PO is one person, not a committee.",
+  "m": "2.9"
+ },
+ {
+  "q": "For a one-month Sprint, Sprint Planning is time-boxed to a maximum of:",
+  "o": [
+   "8 hours",
+   "2 hours",
+   "4 hours",
+   "1 day and a half"
+  ],
+  "a": 0,
+  "e": "Shorter Sprints have shorter planning events.",
+  "m": "2.9"
+ },
+ {
+  "q": "Who has the authority to cancel a Sprint?",
+  "o": [
+   "Only the Product Owner",
+   "The stakeholders by vote",
+   "The Scrum Master",
+   "Any Developer"
+  ],
+  "a": 0,
+  "e": "A Sprint may be cancelled if its Goal becomes obsolete.",
+  "m": "2.9"
+ },
+ {
+  "q": "Git was originally created by:",
+  "o": [
+   "Linus Torvalds in 2005",
+   "Richard Stallman in 1984",
+   "Microsoft in 2010",
+   "GitHub Inc. in 2008"
+  ],
+  "a": 0,
+  "e": "Torvalds created Git for Linux kernel development.",
+  "m": "2.10"
+ },
+ {
+  "q": "Which command downloads remote changes WITHOUT modifying your current working branch?",
+  "o": [
+   "git merge",
+   "git pull",
+   "git fetch",
+   "git rebase"
+  ],
+  "a": 2,
+  "e": "Fetch updates remote-tracking branches only.",
+  "m": "2.10"
+ },
+ {
+  "q": "A merge conflict occurs when:",
+  "o": [
+   "The same lines of a file are changed differently on the branches being merged",
+   "A file is added to .gitignore",
+   "Two developers use different code editors or IDEs on the same repository branch",
+   "A branch has a long name"
+  ],
+  "a": 0,
+  "e": "Git cannot decide automatically and asks the user to resolve.",
+  "m": "2.10"
+ },
+ {
+  "q": "DevOps is primarily:",
+  "o": [
+   "A programming language used to write deployment scripts for cloud servers and containers in production",
+   "A job title only",
+   "A testing tool",
+   "A culture and set of practices that unite development and operations through shared responsibility and automation"
+  ],
+  "a": 3,
+  "e": "DevOps emphasises collaboration, automation and fast feedback.",
+  "m": "2.10"
+ },
+ {
+  "q": "The three pillars of observability are:",
+  "o": [
+   "CPU, memory and disk",
+   "Code, build, test and release",
+   "Plan, do, check",
+   "Logs, metrics and traces"
+  ],
+  "a": 3,
+  "e": "Traces follow a request across distributed services.",
+  "m": "2.10"
+ },
+ {
+  "q": "Pretending to be another user by stealing their session token is which STRIDE threat?",
+  "o": [
+   "Denial of service",
+   "Tampering",
+   "Repudiation",
+   "Spoofing"
+  ],
+  "a": 3,
+  "e": "Spoofing violates authentication.",
+  "m": "2.11"
+ },
+ {
+  "q": "Software Composition Analysis (SCA) is used to:",
+  "o": [
+   "Measure the usability of the user interface through surveys of end users and testers",
+   "Calculate function points",
+   "Identify known vulnerabilities and licence issues in third-party/open-source dependencies",
+   "Draw sequence diagrams"
+  ],
+  "a": 2,
+  "e": "SCA checks components against vulnerability databases.",
+  "m": "2.11"
+ }
+]

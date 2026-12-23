@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which statement about OLTP vs OLAP is FALSE?",
+  "o": [
+   "OLAP supports decision making",
+   "OLAP databases are usually smaller than OLTP databases",
+   "OLTP supports day-to-day operational business processes",
+   "OLAP queries are mostly read-only and involve aggregation"
+  ],
+  "a": 1,
+  "e": "Warehouses holding history are usually much larger (TB to PB) than OLTP databases.",
+  "m": "7.4"
+ },
+ {
+  "q": "Arrange analytics types in increasing order of complexity and value.",
+  "o": [
+   "Predictive, Descriptive, Prescriptive, Diagnostic",
+   "Descriptive, Diagnostic, Predictive, Prescriptive",
+   "Diagnostic, Descriptive, Prescriptive, Predictive",
+   "Prescriptive, Predictive, Diagnostic, Descriptive"
+  ],
+  "a": 1,
+  "e": "Value and difficulty rise from descriptive to prescriptive.",
+  "m": "7.3"
+ },
+ {
+  "q": "Data stored in rows and columns of a relational database table is an example of",
+  "o": [
+   "Structured data",
+   "Semi-structured data",
+   "Unstructured data",
+   "Streaming metadata"
+  ],
+  "a": 0,
+  "e": "Relational tables follow a fixed schema, which makes the data structured.",
+  "m": "7.1"
+ },
+ {
+  "q": "SMART criteria for good KPIs stand for",
+  "o": [
+   "Specific, Measurable, Achievable, Relevant, Time-bound",
+   "Simple, Modern, Accurate, Reliable, Timely",
+   "Structured, Managed, Audited, Reported, Tracked",
+   "Statistical, Mathematical, Analytical, Rational, Technical"
+  ],
+  "a": 0,
+  "e": "SMART is a standard framework for well-defined objectives and indicators.",
+  "m": "7.7"
+ },
+ {
+  "q": "Randomly selecting 20 whole villages and surveying every household in them is",
+  "o": [
+   "Quota sampling",
+   "Stratified sampling",
+   "Cluster sampling",
+   "Simple random sampling"
+  ],
+  "a": 2,
+  "e": "Selecting entire groups at random is cluster sampling.",
+  "m": "7.3"
+ },
+ {
+  "q": "Asking \"What happens to the budget deficit if fuel subsidy is cut by 10 percent?\" is an example of",
+  "o": [
+   "An OLTP transaction",
+   "An MIS exception report",
+   "Data archival",
+   "What-if analysis in a DSS"
+  ],
+  "a": 3,
+  "e": "DSS supports what-if scenario analysis.",
+  "m": "7.7"
+ },
+ {
+  "q": "A data lake without cataloguing, metadata and governance tends to become a",
+  "o": [
+   "Fact constellation",
+   "Data cube",
+   "Data swamp",
+   "Data mart"
+  ],
+  "a": 2,
+  "e": "Unmanaged lakes become unusable data swamps.",
+  "m": "7.8"
+ },
+ {
+  "q": "A model that performs extremely well on training data but poorly on new data is",
+  "o": [
+   "Underfitting",
+   "Normalising",
+   "Overfitting",
+   "Pivoting"
+  ],
+  "a": 2,
+  "e": "Overfitting memorises training noise and fails to generalise.",
+  "m": "7.6"
+ },
+ {
+  "q": "A Product dimension split into Product, Category and Department tables indicates a",
+  "o": [
+   "Data lake",
+   "Fact table",
+   "Star schema",
+   "Snowflake schema"
+  ],
+  "a": 3,
+  "e": "Normalising a dimension hierarchy is snowflaking.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which of the following is NOT a component of a typical DSS?",
+  "o": [
+   "Database",
+   "User interface",
+   "Compiler",
+   "Model base"
+  ],
+  "a": 2,
+  "e": "A compiler is not one of the DSS components.",
+  "m": "7.7"
+ },
+ {
+  "q": "Which OLAP server type stores data in multidimensional arrays with pre-computed aggregates for fastest query response?",
+  "o": [
+   "HOLAP",
+   "ROLAP",
+   "DOLAP",
+   "MOLAP"
+  ],
+  "a": 3,
+  "e": "MOLAP uses optimised multidimensional storage.",
+  "m": "7.4"
+ },
+ {
+  "q": "Find the population variance of 2, 4, 6.",
+  "o": [
+   "8/3 (about 2.67)",
+   "4",
+   "16/3",
+   "2"
+  ],
+  "a": 0,
+  "e": "Mean 4; squared deviations 4, 0, 4; sum 8; 8/3.",
+  "m": "7.3"
+ },
+ {
+  "q": "The record of a data item's origin and every transformation it passed through is called",
+  "o": [
+   "Data lineage",
+   "Data cube",
+   "Data drift",
+   "Data mart"
+  ],
+  "a": 0,
+  "e": "Lineage traces data from source through transformations to destination.",
+  "m": "7.1"
+ },
+ {
+  "q": "Which technique detects outliers using the interquartile range?",
+  "o": [
+   "Values equal to the mode",
+   "Values beyond Q1 - 1.5 IQR or Q3 + 1.5 IQR",
+   "Values below the mean",
+   "Values lying between Q1 and Q3 of the distribution"
+  ],
+  "a": 1,
+  "e": "The 1.5 x IQR rule flags points far outside the middle 50 percent.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which feature lets a dashboard user click a state to view its district-level figures?",
+  "o": [
+   "Drill-down",
+   "Pivot table export",
+   "Data ingestion",
+   "Archival"
+  ],
+  "a": 0,
+  "e": "Drill-down navigates to more detailed data.",
+  "m": "7.7"
+ },
+ {
+  "q": "The data 2, 2, 3, 5, 5, 8 is",
+  "o": [
+   "Bimodal with modes 2 and 5",
+   "Without any mode",
+   "Unimodal with mode 5 (the larger value)",
+   "Unimodal with mode 2"
+  ],
+  "a": 0,
+  "e": "Both 2 and 5 appear twice, so there are two modes.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which type of analytics answers \"Why did it happen?\"",
+  "o": [
+   "Predictive analytics",
+   "Diagnostic analytics",
+   "Prescriptive analytics",
+   "Descriptive analytics"
+  ],
+  "a": 1,
+  "e": "Diagnostic analytics investigates causes via drill-down and correlation.",
+  "m": "7.3"
+ },
+ {
+  "q": "A fraud model loses accuracy because fraudsters change behaviour, altering the input-output relationship. This is",
+  "o": [
+   "Concept drift",
+   "Data lineage",
+   "Normalisation",
+   "Selection bias"
+  ],
+  "a": 0,
+  "e": "Concept drift occurs when the relationship between features and target changes.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which of the following is NOT a typical element of a data governance framework?",
+  "o": [
+   "Retention policies",
+   "Maximising the number of charts on a dashboard",
+   "Access control and privacy of personal data",
+   "Data ownership and stewardship roles and responsibilities"
+  ],
+  "a": 1,
+  "e": "Governance covers ownership, quality, access, privacy and retention, not chart counts.",
+  "m": "7.8"
+ },
+ {
+  "q": "In KDD, which step comes immediately before Data Mining?",
+  "o": [
+   "Deployment",
+   "Transformation",
+   "Selection",
+   "Interpretation"
+  ],
+  "a": 1,
+  "e": "KDD: Selection, Preprocessing, Transformation, Data Mining, Interpretation/Evaluation.",
+  "m": "7.2"
+ },
+ {
+  "q": "In the EMC lifecycle, choosing candidate algorithms and variables happens in",
+  "o": [
+   "Communicate Results",
+   "Operationalize",
+   "Discovery",
+   "Model Planning"
+  ],
+  "a": 3,
+  "e": "Model Planning selects methods and key variables before building.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which is NOT one of Inmon's four characteristics of a data warehouse?",
+  "o": [
+   "Subject-oriented",
+   "Volatile",
+   "Integrated",
+   "Time-variant"
+  ],
+  "a": 1,
+  "e": "A warehouse is non-volatile; data is loaded and read, not routinely updated.",
+  "m": "7.4"
+ },
+ {
+  "q": "Clustering is a type of",
+  "o": [
+   "Transaction processing",
+   "Unsupervised learning",
+   "Schema design",
+   "Supervised learning"
+  ],
+  "a": 1,
+  "e": "Clustering uses no target labels.",
+  "m": "7.6"
+ },
+ {
+  "q": "Petabytes of stored satellite imagery mainly illustrate",
+  "o": [
+   "Veracity",
+   "Volume",
+   "Value",
+   "Velocity"
+  ],
+  "a": 1,
+  "e": "Volume refers to the sheer size of data.",
+  "m": "7.8"
+ },
+ {
+  "q": "An MIS report generated only when stock falls below a threshold is a",
+  "o": [
+   "Scheduled report",
+   "What-if report",
+   "Exception report",
+   "Demand report"
+  ],
+  "a": 2,
+  "e": "Exception reports highlight abnormal conditions.",
+  "m": "7.7"
+ },
+ {
+  "q": "The original 3Vs of Big Data were described by",
+  "o": [
+   "Doug Laney",
+   "Ralph Kimball",
+   "E. F. Codd",
+   "Bill Inmon"
+  ],
+  "a": 0,
+  "e": "Doug Laney (META Group, 2001) described Volume, Velocity, Variety.",
+  "m": "7.8"
+ },
+ {
+  "q": "Find the median of 2, 8, 4, 6.",
+  "o": [
+   "5",
+   "6",
+   "4",
+   "20"
+  ],
+  "a": 0,
+  "e": "Sorted 2, 4, 6, 8; median = (4 + 6)/2 = 5.",
+  "m": "7.3"
+ },
+ {
+  "q": "Analysing GST return mismatches to detect tax evasion is an example of",
+  "o": [
+   "Data archival",
+   "Data ingestion only",
+   "Fraud/anomaly analytics in governance",
+   "Spreadsheet formatting and data archival"
+  ],
+  "a": 2,
+  "e": "Comparing filings to find suspicious mismatches is anomaly detection for tax compliance.",
+  "m": "7.2"
+ },
+ {
+  "q": "An online-only survey about a scheme that misses citizens without internet suffers from",
+  "o": [
+   "Selection bias",
+   "Data lineage",
+   "Normalisation error",
+   "Concept drift"
+  ],
+  "a": 0,
+  "e": "The sample systematically excludes part of the population.",
+  "m": "7.3"
+ },
+ {
+  "q": "Predicting the exact amount of tax revenue next year is",
+  "o": [
+   "Classification",
+   "Association",
+   "Clustering",
+   "Regression"
+  ],
+  "a": 3,
+  "e": "Predicting a continuous numeric value is regression.",
+  "m": "7.6"
+ },
+ {
+  "q": "A z-score of 0 means the value is",
+  "o": [
+   "Equal to the mean",
+   "Equal to the median always",
+   "An outlier",
+   "One standard deviation above the mean"
+  ],
+  "a": 0,
+  "e": "z = (x - mean)/SD, so z = 0 when x equals the mean.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which system is optimised for a large number of short insert/update transactions?",
+  "o": [
+   "OLAP",
+   "Data warehouse",
+   "OLTP",
+   "Data mart"
+  ],
+  "a": 2,
+  "e": "OLTP handles day-to-day transactional workloads.",
+  "m": "7.4"
+ },
+ {
+  "q": "An indicator that predicts future performance (e.g. number of pending applications today) is a",
+  "o": [
+   "Lagging indicator",
+   "Factless fact",
+   "Leading indicator",
+   "Vanity metric"
+  ],
+  "a": 2,
+  "e": "Leading indicators signal what is likely to happen.",
+  "m": "7.7"
+ },
+ {
+  "q": "Market basket analysis is an application of",
+  "o": [
+   "Pivot operation",
+   "Linear regression",
+   "Association rules",
+   "Clustering only"
+  ],
+  "a": 2,
+  "e": "It finds items frequently bought together.",
+  "m": "7.6"
+ },
+ {
+  "q": "Which statement about the snowflake schema is TRUE?",
+  "o": [
+   "It stores no dimensions",
+   "It needs more joins than a star schema",
+   "It always has multiple fact tables sharing dimensions",
+   "It is completely denormalised for faster querying"
+  ],
+  "a": 1,
+  "e": "More normalised tables mean more joins.",
+  "m": "7.5"
+ },
+ {
+  "q": "A citizen's date of birth is 12-05-1990 in one department database and 21-05-1990 in another. Which dimension is affected?",
+  "o": [
+   "Validity",
+   "Completeness",
+   "Consistency",
+   "Relevance"
+  ],
+  "a": 2,
+  "e": "The same entity has conflicting values across systems, which is a consistency problem.",
+  "m": "7.1"
+ },
+ {
+  "q": "Discovering that customers who buy bread often also buy butter is",
+  "o": [
+   "Association rule mining",
+   "Anomaly detection",
+   "Regression",
+   "Classification"
+  ],
+  "a": 0,
+  "e": "Co-occurrence patterns are found with association rules.",
+  "m": "7.6"
+ },
+ {
+  "q": "The Apriori principle states that",
+  "o": [
+   "All subsets of a frequent itemset must also be frequent",
+   "All supersets of a frequent itemset must also be frequent",
+   "Support always increases as more items are added to an itemset",
+   "Infrequent itemsets always have frequent supersets"
+  ],
+  "a": 0,
+  "e": "Support is anti-monotone, enabling pruning.",
+  "m": "7.6"
+ },
+ {
+  "q": "Which feature belongs to OLAP rather than OLTP?",
+  "o": [
+   "Current, detailed data",
+   "Historical, summarised data",
+   "Frequent row-level updates",
+   "Thousands of concurrent clerical users"
+  ],
+  "a": 1,
+  "e": "OLAP holds summarised historical data for analysts.",
+  "m": "7.4"
+ },
+ {
+  "q": "Moving from city-level sales to state-level sales is which OLAP operation?",
+  "o": [
+   "Slice",
+   "Drill-down",
+   "Roll-up",
+   "Pivot"
+  ],
+  "a": 2,
+  "e": "Climbing up a concept hierarchy aggregates data: roll-up.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which statement best describes why warehouses are separated from OLTP databases?",
+  "o": [
+   "OLTP databases cannot be backed up while transactions are running",
+   "Heavy analytical queries would slow down operational transactions",
+   "OLTP databases cannot store numeric or date-time values reliably",
+   "Warehouses need no hardware"
+  ],
+  "a": 1,
+  "e": "Separating workloads protects transaction performance and enables history.",
+  "m": "7.4"
+ },
+ {
+  "q": "A student scoring at the 90th percentile means",
+  "o": [
+   "The student scored 90 marks out of a maximum of 100 marks",
+   "The student answered exactly 90 percent of questions correctly",
+   "90 percent of students scored at or below that score",
+   "Only 90 students took the exam"
+  ],
+  "a": 2,
+  "e": "Percentile shows relative position, not marks.",
+  "m": "7.3"
+ },
+ {
+  "q": "In k-means clustering, \"k\" refers to",
+  "o": [
+   "The number of clusters",
+   "The number of iterations",
+   "The number of attributes",
+   "The number of neighbours"
+  ],
+  "a": 0,
+  "e": "k-means groups data into k clusters.",
+  "m": "7.6"
+ },
+ {
+  "q": "CRISP-DM stands for",
+  "o": [
+   "Central Repository for Integrated Data Mining",
+   "Cross-Industry Standard Process for Data Mining",
+   "Critical Resource Integration Standard for Data Management",
+   "Cross-Index Statistical Process for Data Modelling"
+  ],
+  "a": 1,
+  "e": "CRISP-DM is a widely used six-phase data mining process model.",
+  "m": "7.2"
+ },
+ {
+  "q": "A data mart that is fed directly from source systems without a central warehouse is",
+  "o": [
+   "Dependent data mart",
+   "Independent data mart",
+   "Base cuboid",
+   "Hybrid cube"
+  ],
+  "a": 1,
+  "e": "Independent marts draw from sources directly.",
+  "m": "7.4"
+ },
+ {
+  "q": "Using the empirical relation, if Mean = 30 and Median = 28, the approximate Mode is",
+  "o": [
+   "24",
+   "29",
+   "26",
+   "32"
+  ],
+  "a": 0,
+  "e": "Mode = 3 Median - 2 Mean = 84 - 60 = 24.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which users typically work most directly with raw data in a data lake?",
+  "o": [
+   "Railway ticket clerks and counter staff",
+   "Front-desk receptionists",
+   "Data scientists and data engineers",
+   "Printer technicians"
+  ],
+  "a": 2,
+  "e": "Lakes are used for exploration and machine learning by technical users.",
+  "m": "7.8"
+ },
+ {
+  "q": "Which of these is NOT a typical data cleaning task?",
+  "o": [
+   "Removing duplicate beneficiary rows",
+   "Correcting data types",
+   "Creating a dashboard for the minister",
+   "Handling missing values in mandatory fields"
+  ],
+  "a": 2,
+  "e": "Dashboards belong to communication/visualisation, not cleaning.",
+  "m": "7.2"
+ },
+ {
+  "q": "A lift value of 1 for rule A -> B indicates",
+  "o": [
+   "The rule is always true",
+   "A and B are independent",
+   "Strong negative association",
+   "Strong positive association"
+  ],
+  "a": 1,
+  "e": "Lift = 1 means the occurrence of A does not change the probability of B.",
+  "m": "7.6"
+ },
+ {
+  "q": "In the analytics lifecycle, which phase converts a policy question into a measurable analytical objective?",
+  "o": [
+   "Problem definition (Discovery)",
+   "Deployment",
+   "Archival",
+   "Data visualisation and dashboarding"
+  ],
+  "a": 0,
+  "e": "The first phase frames the business/policy problem and success measures.",
+  "m": "7.2"
+ }
+]

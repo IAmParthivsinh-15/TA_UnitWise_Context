@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which SLA term best measures how quickly an engineer acknowledged a ticket?",
+  "o": [
+   "Response time",
+   "Resolution time",
+   "Uptime percentage",
+   "MTBF"
+  ],
+  "a": 0,
+  "e": "Acknowledgement speed is response time.",
+  "m": "5.4"
+ },
+ {
+  "q": "The term \"FOSS\" stands for:",
+  "o": [
+   "Free and Open Source Software",
+   "Free Online Support Service",
+   "Free Operating System Software",
+   "Fully Owned Source Software"
+  ],
+  "a": 0,
+  "e": "FOSS = Free and Open Source Software.",
+  "m": "5.2"
+ },
+ {
+  "q": "SaaS stands for:",
+  "o": [
+   "Security as a Software",
+   "System as a Solution",
+   "Storage as a System",
+   "Software as a Service"
+  ],
+  "a": 3,
+  "e": "SaaS = Software as a Service.",
+  "m": "5.3"
+ },
+ {
+  "q": "Website terms that claim to bind a user merely by using the website, without a click, are called:",
+  "o": [
+   "Browsewrap",
+   "Clickwrap",
+   "Copyleft",
+   "Shrinkwrap"
+  ],
+  "a": 0,
+  "e": "Browsewrap relies on continued use of the site as acceptance.",
+  "m": "5.1"
+ },
+ {
+  "q": "CAL in Microsoft server licensing stands for:",
+  "o": [
+   "Client Access License",
+   "Central Activation Log",
+   "Computer Asset List",
+   "Concurrent Application Limit"
+  ],
+  "a": 0,
+  "e": "A CAL gives a user or device the right to access server software.",
+  "m": "5.3"
+ },
+ {
+  "q": "Demo software in which important features such as Save or Print are disabled is called:",
+  "o": [
+   "Public domain software",
+   "Open-core software",
+   "Donationware",
+   "Crippleware"
+  ],
+  "a": 3,
+  "e": "Crippleware disables key features until the full version is bought.",
+  "m": "5.1"
+ },
+ {
+  "q": "A software licence is best described as:",
+  "o": [
+   "A certificate stating that the software is free of all viruses",
+   "A hardware key that unlocks a computer for software use",
+   "A tax paid on imported software to the customs department",
+   "A legal permission granting specified rights to use software"
+  ],
+  "a": 3,
+  "e": "A licence is a legal grant of permission specifying how software may be used.",
+  "m": "5.1"
+ },
+ {
+  "q": "To install an OS from a USB drive, the technician usually must:",
+  "o": [
+   "Remove the CMOS battery so that the USB is detected",
+   "Put the USB drive first in boot order or use the boot menu",
+   "Convert the USB drive to the GPT partition style first",
+   "Disable the keyboard in BIOS so the USB gets priority"
+  ],
+  "a": 1,
+  "e": "Boot priority or boot menu selects the USB device.",
+  "m": "5.5"
+ },
+ {
+  "q": "KMS (Key Management Service) activation works by:",
+  "o": [
+   "Using the CMOS battery to store a permanent activation code",
+   "Typing a different unique retail key on each individual PC",
+   "Each PC calling Microsoft by phone to get a confirmation ID",
+   "Clients activating against a local KMS host on the network"
+  ],
+  "a": 3,
+  "e": "KMS hosts provide local activation for volume clients.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which feature is available in UEFI but not in legacy BIOS?",
+  "o": [
+   "Boot order setting",
+   "POST",
+   "Date and time setting",
+   "Secure Boot"
+  ],
+  "a": 3,
+  "e": "POST and boot order exist in both; Secure Boot is UEFI-only.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which licence closes the \"SaaS / network loophole\" by requiring source to be offered to users interacting over a network?",
+  "o": [
+   "GNU LGPL",
+   "GNU AGPL",
+   "MIT License",
+   "Apache License 2.0"
+  ],
+  "a": 1,
+  "e": "AGPLv3 Section 13 covers remote network interaction.",
+  "m": "5.2"
+ },
+ {
+  "q": "When an employee leaves, reclaiming their software licence for reuse by another employee is called:",
+  "o": [
+   "Licence re-harvesting",
+   "Shrinkwrapping the licence",
+   "Softlifting of licences",
+   "Tivoization of the device"
+  ],
+  "a": 0,
+  "e": "Re-harvesting recovers unused licences for reuse.",
+  "m": "5.3"
+ },
+ {
+  "q": "An office buys 20 concurrent licences of a CAD program and has 80 engineers. What is true?",
+  "o": [
+   "All 80 engineers can use the program simultaneously",
+   "Each engineer needs 4 licences to use the program legally",
+   "Only 20 named engineers can ever use the program at all",
+   "Up to 20 engineers can run the program at the same time"
+  ],
+  "a": 3,
+  "e": "Concurrent licences are shared; only 20 sessions at once.",
+  "m": "5.3"
+ },
+ {
+  "q": "Indian Copyright Act Section 52(1)(aa) permits the lawful possessor of a computer program to:",
+  "o": [
+   "Remove the licence restrictions set by the publisher",
+   "Sell additional copies to other organisations",
+   "Make backup copies for protection against loss",
+   "Rent the program commercially to other users"
+  ],
+  "a": 2,
+  "e": "Section 52(1)(aa) allows backup copies by a lawful possessor.",
+  "m": "5.1"
+ },
+ {
+  "q": "\"Open source\" and \"freeware\" differ mainly because open source provides:",
+  "o": [
+   "Advertisements that pay for the cost of development",
+   "Access to source code and the right to modify and redistribute",
+   "A time-limited trial period before purchase is required",
+   "A lower price than freeware for every type of user"
+  ],
+  "a": 1,
+  "e": "The defining feature of open source is source access with modification rights.",
+  "m": "5.1"
+ },
+ {
+  "q": "Simply deleting files and emptying the Recycle Bin before disposing of a disk is:",
+  "o": [
+   "Insufficient, because data can often be recovered",
+   "A complete and approved sanitisation method",
+   "Equivalent to physical destruction of the disk",
+   "Required by the GPL before giving away hardware"
+  ],
+  "a": 0,
+  "e": "Deletion removes references, not data; recovery tools can restore it.",
+  "m": "5.5"
+ },
+ {
+  "q": "An enterprise licence agreement that covers all qualified desktops in the organisation, counted organisation-wide, is an example of:",
+  "o": [
+   "An enterprise-wide (volume) agreement",
+   "A node-locked licence for one PC",
+   "A shareware licence for evaluation",
+   "A trialware licence for 30 days"
+  ],
+  "a": 0,
+  "e": "Enterprise agreements license the whole organisation centrally.",
+  "m": "5.3"
+ },
+ {
+  "q": "Being \"under-licensed\" means:",
+  "o": [
+   "More installations or users than licences purchased",
+   "All installed software released under open-source licences",
+   "No software installed on the organisation's computers",
+   "More licences purchased than installations deployed"
+  ],
+  "a": 0,
+  "e": "Under-licensing is a compliance gap with audit risk.",
+  "m": "5.3"
+ },
+ {
+  "q": "GPL version 3 was released in:",
+  "o": [
+   "1991",
+   "2004",
+   "2007",
+   "1998"
+  ],
+  "a": 2,
+  "e": "GPLv3 was published by the FSF in June 2007.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which statement about the MIT License is correct?",
+  "o": [
+   "It allows the software to be sold and sublicensed",
+   "It forbids commercial use",
+   "It requires derivatives to be open source",
+   "It includes an explicit patent retaliation clause"
+  ],
+  "a": 0,
+  "e": "MIT expressly allows selling and sublicensing.",
+  "m": "5.2"
+ },
+ {
+  "q": "In licence management, tracking renewal dates is important because:",
+  "o": [
+   "Tracking renewal dates reduces the CPU temperature of servers",
+   "Renewal dates automatically change the BIOS settings of PCs",
+   "Expired subscriptions or support can stop access or updates",
+   "Tracking renewal dates converts software to open source"
+  ],
+  "a": 2,
+  "e": "Missed renewals can disrupt service or create compliance issues.",
+  "m": "5.3"
+ },
+ {
+  "q": "Mozilla Public License 2.0 is considered:",
+  "o": [
+   "A proprietary EULA",
+   "Strong (whole-work) copyleft",
+   "A public domain dedication",
+   "Weak (file-level) copyleft"
+  ],
+  "a": 3,
+  "e": "MPL 2.0 applies copyleft at the file level.",
+  "m": "5.2"
+ },
+ {
+  "q": "A named-user licence is assigned to:",
+  "o": [
+   "A specific individual, who may use it on their devices",
+   "The whole building or campus where the software is used",
+   "Any user at any time, up to a maximum simultaneous count",
+   "A specific computer, regardless of who uses that computer"
+  ],
+  "a": 0,
+  "e": "Named-user licences follow the person.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which statement best differentiates warranty from AMC?",
+  "o": [
+   "Both are identical terms for the same free manufacturer service",
+   "Warranty is free from the maker for defects; AMC is paid yearly service",
+   "Warranty is paid annually to a vendor; AMC is always free of charge",
+   "AMC is given only by the manufacturer at the time of purchase"
+  ],
+  "a": 1,
+  "e": "This is the core difference in source and charge.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which organisation maintains the Open Source Definition and approves open-source licences?",
+  "o": [
+   "Free Software Foundation (FSF)",
+   "World Intellectual Property Organization",
+   "Open Source Initiative (OSI)",
+   "IEEE"
+  ],
+  "a": 2,
+  "e": "The OSI (founded 1998) approves licences against the Open Source Definition.",
+  "m": "5.2"
+ },
+ {
+  "q": "GPLv3 is compatible with Apache 2.0 in which direction?",
+  "o": [
+   "Neither direction is allowed because they are incompatible",
+   "Apache 2.0 code can go into a GPLv3 work, not the reverse",
+   "Both directions are freely allowed without any conditions",
+   "GPLv3 code can go into an Apache 2.0 work, not the reverse"
+  ],
+  "a": 1,
+  "e": "The combined work must be GPLv3, so only Apache-into-GPLv3 works.",
+  "m": "5.2"
+ },
+ {
+  "q": "A computer keeps showing the wrong date and time after every shutdown. The most likely cause is:",
+  "o": [
+   "An expired software licence",
+   "A faulty keyboard",
+   "A GPT partition table",
+   "A weak or dead CMOS battery"
+  ],
+  "a": 3,
+  "e": "Without CMOS battery power, the RTC and settings reset.",
+  "m": "5.5"
+ },
+ {
+  "q": "A key benefit of central licence management in an enterprise is:",
+  "o": [
+   "Increasing the CMOS battery life of every managed computer",
+   "Making all licensed software run noticeably faster on old PCs",
+   "Avoiding both non-compliance penalties and unnecessary spending",
+   "Removing the need to install security updates on computers"
+  ],
+  "a": 2,
+  "e": "SAM reduces legal risk and waste.",
+  "m": "5.3"
+ },
+ {
+  "q": "\"End of Support\" (EOS) for a hardware model means:",
+  "o": [
+   "The vendor no longer provides fixes, firmware updates or parts",
+   "The standard warranty period for the product has just started",
+   "The product has just been launched and is brand new in market",
+   "The device receives a performance boost through a final update"
+  ],
+  "a": 0,
+  "e": "After EOS, no patches or parts are available, creating risk.",
+  "m": "5.5"
+ },
+ {
+  "q": "What is the key difference between freeware and public domain software?",
+  "o": [
+   "Freeware always includes source code; public domain never does",
+   "There is no difference; both terms mean exactly the same thing",
+   "Freeware has no copyright; public domain is fully copyrighted",
+   "Freeware is still copyrighted; public domain is not restricted"
+  ],
+  "a": 3,
+  "e": "The freeware author keeps copyright and can set conditions; public domain works have no owner's restrictions.",
+  "m": "5.1"
+ },
+ {
+  "q": "When a user purchases a copy of MS Office, what does the user legally acquire?",
+  "o": [
+   "Ownership of the source code for internal changes",
+   "The right to resell modified copies to other users",
+   "A licence to use the software under stated terms",
+   "Full ownership of the software's copyright and code"
+  ],
+  "a": 2,
+  "e": "Buying proprietary software gives a licence (permission to use); copyright ownership stays with the publisher.",
+  "m": "5.1"
+ },
+ {
+  "q": "Using serial numbers recorded in the asset register, an IT assistant can most easily:",
+  "o": [
+   "Check warranty status of each device on the vendor's website",
+   "Activate Microsoft 365 subscriptions for all device users",
+   "Change the firmware of each device from BIOS to UEFI remotely",
+   "Convert the disks of all devices from MBR to GPT format"
+  ],
+  "a": 0,
+  "e": "Serial numbers identify devices for warranty lookups.",
+  "m": "5.4"
+ },
+ {
+  "q": "Restarting a running computer without switching off power (e.g. Restart option) is called:",
+  "o": [
+   "Cold boot",
+   "Warm boot",
+   "Secure boot",
+   "Measured boot"
+  ],
+  "a": 1,
+  "e": "Warm boot = soft reboot; cold boot = from power-off.",
+  "m": "5.5"
+ },
+ {
+  "q": "\"Next Business Day (NBD) onsite\" warranty means:",
+  "o": [
+   "Support is provided only on weekends and public holidays",
+   "The repair is scheduled for the next financial year",
+   "An engineer is targeted to reach the site on the next working day",
+   "The device is repaired within the next hour of logging a call"
+  ],
+  "a": 2,
+  "e": "NBD sets the next business day as the onsite response target.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which Windows feature commonly uses the TPM to protect disk encryption keys?",
+  "o": [
+   "Task Manager",
+   "Disk Cleanup",
+   "BitLocker",
+   "Paint"
+  ],
+  "a": 2,
+  "e": "BitLocker seals its keys to the TPM.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which organisation maintains the Apache License?",
+  "o": [
+   "Free Software Foundation",
+   "Apache Software Foundation",
+   "The Linux Foundation (LF)",
+   "Open Source Initiative"
+  ],
+  "a": 1,
+  "e": "The ASF authors and stewards the Apache License.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which SPDX identifier means \"GPL version 3 or any later version\"?",
+  "o": [
+   "GPL-3.0-or-later",
+   "GPL-3.0-only",
+   "GPL-3.0-plus-any",
+   "GNU-3.0-any-later"
+  ],
+  "a": 0,
+  "e": "SPDX uses -only and -or-later suffixes for GPL versions.",
+  "m": "5.2"
+ },
+ {
+  "q": "\"Resolution time\" in an SLA means:",
+  "o": [
+   "Time taken by the help desk to answer the phone call",
+   "Time within which the problem must be fixed or worked around",
+   "Time gap between two scheduled preventive maintenance visits",
+   "Time taken by the monitor to refresh the screen image"
+  ],
+  "a": 1,
+  "e": "Resolution time measures restoration of service.",
+  "m": "5.4"
+ },
+ {
+  "q": "In a carry-in warranty:",
+  "o": [
+   "The vendor collects the device from home free of charge",
+   "The customer takes the device to an authorised service centre",
+   "The device is replaced immediately without any inspection",
+   "An engineer visits the office to repair the device on site"
+  ],
+  "a": 1,
+  "e": "Carry-in requires the user to bring the device in.",
+  "m": "5.4"
+ },
+ {
+  "q": "The first step of good licence management is usually:",
+  "o": [
+   "Creating an inventory of installed and used software",
+   "Deleting all software from every office computer",
+   "Buying more licences than are currently needed",
+   "Disabling software updates on all computers"
+  ],
+  "a": 0,
+  "e": "You cannot manage what you do not know; inventory comes first.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which licensing model best suits an organisation that wants predictable yearly costs and always the latest version?",
+  "o": [
+   "Perpetual licensing without support",
+   "Public domain",
+   "Subscription licensing",
+   "Freeware"
+  ],
+  "a": 2,
+  "e": "Subscriptions give regular costs and continuous updates.",
+  "m": "5.1"
+ },
+ {
+  "q": "A server is under warranty, and the department also has an AMC for the same server with another vendor. A hard disk fails due to a defect. Normally, the first claim should be made to:",
+  "o": [
+   "The manufacturer under warranty",
+   "The publisher of the server's software",
+   "The AMC vendor only, at extra cost",
+   "Nobody, as the failure is not covered"
+  ],
+  "a": 0,
+  "e": "Warranty is free and should be used first for defects during its term.",
+  "m": "5.4"
+ },
+ {
+  "q": "The Apache License 2.0 was released in:",
+  "o": [
+   "1991",
+   "2007",
+   "2004",
+   "2012"
+  ],
+  "a": 2,
+  "e": "Apache License 2.0 was released in January 2004.",
+  "m": "5.2"
+ },
+ {
+  "q": "NIST SP 800-88 describes three levels of media sanitisation. They are:",
+  "o": [
+   "Encrypt, Compress, Archive",
+   "Backup, Restore, Erase",
+   "Format, Delete, Empty",
+   "Clear, Purge, Destroy"
+  ],
+  "a": 3,
+  "e": "SP 800-88 defines Clear, Purge and Destroy.",
+  "m": "5.5"
+ },
+ {
+  "q": "During POST, errors detected before the display is working are usually reported by:",
+  "o": [
+   "Email",
+   "Beep codes",
+   "Sound card music",
+   "Printer pages"
+  ],
+  "a": 1,
+  "e": "Beep patterns indicate early hardware faults.",
+  "m": "5.5"
+ },
+ {
+  "q": "Software Assurance (or software maintenance) in volume licensing typically provides:",
+  "o": [
+   "A permanent exemption from all vendor software audits",
+   "Free replacement hardware for all licensed computers",
+   "Rights to new versions released during the term, plus support",
+   "Ownership of the source code of the licensed software"
+  ],
+  "a": 2,
+  "e": "SA gives upgrade rights and other benefits during coverage.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which document defines what services, response times and penalties apply in a maintenance contract?",
+  "o": [
+   "The AMC agreement with its SLA terms",
+   "The BIOS manual supplied with the board",
+   "The EULA of the operating system installed",
+   "The GNU GPL of the firmware used"
+  ],
+  "a": 0,
+  "e": "Contract scope and service levels are written into the AMC/SLA.",
+  "m": "5.4"
+ },
+ {
+  "q": "The SPDX identifier GPL-2.0-only means:",
+  "o": [
+   "GPL version 2 applies to documentation only",
+   "Only GPL version 2 applies, not later versions",
+   "GPL version 2 or any later version applies",
+   "GPL version 2 applies with a linking exception"
+  ],
+  "a": 1,
+  "e": "\"-only\" pins the exact version.",
+  "m": "5.2"
+ },
+ {
+  "q": "An organisation with 50 employees sharing 10 computers that access a Windows Server should generally prefer:",
+  "o": [
+   "User CALs",
+   "Site licence of the CPU",
+   "No CALs",
+   "Device CALs"
+  ],
+  "a": 3,
+  "e": "Fewer devices than users makes device CALs cheaper.",
+  "m": "5.3"
+ },
+ {
+  "q": "Remote attestation using TPM allows:",
+  "o": [
+   "Software licences to be transferred between two different devices",
+   "A remote server to verify a device booted with trusted components",
+   "A disk to be converted from MBR to GPT without any data loss",
+   "A user to reset forgotten BIOS passwords from a remote location"
+  ],
+  "a": 1,
+  "e": "Attestation reports signed PCR measurements for verification.",
+  "m": "5.5"
+ }
+]

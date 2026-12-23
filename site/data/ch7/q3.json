@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Moving from yearly data to quarterly and then monthly data is",
+  "o": [
+   "Dice",
+   "Drill-down",
+   "Slice",
+   "Roll-up"
+  ],
+  "a": 1,
+  "e": "Going to finer detail is drill-down.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which ETL stage involves cleaning, de-duplicating and converting currencies?",
+  "o": [
+   "Load",
+   "Transform",
+   "Extract",
+   "Archive"
+  ],
+  "a": 1,
+  "e": "Transformation applies cleaning and business rules.",
+  "m": "7.4"
+ },
+ {
+  "q": "Business Intelligence (BI) refers to",
+  "o": [
+   "A programming language used to write database stored procedures",
+   "Technologies and processes to collect, integrate, analyse and present data for decisions",
+   "A network protocol used to transfer business files between offices securely",
+   "A type of CPU"
+  ],
+  "a": 1,
+  "e": "BI turns data into actionable insight for decision makers.",
+  "m": "7.7"
+ },
+ {
+  "q": "In a dataset of 50 transactions, item X appears in 25 and the rule X -> Y appears in 15. The confidence of X -> Y is",
+  "o": [
+   "15 percent",
+   "60 percent",
+   "50 percent",
+   "30 percent"
+  ],
+  "a": 1,
+  "e": "Confidence = 15/25 = 60 percent.",
+  "m": "7.6"
+ },
+ {
+  "q": "Which is an advantage of ELT over ETL?",
+  "o": [
+   "It is limited to small data volumes",
+   "It always needs a separate, dedicated transformation server before loading",
+   "It cannot handle unstructured data",
+   "Raw data remains available for re-transformation later"
+  ],
+  "a": 3,
+  "e": "Loading raw data first preserves it for new transformations.",
+  "m": "7.4"
+ },
+ {
+  "q": "Log files produced by a web server are commonly treated as",
+  "o": [
+   "Master data",
+   "Semi-structured data",
+   "Structured relational data",
+   "Unstructured multimedia"
+  ],
+  "a": 1,
+  "e": "Logs follow a loose pattern (timestamp, level, message) but no fixed schema.",
+  "m": "7.1"
+ },
+ {
+  "q": "ROLAP stores data in",
+  "o": [
+   "Flat text files only",
+   "Relational tables",
+   "Multidimensional arrays only",
+   "In-memory graphs"
+  ],
+  "a": 1,
+  "e": "Relational OLAP runs on relational databases using star/snowflake schemas.",
+  "m": "7.4"
+ },
+ {
+  "q": "A dimension shared with identical meaning across multiple fact tables or data marts is a",
+  "o": [
+   "Degenerate dimension",
+   "Junk dimension",
+   "Conformed dimension",
+   "Mini dimension"
+  ],
+  "a": 2,
+  "e": "Conformed dimensions enable integration across marts.",
+  "m": "7.5"
+ },
+ {
+  "q": "A dendrogram is the typical output of",
+  "o": [
+   "Linear regression",
+   "Apriori",
+   "k-NN classification",
+   "Hierarchical clustering"
+  ],
+  "a": 3,
+  "e": "Hierarchical clustering produces a tree diagram called a dendrogram.",
+  "m": "7.6"
+ },
+ {
+  "q": "Evidence-based planning and evaluation of government schemes using data is called",
+  "o": [
+   "Schema-on-write",
+   "Data-driven governance",
+   "Concept drift",
+   "Data swamping"
+  ],
+  "a": 1,
+  "e": "Using data to plan and evaluate services is data-driven governance.",
+  "m": "7.7"
+ },
+ {
+  "q": "Identifying unusual login patterns that may indicate a cyber attack uses",
+  "o": [
+   "Market basket analysis",
+   "Slice operation",
+   "Anomaly detection",
+   "Star schema"
+  ],
+  "a": 2,
+  "e": "Rare deviations from normal behaviour indicate possible intrusions.",
+  "m": "7.6"
+ },
+ {
+  "q": "A data mart created from an existing enterprise data warehouse is called a",
+  "o": [
+   "Virtual lake",
+   "Dependent data mart",
+   "Data swamp",
+   "Independent data mart"
+  ],
+  "a": 1,
+  "e": "Dependent marts derive data from the EDW.",
+  "m": "7.4"
+ },
+ {
+  "q": "ELT is especially suited to",
+  "o": [
+   "Cloud data warehouses and data lakes with scalable compute",
+   "Only small structured CSV files moved once a year",
+   "Paper-based records",
+   "Small on-premise systems with no spare compute in the target"
+  ],
+  "a": 0,
+  "e": "Scalable cloud platforms can transform large raw data after loading.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which OLAP operation is the reverse of roll-up?",
+  "o": [
+   "Drill-down",
+   "Pivot",
+   "Dice",
+   "Slice"
+  ],
+  "a": 0,
+  "e": "Drill-down navigates from summary to detail.",
+  "m": "7.4"
+ },
+ {
+  "q": "A data warehouse follows",
+  "o": [
+   "No schema",
+   "Schema-on-read",
+   "Only graph schema",
+   "Schema-on-write"
+  ],
+  "a": 3,
+  "e": "Data must fit the schema when loaded into a warehouse.",
+  "m": "7.8"
+ },
+ {
+  "q": "The role responsible for day-to-day data quality, definitions and standards is the",
+  "o": [
+   "Data owner",
+   "Data custodian",
+   "Data steward",
+   "End user"
+  ],
+  "a": 2,
+  "e": "Stewards manage quality and definitions for the business.",
+  "m": "7.8"
+ },
+ {
+  "q": "Which phase of an analytics project typically consumes the most time?",
+  "o": [
+   "Communicating results to stakeholders",
+   "Problem definition",
+   "Deployment",
+   "Data cleaning and preparation"
+  ],
+  "a": 3,
+  "e": "Data preparation is widely reported to take around 60 to 80 percent of effort.",
+  "m": "7.2"
+ },
+ {
+  "q": "A PIN code field containing \"38A00\" fails which quality check?",
+  "o": [
+   "Uniqueness",
+   "Timeliness",
+   "Validity",
+   "Completeness"
+  ],
+  "a": 2,
+  "e": "A value not conforming to the defined format/rule (6 digits) is invalid.",
+  "m": "7.1"
+ },
+ {
+  "q": "In MapReduce, the phase that aggregates intermediate key-value pairs is",
+  "o": [
+   "Split",
+   "Pivot",
+   "Map",
+   "Reduce"
+  ],
+  "a": 3,
+  "e": "Map emits key-value pairs and Reduce aggregates them by key.",
+  "m": "7.8"
+ },
+ {
+  "q": "Slowly Changing Dimensions (SCD) deal with",
+  "o": [
+   "Dimension attribute values that change over time",
+   "Fact tables growing quickly as transactions are added daily",
+   "Slow query performance only",
+   "Network latency"
+  ],
+  "a": 0,
+  "e": "SCD techniques manage changes in dimension attributes.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which is the correct order of the early stages of the data lifecycle?",
+  "o": [
+   "Analysis, Storage, Collection, Deletion",
+   "Preparation, Collection, Storage, Archival",
+   "Collection, Ingestion, Storage, Preparation",
+   "Storage, Collection, Analysis, Ingestion, Preparation"
+  ],
+  "a": 2,
+  "e": "Data is first collected, then ingested, stored and prepared before analysis.",
+  "m": "7.1"
+ },
+ {
+  "q": "A data cube with 3 dimensions and no concept hierarchies has how many cuboids?",
+  "o": [
+   "6",
+   "9",
+   "3",
+   "8"
+  ],
+  "a": 3,
+  "e": "Number of cuboids = 2^n = 2^3 = 8.",
+  "m": "7.4"
+ },
+ {
+  "q": "Using data analytics to identify ghost or duplicate beneficiaries in a DBT scheme is an application in",
+  "o": [
+   "e-Governance (welfare delivery)",
+   "Compiler construction",
+   "Weather satellite design",
+   "Video gaming"
+  ],
+  "a": 0,
+  "e": "De-duplication of beneficiaries is a key e-Governance analytics use.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which is the LAST stage of the data lifecycle?",
+  "o": [
+   "Secure deletion or disposal",
+   "Preparation",
+   "Ingestion",
+   "Sharing with other departments"
+  ],
+  "a": 0,
+  "e": "After retention and archival, data no longer needed is securely deleted.",
+  "m": "7.1"
+ },
+ {
+  "q": "Bank account balance, which can be summed across accounts but not across time, is a",
+  "o": [
+   "Fully additive measure",
+   "Semi-additive measure",
+   "Surrogate key",
+   "Non-additive measure"
+  ],
+  "a": 1,
+  "e": "Balances are snapshot values, not summable over time.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which V of Big Data refers to the trustworthiness and quality of data?",
+  "o": [
+   "Veracity",
+   "Volume",
+   "Variety",
+   "Velocity"
+  ],
+  "a": 0,
+  "e": "Veracity concerns accuracy, uncertainty and reliability.",
+  "m": "7.8"
+ },
+ {
+  "q": "Which statement about semi-structured data is TRUE?",
+  "o": [
+   "It cannot be stored in NoSQL databases",
+   "It never contains text",
+   "It always fits into fixed rows and columns",
+   "It is self-describing using tags or keys"
+  ],
+  "a": 3,
+  "e": "Semi-structured data carries its own structure via tags/keys.",
+  "m": "7.1"
+ },
+ {
+  "q": "In Hadoop, which component manages cluster resources and job scheduling (Hadoop 2 onwards)?",
+  "o": [
+   "Pig",
+   "NameNode",
+   "HDFS",
+   "YARN"
+  ],
+  "a": 3,
+  "e": "YARN (Yet Another Resource Negotiator) manages resources.",
+  "m": "7.8"
+ },
+ {
+  "q": "Which type of analytics answers \"What should we do?\"",
+  "o": [
+   "Prescriptive analytics",
+   "Descriptive analytics",
+   "Diagnostic analytics",
+   "Predictive analytics"
+  ],
+  "a": 0,
+  "e": "Prescriptive analytics recommends actions.",
+  "m": "7.3"
+ },
+ {
+  "q": "Red-Amber-Green (RAG) colouring on a dashboard is used to",
+  "o": [
+   "Compress images",
+   "Show status against thresholds",
+   "Sort dashboard tables alphabetically by name",
+   "Encrypt the data"
+  ],
+  "a": 1,
+  "e": "RAG status signals performance relative to targets.",
+  "m": "7.7"
+ },
+ {
+  "q": "Which statement distinguishing classification and regression is CORRECT?",
+  "o": [
+   "Classification needs no training data",
+   "Both predict only categories, but regression uses more training data",
+   "Regression is unsupervised while classification is supervised learning",
+   "Classification predicts categories; regression predicts continuous values"
+  ],
+  "a": 3,
+  "e": "Output type differentiates the two.",
+  "m": "7.6"
+ },
+ {
+  "q": "Optimisation and simulation techniques are mainly associated with",
+  "o": [
+   "Diagnostic analytics",
+   "Prescriptive analytics",
+   "Data ingestion",
+   "Descriptive analytics"
+  ],
+  "a": 1,
+  "e": "Prescriptive analytics uses optimisation/simulation to recommend actions.",
+  "m": "7.3"
+ },
+ {
+  "q": "A lakehouse architecture combines",
+  "o": [
+   "Low-cost flexible lake storage with warehouse features like ACID transactions and schema enforcement",
+   "Two separate dependent data marts with no shared storage or metadata",
+   "Spreadsheet and email",
+   "OLTP transaction databases with paper-based records for auditing"
+  ],
+  "a": 0,
+  "e": "Lakehouses add management features to lake storage.",
+  "m": "7.8"
+ },
+ {
+  "q": "Data arriving as text, images, videos, JSON and tables illustrates",
+  "o": [
+   "Variety",
+   "Volume",
+   "Velocity",
+   "Value"
+  ],
+  "a": 0,
+  "e": "Variety means many different formats and types.",
+  "m": "7.8"
+ },
+ {
+  "q": "In which schema are dimension tables normalised into multiple related tables?",
+  "o": [
+   "Flat schema",
+   "Hierarchical file",
+   "Star schema",
+   "Snowflake schema"
+  ],
+  "a": 3,
+  "e": "Snowflake splits dimensions into sub-tables to reduce redundancy.",
+  "m": "7.5"
+ },
+ {
+  "q": "r = 0 between two variables means",
+  "o": [
+   "One variable directly causes changes in the other variable",
+   "No linear relationship, though a non-linear one may exist",
+   "A perfect positive linear relationship between the two",
+   "The variables are identical"
+  ],
+  "a": 1,
+  "e": "Zero Pearson correlation rules out only linear association.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which data-quality dimension is MOST directly checked by comparing values with a trusted real-world source?",
+  "o": [
+   "Uniqueness",
+   "Accuracy",
+   "Timeliness",
+   "Completeness"
+  ],
+  "a": 1,
+  "e": "Accuracy measures how closely data matches the real-world truth.",
+  "m": "7.1"
+ },
+ {
+  "q": "A system providing summarised strategic information to top executives is an",
+  "o": [
+   "Data entry system",
+   "Transaction Processing System",
+   "Operational data store",
+   "Executive Support System (ESS/EIS)"
+  ],
+  "a": 3,
+  "e": "ESS supports strategic decisions at the top level.",
+  "m": "7.7"
+ },
+ {
+  "q": "Which phase of CRISP-DM comes just before Deployment?",
+  "o": [
+   "Data Understanding",
+   "Data Preparation",
+   "Business Understanding",
+   "Evaluation"
+  ],
+  "a": 3,
+  "e": "CRISP-DM order: Business Understanding, Data Understanding, Data Preparation, Modeling, Evaluation, Deployment.",
+  "m": "7.2"
+ },
+ {
+  "q": "Using data collected for ration distribution to target political advertising violates",
+  "o": [
+   "Data lineage",
+   "Roll-up",
+   "Purpose limitation",
+   "Standardisation"
+  ],
+  "a": 2,
+  "e": "Data should be used only for the purpose for which it was collected.",
+  "m": "7.6"
+ },
+ {
+  "q": "Sales amount that can be summed across all dimensions is a",
+  "o": [
+   "Semi-additive measure",
+   "Additive measure",
+   "Non-additive measure",
+   "Derived dimension"
+  ],
+  "a": 1,
+  "e": "Additive measures can be summed along every dimension.",
+  "m": "7.5"
+ },
+ {
+  "q": "A KPI is",
+  "o": [
+   "A primary key that uniquely identifies each row of a fact table",
+   "A sampling method",
+   "A measurable value indicating progress towards an objective",
+   "A type of database index"
+  ],
+  "a": 2,
+  "e": "Key Performance Indicators track achievement of goals.",
+  "m": "7.7"
+ },
+ {
+  "q": "Moving old but legally required records to low-cost long-term storage is called",
+  "o": [
+   "Profiling",
+   "Archival",
+   "Ingestion",
+   "Normalisation"
+  ],
+  "a": 1,
+  "e": "Archival moves infrequently used data to cheaper long-term storage.",
+  "m": "7.1"
+ },
+ {
+  "q": "Which system type is MOST associated with self-service dashboards and enterprise-wide integrated data?",
+  "o": [
+   "Business Intelligence",
+   "MIS exception reporting",
+   "Transaction Processing System",
+   "Batch payroll"
+  ],
+  "a": 0,
+  "e": "BI platforms provide self-service analysis across the organisation.",
+  "m": "7.7"
+ },
+ {
+  "q": "A mobile number that has the correct 10-digit format but belongs to a different person is",
+  "o": [
+   "Neither valid nor complete",
+   "Accurate but not valid",
+   "Unique but not valid",
+   "Valid but not accurate"
+  ],
+  "a": 3,
+  "e": "Format compliance gives validity; matching reality is accuracy, which fails here.",
+  "m": "7.1"
+ },
+ {
+  "q": "Which data mining technique is most suitable for detecting fraudulent insurance claims that look unusual?",
+  "o": [
+   "Data archiving",
+   "Anomaly (outlier) detection",
+   "Association rules",
+   "Roll-up"
+  ],
+  "a": 1,
+  "e": "Anomaly detection flags records deviating from normal patterns.",
+  "m": "7.6"
+ },
+ {
+  "q": "The same beneficiary appearing twice in a scheme list violates which data-quality dimension?",
+  "o": [
+   "Uniqueness",
+   "Validity",
+   "Timeliness",
+   "Relevance"
+  ],
+  "a": 0,
+  "e": "Duplicate records violate uniqueness.",
+  "m": "7.1"
+ },
+ {
+  "q": "Apache Spark is faster than classic MapReduce for iterative jobs mainly because it",
+  "o": [
+   "Writes every step to tape",
+   "Uses only a single machine",
+   "Avoids parallelism",
+   "Processes data in memory"
+  ],
+  "a": 3,
+  "e": "In-memory computation avoids repeated disk I/O.",
+  "m": "7.8"
+ },
+ {
+  "q": "Splitting a large dataset across many nodes so each processes a part is called",
+  "o": [
+   "Normalisation",
+   "Partitioning",
+   "Archival",
+   "Pivoting"
+  ],
+  "a": 1,
+  "e": "Partitioning distributes data for parallel processing.",
+  "m": "7.8"
+ },
+ {
+  "q": "The last phase of the EMC Data Analytics Lifecycle is",
+  "o": [
+   "Model Planning",
+   "Operationalize",
+   "Data Preparation",
+   "Discovery"
+  ],
+  "a": 1,
+  "e": "Operationalize deploys the model and results into production.",
+  "m": "7.2"
+ }
+]

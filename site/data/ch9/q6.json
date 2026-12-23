@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Cyber Swachhta Kendra is operated by:",
+  "o": [
+   "NCIIPC",
+   "CERT-In",
+   "I4C (MHA)",
+   "UIDAI"
+  ],
+  "a": 1,
+  "e": "CSK was launched in February 2017 under CERT-In (MeitY).",
+  "m": "9.8"
+ },
+ {
+  "q": "STIX and TAXII are standards used for:",
+  "o": [
+   "Wireless network encryption",
+   "Disk partitioning and formatting",
+   "Sharing cyber threat intelligence",
+   "Email routing between mail servers"
+  ],
+  "a": 2,
+  "e": "STIX describes threat data; TAXII transports it.",
+  "m": "9.6"
+ },
+ {
+  "q": "Which MFA method is generally considered the MOST phishing-resistant?",
+  "o": [
+   "SMS one-time password",
+   "Email one-time password",
+   "FIDO2 security key or passkey",
+   "Security questions and answers"
+  ],
+  "a": 2,
+  "e": "FIDO2 binds authentication to the genuine site origin, defeating phishing pages.",
+  "m": "9.4"
+ },
+ {
+  "q": "An employee's account is taken over by an outside attacker via stolen credentials. This is a:",
+  "o": [
+   "Compromised insider",
+   "Negligent insider",
+   "Malicious insider",
+   "Whistle-blower employee"
+  ],
+  "a": 0,
+  "e": "A compromised insider is a legitimate account controlled by an attacker.",
+  "m": "9.2"
+ },
+ {
+  "q": "A weakness in a system that can be exploited by a threat is called a:",
+  "o": [
+   "Risk exposure",
+   "Vulnerability",
+   "Critical asset",
+   "Security control"
+  ],
+  "a": 1,
+  "e": "A vulnerability is a weakness; a threat exploits it to create risk.",
+  "m": "9.1"
+ },
+ {
+  "q": "DES is considered insecure today mainly because of its:",
+  "o": [
+   "Use of public and private key pairs",
+   "Very large 512-bit block size",
+   "56-bit effective key length",
+   "Lack of a published standard algorithm"
+  ],
+  "a": 2,
+  "e": "A 56-bit key can be brute-forced quickly with modern hardware.",
+  "m": "9.3"
+ },
+ {
+  "q": "Which document is NOT covered by the IT Act, 2000 (First Schedule exclusions)?",
+  "o": [
+   "A will",
+   "An e-mail contract for supply of goods",
+   "An electronic invoice",
+   "A digitally signed tender"
+  ],
+  "a": 0,
+  "e": "Wills, trusts, power of attorney, negotiable instruments (other than cheques) and immovable property sale are excluded.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which of the following is a security INCIDENT rather than a routine event?",
+  "o": [
+   "A user logging in successfully at 10 AM",
+   "A scheduled nightly backup completing on time",
+   "A printer going offline for a toner change",
+   "Confirmed ransomware encrypting files on a file server"
+  ],
+  "a": 3,
+  "e": "Only the ransomware case harms CIA.",
+  "m": "9.7"
+ },
+ {
+  "q": "Which malware self-replicates across networks without needing a host file or user action?",
+  "o": [
+   "Virus",
+   "Trojan",
+   "Adware",
+   "Worm"
+  ],
+  "a": 3,
+  "e": "Worms spread on their own by exploiting network vulnerabilities.",
+  "m": "9.2"
+ },
+ {
+  "q": "A penetration test in which the tester has full knowledge of source code and architecture is called:",
+  "o": [
+   "Black-box testing",
+   "Grey-box testing",
+   "White-box testing",
+   "Blind testing"
+  ],
+  "a": 2,
+  "e": "White-box (clear-box) testing provides complete information.",
+  "m": "9.7"
+ },
+ {
+  "q": "A DDoS attack that makes a government portal unreachable primarily violates:",
+  "o": [
+   "Availability",
+   "Confidentiality",
+   "Integrity",
+   "Non-repudiation"
+  ],
+  "a": 0,
+  "e": "DDoS denies service to legitimate users, attacking availability.",
+  "m": "9.1"
+ },
+ {
+  "q": "Entering a username on a login page is an example of:",
+  "o": [
+   "Authentication",
+   "Authorisation",
+   "Accounting",
+   "Identification"
+  ],
+  "a": 3,
+  "e": "Claiming an identity is identification; proving it (password) is authentication.",
+  "m": "9.4"
+ },
+ {
+  "q": "Which statement about defence in depth is correct?",
+  "o": [
+   "A strong perimeter firewall alone is sufficient for most organisations",
+   "It relies only on physical security such as guards and locks",
+   "No single control removes all risk, so safeguards are layered",
+   "It removes the need for user training once technical controls exist"
+  ],
+  "a": 2,
+  "e": "Defence in depth assumes any one control can fail.",
+  "m": "9.1"
+ },
+ {
+  "q": "Accurate time synchronisation across all servers is important for log analysis because:",
+  "o": [
+   "Events from different systems must be correlated in the correct order",
+   "It increases the disk space available for storing logs",
+   "It encrypts the logs so attackers cannot read them",
+   "It reduces CPU temperature on heavily loaded servers"
+  ],
+  "a": 0,
+  "e": "Consistent timestamps (via NTP) allow reliable correlation and forensic timelines.",
+  "m": "9.6"
+ },
+ {
+  "q": "In IPsec, which protocol provides encryption (confidentiality) of the payload?",
+  "o": [
+   "AH (Authentication Header)",
+   "ESP (Encapsulating Security Payload)",
+   "IKE (Internet Key Exchange) only",
+   "ICMP"
+  ],
+  "a": 1,
+  "e": "AH gives integrity/authentication only; ESP adds encryption.",
+  "m": "9.5"
+ },
+ {
+  "q": "A hardware device that allows reading a suspect drive but prevents any writes to it is a:",
+  "o": [
+   "Load balancer",
+   "Packet sniffer",
+   "Write blocker",
+   "Repeater"
+  ],
+  "a": 2,
+  "e": "Write blockers preserve the original evidence.",
+  "m": "9.7"
+ },
+ {
+  "q": "In biometric systems, the point where False Acceptance Rate equals False Rejection Rate is called:",
+  "o": [
+   "Crossover Error Rate (CER/EER)",
+   "Mean Time To Detect (MTTD)",
+   "Recovery Point Objective (RPO)",
+   "False Positive Threshold (FPT)"
+  ],
+  "a": 0,
+  "e": "Lower CER indicates a more accurate biometric system.",
+  "m": "9.4"
+ },
+ {
+  "q": "An SBOM (Software Bill of Materials) is:",
+  "o": [
+   "A formal inventory of all components and dependencies in a software product",
+   "A bill for purchasing software licences from vendors",
+   "A list of firewall rules applied to a software server",
+   "A list of employees working in a software team"
+  ],
+  "a": 0,
+  "e": "SBOMs (SPDX/CycloneDX) help track vulnerable dependencies.",
+  "m": "9.10"
+ },
+ {
+  "q": "An unauthorised person follows an employee through a secure door without swiping a card. This is:",
+  "o": [
+   "Tailgating",
+   "Phishing",
+   "Dumpster diving",
+   "Pharming"
+  ],
+  "a": 0,
+  "e": "Tailgating/piggybacking is physical entry by following an authorised person.",
+  "m": "9.2"
+ },
+ {
+  "q": "In a security exercise, the team that defends and monitors the organisation is the:",
+  "o": [
+   "Red team",
+   "Blue team",
+   "Black hat team",
+   "Green team"
+  ],
+  "a": 1,
+  "e": "Red team attacks; blue team defends; purple team combines both.",
+  "m": "9.7"
+ },
+ {
+  "q": "In an e-office system, all 'Section Officers' automatically get the same permissions. This is:",
+  "o": [
+   "Discretionary Access Control (DAC)",
+   "Role-Based Access Control (RBAC)",
+   "Mandatory Access Control (MAC)",
+   "Rule-based ACL"
+  ],
+  "a": 1,
+  "e": "Permissions tied to job roles = RBAC.",
+  "m": "9.4"
+ },
+ {
+  "q": "A hardware OTP token belongs to which factor category?",
+  "o": [
+   "Something you know (knowledge)",
+   "Something you have (possession)",
+   "Something you are (inherence)",
+   "Something you do"
+  ],
+  "a": 1,
+  "e": "Physical tokens and phones are possession factors.",
+  "m": "9.4"
+ },
+ {
+  "q": "Which Wi-Fi security protocol is completely broken and should never be used?",
+  "o": [
+   "WPA3",
+   "WEP",
+   "WPA2-Enterprise",
+   "802.1X with EAP-TLS"
+  ],
+  "a": 1,
+  "e": "WEP's RC4 implementation can be cracked in minutes.",
+  "m": "9.5"
+ },
+ {
+  "q": "A SYN flood attack exploits which mechanism?",
+  "o": [
+   "The DNS cache by inserting forged address records",
+   "The TCP three-way handshake by leaving half-open connections",
+   "Email attachments carrying macro-based malware",
+   "Wi-Fi encryption by capturing the four-way handshake"
+  ],
+  "a": 1,
+  "e": "SYN floods exhaust server connection tables with incomplete handshakes.",
+  "m": "9.2"
+ },
+ {
+  "q": "Disconnecting an infected computer from the network to stop malware spreading is part of:",
+  "o": [
+   "Eradication",
+   "Recovery",
+   "Preparation",
+   "Containment"
+  ],
+  "a": 3,
+  "e": "Containment limits the scope and spread of an incident.",
+  "m": "9.7"
+ },
+ {
+  "q": "Malicious code that activates on a specific date or condition, such as an employee's removal from payroll, is a:",
+  "o": [
+   "Worm",
+   "Botnet",
+   "Spyware tool",
+   "Logic bomb"
+  ],
+  "a": 3,
+  "e": "A logic bomb triggers when a predefined condition is met.",
+  "m": "9.2"
+ },
+ {
+  "q": "Section 67B of the IT Act deals with:",
+  "o": [
+   "Hacking of notified protected systems",
+   "Material depicting children in sexually explicit acts",
+   "Validity of electronic contracts",
+   "Data localisation by intermediaries"
+  ],
+  "a": 1,
+  "e": "Sec 67B has stricter punishments for child sexual abuse material.",
+  "m": "9.9"
+ },
+ {
+  "q": "The main challenge of symmetric encryption is:",
+  "o": [
+   "Very slow speed",
+   "Secure key distribution",
+   "Large ciphertext size",
+   "Inability to encrypt files"
+  ],
+  "a": 1,
+  "e": "Both parties must securely share the same secret key.",
+  "m": "9.3"
+ },
+ {
+  "q": "Using username-password pairs leaked from one website to log in to other websites is called:",
+  "o": [
+   "Password spraying",
+   "Dictionary attack",
+   "Keylogging with spyware",
+   "Credential stuffing"
+  ],
+  "a": 3,
+  "e": "Credential stuffing exploits password reuse across sites.",
+  "m": "9.2"
+ },
+ {
+  "q": "The Parkerian Hexad adds which three elements to the CIA triad?",
+  "o": [
+   "Privacy, Accountability, Usability",
+   "Policy, Audit, Uptime",
+   "Possession, Authenticity, Utility",
+   "Possession, Accounting, Uniqueness"
+  ],
+  "a": 2,
+  "e": "Donn Parker added Possession/Control, Authenticity and Utility.",
+  "m": "9.1"
+ },
+ {
+  "q": "Which feature is typical of a Privileged Access Management (PAM) solution?",
+  "o": [
+   "Spam filtering and email quarantine for all users",
+   "Wi-Fi channel selection and signal optimisation for offices",
+   "Disk defragmentation and storage clean-up",
+   "Password vaulting and recording of administrator sessions"
+  ],
+  "a": 3,
+  "e": "PAM secures, monitors and rotates credentials for privileged accounts.",
+  "m": "9.4"
+ },
+ {
+  "q": "In NIST's Zero Trust Architecture, the component that actually allows or blocks a connection to a resource is the:",
+  "o": [
+   "Policy Engine",
+   "Certificate Authority (CA)",
+   "DNS resolver",
+   "Policy Enforcement Point (PEP)"
+  ],
+  "a": 3,
+  "e": "The Policy Engine decides; the Policy Administrator and PEP enforce the decision.",
+  "m": "9.10"
+ },
+ {
+  "q": "MD5 produces a hash of length:",
+  "o": [
+   "160 bits",
+   "256 bits",
+   "128 bits",
+   "64 bits"
+  ],
+  "a": 2,
+  "e": "MD5 output is 128 bits and is considered broken due to collisions.",
+  "m": "9.3"
+ },
+ {
+  "q": "A hacker who breaks into systems without permission but reports the flaws without malicious intent is commonly called a:",
+  "o": [
+   "White hat",
+   "Black hat",
+   "Grey hat",
+   "Script kiddie"
+  ],
+  "a": 2,
+  "e": "Grey hats act without authorisation, though not maliciously; it is still illegal.",
+  "m": "9.7"
+ },
+ {
+  "q": "Cyber Swachhta Kendra is also known as the:",
+  "o": [
+   "Botnet Cleaning and Malware Analysis Centre",
+   "National Cyber Forensic Laboratory",
+   "Cyber Appellate Tribunal of India",
+   "Data Protection Board of India (DPBI)"
+  ],
+  "a": 0,
+  "e": "CSK detects botnet infections and offers free cleaning tools to citizens.",
+  "m": "9.8"
+ },
+ {
+  "q": "To create a digital signature, the sender encrypts the message hash with:",
+  "o": [
+   "The sender's public key",
+   "The receiver's public key",
+   "The receiver's private key",
+   "The sender's private key"
+  ],
+  "a": 3,
+  "e": "Signing uses the signer's private key; anyone can verify with the public key.",
+  "m": "9.3"
+ },
+ {
+  "q": "According to NIST SP 800-61, the first phase of incident response is:",
+  "o": [
+   "Containment",
+   "Preparation",
+   "Eradication",
+   "Lessons learned"
+  ],
+  "a": 1,
+  "e": "Preparation (plans, tools, team, training) comes before any incident.",
+  "m": "9.7"
+ },
+ {
+  "q": "Which pair is correctly matched?",
+  "o": [
+   "Audit log review – Corrective",
+   "Backup restore – Detective",
+   "Warning sign – Preventive technical",
+   "Firewall – Preventive"
+  ],
+  "a": 3,
+  "e": "A firewall blocks traffic (preventive); log review is detective, restore is corrective, sign is deterrent.",
+  "m": "9.1"
+ },
+ {
+  "q": "A tamper-resistant hardware device used to generate and store cryptographic keys securely is a:",
+  "o": [
+   "Network switch",
+   "KVM switch",
+   "Hardware Security Module (HSM)",
+   "UPS"
+  ],
+  "a": 2,
+  "e": "HSMs protect keys and perform crypto operations in hardware.",
+  "m": "9.10"
+ },
+ {
+  "q": "Converting logs from different devices into a common format in a SIEM is called:",
+  "o": [
+   "Normalisation",
+   "Obfuscation",
+   "Hashing",
+   "Tokenisation"
+  ],
+  "a": 0,
+  "e": "Normalisation allows logs from varied sources to be analysed together.",
+  "m": "9.6"
+ },
+ {
+  "q": "Which attack redirects users to a fake website even when they type the correct URL, by poisoning DNS?",
+  "o": [
+   "Pharming",
+   "Spear phishing",
+   "Tailgating",
+   "Whaling"
+  ],
+  "a": 0,
+  "e": "Pharming manipulates DNS or hosts files to redirect traffic.",
+  "m": "9.2"
+ },
+ {
+  "q": "Which metric is MOST useful for measuring the effectiveness of a phishing-awareness programme?",
+  "o": [
+   "Number of printers installed in the office",
+   "Click rate and reporting rate in simulated phishing campaigns",
+   "CPU utilisation of the organisation's servers",
+   "Number of software licences purchased this year"
+  ],
+  "a": 1,
+  "e": "Lower click rates and higher reporting rates show improved behaviour.",
+  "m": "9.10"
+ },
+ {
+  "q": "Section 79 of the IT Act provides:",
+  "o": [
+   "Punishment for cyber terrorism",
+   "Rules for electronic signatures",
+   "Powers and functions of CERT-In",
+   "Safe harbour to intermediaries that observe due diligence"
+  ],
+  "a": 3,
+  "e": "Intermediaries are exempt from liability for third-party content if they meet conditions.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which of the following is a SIEM product?",
+  "o": [
+   "Microsoft Word",
+   "Apache Tomcat web server",
+   "Splunk Enterprise Security",
+   "VLC Media Player"
+  ],
+  "a": 2,
+  "e": "Splunk ES, IBM QRadar and Microsoft Sentinel are SIEM platforms.",
+  "m": "9.6"
+ },
+ {
+  "q": "An attacker changes the amount in a bank transaction while it is being transmitted. Which CIA element is violated?",
+  "o": [
+   "Confidentiality",
+   "Availability",
+   "Privacy",
+   "Integrity"
+  ],
+  "a": 3,
+  "e": "Unauthorised modification of data is a breach of integrity.",
+  "m": "9.1"
+ },
+ {
+  "q": "During a TLS handshake, the browser shows a warning if the server certificate is:",
+  "o": [
+   "Using a 2048-bit RSA key pair for its key exchange",
+   "Expired, untrusted or issued for a different domain name",
+   "Signed by a trusted intermediate CA in a valid certificate chain",
+   "Delivered over the standard HTTPS port 443"
+  ],
+  "a": 1,
+  "e": "Validation checks chain of trust, validity period, hostname and revocation.",
+  "m": "9.3"
+ },
+ {
+  "q": "AES operates on data blocks of size:",
+  "o": [
+   "128 bits",
+   "56 bits",
+   "64 bits",
+   "512 bits"
+  ],
+  "a": 0,
+  "e": "AES block size is fixed at 128 bits; key sizes are 128, 192 or 256 bits.",
+  "m": "9.3"
+ },
+ {
+  "q": "The main difference between IDS and IPS is that an IPS:",
+  "o": [
+   "Only generates alerts and can never drop any packets",
+   "Works only on individual hosts, not networks",
+   "Sits inline and can actively block malicious traffic",
+   "Cannot use signatures to identify known attacks"
+  ],
+  "a": 2,
+  "e": "IDS detects and alerts; IPS is inline and prevents.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which is the correct order in the vulnerability management cycle?",
+  "o": [
+   "Remediate → Scan → Discover → Verify → Prioritise",
+   "Verify → Remediate → Discover → Scan → Prioritise",
+   "Discover assets → Scan → Prioritise → Remediate → Verify",
+   "Prioritise → Verify → Scan → Discover assets → Remediate"
+  ],
+  "a": 2,
+  "e": "You cannot protect what you do not know; retesting confirms the fix.",
+  "m": "9.6"
+ },
+ {
+  "q": "NIC-CERT primarily handles cyber security incidents for:",
+  "o": [
+   "NIC-managed government networks and infrastructure",
+   "Private banks and financial institutions only",
+   "International airlines operating in India",
+   "Telecom tariff regulation and licensing by TRAI"
+  ],
+  "a": 0,
+  "e": "NIC-CERT protects NICNET and government services hosted by NIC.",
+  "m": "9.8"
+ }
+]

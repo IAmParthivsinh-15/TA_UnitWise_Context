@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The load factor of a hash table with n stored keys and m slots is:",
+  "o": [
+   "n × m",
+   "m / n",
+   "m − n",
+   "n / m"
+  ],
+  "a": 3,
+  "e": "α = n/m; higher α means more collisions.",
+  "m": "1.10"
+ },
+ {
+  "q": "Using h(k) = k mod 10 with linear probing, keys 25, 35 and 45 are inserted in that order into an empty table of size 10. At which index is 45 stored?",
+  "o": [
+   "8",
+   "7",
+   "6",
+   "5"
+  ],
+  "a": 1,
+  "e": "25 → 5; 35 collides → 6; 45 collides at 5 and 6 → 7.",
+  "m": "1.10"
+ },
+ {
+  "q": "You need keys kept in sorted order with O(log n) insert, delete and search. The best choice is:",
+  "o": [
+   "Queue",
+   "Unsorted array",
+   "Hash table",
+   "Balanced binary search tree"
+  ],
+  "a": 3,
+  "e": "Balanced BSTs (AVL, Red-Black) keep order and guarantee O(log n) operations.",
+  "m": "1.6"
+ },
+ {
+  "q": "Adding new behaviour by writing new subclasses instead of editing tested existing code follows the:",
+  "o": [
+   "Interface Segregation Principle",
+   "Open/Closed Principle",
+   "Single Responsibility Principle",
+   "Liskov Substitution Principle"
+  ],
+  "a": 1,
+  "e": "Open for extension, closed for modification.",
+  "m": "1.5"
+ },
+ {
+  "q": "When one module directly modifies the internal data or code of another module, the coupling is:",
+  "o": [
+   "Content coupling",
+   "Stamp coupling",
+   "Data coupling",
+   "Message coupling"
+  ],
+  "a": 0,
+  "e": "Content coupling is the tightest and worst form of coupling.",
+  "m": "1.3"
+ },
+ {
+  "q": "Memoisation in dynamic programming refers to:",
+  "o": [
+   "Converting recursion into a greedy algorithm",
+   "Bottom-up filling of a table from the smallest subproblems",
+   "Top-down recursion that caches results of solved subproblems",
+   "Sorting the input before processing"
+  ],
+  "a": 2,
+  "e": "Tabulation is the bottom-up approach.",
+  "m": "1.10"
+ },
+ {
+  "q": "How many bytes can UTF-8 use to encode a single Unicode code point?",
+  "o": [
+   "1 to 2",
+   "Always 4",
+   "1 to 4",
+   "Always 2"
+  ],
+  "a": 2,
+  "e": "UTF-8 is variable-length: ASCII uses 1 byte; other characters use 2, 3 or 4 bytes.",
+  "m": "1.4"
+ },
+ {
+  "q": "The Dependency Inversion Principle says high-level modules should depend on:",
+  "o": [
+   "Abstractions such as interfaces, not concrete classes",
+   "Global variables",
+   "Concrete low-level classes directly",
+   "Static utility methods only"
+  ],
+  "a": 0,
+  "e": "Both high- and low-level modules should depend on abstractions.",
+  "m": "1.5"
+ },
+ {
+  "q": "Which statement best describes parameter passing in C?",
+  "o": [
+   "C always passes by reference",
+   "C always passes by value; call by reference is simulated by passing pointers",
+   "C supports reference parameters using &amp;",
+   "C passes arrays by value, copying all elements"
+  ],
+  "a": 1,
+  "e": "C has only pass-by-value; the &amp; reference parameter syntax belongs to C++.",
+  "m": "1.3"
+ },
+ {
+  "q": "The 'S' in SOLID stands for a principle stating that:",
+  "o": [
+   "Software should be open for modification",
+   "Static methods should be preferred",
+   "Subclasses should be stored separately",
+   "A class should have only one reason to change"
+  ],
+  "a": 3,
+  "e": "Single Responsibility Principle.",
+  "m": "1.5"
+ },
+ {
+  "q": "In quicksort and merge sort, where is the main work done respectively?",
+  "o": [
+   "Quicksort in the combine step; merge sort in the divide step",
+   "Both in the combine step",
+   "Quicksort in the partition (divide) step; merge sort in the merge (combine) step",
+   "Both in the divide step"
+  ],
+  "a": 2,
+  "e": "Quicksort partitions before recursing; merge sort splits trivially and merges after.",
+  "m": "1.10"
+ },
+ {
+  "q": "When deleting a BST node that has two children, it is commonly replaced by its:",
+  "o": [
+   "Root node",
+   "Parent node",
+   "Inorder successor (minimum of the right subtree)",
+   "Left child always"
+  ],
+  "a": 2,
+  "e": "The inorder successor (or predecessor) keeps the BST ordering valid.",
+  "m": "1.8"
+ },
+ {
+  "q": "What is the postfix form of (A + B) * C?",
+  "o": [
+   "A B C + *",
+   "A B + C *",
+   "A B C * +",
+   "* + A B C"
+  ],
+  "a": 1,
+  "e": "The parentheses force A + B first.",
+  "m": "1.7"
+ },
+ {
+  "q": "In Java, a private member is accessible:",
+  "o": [
+   "Only within the same class",
+   "From anywhere",
+   "In subclasses in any package",
+   "Within the same package"
+  ],
+  "a": 0,
+  "e": "private is the most restrictive access level.",
+  "m": "1.5"
+ },
+ {
+  "q": "In an array-based circular queue of size n that keeps one slot empty, the queue is full when:",
+  "o": [
+   "(rear + 1) % n == front",
+   "front == 0",
+   "rear == n − 1",
+   "front == rear"
+  ],
+  "a": 0,
+  "e": "Leaving one slot empty distinguishes full from empty (front == rear).",
+  "m": "1.7"
+ },
+ {
+  "q": "In double hashing, the probe sequence is (h₁(k) + i·h₂(k)) mod m. Which requirement applies to h₂?",
+  "o": [
+   "h₂ must always return 1",
+   "h₂ must be the identity function",
+   "h₂ must equal h₁",
+   "h₂(k) must never be 0"
+  ],
+  "a": 3,
+  "e": "If h₂(k) = 0 the probe would never move from the home slot.",
+  "m": "1.10"
+ },
+ {
+  "q": "The algorithm property requiring that it must terminate after a finite number of steps is called:",
+  "o": [
+   "Generality",
+   "Effectiveness",
+   "Definiteness",
+   "Finiteness"
+  ],
+  "a": 3,
+  "e": "Finiteness: the algorithm must always stop; definiteness means every step is precisely defined.",
+  "m": "1.1"
+ },
+ {
+  "q": "In a for loop, when continue is executed, control passes to:",
+  "o": [
+   "The beginning of the function",
+   "The statement after the loop",
+   "The update expression, then the condition check",
+   "The initialisation expression"
+  ],
+  "a": 2,
+  "e": "In a for loop, continue jumps to the increment/update part and then the condition is re-tested.",
+  "m": "1.2"
+ },
+ {
+  "q": "Method overloading means:",
+  "o": [
+   "Hiding a field of the parent class",
+   "Redefining a parent method with the same signature in a subclass",
+   "Calling a method recursively",
+   "Same method name with different parameter lists in the same class"
+  ],
+  "a": 3,
+  "e": "Overloading is resolved at compile time from argument types/count.",
+  "m": "1.5"
+ },
+ {
+  "q": "Which loop is guaranteed to execute its body at least once?",
+  "o": [
+   "for",
+   "for-each",
+   "do-while",
+   "while"
+  ],
+  "a": 2,
+  "e": "do-while is exit-controlled: the condition is tested after the body runs.",
+  "m": "1.2"
+ },
+ {
+  "q": "A House object creates and owns its Room objects; when the house is destroyed the rooms are destroyed too. This relationship is:",
+  "o": [
+   "Inheritance",
+   "Composition",
+   "Association without ownership",
+   "Aggregation"
+  ],
+  "a": 1,
+  "e": "Composition is a strong has-a where the part's lifetime depends on the whole.",
+  "m": "1.5"
+ },
+ {
+  "q": "What is the time complexity of merging two sorted arrays of sizes m and n into one sorted array?",
+  "o": [
+   "O(m × n)",
+   "O(m + n)",
+   "O(log(m + n))",
+   "O((m + n)²)"
+  ],
+  "a": 1,
+  "e": "Each element is examined once by the two-pointer merge.",
+  "m": "1.4"
+ },
+ {
+  "q": "What does sum(4) return?<pre>int sum(int n) { return n == 0 ? 0 : n + sum(n - 1); }</pre>",
+  "o": [
+   "4",
+   "10",
+   "9",
+   "24"
+  ],
+  "a": 1,
+  "e": "4 + 3 + 2 + 1 + 0 = 10.",
+  "m": "1.6"
+ },
+ {
+  "q": "An input-restricted deque allows:",
+  "o": [
+   "No insertions after creation",
+   "Deletion at only one end but insertion at both ends",
+   "Insertion at only one end but deletion at both ends",
+   "Insertion and deletion only in the middle"
+  ],
+  "a": 2,
+  "e": "Output-restricted is the reverse: deletion at one end, insertion at both.",
+  "m": "1.7"
+ },
+ {
+  "q": "What is the value of 1 &lt;&lt; 4 in C?",
+  "o": [
+   "16",
+   "8",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "e": "Left shift by 4 multiplies by 2^4: 1 × 16 = 16.",
+  "m": "1.1"
+ },
+ {
+  "q": "What is the postfix form of the infix expression A + B * C?",
+  "o": [
+   "A B C * +",
+   "A B C + *",
+   "+ A * B C",
+   "A B + C *"
+  ],
+  "a": 0,
+  "e": "* has higher precedence, so B C * is formed first, then added to A.",
+  "m": "1.7"
+ },
+ {
+  "q": "Which is TRUE about an abstract class in Java?",
+  "o": [
+   "It cannot have constructors",
+   "It must contain only static methods",
+   "It cannot have any concrete methods",
+   "It cannot be instantiated directly"
+  ],
+  "a": 3,
+  "e": "Abstract classes can have fields, constructors and concrete methods, but you cannot create objects of them.",
+  "m": "1.5"
+ },
+ {
+  "q": "In a circular queue of size 5 (indices 0–4), rear is at index 4 and the queue is not full. After one enqueue, rear becomes:",
+  "o": [
+   "0",
+   "4",
+   "5",
+   "1"
+  ],
+  "a": 0,
+  "e": "rear = (4 + 1) % 5 = 0 (wrap-around).",
+  "m": "1.7"
+ },
+ {
+  "q": "What is the maximum number of comparisons binary search needs on a sorted array of 1024 elements?",
+  "o": [
+   "11",
+   "1024",
+   "10",
+   "512"
+  ],
+  "a": 0,
+  "e": "Worst case = ⌊log₂ n⌋ + 1 = 10 + 1 = 11.",
+  "m": "1.10"
+ },
+ {
+  "q": "In a 0-indexed array representation of a complete binary tree, the children of the node at index i are at:",
+  "o": [
+   "2i and 2i + 1",
+   "i + 1 and i + 2",
+   "2i + 1 and 2i + 2",
+   "i/2 and i/2 + 1"
+  ],
+  "a": 2,
+  "e": "With 1-based indexing they would be 2i and 2i + 1.",
+  "m": "1.8"
+ },
+ {
+  "q": "Memory obtained with malloc() in C or new in Java is allocated from the:",
+  "o": [
+   "CPU registers",
+   "Code segment",
+   "Heap",
+   "Stack"
+  ],
+  "a": 2,
+  "e": "Dynamic allocation comes from the heap; it lives until freed or garbage collected.",
+  "m": "1.1"
+ },
+ {
+  "q": "If 1, 2, 3 are pushed onto a stack in that order (pops may be interleaved with pushes), which output sequence is impossible?",
+  "o": [
+   "3 1 2",
+   "3 2 1",
+   "1 2 3",
+   "2 3 1"
+  ],
+  "a": 0,
+  "e": "Once 3 is popped first, 2 is above 1 on the stack, so 1 cannot come before 2.",
+  "m": "1.7"
+ },
+ {
+  "q": "Which change prevents this loop from running forever?<pre>int i = 0;\nwhile (i &lt; 5) {\n    printf(\"%d\", i);\n}</pre>",
+  "o": [
+   "Initialise i to 1",
+   "Add i++ inside the loop body",
+   "Replace while with do-while",
+   "Change &lt; to &lt;="
+  ],
+  "a": 1,
+  "e": "The loop variable never changes; an update that moves i toward 5 is needed for termination.",
+  "m": "1.2"
+ },
+ {
+  "q": "Insertion sort (ascending) on [5, 2, 4, 6, 1, 3]: what is the array after the first two insertion passes (inserting 2, then 4)?",
+  "o": [
+   "[2, 4, 5, 6, 1, 3]",
+   "[2, 4, 5, 1, 6, 3]",
+   "[2, 5, 4, 6, 1, 3]",
+   "[1, 2, 4, 5, 6, 3]"
+  ],
+  "a": 0,
+  "e": "Insert 2 → [2,5,4,…]; insert 4 between 2 and 5 → [2,4,5,6,1,3].",
+  "m": "1.10"
+ },
+ {
+  "q": "A Just-In-Time (JIT) compiler:",
+  "o": [
+   "Compiles the program fully before it is distributed",
+   "Translates machine code back into source code",
+   "Compiles frequently executed bytecode into native machine code at run time",
+   "Links library files during compilation"
+  ],
+  "a": 2,
+  "e": "A JIT compiles 'hot' bytecode to native code during execution to improve speed (e.g., in the JVM).",
+  "m": "1.1"
+ },
+ {
+  "q": "A binary tree has 10 nodes with exactly two children. How many leaf nodes does it have?",
+  "o": [
+   "11",
+   "10",
+   "9",
+   "20"
+  ],
+  "a": 0,
+  "e": "In any binary tree n₀ = n₂ + 1.",
+  "m": "1.8"
+ },
+ {
+  "q": "Which statement about Java memory cleanup is correct?",
+  "o": [
+   "Java requires delete to free objects",
+   "Java destructors use the ~ symbol",
+   "Java objects are freed when the method that created them returns, always",
+   "Java has no destructors; unreachable objects are reclaimed by the garbage collector"
+  ],
+  "a": 3,
+  "e": "The JVM's garbage collector reclaims unreachable heap objects automatically.",
+  "m": "1.5"
+ },
+ {
+  "q": "When an object of a derived class is created, constructors execute in which order?",
+  "o": [
+   "Derived class constructor first, then base",
+   "Only the derived class constructor runs",
+   "The order is random",
+   "Base class constructor first, then derived class constructor"
+  ],
+  "a": 3,
+  "e": "The base part is built first; destructors run in reverse order.",
+  "m": "1.5"
+ },
+ {
+  "q": "Which two properties indicate that a problem can be solved by dynamic programming?",
+  "o": [
+   "Overlapping subproblems and optimal substructure",
+   "Independent subproblems and random access",
+   "Recursion and global variables",
+   "Greedy choice and sorted input"
+  ],
+  "a": 0,
+  "e": "DP stores solutions of repeated subproblems and builds optimal answers from optimal sub-answers.",
+  "m": "1.10"
+ },
+ {
+  "q": "An undirected graph has 10 edges. What is the sum of the degrees of all its vertices?",
+  "o": [
+   "10",
+   "5",
+   "20",
+   "100"
+  ],
+  "a": 2,
+  "e": "Handshake lemma: Σ degree = 2|E|.",
+  "m": "1.9"
+ },
+ {
+  "q": "Which is NOT one of the four pillars of OOP?",
+  "o": [
+   "Inheritance",
+   "Polymorphism",
+   "Encapsulation",
+   "Compilation"
+  ],
+  "a": 3,
+  "e": "The four pillars are encapsulation, abstraction, inheritance and polymorphism.",
+  "m": "1.5"
+ },
+ {
+  "q": "Quadratic probing examines slots at (h(k) + i²) mod m. It removes primary clustering but still suffers from:",
+  "o": [
+   "Stack overflow",
+   "Secondary clustering",
+   "No clustering at all",
+   "Primary clustering only"
+  ],
+  "a": 1,
+  "e": "Keys with the same home slot follow the same probe sequence.",
+  "m": "1.10"
+ },
+ {
+  "q": "Suggesting 'people you may know' (friends of friends within 2 hops) in a social network is naturally done with:",
+  "o": [
+   "Binary search",
+   "Heap sort",
+   "Breadth-first search limited to depth 2",
+   "Kruskal's algorithm"
+  ],
+  "a": 2,
+  "e": "BFS explores neighbours level by level, so depth-2 vertices are found directly.",
+  "m": "1.9"
+ },
+ {
+  "q": "What does this Python code print?<pre>def f(L):\n    L.append(4)\na = [1, 2, 3]\nf(a)\nprint(a)</pre>",
+  "o": [
+   "None",
+   "[1, 2, 3]",
+   "[4]",
+   "[1, 2, 3, 4]"
+  ],
+  "a": 3,
+  "e": "The list object is shared; mutating it inside f is visible to the caller.",
+  "m": "1.3"
+ },
+ {
+  "q": "A key difference between an interface and an abstract class in Java is:",
+  "o": [
+   "A class can implement many interfaces but extend only one abstract class",
+   "Interfaces can hold mutable instance fields",
+   "Abstract classes cannot have abstract methods",
+   "Interfaces can have constructors; abstract classes cannot"
+  ],
+  "a": 0,
+  "e": "Interface fields are implicitly public static final; multiple interface implementation is allowed.",
+  "m": "1.5"
+ },
+ {
+  "q": "What is the array after the first pass of selection sort (ascending) on [64, 25, 12, 22, 11]?",
+  "o": [
+   "[11, 25, 12, 22, 64]",
+   "[11, 12, 22, 25, 64]",
+   "[25, 12, 22, 11, 64]",
+   "[12, 25, 64, 22, 11]"
+  ],
+  "a": 0,
+  "e": "The minimum (11) is swapped with the first element (64).",
+  "m": "1.10"
+ },
+ {
+  "q": "What is printed?<pre>printf(\"%d\", '0');</pre>",
+  "o": [
+   "0",
+   "30",
+   "48",
+   "65"
+  ],
+  "a": 2,
+  "e": "The character '0' has ASCII code 48.",
+  "m": "1.4"
+ },
+ {
+  "q": "Two Java methods in the same class have the same name and the same parameter list but different return types. The result is:",
+  "o": [
+   "A compile-time error",
+   "Valid overriding",
+   "Valid overloading",
+   "The method with the wider return type is chosen"
+  ],
+  "a": 0,
+  "e": "Overloading must differ in parameters; return type alone cannot distinguish methods.",
+  "m": "1.5"
+ },
+ {
+  "q": "An AVL node becomes unbalanced because of an insertion into the left subtree of its left child (LL case). The fix is:",
+  "o": [
+   "A single right rotation",
+   "Deleting the node",
+   "A left-right double rotation",
+   "A single left rotation"
+  ],
+  "a": 0,
+  "e": "LL → right rotation; RR → left rotation; LR and RL need double rotations.",
+  "m": "1.8"
+ },
+ {
+  "q": "Using the naive recursive Fibonacci with base cases fib(0) and fib(1), how many total calls are made to compute fib(5)?",
+  "o": [
+   "31",
+   "8",
+   "5",
+   "15"
+  ],
+  "a": 3,
+  "e": "Calls(n) = Calls(n−1) + Calls(n−2) + 1 → 1, 1, 3, 5, 9, 15.",
+  "m": "1.6"
+ }
+]

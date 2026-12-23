@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Arrange the EU AI Act milestones (2024–2026) in correct order: (1) GPAI duties apply (2) Entry into force (3) Prohibitions apply (4) Most remaining provisions apply",
+  "o": [
+   "1 → 2 → 3 → 4",
+   "2 → 1 → 3 → 4",
+   "3 → 2 → 1 → 4",
+   "2 → 3 → 1 → 4"
+  ],
+  "a": 3,
+  "e": "Entry into force Aug 2024 → bans Feb 2025 → GPAI Aug 2025 → general application Aug 2026.",
+  "m": "13.10"
+ },
+ {
+  "q": "Arrange in chronological order: (1) India AI Impact Summit (2) Global Digital Compact (3) WSIS+20 outcome adopted (4) Semicon 2.0 approved",
+  "o": [
+   "2 → 3 → 1 → 4",
+   "2 → 1 → 3 → 4",
+   "3 → 2 → 1 → 4",
+   "1 → 2 → 4 → 3"
+  ],
+  "a": 0,
+  "e": "GDC Sep 2024 → WSIS+20 Dec 2025 → AI Impact Summit Feb 2026 → Semicon 2.0 Jul 2026.",
+  "m": "13.10"
+ },
+ {
+  "q": "Which of these took place in August 2024?",
+  "o": [
+   "NIST released Cybersecurity Framework 2.0",
+   "NIST published FIPS 203, 204 and 205",
+   "The UN adopted the Global Digital Compact",
+   "The AI Seoul Summit was held"
+  ],
+  "a": 1,
+  "e": "PQC standards came on 13 Aug 2024; CSF 2.0 was Feb, Seoul May, GDC Sep 2024.",
+  "m": "13.10"
+ },
+ {
+  "q": "Which of these AI developments occurred in December 2025?",
+  "o": [
+   "NIST's selection of the HQC algorithm",
+   "The Paris AI Action Summit",
+   "Google's launch of the A2A protocol",
+   "Formation of the Agentic AI Foundation"
+  ],
+  "a": 3,
+  "e": "AAIF: 9 Dec 2025; Paris: Feb 2025; A2A: Apr 2025; HQC: Mar 2025.",
+  "m": "13.10"
+ },
+ {
+  "q": "The 18th BRICS Summit, chaired by India, was held in:",
+  "o": [
+   "Gandhinagar, December 2026",
+   "New Delhi, September 2026",
+   "Rio de Janeiro, July 2025",
+   "Kazan, October 2024"
+  ],
+  "a": 1,
+  "e": "It was held in New Delhi on 12–13 September 2026 and adopted the BRICS New Delhi Declaration.",
+  "m": "13.10"
+ },
+ {
+  "q": "Where was the G7 leaders' summit held in June 2026?",
+  "o": [
+   "Evian-les-Bains, France",
+   "Apulia (Borgo Egnazia), Italy",
+   "Kananaskis, Canada",
+   "Hiroshima, Japan"
+  ],
+  "a": 0,
+  "e": "France hosted the G7 at Evian on 15–17 June 2026.",
+  "m": "13.10"
+ },
+ {
+  "q": "Where was the G20 Leaders' Summit of December 2026 held?",
+  "o": [
+   "New Delhi, India",
+   "Rio de Janeiro, Brazil",
+   "Johannesburg, South Africa",
+   "Miami, United States"
+  ],
+  "a": 3,
+  "e": "The US presidency hosted it at Doral, Miami, on 14–15 December 2026.",
+  "m": "13.10"
+ },
+ {
+  "q": "Which of these 2026 events happened first?",
+  "o": [
+   "The 18th BRICS Summit in New Delhi",
+   "The ITU Plenipotentiary Conference in Doha",
+   "Cabinet approval of Semicon 2.0",
+   "India delicensing the lower 6 GHz band"
+  ],
+  "a": 3,
+  "e": "6 GHz: Jan 2026; Semicon 2.0: Jul; BRICS: Sep; PP-26: Nov.",
+  "m": "13.10"
+ },
+ {
+  "q": "Arrange the DPDP milestones in order: (1) Rules notified (2) Act receives assent (3) Consent Manager rule applies (4) Most obligations apply",
+  "o": [
+   "2 → 1 → 4 → 3",
+   "1 → 2 → 3 → 4",
+   "2 → 1 → 3 → 4",
+   "2 → 3 → 1 → 4"
+  ],
+  "a": 2,
+  "e": "Act Aug 2023 → Rules Nov 2025 → Consent Manager Nov 2026 → full obligations May 2027.",
+  "m": "13.10"
+ },
+ {
+  "q": "Arrange these Gujarat ICT events in order: (1) AI for Good Governance pre-summit (2) GCC Policy 2025–30 launch (3) Data Center Policy 2026–29 launch (4) Four-party BharatNet agreement",
+  "o": [
+   "2 → 4 → 1 → 3",
+   "4 → 2 → 1 → 3",
+   "1 → 2 → 4 → 3",
+   "2 → 1 → 4 → 3"
+  ],
+  "a": 0,
+  "e": "GCC Feb 2025 → BharatNet Jun 2025 → pre-summit Dec 2025 → DC policy Jul 2026.",
+  "m": "13.10"
+ },
+ {
+  "q": "IEEE published 802.11be (Wi-Fi 7) in July 2025. When did India's Gazette notification delicensing the lower 6 GHz band follow?",
+  "o": [
+   "January 2026",
+   "December 2026",
+   "July 2025",
+   "October 2024"
+  ],
+  "a": 0,
+  "e": "The notification is dated 20 January 2026, about six months after 802.11be's publication.",
+  "m": "13.10"
+ },
+ {
+  "q": "Which pairing of a 2024–2026 event and its outcome is correct?",
+  "o": [
+   "Paris summit – New Delhi Declaration",
+   "WTSA-24 – held in Doha, Qatar",
+   "PP-26 – held in New Delhi, India",
+   "WSIS+20 review – IGF made permanent"
+  ],
+  "a": 3,
+  "e": "WTSA-24 was in New Delhi; PP-26 in Doha; the New Delhi Declaration came from the 2026 summit.",
+  "m": "13.10"
+ },
+ {
+  "q": "As of December 2026, what is the correct status of 6G?",
+  "o": [
+   "Abandoned in favour of extending 5G-Advanced indefinitely",
+   "Fully specified by ITU in 2024 with no further work left",
+   "In standardisation; first specs due in 3GPP Rel-21",
+   "Commercially launched by most mobile operators worldwide"
+  ],
+  "a": 2,
+  "e": "6G is still being standardised; commercial services are expected around 2030.",
+  "m": "13.11"
+ },
+ {
+  "q": "Which country will chair BRICS in 2027, after India's 2026 chairship?",
+  "o": [
+   "South Africa",
+   "China",
+   "Brazil",
+   "Russia"
+  ],
+  "a": 1,
+  "e": "China will host the 19th BRICS Summit in 2027.",
+  "m": "13.11"
+ },
+ {
+  "q": "Under NIST's post-quantum transition plan, by which year are quantum-vulnerable algorithms like RSA and ECC to be disallowed?",
+  "o": [
+   "2025",
+   "2035",
+   "2050",
+   "2028"
+  ],
+  "a": 1,
+  "e": "NIST's draft plan deprecates them after 2030 and disallows them by 2035.",
+  "m": "13.11"
+ },
+ {
+  "q": "Around which year is the IEEE 802.11bn (Wi-Fi 8) standard expected to be published?",
+  "o": [
+   "2035",
+   "2025",
+   "2028",
+   "2026"
+  ],
+  "a": 2,
+  "e": "802.11bn was still a draft in 2026; publication is expected around 2028.",
+  "m": "13.11"
+ },
+ {
+  "q": "NIST picked HQC in March 2025. When is the final HQC standard expected?",
+  "o": [
+   "2032",
+   "2024",
+   "2025",
+   "2027"
+  ],
+  "a": 3,
+  "e": "NIST planned a draft about a year after selection and a final standard in 2027.",
+  "m": "13.11"
+ },
+ {
+  "q": "As of December 2026, which EU AI Act obligation is still a future milestone?",
+  "o": [
+   "The ban on unacceptable-risk AI practices",
+   "The Act's formal entry into force in the EU",
+   "Duties for general-purpose AI model providers",
+   "Annex III high-risk obligations (2 Dec 2027)"
+  ],
+  "a": 3,
+  "e": "Prohibitions (2025), GPAI (2025) and entry into force (2024) have already happened.",
+  "m": "13.11"
+ },
+ {
+  "q": "The 2024 Nobel Prize in Physics was awarded to John Hopfield and Geoffrey Hinton for work on:",
+  "o": [
+   "Machine learning with artificial neural networks",
+   "Quantum tunnelling in superconducting circuits",
+   "Invention of efficient blue light-emitting diodes",
+   "Discovery of high-energy cosmic neutrinos"
+  ],
+  "a": 0,
+  "e": "Their work laid foundations for modern deep learning.",
+  "m": "13.12"
+ },
+ {
+  "q": "Which pair shared half of the 2024 Nobel Prize in Chemistry for AI-based protein structure prediction (AlphaFold)?",
+  "o": [
+   "Andrew Barto and Richard Sutton",
+   "Demis Hassabis and John Jumper",
+   "Geoffrey Hinton and Yann LeCun",
+   "John Clarke and Michel Devoret"
+  ],
+  "a": 1,
+  "e": "David Baker received the other half for computational protein design.",
+  "m": "13.12"
+ },
+ {
+  "q": "The 2025 Nobel Prize in Physics (Clarke, Devoret, Martinis) recognised:",
+  "o": [
+   "Artificial neural networks that enable modern machine learning",
+   "Development of low-loss optical fibre for communication",
+   "Detection of high-energy neutrinos of astrophysical origin",
+   "Macroscopic quantum tunnelling in an electric circuit"
+  ],
+  "a": 3,
+  "e": "Their experiments underpin superconducting quantum computing.",
+  "m": "13.12"
+ },
+ {
+  "q": "The ACM A.M. Turing Award for 2024 (announced March 2025) went to Andrew Barto and Richard Sutton for:",
+  "o": [
+   "Quantum cryptography",
+   "Relational databases",
+   "Public-key cryptography",
+   "Reinforcement learning"
+  ],
+  "a": 3,
+  "e": "They developed the conceptual and algorithmic foundations of reinforcement learning.",
+  "m": "13.12"
+ },
+ {
+  "q": "Who received the 2025 ACM A.M. Turing Award, announced in March 2026?",
+  "o": [
+   "Yoshua Bengio and Yann LeCun",
+   "Charles Bennett and Gilles Brassard",
+   "Andrew Barto and Richard Sutton",
+   "Whitfield Diffie and Martin Hellman"
+  ],
+  "a": 1,
+  "e": "They were honoured for foundational work in quantum information science.",
+  "m": "13.12"
+ },
+ {
+  "q": "BB84, cited in the 2025 Turing Award (announced 2026), is:",
+  "o": [
+   "A quantum key distribution protocol",
+   "A candidate 6G radio waveform design",
+   "A Wi-Fi 7 link-layer security protocol",
+   "A lattice-based digital signature scheme"
+  ],
+  "a": 0,
+  "e": "Bennett and Brassard proposed BB84 in 1984, the first QKD protocol.",
+  "m": "13.12"
+ },
+ {
+  "q": "Linus Torvalds is known for creating:",
+  "o": [
+   "Python and Zope web",
+   "C language and Unix",
+   "Linux kernel and Git",
+   "Java and Solaris OS"
+  ],
+  "a": 2,
+  "e": "Ritchie/Thompson made C and Unix; Gosling made Java; van Rossum made Python.",
+  "m": "13.12"
+ },
+ {
+  "q": "Guido van Rossum created which programming language?",
+  "o": [
+   "JavaScript",
+   "C++",
+   "Python",
+   "Java"
+  ],
+  "a": 2,
+  "e": "Python was first released in 1991.",
+  "m": "13.12"
+ },
+ {
+  "q": "Edgar F. Codd is best known for:",
+  "o": [
+   "The TCP/IP protocol suite design",
+   "Inventing the World Wide Web",
+   "The relational model of databases",
+   "Writing the first C compiler"
+  ],
+  "a": 2,
+  "e": "Codd proposed the relational model in 1970 at IBM.",
+  "m": "13.12"
+ },
+ {
+  "q": "Vint Cerf and Bob Kahn are credited with designing:",
+  "o": [
+   "TCP/IP",
+   "DNS",
+   "HTTP",
+   "Ethernet"
+  ],
+  "a": 0,
+  "e": "They are often called 'fathers of the internet' for TCP/IP.",
+  "m": "13.12"
+ },
+ {
+  "q": "Tim Berners-Lee invented:",
+  "o": [
+   "Packet switching networks",
+   "Electronic mail (e-mail)",
+   "The World Wide Web",
+   "The point-contact transistor"
+  ],
+  "a": 2,
+  "e": "He proposed the web at CERN in 1989.",
+  "m": "13.12"
+ },
+ {
+  "q": "Radia Perlman is known for inventing:",
+  "o": [
+   "Simple Mail Transfer Protocol",
+   "Spanning Tree Protocol",
+   "Border Gateway Protocol",
+   "Address Resolution Protocol"
+  ],
+  "a": 1,
+  "e": "STP prevents loops in Ethernet bridged networks.",
+  "m": "13.12"
+ },
+ {
+  "q": "Whitfield Diffie and Martin Hellman are known for:",
+  "o": [
+   "Public-key key exchange",
+   "The AES block cipher design",
+   "The RSA public-key algorithm",
+   "The SHA-256 hash function"
+  ],
+  "a": 0,
+  "e": "RSA came from Rivest, Shamir and Adleman.",
+  "m": "13.12"
+ },
+ {
+  "q": "Who coined the term 'Artificial Intelligence' for the 1956 Dartmouth workshop?",
+  "o": [
+   "Claude Shannon",
+   "Marvin Minsky",
+   "Alan Turing",
+   "John McCarthy"
+  ],
+  "a": 3,
+  "e": "McCarthy proposed the term in the 1955 Dartmouth proposal.",
+  "m": "13.12"
+ },
+ {
+  "q": "Actress-inventor Hedy Lamarr, with George Antheil, patented:",
+  "o": [
+   "The first monolithic integrated circuit",
+   "Low-loss optical fibre transmission",
+   "The cellular network handover method",
+   "Frequency-hopping spread spectrum"
+  ],
+  "a": 3,
+  "e": "Their 1942 patent foreshadowed techniques used in Wi-Fi and Bluetooth.",
+  "m": "13.12"
+ },
+ {
+  "q": "ISO/IEC 42001:2023 specifies requirements for:",
+  "o": [
+   "A privacy information management system",
+   "An AI management system",
+   "A quality management system",
+   "An information security management system"
+  ],
+  "a": 1,
+  "e": "42001 is the first certifiable AI management standard.",
+  "m": "13.13"
+ },
+ {
+  "q": "ISO/IEC 27001:2022 is the international standard for:",
+  "o": [
+   "Information security management systems",
+   "Artificial intelligence management systems",
+   "Web content accessibility and usability",
+   "Wi-Fi radio interfaces and channel access"
+  ],
+  "a": 0,
+  "e": "It is certifiable and widely used for ISMS.",
+  "m": "13.13"
+ },
+ {
+  "q": "ISO/IEC 27701 extends ISO/IEC 27001 to cover:",
+  "o": [
+   "Environmental management",
+   "AI risk management",
+   "Privacy information management",
+   "Business continuity management"
+  ],
+  "a": 2,
+  "e": "27701 adds PII-handling controls to the ISMS.",
+  "m": "13.13"
+ },
+ {
+  "q": "WCAG 2.2, released in October 2023, defines conformance levels:",
+  "o": [
+   "Low, Medium, High",
+   "1, 2 and 3",
+   "A, AA and AAA",
+   "Gold, Silver, Bronze"
+  ],
+  "a": 2,
+  "e": "Most government websites target WCAG level AA.",
+  "m": "13.13"
+ },
+ {
+  "q": "What is the nature of the NIST AI Risk Management Framework 1.0 (January 2023)?",
+  "o": [
+   "A voluntary framework",
+   "An international treaty",
+   "A binding US federal law",
+   "A certifiable ISO standard"
+  ],
+  "a": 0,
+  "e": "AI RMF guides organisations to Govern, Map, Measure and Manage AI risks.",
+  "m": "13.13"
+ },
+ {
+  "q": "The UN E-Government Survey is published by:",
+  "o": [
+   "UNCTAD",
+   "UN DESA",
+   "UNESCO",
+   "ITU-D"
+  ],
+  "a": 1,
+  "e": "UN DESA publishes it every two years with the E-Government Development Index.",
+  "m": "13.13"
+ },
+ {
+  "q": "The 'Facts and Figures' reports on global internet use are published by:",
+  "o": [
+   "World Bank",
+   "IETF",
+   "OECD",
+   "ITU"
+  ],
+  "a": 3,
+  "e": "ITU's Facts and Figures tracks connectivity and the digital divide.",
+  "m": "13.13"
+ },
+ {
+  "q": "The 'Digital Economy Report' is a flagship publication of:",
+  "o": [
+   "WTO",
+   "UNCTAD",
+   "UN DESA",
+   "ITU"
+  ],
+  "a": 1,
+  "e": "UNCTAD covers data flows, digital trade and development.",
+  "m": "13.13"
+ },
+ {
+  "q": "The G20 Leaders' Summit held in Johannesburg in November 2025 was notable as the:",
+  "o": [
+   "First G20 summit held in Asia",
+   "First G20 summit chaired by India",
+   "Last G20 summit before dissolution",
+   "First G20 summit held in Africa"
+  ],
+  "a": 3,
+  "e": "South Africa hosted the first G20 summit on African soil.",
+  "m": "13.14"
+ },
+ {
+  "q": "The 16th BRICS Summit in October 2024 was held in:",
+  "o": [
+   "Johannesburg, South Africa",
+   "Kazan, Russia",
+   "New Delhi, India",
+   "Rio de Janeiro, Brazil"
+  ],
+  "a": 1,
+  "e": "The Kazan Declaration was adopted there.",
+  "m": "13.14"
+ },
+ {
+  "q": "The 17th BRICS Summit in July 2025 was hosted in:",
+  "o": [
+   "Kazan, Russia",
+   "New Delhi, India",
+   "Beijing, China",
+   "Rio de Janeiro, Brazil"
+  ],
+  "a": 3,
+  "e": "Brazil chaired BRICS in 2025.",
+  "m": "13.14"
+ },
+ {
+  "q": "The G7 summit of June 2025 was hosted in:",
+  "o": [
+   "Evian, France",
+   "Kananaskis, Canada",
+   "Hiroshima, Japan",
+   "Apulia, Italy"
+  ],
+  "a": 1,
+  "e": "Canada held the 2025 G7 presidency.",
+  "m": "13.14"
+ },
+ {
+  "q": "Where was the G20 Leaders' Summit of November 2024 held?",
+  "o": [
+   "New Delhi, India",
+   "Rio de Janeiro, Brazil",
+   "Johannesburg, South Africa",
+   "Miami, United States"
+  ],
+  "a": 1,
+  "e": "Brazil held the G20 presidency in 2024.",
+  "m": "13.14"
+ },
+ {
+  "q": "Which city hosted the Internet Governance Forum (IGF) in December 2024?",
+  "o": [
+   "Addis Ababa",
+   "Kyoto",
+   "Riyadh",
+   "Lillestrøm"
+  ],
+  "a": 2,
+  "e": "IGF 2024 was in Riyadh; IGF 2025 in Lillestrøm, Norway.",
+  "m": "13.14"
+ },
+ {
+  "q": "A 'New Delhi Declaration' adopted in September 2026 refers to the outcome of:",
+  "o": [
+   "The G20 summit of 2023",
+   "The India AI Impact Summit",
+   "The ITU PP-26 conference",
+   "The 18th BRICS Summit"
+  ],
+  "a": 3,
+  "e": "The AI Impact Summit's declaration came in February 2026; the September 2026 one is BRICS.",
+  "m": "13.14"
+ },
+ {
+  "q": "An MCQ claims: 'A chip plant approved by the Cabinet in 2024 was producing chips the same year.' Which trap does this test?",
+  "o": [
+   "Signed vs ratified",
+   "Approved vs operational",
+   "Framework vs standard",
+   "Pilot vs proposal"
+  ],
+  "a": 1,
+  "e": "Approval is a sanction; production comes only after construction and qualification.",
+  "m": "13.15"
+ },
+ {
+  "q": "Assertion (A): AI summit declarations of 2023–2026 cannot be enforced in court. Reason (R): They are political commitments, not ratified legal instruments.",
+  "o": [
+   "Both A and R are true, but R does not explain A",
+   "A is true, but R is false",
+   "A is false, but R is true",
+   "Both A and R are true, and R explains A"
+  ],
+  "a": 3,
+  "e": "Declarations lack treaty status, which is exactly why they are not enforceable.",
+  "m": "13.15"
+ }
+]

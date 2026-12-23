@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Port numbers are how many bits long?",
+  "o": [
+   "16",
+   "32",
+   "8",
+   "48"
+  ],
+  "a": 0,
+  "e": "Port numbers range 0-65535, i.e., 16 bits.",
+  "m": "6.4"
+ },
+ {
+  "q": "Shannon's capacity formula for a noisy channel is:",
+  "o": [
+   "C = B / SNR",
+   "C = B x SNR",
+   "C = 2B log2 L",
+   "C = B log2(1 + SNR)"
+  ],
+  "a": 3,
+  "e": "Shannon gives the maximum capacity of a noisy channel.",
+  "m": "6.3"
+ },
+ {
+  "q": "A VLAN creates a separate:",
+  "o": [
+   "Autonomous system",
+   "Physical cable",
+   "Broadcast domain",
+   "DNS zone"
+  ],
+  "a": 2,
+  "e": "Each VLAN is its own Layer 2 broadcast domain.",
+  "m": "6.6"
+ },
+ {
+  "q": "Connecting a branch office network permanently to the head office over the Internet using VPN gateways is a:",
+  "o": [
+   "Extranet portal",
+   "Site-to-site VPN",
+   "Remote-access VPN",
+   "Reverse proxy"
+  ],
+  "a": 1,
+  "e": "Site-to-site VPN links whole networks.",
+  "m": "6.7"
+ },
+ {
+  "q": "Which topology offers the highest redundancy and fault tolerance but at the highest cabling cost?",
+  "o": [
+   "Star",
+   "Mesh",
+   "Tree",
+   "Bus"
+  ],
+  "a": 1,
+  "e": "Mesh provides multiple paths between every node, giving maximum redundancy.",
+  "m": "6.1"
+ },
+ {
+  "q": "Which QoS step identifies traffic types before applying priority?",
+  "o": [
+   "Classification",
+   "Routing",
+   "Fragmentation",
+   "Encapsulation"
+  ],
+  "a": 0,
+  "e": "Traffic is first classified, then marked and queued.",
+  "m": "6.6"
+ },
+ {
+  "q": "Google Chrome's JavaScript engine is:",
+  "o": [
+   "Gecko",
+   "V8",
+   "SpiderMonkey",
+   "Chakra"
+  ],
+  "a": 1,
+  "e": "V8 is Chrome's JS engine; SpiderMonkey is Firefox's.",
+  "m": "6.7"
+ },
+ {
+  "q": "Which feature belongs to packet switching but NOT to circuit switching?",
+  "o": [
+   "A call setup phase reserves resources end-to-end",
+   "A dedicated path is set up before transfer",
+   "Packets may take different routes and arrive out of order",
+   "Bandwidth is reserved for the full session"
+  ],
+  "a": 2,
+  "e": "In packet switching each packet is routed independently, so order can change.",
+  "m": "6.1"
+ },
+ {
+  "q": "GPRS and EDGE are commonly described as:",
+  "o": [
+   "3G and 4G standards",
+   "Wi-Fi standards",
+   "5G core components",
+   "2.5G and 2.75G packet data enhancements to GSM"
+  ],
+  "a": 3,
+  "e": "GPRS added packet data; EDGE increased its speed.",
+  "m": "6.8"
+ },
+ {
+  "q": "5G network slicing means:",
+  "o": [
+   "Splitting an IP address into octets",
+   "Cutting optical fibre into pieces",
+   "Dividing a cell into hexagons",
+   "Creating multiple logical end-to-end networks on one physical infrastructure, each for a specific service"
+  ],
+  "a": 3,
+  "e": "Slices can be tuned for eMBB, URLLC or mMTC.",
+  "m": "6.9"
+ },
+ {
+  "q": "Which device both bridges and routes depending on protocol?",
+  "o": [
+   "Brouter",
+   "Repeater",
+   "Modem",
+   "Hub"
+  ],
+  "a": 0,
+  "e": "A brouter combines bridge and router functions.",
+  "m": "6.2"
+ },
+ {
+  "q": "How many layers does the OSI reference model have?",
+  "o": [
+   "4",
+   "5",
+   "7",
+   "6"
+  ],
+  "a": 2,
+  "e": "OSI has seven layers.",
+  "m": "6.4"
+ },
+ {
+  "q": "Wi-Fi 6E extends Wi-Fi 6 into which additional band?",
+  "o": [
+   "60 GHz",
+   "900 MHz",
+   "3.5 GHz",
+   "6 GHz"
+  ],
+  "a": 3,
+  "e": "6E adds the 6 GHz band.",
+  "m": "6.8"
+ },
+ {
+  "q": "Loss of signal strength as it travels along a medium is called:",
+  "o": [
+   "Jitter",
+   "Attenuation",
+   "Crosstalk",
+   "Modulation"
+  ],
+  "a": 1,
+  "e": "Attenuation is the weakening of a signal with distance.",
+  "m": "6.3"
+ },
+ {
+  "q": "Sending one stream from a source to a selected group of receivers is called:",
+  "o": [
+   "Broadcast",
+   "Anycast",
+   "Multicast",
+   "Unicast"
+  ],
+  "a": 2,
+  "e": "Multicast is one-to-many for a subscribed group.",
+  "m": "6.1"
+ },
+ {
+  "q": "Which is a correct difference between IPv4 and IPv6 headers?",
+  "o": [
+   "IPv6 has a fixed 40-byte header without a header checksum",
+   "IPv6 header has a checksum but IPv4 does not",
+   "IPv4 header is fixed at 40 bytes",
+   "IPv6 uses TTL and IPv4 uses Hop Limit"
+  ],
+  "a": 0,
+  "e": "IPv6 simplified the header to 40 bytes and removed the checksum.",
+  "m": "6.5"
+ },
+ {
+  "q": "The usable host range for 172.16.5.128/25 is:",
+  "o": [
+   "172.16.5.128 - 172.16.5.255",
+   "172.16.5.1 - 172.16.5.126",
+   "172.16.5.129 - 172.16.5.255",
+   "172.16.5.129 - 172.16.5.254"
+  ],
+  "a": 3,
+  "e": "Network .128, broadcast .255, usable .129-.254.",
+  "m": "6.5"
+ },
+ {
+  "q": "The PDU at the Data Link layer is called a:",
+  "o": [
+   "Segment",
+   "Message",
+   "Packet",
+   "Frame"
+  ],
+  "a": 3,
+  "e": "Layer 2 encapsulates packets into frames.",
+  "m": "6.4"
+ },
+ {
+  "q": "A typical home 'Wi-Fi router' combines several functions. Which is usually NOT one of them?",
+  "o": [
+   "Optical fibre splicing",
+   "Wireless access point",
+   "DHCP server",
+   "NAT"
+  ],
+  "a": 0,
+  "e": "Home routers combine routing, NAT, DHCP, switch and AP; they do not splice fibre.",
+  "m": "6.2"
+ },
+ {
+  "q": "Wi-Fi 6 corresponds to which IEEE standard?",
+  "o": [
+   "802.11be",
+   "802.11ax",
+   "802.11ac",
+   "802.11n"
+  ],
+  "a": 1,
+  "e": "Wi-Fi 6 = 802.11ax; Wi-Fi 5 = ac; Wi-Fi 4 = n; Wi-Fi 7 = be.",
+  "m": "6.8"
+ },
+ {
+  "q": "The 5G Core network is based on a:",
+  "o": [
+   "Service-Based Architecture (SBA)",
+   "Circuit-switched MSC architecture",
+   "Bus topology",
+   "Token ring architecture"
+  ],
+  "a": 0,
+  "e": "5GC network functions (AMF, SMF, UPF) interact via service APIs.",
+  "m": "6.9"
+ },
+ {
+  "q": "In TCP/IP, which model came first: the protocols or the model?",
+  "o": [
+   "Protocols were developed first, then the model described them",
+   "Neither; TCP/IP has no layered model",
+   "The model was fully designed before any protocol",
+   "Both were defined by ISO at the same time"
+  ],
+  "a": 0,
+  "e": "TCP/IP protocols preceded the formal model; OSI was the reverse.",
+  "m": "6.4"
+ },
+ {
+  "q": "Which transport protocol is connection-oriented and reliable?",
+  "o": [
+   "ICMP",
+   "IP",
+   "TCP",
+   "UDP"
+  ],
+  "a": 2,
+  "e": "TCP establishes a connection and guarantees ordered, acknowledged delivery.",
+  "m": "6.6"
+ },
+ {
+  "q": "The browser feature that isolates web pages from the operating system for security is the:",
+  "o": [
+   "Address bar",
+   "Bookmark manager",
+   "Cache",
+   "Sandbox"
+  ],
+  "a": 3,
+  "e": "Sandboxing limits what malicious page code can access.",
+  "m": "6.7"
+ },
+ {
+  "q": "Wi-Fi networks avoid collisions using which access method?",
+  "o": [
+   "Polling only",
+   "CSMA/CA",
+   "CSMA/CD",
+   "Token passing"
+  ],
+  "a": 1,
+  "e": "Wireless stations cannot detect collisions, so 802.11 uses collision avoidance.",
+  "m": "6.8"
+ },
+ {
+  "q": "An office needs subnets with at least 50 hosts each. Which is the smallest prefix that fits?",
+  "o": [
+   "/25",
+   "/26",
+   "/27",
+   "/28"
+  ],
+  "a": 1,
+  "e": "/26 gives 62 hosts; /27 gives only 30.",
+  "m": "6.5"
+ },
+ {
+  "q": "The two sublayers of the Data Link layer are:",
+  "o": [
+   "LLC and MAC",
+   "IP and ICMP",
+   "PHY and PMD",
+   "TCP and UDP"
+  ],
+  "a": 0,
+  "e": "IEEE splits Layer 2 into Logical Link Control and Media Access Control.",
+  "m": "6.4"
+ },
+ {
+  "q": "Computers cabled to a hub look like a star but the hub repeats signals to every port. Logically, this network behaves as a:",
+  "o": [
+   "Tree",
+   "Mesh",
+   "Ring",
+   "Bus"
+  ],
+  "a": 3,
+  "e": "Physically star, but a hub shares one medium so it behaves as a logical bus.",
+  "m": "6.1"
+ },
+ {
+  "q": "When the DHCP server is on a different subnet, broadcasts are forwarded to it by a:",
+  "o": [
+   "DHCP relay agent",
+   "Hub",
+   "DNS forwarder",
+   "Repeater"
+  ],
+  "a": 0,
+  "e": "Routers don't forward broadcasts, so a relay agent (ip helper) is used.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which protocol resolves a known IPv4 address to a MAC address on a LAN?",
+  "o": [
+   "DNS",
+   "ARP",
+   "DHCP",
+   "RARP"
+  ],
+  "a": 1,
+  "e": "Address Resolution Protocol finds the MAC for an IP.",
+  "m": "6.6"
+ },
+ {
+  "q": "What is the network address of host 192.168.10.77/26?",
+  "o": [
+   "192.168.10.128",
+   "192.168.10.64",
+   "192.168.10.76",
+   "192.168.10.0"
+  ],
+  "a": 1,
+  "e": "/26 blocks are 64 wide: 0, 64, 128, 192; 77 falls in the .64 block.",
+  "m": "6.5"
+ },
+ {
+  "q": "A server placed in front of web servers to do load balancing, caching and TLS termination is a:",
+  "o": [
+   "Reverse proxy",
+   "DNS resolver",
+   "DHCP relay",
+   "Forward proxy"
+  ],
+  "a": 0,
+  "e": "Reverse proxies act on behalf of servers.",
+  "m": "6.7"
+ },
+ {
+  "q": "A user wants email to stay on the server and stay synchronised across phone and laptop. Which protocol should be used?",
+  "o": [
+   "IMAP",
+   "FTP",
+   "SMTP",
+   "POP3"
+  ],
+  "a": 0,
+  "e": "IMAP keeps mailbox on the server and syncs folders.",
+  "m": "6.7"
+ },
+ {
+  "q": "The OSI model was developed by:",
+  "o": [
+   "ITU-R",
+   "IEEE",
+   "IETF",
+   "ISO"
+  ],
+  "a": 3,
+  "e": "The International Organization for Standardization published OSI.",
+  "m": "6.4"
+ },
+ {
+  "q": "Which device is associated with the 'CAM table'?",
+  "o": [
+   "Repeater",
+   "Hub",
+   "Modem",
+   "Switch"
+  ],
+  "a": 3,
+  "e": "The Content Addressable Memory table stores a switch's MAC-to-port mappings.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which IoT protocol uses a lightweight publish-subscribe model over TCP?",
+  "o": [
+   "CoAP",
+   "MQTT",
+   "FTP",
+   "HTTP/3"
+  ],
+  "a": 1,
+  "e": "MQTT clients publish/subscribe to topics via a broker.",
+  "m": "6.9"
+ },
+ {
+  "q": "IPv6 hosts can configure their own addresses without a DHCP server using:",
+  "o": [
+   "NAT",
+   "ARP",
+   "SLAAC",
+   "APIPA"
+  ],
+  "a": 2,
+  "e": "Stateless Address Autoconfiguration uses router advertisements.",
+  "m": "6.5"
+ },
+ {
+  "q": "STP cable differs from UTP mainly because STP has:",
+  "o": [
+   "Fibre core",
+   "No twisting",
+   "A metallic shield around pairs",
+   "Only one pair"
+  ],
+  "a": 2,
+  "e": "Shielded Twisted Pair adds foil or braid shielding against noise.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which statement about SDN and NFV is correct?",
+  "o": [
+   "They are identical technologies",
+   "They are complementary: SDN centralises control, NFV virtualises functions",
+   "NFV requires OpenFlow",
+   "SDN works only on wireless networks"
+  ],
+  "a": 1,
+  "e": "They can be used independently or together.",
+  "m": "6.9"
+ },
+ {
+  "q": "Which statement correctly compares OSI and TCP/IP?",
+  "o": [
+   "OSI is a reference model; TCP/IP is the practical suite used on the Internet",
+   "OSI was developed by the US Department of Defense",
+   "TCP/IP has separate Session and Presentation layers",
+   "TCP/IP has more layers than OSI"
+  ],
+  "a": 0,
+  "e": "OSI is conceptual (ISO); TCP/IP came from ARPANET and is implemented.",
+  "m": "6.4"
+ },
+ {
+  "q": "At which OSI layer does a router operate?",
+  "o": [
+   "Layer 4",
+   "Layer 1",
+   "Layer 2",
+   "Layer 3"
+  ],
+  "a": 3,
+  "e": "Routers forward packets using IP: Network layer.",
+  "m": "6.4"
+ },
+ {
+  "q": "The Internet layer of TCP/IP corresponds to which OSI layer?",
+  "o": [
+   "Data Link",
+   "Transport",
+   "Session",
+   "Network"
+  ],
+  "a": 3,
+  "e": "TCP/IP Internet layer maps to OSI Layer 3.",
+  "m": "6.4"
+ },
+ {
+  "q": "Which device works in half-duplex mode and causes collisions when several hosts transmit together?",
+  "o": [
+   "Switch",
+   "Hub",
+   "Router",
+   "Firewall"
+  ],
+  "a": 1,
+  "e": "Hubs share one medium, so only one can transmit at a time.",
+  "m": "6.2"
+ },
+ {
+  "q": "Terrestrial microwave communication requires:",
+  "o": [
+   "Line of sight between antennas",
+   "Walls to reflect signals",
+   "An optical splitter",
+   "A copper cable"
+  ],
+  "a": 0,
+  "e": "Microwave links are directional and need line of sight.",
+  "m": "6.3"
+ },
+ {
+  "q": "SFTP is best described as:",
+  "o": [
+   "FTP using port 21 only",
+   "FTP with TLS on port 990",
+   "File transfer running over SSH on port 22",
+   "Trivial FTP over UDP 69"
+  ],
+  "a": 2,
+  "e": "SFTP is an SSH subsystem; FTPS is FTP over TLS.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which device is needed to connect a home LAN to an ISP over a DSL telephone line?",
+  "o": [
+   "Hub",
+   "DSL modem",
+   "Bridge",
+   "Repeater"
+  ],
+  "a": 1,
+  "e": "A DSL modem modulates data over the telephone line.",
+  "m": "6.2"
+ },
+ {
+  "q": "In the URL https://www.gujarat.gov.in:443/services?id=5, the part 'id=5' is the:",
+  "o": [
+   "Host name",
+   "Path",
+   "Query string",
+   "Scheme"
+  ],
+  "a": 2,
+  "e": "Text after '?' is the query string.",
+  "m": "6.7"
+ },
+ {
+  "q": "How many physical links are needed to connect 6 devices in a full mesh topology?",
+  "o": [
+   "30",
+   "36",
+   "12",
+   "15"
+  ],
+  "a": 3,
+  "e": "Full mesh links = n(n-1)/2 = 6x5/2 = 15.",
+  "m": "6.1"
+ },
+ {
+  "q": "The 5G mmWave frequency range (FR2) starts at roughly:",
+  "o": [
+   "2.4 GHz",
+   "6 GHz",
+   "24 GHz",
+   "700 MHz"
+  ],
+  "a": 2,
+  "e": "FR1 is sub-6 GHz (up to 7.125 GHz); FR2 is about 24.25-52.6 GHz.",
+  "m": "6.8"
+ },
+ {
+  "q": "A 12-port hub creates how many collision domains?",
+  "o": [
+   "0",
+   "12",
+   "24",
+   "1"
+  ],
+  "a": 3,
+  "e": "All ports of a hub share one collision domain.",
+  "m": "6.2"
+ }
+]

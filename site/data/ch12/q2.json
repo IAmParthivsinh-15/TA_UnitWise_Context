@@ -1,0 +1,602 @@
+[
+ {
+  "q": "NB-IoT and LTE-M are examples of:",
+  "o": [
+   "Short-range mesh protocols for home automation",
+   "Cellular IoT technologies in licensed spectrum",
+   "Blockchain consensus methods for IoT ledgers",
+   "Quantum communication links between data centres"
+  ],
+  "a": 1,
+  "e": "Both are 3GPP cellular LPWA technologies.",
+  "m": "12.6"
+ },
+ {
+  "q": "Homomorphic encryption allows:",
+  "o": [
+   "Data to be compressed without any loss of information",
+   "Keys to be distributed securely using single photons",
+   "Computation directly on encrypted data",
+   "Passwords to be stored in plain text without any risk"
+  ],
+  "a": 2,
+  "e": "Results decrypt to the same answer as computing on plaintext, but it is slow.",
+  "m": "12.10"
+ },
+ {
+  "q": "Which workload benefits MOST from GPU acceleration?",
+  "o": [
+   "Running a simple text editor program",
+   "Sending a single email",
+   "Booting the BIOS",
+   "Training a large deep neural network"
+  ],
+  "a": 3,
+  "e": "Neural network training involves massive parallel matrix operations.",
+  "m": "12.7"
+ },
+ {
+  "q": "The Mirai botnet of 2016 mainly exploited IoT devices that had:",
+  "o": [
+   "Default or weak passwords",
+   "Quantum-resistant encryption",
+   "Secure boot enabled",
+   "Regular firmware updates"
+  ],
+  "a": 0,
+  "e": "Mirai scanned for devices using factory-default credentials and launched huge DDoS attacks.",
+  "m": "12.6"
+ },
+ {
+  "q": "An autonomous vehicle must decide to brake within milliseconds. Processing should be done at the:",
+  "o": [
+   "Distant cloud data centre",
+   "Edge (on-vehicle)",
+   "Tape archive",
+   "Monthly batch system"
+  ],
+  "a": 1,
+  "e": "Safety-critical, low-latency decisions require local edge processing.",
+  "m": "12.6"
+ },
+ {
+  "q": "An AI model gives a confident, fluent answer that is factually wrong. This is best described as:",
+  "o": [
+   "Hallucination",
+   "Generalisation",
+   "Regularisation",
+   "Normalisation"
+  ],
+  "a": 0,
+  "e": "Hallucination is confident output not supported by facts or data.",
+  "m": "12.1"
+ },
+ {
+  "q": "In RAG, the R stands for:",
+  "o": [
+   "Recurrent",
+   "Retrieval",
+   "Reinforcement",
+   "Regression"
+  ],
+  "a": 1,
+  "e": "RAG = Retrieval-Augmented Generation.",
+  "m": "12.3"
+ },
+ {
+  "q": "Random Forest improves on a single decision tree mainly by:",
+  "o": [
+   "Growing only one very deep tree with no pruning at all",
+   "Building trees one after another, each correcting earlier errors",
+   "Removing all input features except the single most important one",
+   "Averaging many trees trained on random data and feature subsets"
+  ],
+  "a": 3,
+  "e": "Bagging many de-correlated trees reduces variance and overfitting.",
+  "m": "12.2"
+ },
+ {
+  "q": "Bitcoin's average throughput is roughly:",
+  "o": [
+   "About 7,000 transactions per second",
+   "About 1 million transactions per second",
+   "About 7 transactions per second",
+   "Exactly 100 transactions per second"
+  ],
+  "a": 2,
+  "e": "Bitcoin's limited block size and interval give roughly 7 TPS.",
+  "m": "12.5"
+ },
+ {
+  "q": "In k-means clustering, the value of 'k' represents:",
+  "o": [
+   "The number of clusters, chosen in advance",
+   "The number of input features present in the dataset",
+   "The number of training epochs the algorithm should run",
+   "The number of nearest neighbours used to vote on a label"
+  ],
+  "a": 0,
+  "e": "k-means needs k fixed in advance; the elbow method helps pick it.",
+  "m": "12.2"
+ },
+ {
+  "q": "Which is a key risk in federated learning?",
+  "o": [
+   "Model poisoning by malicious clients sending manipulated updates",
+   "Guaranteed perfect privacy with no possible leakage",
+   "It is impossible to train any useful model this way",
+   "It requires sharing all raw data with a central server"
+  ],
+  "a": 0,
+  "e": "Malicious updates can corrupt the global model; updates can also leak information.",
+  "m": "12.10"
+ },
+ {
+  "q": "SLAM, used in robots and AR devices, stands for:",
+  "o": [
+   "Secure Layer Authentication Method",
+   "Serial Line Access Module",
+   "Simultaneous Localisation and Mapping",
+   "Smart Location Automation Modules"
+  ],
+  "a": 2,
+  "e": "SLAM builds a map while tracking the device's position in it.",
+  "m": "12.9"
+ },
+ {
+  "q": "Which model is generally considered interpretable by design?",
+  "o": [
+   "A 100-layer deep neural network",
+   "A large language model",
+   "A GAN",
+   "A shallow decision tree"
+  ],
+  "a": 3,
+  "e": "Small decision trees and linear models are 'white box' models.",
+  "m": "12.4"
+ },
+ {
+  "q": "The NQM Thematic Hub (T-Hub) for Quantum Computing is at:",
+  "o": [
+   "IISc Bengaluru",
+   "IIT Madras",
+   "IIT Bombay, Mumbai",
+   "IIT Delhi"
+  ],
+  "a": 0,
+  "e": "T-Hubs: Computing – IISc; Communication – IIT Madras; Sensing & Metrology – IIT Bombay; Materials & Devices – IIT Delhi.",
+  "m": "12.8"
+ },
+ {
+  "q": "'Strong scaling' in HPC measures how execution time changes when:",
+  "o": [
+   "Processors increase for a fixed total problem size",
+   "Problem size grows in proportion to the processor count",
+   "Processors are removed while the problem size stays fixed",
+   "Memory per node is reduced while keeping processors constant"
+  ],
+  "a": 0,
+  "e": "Weak scaling grows the problem with processor count; strong scaling keeps it fixed.",
+  "m": "12.7"
+ },
+ {
+  "q": "Quantum entanglement means:",
+  "o": [
+   "Qubits are physically tied together with superconducting wires",
+   "Measurement outcomes of linked qubits stay correlated regardless of distance",
+   "Qubits are copied perfectly so that each copy has the same state",
+   "Classical bits are encrypted with AES before being sent as qubits"
+  ],
+  "a": 1,
+  "e": "Entangled qubits share a joint state with correlated results.",
+  "m": "12.8"
+ },
+ {
+  "q": "Which of these is an accessibility application of AI?",
+  "o": [
+   "Proof of Work mining to verify transactions on public ledgers",
+   "Network packet routing using fixed static routing tables",
+   "Manual data entry by clerks into paper-based registers",
+   "Real-time speech-to-text captions for hearing-impaired users"
+  ],
+  "a": 3,
+  "e": "Speech recognition and captioning improve access for people with disabilities.",
+  "m": "12.1"
+ },
+ {
+  "q": "One petaflop equals:",
+  "o": [
+   "10^12 FLOPS",
+   "10^18 FLOPS",
+   "10^15 floating-point operations per second",
+   "10^9 FLOPS"
+  ],
+  "a": 2,
+  "e": "Peta = 10^15; Tera = 10^12; Exa = 10^18.",
+  "m": "12.7"
+ },
+ {
+  "q": "Mixed Reality (MR) differs from AR in that:",
+  "o": [
+   "Digital objects are anchored in and can interact with the real environment",
+   "It shows no digital content, only the real world",
+   "It is always limited to text-only information",
+   "It cannot be used with any head-mounted display"
+  ],
+  "a": 0,
+  "e": "MR blends real and virtual objects that respond to each other spatially.",
+  "m": "12.9"
+ },
+ {
+  "q": "Compared with a traditional database, a blockchain typically:",
+  "o": [
+   "Is append-only with decentralised control, but slower",
+   "Is faster, with control resting in one central administrator",
+   "Allows unrestricted updates and deletes of any past record",
+   "Needs no cryptography because all participants are trusted"
+  ],
+  "a": 0,
+  "e": "Blockchains trade performance for decentralised trust and immutability.",
+  "m": "12.5"
+ },
+ {
+  "q": "What mainly distinguishes a digital twin from a traditional simulation?",
+  "o": [
+   "A continuous live data connection with the real physical asset",
+   "The use of detailed 3D graphics and visual rendering",
+   "The fact that it runs on a computer instead of paper",
+   "The use of mathematical equations to model behaviour"
+  ],
+  "a": 0,
+  "e": "Simulations may run on assumed inputs; twins are synchronised with real operational data.",
+  "m": "12.9"
+ },
+ {
+  "q": "PARAM Pravega, installed under NSM at IISc Bengaluru in 2022, has a supercomputing capacity of about:",
+  "o": [
+   "330 teraflops",
+   "33 petaflops",
+   "1 exaflop",
+   "3.3 petaflops"
+  ],
+  "a": 3,
+  "e": "PIB/DST describe PARAM Pravega as a 3.3 PF system, the largest in an Indian academic institution at the time.",
+  "m": "12.7"
+ },
+ {
+  "q": "Which type of classic agent chooses actions to maximise a measure of 'happiness' or preference among outcomes?",
+  "o": [
+   "Simple reflex agent",
+   "Model-based reflex agent",
+   "Utility-based agent",
+   "Random agent"
+  ],
+  "a": 2,
+  "e": "Utility-based agents compare outcomes using a utility function.",
+  "m": "12.4"
+ },
+ {
+  "q": "The word 'robot' was first used in a 1920 play by:",
+  "o": [
+   "Karel Čapek",
+   "Isaac Asimov",
+   "Alan Turing",
+   "Joseph Engelberger"
+  ],
+  "a": 0,
+  "e": "Čapek's play R.U.R. introduced 'robot' from Czech 'robota' (forced labour).",
+  "m": "12.10"
+ },
+ {
+  "q": "A model performs poorly on both training and test data. The likely problem is:",
+  "o": [
+   "Overfitting (high variance)",
+   "Data leakage",
+   "Too much training data",
+   "Underfitting (high bias)"
+  ],
+  "a": 3,
+  "e": "A model too simple to capture patterns underfits both sets.",
+  "m": "12.2"
+ },
+ {
+  "q": "India's National Quantum Mission was approved by the Union Cabinet in:",
+  "o": [
+   "January 2020",
+   "March 2024",
+   "April 2023",
+   "August 2015"
+  ],
+  "a": 2,
+  "e": "NQM was approved on 19 April 2023.",
+  "m": "12.8"
+ },
+ {
+  "q": "Which pair correctly matches AI approach to characteristic?",
+  "o": [
+   "Statistical AI – learns patterns from examples",
+   "Symbolic AI – learns weights by backpropagation",
+   "Statistical AI – uses only hand-written logic rules",
+   "Symbolic AI – needs no human knowledge"
+  ],
+  "a": 0,
+  "e": "Statistical/data-driven AI learns from data; symbolic AI encodes rules.",
+  "m": "12.1"
+ },
+ {
+  "q": "Bhashini, an Indian government initiative, applies AI mainly to:",
+  "o": [
+   "Weather forecasting for coastal districts",
+   "Translation and speech for Indian languages",
+   "Crop insurance claim settlement for farmers",
+   "Satellite launch scheduling and tracking"
+  ],
+  "a": 1,
+  "e": "Bhashini (National Language Translation Mission) builds AI language tools for Indian languages.",
+  "m": "12.1"
+ },
+ {
+  "q": "A key advantage of RAG over fine-tuning for adding a department's latest circulars to a chatbot is that RAG:",
+  "o": [
+   "Permanently rewrites the model's parameters with the new circulars",
+   "Requires no source documents at all to answer circular-related queries",
+   "Removes the need for any language model in the chatbot pipeline",
+   "Uses current documents at query time without changing model weights"
+  ],
+  "a": 3,
+  "e": "RAG supplies fresh/private knowledge in context; fine-tuning alters weights and is costlier to update.",
+  "m": "12.3"
+ },
+ {
+  "q": "A 'token' in a large language model is:",
+  "o": [
+   "A unit of text such as a word or sub-word that the model processes",
+   "A cryptocurrency coin used to pay for each API call",
+   "A secret password that grants access to the model",
+   "A complete document stored as one indivisible unit"
+  ],
+  "a": 0,
+  "e": "LLMs read and generate text as tokens; limits and costs are measured in tokens.",
+  "m": "12.3"
+ },
+ {
+  "q": "Spatial computing refers to:",
+  "o": [
+   "Computing that is carried out only on satellites and spacecraft in outer space",
+   "Computing that perceives and interacts with physical 3D space",
+   "Organising stored files into folders according to their location on the disk",
+   "Counting how much disk space remains free on a computer's storage drives"
+  ],
+  "a": 1,
+  "e": "Spatial computing merges digital interaction with the physical environment.",
+  "m": "12.9"
+ },
+ {
+  "q": "Grouping customers into segments based on purchase behaviour with no predefined labels is:",
+  "o": [
+   "Regression (supervised)",
+   "Classification (supervised learning)",
+   "Reinforcement learning",
+   "Clustering (unsupervised learning)"
+  ],
+  "a": 3,
+  "e": "Clustering finds natural groups in unlabelled data.",
+  "m": "12.2"
+ },
+ {
+  "q": "MQTT normally runs over which transport protocol?",
+  "o": [
+   "TCP",
+   "UDP",
+   "ICMP",
+   "ARP"
+  ],
+  "a": 0,
+  "e": "MQTT uses TCP (default port 1883; 8883 with TLS).",
+  "m": "12.6"
+ },
+ {
+  "q": "A hiring model trained mostly on past male candidates rejects equally qualified women. The root cause is:",
+  "o": [
+   "Excessive GPU memory",
+   "Low network bandwidth",
+   "Bias in training data",
+   "Lack of a user interface"
+  ],
+  "a": 2,
+  "e": "Historical bias in data is learned and reproduced by the model.",
+  "m": "12.1"
+ },
+ {
+  "q": "Fog computing is best described as:",
+  "o": [
+   "Computing that is done only inside large, remote public cloud data centres",
+   "Weather prediction carried out with HPC systems for fog and visibility",
+   "Encrypting IoT data with quantum keys before it is sent to the cloud",
+   "An intermediate processing layer between edge devices and cloud"
+  ],
+  "a": 3,
+  "e": "Fog nodes (gateways, local servers) aggregate and process data from many edge devices.",
+  "m": "12.6"
+ },
+ {
+  "q": "Which is the correct order of stages in a typical AI lifecycle?",
+  "o": [
+   "Deployment → Data → Training → Validation → Monitoring → Retirement",
+   "Data → Training → Validation → Deployment → Monitoring → Retirement",
+   "Training → Deployment → Data → Validation → Retirement → Monitoring",
+   "Validation → Data → Deployment → Training → Monitoring → Retirement"
+  ],
+  "a": 1,
+  "e": "Data feeds training, which is validated before deployment; monitoring continues until retirement.",
+  "m": "12.1"
+ },
+ {
+  "q": "The ITU framework for 6G, adopted in 2023, is called:",
+  "o": [
+   "IMT-2030",
+   "IMT-2020",
+   "IMT-2000",
+   "IMT-Advanced Pro"
+  ],
+  "a": 0,
+  "e": "ITU-R's IMT-2030 recommendation sets the 6G vision.",
+  "m": "12.10"
+ },
+ {
+  "q": "An explanation of why a specific loan application was rejected is a:",
+  "o": [
+   "Global explanation",
+   "Local explanation",
+   "Training explanation",
+   "Hardware explanation"
+  ],
+  "a": 1,
+  "e": "Local explanations cover a single prediction; global ones cover overall model behaviour.",
+  "m": "12.4"
+ },
+ {
+  "q": "In the W3C Verifiable Credentials model, the three roles are:",
+  "o": [
+   "Miner, validator and oracle",
+   "Sensor, gateway and cloud",
+   "Issuer, holder and verifier",
+   "Client, broker and subscriber"
+  ],
+  "a": 2,
+  "e": "The issuer signs a credential, the holder stores it, the verifier checks it.",
+  "m": "12.10"
+ },
+ {
+  "q": "Which statement about current agent interoperability protocols such as MCP and A2A is correct?",
+  "o": [
+   "They are evolving open protocols, not formal ISO or ITU standards",
+   "They are ratified ISO/ITU international standards binding on all countries",
+   "They are Indian government laws notified under the IT Act for AI agents",
+   "They are hardware chips that must be installed in every agent's server"
+  ],
+  "a": 0,
+  "e": "Distinguish industry/community protocols from formal standards.",
+  "m": "12.4"
+ },
+ {
+  "q": "India's first supercomputer, PARAM 8000 (1991), was developed by C-DAC under the leadership of:",
+  "o": [
+   "Dr A.P.J. Abdul Kalam",
+   "Dr Vijay Bhatkar",
+   "Dr Vikram Sarabhai",
+   "Dr Raghunath Mashelkar"
+  ],
+  "a": 1,
+  "e": "Vijay Bhatkar led C-DAC's PARAM programme.",
+  "m": "12.7"
+ },
+ {
+  "q": "Which type of AI is the only one actually deployed in real-world systems today?",
+  "o": [
+   "Artificial General Intelligence",
+   "Narrow (weak) AI",
+   "Artificial Superintelligence",
+   "Self-aware AI"
+  ],
+  "a": 1,
+  "e": "All current systems, including LLM chatbots, are narrow AI; AGI and ASI remain conceptual.",
+  "m": "12.1"
+ },
+ {
+  "q": "Which statement correctly describes the relationship between AI, ML and Deep Learning?",
+  "o": [
+   "AI is a subset of ML, which is a subset of Deep Learning",
+   "Deep Learning is a subset of ML, which is a subset of AI",
+   "ML and AI are exactly the same thing",
+   "Deep Learning and ML are independent, non-overlapping fields"
+  ],
+  "a": 1,
+  "e": "The terms are nested: AI ⊃ ML ⊃ DL.",
+  "m": "12.1"
+ },
+ {
+  "q": "Stacking thematic layers such as soil type, rainfall and land use to find suitable sites is called:",
+  "o": [
+   "Overlay analysis",
+   "Tokenisation",
+   "Backpropagation analysis",
+   "Hashing"
+  ],
+  "a": 0,
+  "e": "Overlay combines layers to derive new spatial information.",
+  "m": "12.9"
+ },
+ {
+  "q": "Which data type is better for representing continuously varying phenomena like temperature across a state?",
+  "o": [
+   "Vector point only",
+   "Vector line only",
+   "Plain text",
+   "Raster"
+  ],
+  "a": 3,
+  "e": "Raster grids represent continuous surfaces.",
+  "m": "12.9"
+ },
+ {
+  "q": "The National Supercomputing Mission (NSM) of India was launched in:",
+  "o": [
+   "2005",
+   "2010",
+   "2015",
+   "2020"
+  ],
+  "a": 2,
+  "e": "NSM was approved in 2015 to build a national supercomputing grid.",
+  "m": "12.7"
+ },
+ {
+  "q": "Which is NOT a typical benefit of edge computing?",
+  "o": [
+   "Lower latency",
+   "Unlimited storage capacity at each device",
+   "Reduced bandwidth usage",
+   "Continued operation when internet connectivity drops"
+  ],
+  "a": 1,
+  "e": "Edge devices have limited resources; the cloud provides large-scale storage.",
+  "m": "12.6"
+ },
+ {
+  "q": "Which of the following is the BROADEST term?",
+  "o": [
+   "Machine Learning",
+   "Deep Learning",
+   "Artificial Intelligence",
+   "Generative AI models"
+  ],
+  "a": 2,
+  "e": "AI is the umbrella field containing ML, DL and GenAI.",
+  "m": "12.1"
+ },
+ {
+  "q": "Which protocol is most appropriate for a high-bandwidth IP camera at home?",
+  "o": [
+   "LoRaWAN",
+   "Wi-Fi",
+   "Zigbee",
+   "NB-IoT"
+  ],
+  "a": 1,
+  "e": "Video needs high data rates; LPWAN and Zigbee are low-bandwidth.",
+  "m": "12.6"
+ },
+ {
+  "q": "Creating a zone of 500 m around a highway to identify affected villages is a GIS:",
+  "o": [
+   "Hash analysis",
+   "Regression analysis",
+   "Buffer analysis",
+   "Merkle proof"
+  ],
+  "a": 2,
+  "e": "Buffering creates zones at a set distance around features.",
+  "m": "12.9"
+ }
+]

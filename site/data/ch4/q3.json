@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The main benefit of sharding is:",
+  "o": [
+   "Eliminating backups",
+   "Scaling writes and storage horizontally by distributing data",
+   "Guaranteeing zero network latency between application and database",
+   "Making cross-shard joins faster"
+  ],
+  "a": 1,
+  "e": "Each shard holds a subset, spreading load.",
+  "m": "4.8"
+ },
+ {
+  "q": "Grouping privileges into a named set (e.g., CLERK) and assigning it to users is:",
+  "o": [
+   "Point-in-time recovery",
+   "Data masking",
+   "Role-based access control",
+   "Sharding"
+  ],
+  "a": 2,
+  "e": "Roles simplify privilege management.",
+  "m": "4.9"
+ },
+ {
+  "q": "Candidate keys that are NOT chosen as the primary key are called:",
+  "o": [
+   "Super keys only",
+   "Foreign keys",
+   "Partial keys",
+   "Alternate keys"
+  ],
+  "a": 3,
+  "e": "Remaining candidate keys are alternate (secondary) keys.",
+  "m": "4.4"
+ },
+ {
+  "q": "TRUNCATE TABLE is classified as:",
+  "o": [
+   "DDL",
+   "TCL",
+   "DCL",
+   "DML"
+  ],
+  "a": 0,
+  "e": "TRUNCATE deallocates data pages and is treated as DDL.",
+  "m": "4.5"
+ },
+ {
+  "q": "For a core banking system requiring multi-row transactions and strict consistency, the most appropriate choice is usually:",
+  "o": [
+   "A key-value cache only",
+   "A graph database",
+   "A time-series database",
+   "A relational (SQL) database"
+  ],
+  "a": 3,
+  "e": "Financial transactions need ACID guarantees and relational integrity.",
+  "m": "4.2"
+ },
+ {
+  "q": "Which of the following is NOT a function of a DBMS?",
+  "o": [
+   "Compiling application source code into machine code",
+   "Controlling concurrent access by many users to shared data",
+   "Backup and recovery",
+   "Enforcing integrity constraints"
+  ],
+  "a": 0,
+  "e": "Compiling program code is a compiler's job, not a DBMS function.",
+  "m": "4.1"
+ },
+ {
+  "q": "Decomposing R into R1 and R2 is lossless if:",
+  "o": [
+   "R1 ∪ R2 is empty",
+   "R1 and R2 have no common attribute",
+   "R1 and R2 have equal degree",
+   "R1 ∩ R2 is a super key of R1 or of R2"
+  ],
+  "a": 3,
+  "e": "The common attributes must functionally determine one of the fragments.",
+  "m": "4.4"
+ },
+ {
+  "q": "Every LOAN must be associated with at least one CUSTOMER. The participation of LOAN in the BORROWER relationship is:",
+  "o": [
+   "Optional",
+   "Total",
+   "Recursive",
+   "Partial"
+  ],
+  "a": 1,
+  "e": "Mandatory participation of every loan is total participation.",
+  "m": "4.3"
+ },
+ {
+  "q": "While converting requirements to a schema, nouns like 'Customer' and 'Order' usually become ____, while verbs like 'places' become ____.",
+  "o": [
+   "Entities; relationships",
+   "Attributes; keys",
+   "Relationships; entities",
+   "Indexes; views"
+  ],
+  "a": 0,
+  "e": "Nouns map to entities/attributes; verbs map to relationships.",
+  "m": "4.3"
+ },
+ {
+  "q": "A view that physically stores its query result and must be refreshed is a:",
+  "o": [
+   "Simple view",
+   "Inline view",
+   "Materialized view",
+   "Updatable view"
+  ],
+  "a": 2,
+  "e": "Materialized views persist data for fast reads.",
+  "m": "4.6"
+ },
+ {
+  "q": "Splitting a CUSTOMER table so that customers of Gujarat are stored at the Ahmedabad site and those of Maharashtra at the Mumbai site is:",
+  "o": [
+   "Horizontal fragmentation",
+   "Vertical fragmentation",
+   "Replication",
+   "Normalisation"
+  ],
+  "a": 0,
+  "e": "Horizontal fragmentation divides rows (tuples) by a condition.",
+  "m": "4.2"
+ },
+ {
+  "q": "Users who write their own ad-hoc SQL queries to analyse data are called:",
+  "o": [
+   "Parametric users",
+   "Hardware operators",
+   "Sophisticated/casual users",
+   "Naive users"
+  ],
+  "a": 2,
+  "e": "Sophisticated (and casual) users form queries directly using a query language.",
+  "m": "4.1"
+ },
+ {
+  "q": "A DBMS detects a deadlock by finding:",
+  "o": [
+   "A long-running SELECT",
+   "A NULL in a primary key",
+   "A missing index",
+   "A cycle in the wait-for graph"
+  ],
+  "a": 3,
+  "e": "Cycle in wait-for graph = deadlock.",
+  "m": "4.7"
+ },
+ {
+  "q": "The protocol used to commit a transaction atomically across multiple database sites using a coordinator with prepare and commit phases is:",
+  "o": [
+   "Two-Phase Commit (2PC)",
+   "Write-around caching",
+   "Paxos-free sharding",
+   "Two-Phase Locking (2PL)"
+  ],
+  "a": 0,
+  "e": "2PC ensures distributed atomicity; 2PL is for concurrency.",
+  "m": "4.8"
+ },
+ {
+  "q": "Which statement about GROUP BY is correct in standard SQL?",
+  "o": [
+   "Every non-aggregated column in SELECT must appear in GROUP BY",
+   "GROUP BY removes NULL groups automatically",
+   "GROUP BY must always be used together with an ORDER BY clause",
+   "Aggregates cannot be used with GROUP BY"
+  ],
+  "a": 0,
+  "e": "Otherwise the value per group is ambiguous (MySQL may allow it if ONLY_FULL_GROUP_BY is disabled).",
+  "m": "4.5"
+ },
+ {
+  "q": "A many-to-many relationship between STUDENT and COURSE is implemented by:",
+  "o": [
+   "Creating a junction table holding both primary keys as FKs",
+   "Adding StudentID as a foreign key column in COURSE table",
+   "Storing all course IDs in one multivalued column of STUDENT",
+   "Adding CourseID as a foreign key column in STUDENT table"
+  ],
+  "a": 0,
+  "e": "M:N needs an associative (junction/bridge) table.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which command removes the table definition along with its data?",
+  "o": [
+   "TRUNCATE TABLE",
+   "DROP TABLE",
+   "ALTER TABLE ... DROP COLUMN",
+   "DELETE FROM"
+  ],
+  "a": 1,
+  "e": "DROP removes the object itself.",
+  "m": "4.5"
+ },
+ {
+  "q": "The usual way a DBMS resolves a detected deadlock is to:",
+  "o": [
+   "Commit both transactions",
+   "Restart the database server and replay all transactions",
+   "Choose a victim transaction and roll it back",
+   "Delete the locked tables"
+  ],
+  "a": 2,
+  "e": "Rolling back a victim breaks the cycle.",
+  "m": "4.7"
+ },
+ {
+  "q": "Which statement removes all rows but keeps the table structure, cannot use WHERE, and does not fire DELETE triggers?",
+  "o": [
+   "DELETE",
+   "DROP",
+   "ALTER",
+   "TRUNCATE"
+  ],
+  "a": 3,
+  "e": "TRUNCATE empties the table without row-by-row deletion.",
+  "m": "4.5"
+ },
+ {
+  "q": "The correct order of explicit cursor operations is:",
+  "o": [
+   "DECLARE → OPEN → FETCH → CLOSE",
+   "FETCH → OPEN → DECLARE → CLOSE",
+   "DECLARE → FETCH → OPEN → CLOSE",
+   "OPEN → DECLARE → FETCH → CLOSE"
+  ],
+  "a": 0,
+  "e": "A cursor is declared, opened, fetched row by row and closed.",
+  "m": "4.7"
+ },
+ {
+  "q": "A(id): 1, 2, 3 and B(id): 2, 3, 4. How many rows does A INNER JOIN B ON A.id = B.id return?",
+  "o": [
+   "4",
+   "9",
+   "3",
+   "2"
+  ],
+  "a": 3,
+  "e": "Only ids 2 and 3 match.",
+  "m": "4.6"
+ },
+ {
+  "q": "A table has a column 'Phones' storing '98250xxxxx, 99090xxxxx' in a single cell. It violates:",
+  "o": [
+   "3NF only",
+   "2NF only",
+   "BCNF only",
+   "1NF"
+  ],
+  "a": 3,
+  "e": "1NF requires atomic (single) values in each cell.",
+  "m": "4.4"
+ },
+ {
+  "q": "An INNER JOIN returns:",
+  "o": [
+   "All rows of the left table, with NULLs where there is no match",
+   "Only rows that satisfy the join condition in both tables",
+   "All rows of both tables",
+   "The Cartesian product always"
+  ],
+  "a": 1,
+  "e": "Inner join keeps matching row combinations only.",
+  "m": "4.6"
+ },
+ {
+  "q": "Salaries 900, 800, 800, 700 ordered DESC. What does RANK() give to 700?",
+  "o": [
+   "5",
+   "2",
+   "4",
+   "3"
+  ],
+  "a": 2,
+  "e": "RANK leaves a gap after ties: 1, 2, 2, 4.",
+  "m": "4.6"
+ },
+ {
+  "q": "In a B+ tree, actual record pointers (or data) are stored:",
+  "o": [
+   "In every internal node only",
+   "Outside the tree in a heap without pointers",
+   "Only in the root node, while the leaves hold just the search keys",
+   "Only in the leaf nodes, which are linked for range scans"
+  ],
+  "a": 3,
+  "e": "Internal nodes hold only keys for navigation.",
+  "m": "4.9"
+ },
+ {
+  "q": "Transparent Data Encryption (TDE) protects data:",
+  "o": [
+   "At rest, in data files and backups",
+   "In transit over the network only",
+   "Only in RAM",
+   "Only in the user's browser"
+  ],
+  "a": 0,
+  "e": "TDE encrypts storage; TLS protects data in transit.",
+  "m": "4.9"
+ },
+ {
+  "q": "Which statement is TRUE about BCNF and 3NF?",
+  "o": [
+   "They are always identical",
+   "Every BCNF relation is in 3NF, but not every 3NF relation is in BCNF",
+   "Every 3NF relation is in BCNF, but not every BCNF relation is in 3NF",
+   "BCNF is weaker than 3NF"
+  ],
+  "a": 1,
+  "e": "BCNF is stricter than 3NF.",
+  "m": "4.4"
+ },
+ {
+  "q": "Storing the same customer address in several files, so that updating one copy leaves others unchanged, causes:",
+  "o": [
+   "Data independence",
+   "Data inconsistency",
+   "Atomicity",
+   "Data abstraction"
+  ],
+  "a": 1,
+  "e": "Redundant copies updated separately lead to inconsistency, a key file-system drawback.",
+  "m": "4.1"
+ },
+ {
+  "q": "An ER diagram produced before choosing any DBMS belongs to:",
+  "o": [
+   "Physical design",
+   "Conceptual design",
+   "Query optimisation",
+   "Index tuning"
+  ],
+  "a": 1,
+  "e": "Conceptual design is high-level and DBMS-independent.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which person is primarily responsible for granting access rights, backup policies and performance tuning of a database?",
+  "o": [
+   "Database Administrator (DBA)",
+   "Naive end user",
+   "System analyst of another department",
+   "Application programmer"
+  ],
+  "a": 0,
+  "e": "The DBA manages security, backup, recovery and tuning.",
+  "m": "4.1"
+ },
+ {
+  "q": "Which statement about SQL vs NoSQL is correct?",
+  "o": [
+   "SQL databases can never be replicated or distributed across multiple servers",
+   "Many NoSQL systems trade strict consistency for availability and scale",
+   "NoSQL means 'no query language at all'",
+   "NoSQL databases can never support transactions"
+  ],
+  "a": 1,
+  "e": "NoSQL often favours BASE/eventual consistency; 'NoSQL' is read as 'Not only SQL', and some support transactions.",
+  "m": "4.2"
+ },
+ {
+  "q": "Composite index on (city, age). Which WHERE clause can use it most effectively?",
+  "o": [
+   "WHERE age &gt; 30 only",
+   "WHERE UPPER(city) LIKE '%KOT'",
+   "WHERE city = 'Rajkot' AND age &gt; 30",
+   "WHERE name = 'Ravi'"
+  ],
+  "a": 2,
+  "e": "Leftmost-prefix rule: the index is usable when the leading column is filtered.",
+  "m": "4.9"
+ },
+ {
+  "q": "How many clustered indexes can a table have (SQL Server / InnoDB terminology)?",
+  "o": [
+   "Unlimited",
+   "Zero always",
+   "Two",
+   "One"
+  ],
+  "a": 3,
+  "e": "The rows themselves can be stored in only one physical order.",
+  "m": "4.9"
+ },
+ {
+  "q": "In a quorum system with N = 3 replicas, which setting guarantees that reads see the latest write?",
+  "o": [
+   "W = 2, R = 2",
+   "W = 1, R = 1",
+   "W = 0, R = 3",
+   "W = 1, R = 2"
+  ],
+  "a": 0,
+  "e": "R + W &gt; N (2 + 2 &gt; 3) ensures read and write sets overlap.",
+  "m": "4.8"
+ },
+ {
+  "q": "Adding a new index or changing the file organisation without affecting the conceptual schema is an example of:",
+  "o": [
+   "Data encapsulation",
+   "Referential integrity",
+   "Logical data independence",
+   "Physical data independence"
+  ],
+  "a": 3,
+  "e": "Physical data independence isolates the conceptual schema from storage changes.",
+  "m": "4.1"
+ },
+ {
+  "q": "Which of the following is NOT a NoSQL database?",
+  "o": [
+   "Neo4j",
+   "MongoDB",
+   "Apache Cassandra",
+   "Oracle Database"
+  ],
+  "a": 3,
+  "e": "Oracle Database is primarily a relational DBMS.",
+  "m": "4.2"
+ },
+ {
+  "q": "If salary = 50000 and commission is NULL, what is salary + commission?",
+  "o": [
+   "NULL",
+   "0",
+   "50000",
+   "Error"
+  ],
+  "a": 0,
+  "e": "Arithmetic with NULL yields NULL; use COALESCE/NVL to substitute.",
+  "m": "4.6"
+ },
+ {
+  "q": "Basic Two-Phase Locking guarantees serializability but does NOT prevent:",
+  "o": [
+   "Transaction commits",
+   "Lock acquisition",
+   "Conflict serializability",
+   "Deadlocks"
+  ],
+  "a": 3,
+  "e": "Transactions waiting on each other's locks can still deadlock under 2PL.",
+  "m": "4.7"
+ },
+ {
+  "q": "The ACID property that ensures a transaction is executed completely or not at all is:",
+  "o": [
+   "Isolation",
+   "Atomicity",
+   "Consistency",
+   "Durability"
+  ],
+  "a": 1,
+  "e": "Atomicity = all-or-nothing.",
+  "m": "4.8"
+ },
+ {
+  "q": "A relation is in 3NF if, for every non-trivial FD X → A:",
+  "o": [
+   "X is a subset of A",
+   "A is a non-prime attribute and X is any attribute set",
+   "X is a super key only",
+   "X is a super key or A is a prime attribute"
+  ],
+  "a": 3,
+  "e": "The 'or A is prime' clause is what distinguishes 3NF from BCNF.",
+  "m": "4.4"
+ },
+ {
+  "q": "A join of a table with itself, e.g., to list each employee with their manager from the same EMP table, is a:",
+  "o": [
+   "Self join",
+   "Natural join",
+   "Full outer join",
+   "Cross join"
+  ],
+  "a": 0,
+  "e": "Self joins use table aliases to treat one table as two.",
+  "m": "4.6"
+ },
+ {
+  "q": "In Two-Phase Locking (2PL), a transaction:",
+  "o": [
+   "Acquires locks in a growing phase, then only releases them in a shrinking phase",
+   "Releases locks in a growing phase, then acquires new ones in a shrinking phase",
+   "Commits in two separate databases",
+   "Locks only two items at a time"
+  ],
+  "a": 0,
+  "e": "2PL ensures conflict-serializable schedules.",
+  "m": "4.7"
+ },
+ {
+  "q": "The correct way to find rows where 'phone' has no value is:",
+  "o": [
+   "WHERE phone IS NULL",
+   "WHERE phone == ''",
+   "WHERE phone = NULL",
+   "WHERE phone EQUALS NULL"
+  ],
+  "a": 0,
+  "e": "Comparing with = NULL yields UNKNOWN, so no rows match.",
+  "m": "4.5"
+ },
+ {
+  "q": "In a Chen ER diagram, a relationship set is represented by a:",
+  "o": [
+   "Diamond",
+   "Double ellipse",
+   "Rectangle",
+   "Ellipse"
+  ],
+  "a": 0,
+  "e": "Diamond = relationship; rectangle = entity; ellipse = attribute.",
+  "m": "4.3"
+ },
+ {
+  "q": "The ACID property ensuring committed changes survive power failure or crash is:",
+  "o": [
+   "Consistency",
+   "Isolation",
+   "Atomicity",
+   "Durability"
+  ],
+  "a": 3,
+  "e": "Durability is ensured via logs written to stable storage.",
+  "m": "4.8"
+ },
+ {
+  "q": "Which pairing is INCORRECT?",
+  "o": [
+   "Neo4j - Wide-column store",
+   "DynamoDB - Key-value/document store",
+   "HBase - Wide-column store",
+   "CouchDB - Document store"
+  ],
+  "a": 0,
+  "e": "Neo4j is a graph database.",
+  "m": "4.2"
+ },
+ {
+  "q": "R(StuID, CourseID, StuName, Grade), key (StuID, CourseID), FDs: StuID → StuName; (StuID, CourseID) → Grade. Highest normal form of R?",
+  "o": [
+   "2NF",
+   "3NF",
+   "BCNF",
+   "1NF"
+  ],
+  "a": 3,
+  "e": "StuName depends on part of the key (partial dependency), so R is not in 2NF.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which statement is TRUE about DELETE and TRUNCATE?",
+  "o": [
+   "TRUNCATE fires row-level DELETE triggers",
+   "DELETE is a DDL command",
+   "DELETE can remove selected rows using WHERE; TRUNCATE removes all rows",
+   "TRUNCATE can remove selected rows using WHERE; DELETE removes all rows"
+  ],
+  "a": 2,
+  "e": "DELETE is row-wise DML; TRUNCATE is bulk DDL.",
+  "m": "4.5"
+ },
+ {
+  "q": "A relation is in BCNF if, for every non-trivial FD X → Y:",
+  "o": [
+   "X is prime",
+   "Y is prime",
+   "Y is a super key",
+   "X is a super key"
+  ],
+  "a": 3,
+  "e": "BCNF: every determinant must be a super key.",
+  "m": "4.4"
+ },
+ {
+  "q": "Column marks has values 10, 20, NULL, 30. What does AVG(marks) return?",
+  "o": [
+   "15",
+   "60",
+   "20",
+   "NULL"
+  ],
+  "a": 2,
+  "e": "AVG ignores NULL: (10+20+30)/3 = 20.",
+  "m": "4.5"
+ }
+]

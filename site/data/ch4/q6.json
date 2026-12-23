@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A weak entity set is represented in an ER diagram by a:",
+  "o": [
+   "Double rectangle",
+   "Dashed rectangle",
+   "Double ellipse",
+   "Single diamond"
+  ],
+  "a": 0,
+  "e": "Weak entity = double rectangle; its identifying relationship = double diamond.",
+  "m": "4.3"
+ },
+ {
+  "q": "A hash index is NOT suitable for:",
+  "o": [
+   "Point lookups on a unique key",
+   "Exact key matching",
+   "Equality lookups such as WHERE id = 5 on a unique column",
+   "Range queries such as WHERE price BETWEEN 100 AND 500"
+  ],
+  "a": 3,
+  "e": "Hashing destroys order, so ranges cannot be scanned.",
+  "m": "4.9"
+ },
+ {
+  "q": "Using the same A = {1, 2, 2, 3} and B = {2, 3, 4}, how many rows does A UNION B return?",
+  "o": [
+   "7",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 2,
+  "e": "Distinct values: 1, 2, 3, 4.",
+  "m": "4.5"
+ },
+ {
+  "q": "The Entity-Relationship model was introduced by:",
+  "o": [
+   "E. F. Codd",
+   "Raymond Boyce",
+   "Peter Chen",
+   "Charles Bachman"
+  ],
+  "a": 2,
+  "e": "Peter Chen introduced the ER model in 1976.",
+  "m": "4.3"
+ },
+ {
+  "q": "Output of SELECT UPPER(SUBSTR('database', 1, 4))? (Oracle/MySQL)",
+  "o": [
+   "data",
+   "BASE",
+   "DATA",
+   "DATAB"
+  ],
+  "a": 2,
+  "e": "SUBSTR('database',1,4) = 'data'; UPPER gives 'DATA'.",
+  "m": "4.6"
+ },
+ {
+  "q": "Redis, which stores data as simple key → value pairs in memory, is a:",
+  "o": [
+   "Graph database",
+   "Document store",
+   "Key-value store",
+   "Wide-column store"
+  ],
+  "a": 2,
+  "e": "Redis is an in-memory key-value data store.",
+  "m": "4.2"
+ },
+ {
+  "q": "T1 runs SELECT COUNT(*) FROM emp WHERE dno=10 twice; between them T2 inserts a new employee in dept 10 and commits. T1 sees a different count. This is a:",
+  "o": [
+   "Phantom read",
+   "Cascading rollback",
+   "Non-repeatable read",
+   "Dirty read"
+  ],
+  "a": 0,
+  "e": "New rows appearing in a repeated range query are phantoms.",
+  "m": "4.7"
+ },
+ {
+  "q": "Giving users only the minimum privileges they need to do their job follows the principle of:",
+  "o": [
+   "Least privilege",
+   "Eventual consistency",
+   "Denormalisation",
+   "Maximum availability"
+  ],
+  "a": 0,
+  "e": "Least privilege limits damage from misuse or compromise.",
+  "m": "4.9"
+ },
+ {
+  "q": "Replication differs from sharding because replication:",
+  "o": [
+   "Removes redundancy",
+   "Keeps full copies of data on many nodes; sharding splits data across nodes",
+   "Is used only for single-server systems",
+   "Splits data across nodes; sharding keeps full copies of the data on many nodes"
+  ],
+  "a": 1,
+  "e": "Replication = copies; sharding = partitions.",
+  "m": "4.8"
+ },
+ {
+  "q": "The network data model (CODASYL) improved on the hierarchical model mainly by allowing:",
+  "o": [
+   "Tables queried with declarative SQL statements",
+   "A record to have multiple parent (owner) records",
+   "Schema-less JSON documents stored in collections",
+   "Automatic sharding"
+  ],
+  "a": 1,
+  "e": "Network model uses owner-member sets so many-to-many relationships are possible.",
+  "m": "4.2"
+ },
+ {
+  "q": "Which statement is TRUE?",
+  "o": [
+   "A primary key may contain NULL",
+   "Every candidate key is a super key",
+   "A table can have many primary keys",
+   "Every super key is a candidate key"
+  ],
+  "a": 1,
+  "e": "Candidate keys are a subset of super keys; the reverse is false.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which is a disadvantage of denormalisation?",
+  "o": [
+   "Risk of update anomalies and inconsistent duplicate data",
+   "It prevents creating any indexes on the denormalised tables",
+   "Slower read queries because more joins are required",
+   "Fewer columns per table"
+  ],
+  "a": 0,
+  "e": "Redundant copies must be kept in sync on writes.",
+  "m": "4.4"
+ },
+ {
+  "q": "sal &gt; ANY (SELECT sal FROM emp WHERE dno = 10) is equivalent to sal greater than:",
+  "o": [
+   "The count of department 10",
+   "The sum of salaries of department 10",
+   "The maximum salary of department 10",
+   "The minimum salary of department 10"
+  ],
+  "a": 3,
+  "e": "&gt; ANY is true if greater than at least one value, i.e., the minimum.",
+  "m": "4.5"
+ },
+ {
+  "q": "A stored procedure is:",
+  "o": [
+   "A backup format",
+   "A named, precompiled set of SQL statements stored in the database",
+   "A temporary table that stores intermediate query results for a session",
+   "A type of index"
+  ],
+  "a": 1,
+  "e": "Procedures encapsulate reusable server-side logic.",
+  "m": "4.7"
+ },
+ {
+  "q": "Relation R(A, B, C) has A as its only candidate key. How many super keys does R have?",
+  "o": [
+   "3",
+   "8",
+   "4",
+   "7"
+  ],
+  "a": 2,
+  "e": "Super keys must contain A: A, AB, AC, ABC = 4 (2^(n-1) with n=3).",
+  "m": "4.4"
+ },
+ {
+  "q": "EmpID → DeptID and DeptID → DeptName (DeptID is non-key). DeptName depends on EmpID through:",
+  "o": [
+   "Trivial dependency",
+   "Transitive dependency",
+   "Join dependency",
+   "Partial dependency"
+  ],
+  "a": 1,
+  "e": "Non-key → non-key chain creates a transitive dependency, violating 3NF.",
+  "m": "4.4"
+ },
+ {
+  "q": "Salaries 900, 800, 800, 700 ordered DESC. What does DENSE_RANK() give to 700?",
+  "o": [
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "a": 1,
+  "e": "DENSE_RANK has no gaps: 1, 2, 2, 3.",
+  "m": "4.6"
+ },
+ {
+  "q": "Full backup on Sunday, incremental backups daily. Failure on Thursday after the Wednesday backup. Restore requires:",
+  "o": [
+   "Monday incremental only",
+   "Sunday full + Wednesday incremental only, skipping the others",
+   "Only Wednesday incremental",
+   "Sunday full + Monday, Tuesday and Wednesday incrementals"
+  ],
+  "a": 3,
+  "e": "Every incremental in the chain must be applied in order.",
+  "m": "4.9"
+ },
+ {
+  "q": "R(A, B, C) with FDs AB → C and C → B. Candidate keys are AB and AC. Highest normal form?",
+  "o": [
+   "1NF",
+   "2NF",
+   "BCNF",
+   "3NF"
+  ],
+  "a": 3,
+  "e": "C → B: C is not a super key (violates BCNF) but B is prime, so 3NF holds.",
+  "m": "4.4"
+ },
+ {
+  "q": "Why is set-based SQL usually preferred over cursors?",
+  "o": [
+   "Cursors process one row at a time and are slower for large data",
+   "Cursors are not supported in any DBMS",
+   "Set-based SQL cannot update rows, so cursors are needed for all DML",
+   "Cursors cannot read data"
+  ],
+  "a": 0,
+  "e": "A single set-based statement lets the optimiser process rows in bulk.",
+  "m": "4.7"
+ },
+ {
+  "q": "GRANT and REVOKE belong to:",
+  "o": [
+   "DML",
+   "DCL",
+   "TCL",
+   "DDL"
+  ],
+  "a": 1,
+  "e": "Data Control Language manages privileges.",
+  "m": "4.5"
+ },
+ {
+  "q": "Which component of a DBMS interprets DDL statements and records definitions in the data dictionary?",
+  "o": [
+   "DDL interpreter/compiler",
+   "Lock manager",
+   "Disk scheduler",
+   "Buffer manager"
+  ],
+  "a": 0,
+  "e": "The DDL interpreter processes schema definitions into the catalog.",
+  "m": "4.1"
+ },
+ {
+  "q": "Emp(EID, Name, DeptID, DeptName), key EID, FDs: EID → Name, DeptID; DeptID → DeptName. Highest normal form?",
+  "o": [
+   "1NF",
+   "BCNF",
+   "2NF",
+   "3NF"
+  ],
+  "a": 2,
+  "e": "Single-attribute key means no partial dependency (2NF), but DeptID → DeptName is transitive, so not 3NF.",
+  "m": "4.4"
+ },
+ {
+  "q": "MongoDB stores data as:",
+  "o": [
+   "Fixed-width rows only",
+   "BSON documents (JSON-like)",
+   "Nodes and edges",
+   "Key-value pairs without structure only"
+  ],
+  "a": 1,
+  "e": "MongoDB is a document database using BSON documents grouped in collections.",
+  "m": "4.2"
+ },
+ {
+  "q": "Table A has 4 rows and table B has 5 rows. SELECT * FROM A CROSS JOIN B returns how many rows?",
+  "o": [
+   "9",
+   "20",
+   "4",
+   "5"
+  ],
+  "a": 1,
+  "e": "Cartesian product = 4 × 5.",
+  "m": "4.6"
+ },
+ {
+  "q": "The buffer cache hit ratio measures:",
+  "o": [
+   "The size of the backup",
+   "The number of committed transactions processed per second by the database server",
+   "The percentage of data page requests satisfied from memory instead of disk",
+   "The delay between primary and replica"
+  ],
+  "a": 2,
+  "e": "A low ratio suggests insufficient memory or inefficient queries.",
+  "m": "4.9"
+ },
+ {
+  "q": "Which condition generally PREVENTS a normal B-tree index on 'name' from being used?",
+  "o": [
+   "WHERE name = 'Mahesh'",
+   "WHERE name LIKE 'Mah%'",
+   "WHERE name LIKE '%esh'",
+   "WHERE name BETWEEN 'A' AND 'D'"
+  ],
+  "a": 2,
+  "e": "A leading wildcard means the sorted index cannot be searched by prefix.",
+  "m": "4.9"
+ },
+ {
+  "q": "Creating a superclass VEHICLE from existing entity sets CAR and TRUCK (bottom-up) is called:",
+  "o": [
+   "Normalisation",
+   "Specialisation",
+   "Aggregation",
+   "Generalisation"
+  ],
+  "a": 3,
+  "e": "Generalisation combines lower-level entities into a higher-level one.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which of the following is a DBMS and NOT just a programming language?",
+  "o": [
+   "C++",
+   "Python",
+   "PostgreSQL",
+   "Java"
+  ],
+  "a": 2,
+  "e": "PostgreSQL is an open-source object-relational DBMS.",
+  "m": "4.1"
+ },
+ {
+  "q": "If A → B holds, then AC → BC holds by Armstrong's rule of:",
+  "o": [
+   "Reflexivity",
+   "Union",
+   "Transitivity",
+   "Augmentation"
+  ],
+  "a": 3,
+  "e": "Augmentation adds the same attributes to both sides.",
+  "m": "4.4"
+ },
+ {
+  "q": "'Name' split into First_Name, Middle_Name and Last_Name is a:",
+  "o": [
+   "Multivalued attribute",
+   "Composite attribute",
+   "Weak attribute",
+   "Derived attribute"
+  ],
+  "a": 1,
+  "e": "Composite attributes can be divided into smaller sub-parts.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which statement about a relation in the pure relational model is FALSE?",
+  "o": [
+   "Duplicate tuples are not allowed",
+   "Attribute names within a single relation must be unique",
+   "Rows are stored and returned in a fixed meaningful order",
+   "Each cell contains an atomic value"
+  ],
+  "a": 2,
+  "e": "Tuples in a relation are an unordered set; order has no meaning.",
+  "m": "4.2"
+ },
+ {
+  "q": "The pattern LIKE '_a%' matches names that:",
+  "o": [
+   "Start with 'a'",
+   "End with 'a'",
+   "Contain exactly two characters",
+   "Have 'a' as the second character"
+  ],
+  "a": 3,
+  "e": "_ matches exactly one character; % matches any sequence.",
+  "m": "4.5"
+ },
+ {
+  "q": "Which statement creates a view?",
+  "o": [
+   "SELECT * INTO VIEW v1 FROM emp;",
+   "CREATE VIEW v1 AS SELECT id, name FROM emp;",
+   "MAKE VIEW v1 FROM emp;",
+   "CREATE TABLE v1 VIEW emp;"
+  ],
+  "a": 1,
+  "e": "Syntax: CREATE VIEW name AS query.",
+  "m": "4.6"
+ },
+ {
+  "q": "The mapping between the external and conceptual levels is mainly what provides:",
+  "o": [
+   "Logical data independence",
+   "Durability",
+   "Physical data independence",
+   "Referential integrity"
+  ],
+  "a": 0,
+  "e": "External/conceptual mapping absorbs changes to the conceptual schema, giving logical independence.",
+  "m": "4.1"
+ },
+ {
+  "q": "T1 holds a lock on A and waits for B; T2 holds a lock on B and waits for A. This situation is:",
+  "o": [
+   "Dirty read",
+   "Deadlock",
+   "Phantom read",
+   "Starvation only"
+  ],
+  "a": 1,
+  "e": "Circular wait among transactions is a deadlock.",
+  "m": "4.7"
+ },
+ {
+  "q": "How many tables are minimally required to map two strong entities in a 1:N relationship with no attributes on the relationship?",
+  "o": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "a": 0,
+  "e": "The relationship is absorbed as an FK in the N-side table.",
+  "m": "4.3"
+ },
+ {
+  "q": "A subquery that references a column of the outer query and is evaluated once per outer row is a:",
+  "o": [
+   "Inline constant",
+   "Uncorrelated subquery",
+   "Correlated subquery",
+   "Scalar subquery"
+  ],
+  "a": 2,
+  "e": "Correlated subqueries depend on the current outer row.",
+  "m": "4.5"
+ },
+ {
+  "q": "Restoring a database to its state at exactly 10:42 AM, just before an accidental DELETE, uses:",
+  "o": [
+   "Point-in-time recovery using backup plus log replay",
+   "Restoring only the latest full backup without any logs",
+   "Denormalisation",
+   "Data masking"
+  ],
+  "a": 0,
+  "e": "PITR replays logs up to a target time.",
+  "m": "4.9"
+ },
+ {
+  "q": "Table SALES(region, amt): (N,100), (N,200), (S,50), (S,NULL), (E,400). Output of SELECT region FROM sales GROUP BY region HAVING SUM(amt) &gt; 150?",
+  "o": [
+   "N only",
+   "N and E",
+   "E only",
+   "N, S and E"
+  ],
+  "a": 1,
+  "e": "Sums: N=300, S=50, E=400; &gt;150 gives N and E.",
+  "m": "4.5"
+ },
+ {
+  "q": "Apache Cassandra, designed to keep serving reads and writes during partitions with eventual consistency (by default), is typically classified as:",
+  "o": [
+   "AP",
+   "CA",
+   "CP",
+   "ACID-only"
+  ],
+  "a": 0,
+  "e": "Cassandra favours availability with tunable consistency.",
+  "m": "4.8"
+ },
+ {
+  "q": "Compared with traditional RDBMS, NoSQL databases are typically designed to scale:",
+  "o": [
+   "Only vertically (bigger server)",
+   "Not at all",
+   "Horizontally (adding more servers)",
+   "Only by normalising further"
+  ],
+  "a": 2,
+  "e": "NoSQL systems generally scale out across commodity nodes.",
+  "m": "4.2"
+ },
+ {
+  "q": "Which of the following is TRUE about triggers?",
+  "o": [
+   "They must be called explicitly with CALL after each INSERT, UPDATE or DELETE",
+   "They execute automatically in response to INSERT, UPDATE or DELETE events",
+   "They can only run on SELECT",
+   "They are a type of index"
+  ],
+  "a": 1,
+  "e": "Triggers are event-driven.",
+  "m": "4.7"
+ },
+ {
+  "q": "Eventual consistency means:",
+  "o": [
+   "Every read from any replica always returns the latest write immediately after commit",
+   "If no new updates occur, all replicas will eventually converge to the same value",
+   "Data is never replicated",
+   "Transactions are always serializable"
+  ],
+  "a": 1,
+  "e": "Replicas may be temporarily stale.",
+  "m": "4.8"
+ },
+ {
+  "q": "A user view showing only the part of the database relevant to a particular user group belongs to the:",
+  "o": [
+   "Conceptual level",
+   "Internal level",
+   "External level",
+   "Storage level"
+  ],
+  "a": 2,
+  "e": "The external level consists of multiple user views.",
+  "m": "4.1"
+ },
+ {
+  "q": "Which function replaces NULL with a given value in Oracle?",
+  "o": [
+   "ISNULL only",
+   "IFNULL only",
+   "NVL",
+   "NULLIF"
+  ],
+  "a": 2,
+  "e": "Oracle uses NVL; MySQL IFNULL; SQL Server ISNULL; standard COALESCE.",
+  "m": "4.6"
+ },
+ {
+  "q": "MVCC (Multi-Version Concurrency Control) mainly allows:",
+  "o": [
+   "Only one user at a time",
+   "Tables without primary keys",
+   "Writers to bypass locks and constraints during heavy concurrent load",
+   "Readers to see a consistent snapshot without blocking writers"
+  ],
+  "a": 3,
+  "e": "MVCC keeps versions so reads do not block writes (PostgreSQL, Oracle, InnoDB).",
+  "m": "4.7"
+ },
+ {
+  "q": "Durability is mainly implemented using:",
+  "o": [
+   "Cursors",
+   "Write-ahead/redo logging and recovery",
+   "Views",
+   "Normalisation of tables up to BCNF and beyond"
+  ],
+  "a": 1,
+  "e": "Committed changes in the log can be redone after a crash.",
+  "m": "4.8"
+ },
+ {
+  "q": "Which statement about DDL and transactions is correct?",
+  "o": [
+   "DDL never affects open transactions in any database",
+   "Oracle/MySQL auto-commit DDL; PostgreSQL can roll back DDL",
+   "Only SELECT statements cause an implicit commit anywhere",
+   "Every DBMS allows DDL to be rolled back inside any transaction"
+  ],
+  "a": 1,
+  "e": "Transactional DDL behaviour is dialect-specific.",
+  "m": "4.5"
+ },
+ {
+  "q": "Which query lists customers who have placed NO orders?",
+  "o": [
+   "SELECT c.* FROM cust c INNER JOIN orders o ON c.id = o.cid;",
+   "SELECT c.* FROM cust c LEFT JOIN orders o ON c.id = o.cid WHERE o.cid IS NULL;",
+   "SELECT c.* FROM cust c LEFT JOIN orders o ON c.id = o.cid WHERE o.cid IS NOT NULL;",
+   "SELECT c.* FROM cust c CROSS JOIN orders o;"
+  ],
+  "a": 1,
+  "e": "Left join then keep rows with no match (anti-join).",
+  "m": "4.6"
+ }
+]

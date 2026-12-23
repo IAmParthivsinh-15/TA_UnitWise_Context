@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which is NOT one of REST's architectural constraints?",
+  "o": [
+   "Statelessness",
+   "Uniform interface",
+   "Mandatory use of XML",
+   "Layered system"
+  ],
+  "a": 2,
+  "e": "REST does not mandate any data format; JSON is just common.",
+  "m": "3.4"
+ },
+ {
+  "q": "A malicious site silently submits a form to a bank using the victim's logged-in cookies. This attack is:",
+  "o": [
+   "Man-in-the-browser malware",
+   "SQL injection",
+   "XSS",
+   "CSRF"
+  ],
+  "a": 3,
+  "e": "CSRF abuses automatically-sent cookies; defend with tokens and SameSite.",
+  "m": "3.5"
+ },
+ {
+  "q": "Why should message consumers be idempotent?",
+  "o": [
+   "Idempotency makes messages encrypted while they are stored inside the broker",
+   "It is required only for HTTP GET requests and not for any queue consumers",
+   "Messages may be delivered more than once, and reprocessing must not cause duplicate effects",
+   "Queues never deliver duplicates, so idempotency is only needed for speed"
+  ],
+  "a": 2,
+  "e": "At-least-once delivery is common, so duplicates must be safe.",
+  "m": "3.3"
+ },
+ {
+  "q": "SOAP web services exchange messages in which format?",
+  "o": [
+   "Plain binary only",
+   "XML",
+   "JSON only",
+   "CSV"
+  ],
+  "a": 1,
+  "e": "SOAP envelopes are XML, described by WSDL.",
+  "m": "3.4"
+ },
+ {
+  "q": "What is the difference between PUT and PATCH?",
+  "o": [
+   "PUT deletes a resource, while PATCH creates a brand new resource",
+   "There is no difference; both always replace the entire resource",
+   "PATCH is used only for uploading files, while PUT is used for JSON",
+   "PUT replaces the whole resource, while PATCH applies a partial update"
+  ],
+  "a": 3,
+  "e": "PUT sends the full representation; PATCH sends changes.",
+  "m": "3.4"
+ },
+ {
+  "q": "A major drawback of stateless JWT access tokens is that:",
+  "o": [
+   "They are hard to revoke before they expire",
+   "They only work in XML",
+   "They require a database lookup for every request",
+   "They cannot carry user ID"
+  ],
+  "a": 0,
+  "e": "Use short lifetimes, refresh tokens, or a deny-list.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which integration style is most suitable for a nightly transfer of thousands of records between two government systems?",
+  "o": [
+   "Batch / file exchange",
+   "Browser cookies",
+   "WebSocket chat",
+   "Synchronous REST call per record in real time"
+  ],
+  "a": 0,
+  "e": "Bulk periodic transfers fit batch files via SFTP or scheduled jobs.",
+  "m": "3.4"
+ },
+ {
+  "q": "A div has width:200px, padding:10px and border:5px with box-sizing:content-box. Its total rendered width (without margin) is:",
+  "o": [
+   "215px",
+   "200px",
+   "230px",
+   "220px"
+  ],
+  "a": 2,
+  "e": "200 + 2×10 + 2×5 = 230px; with border-box it would be 200px.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which OAuth 2.0 grant type is used for machine-to-machine communication with no user involved?",
+  "o": [
+   "Implicit",
+   "Client credentials",
+   "Authorization code",
+   "Device code with user login"
+  ],
+  "a": 1,
+  "e": "The client authenticates as itself to get a token.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which Python framework is known as 'batteries included', with a built-in admin panel and ORM?",
+  "o": [
+   "Django",
+   "Express",
+   "Flask",
+   "FastAPI"
+  ],
+  "a": 0,
+  "e": "Django ships an ORM, admin, auth and templates.",
+  "m": "3.3"
+ },
+ {
+  "q": "A service mesh such as Istio typically implements traffic control and security using:",
+  "o": [
+   "Database triggers that run whenever service data changes",
+   "Sidecar proxies deployed next to each service",
+   "Browser extensions installed on each developer's machine",
+   "Cron jobs that check the health of each service hourly"
+  ],
+  "a": 1,
+  "e": "Sidecars (e.g., Envoy) handle mTLS, retries and telemetry.",
+  "m": "3.7"
+ },
+ {
+  "q": "Why is setting element.textContent safer than element.innerHTML for user-supplied text?",
+  "o": [
+   "innerHTML only works in older browsers and is ignored by modern ones",
+   "textContent automatically validates and sanitises any email addresses entered",
+   "textContent encrypts the text before inserting it into the page for the user",
+   "textContent inserts plain text and does not parse HTML, preventing script injection"
+  ],
+  "a": 3,
+  "e": "innerHTML parses markup, which can enable XSS.",
+  "m": "3.2"
+ },
+ {
+  "q": "A fictional but research-based profile representing a key user group is called a:",
+  "o": [
+   "Persona",
+   "Sitemap",
+   "Wireframe",
+   "Style token"
+  ],
+  "a": 0,
+  "e": "Personas keep design decisions focused on real user needs.",
+  "m": "3.6"
+ },
+ {
+  "q": "In which cloud service model does the customer manage the OS, runtime and application while the provider manages hardware and virtualisation?",
+  "o": [
+   "SaaS",
+   "FaaS",
+   "IaaS",
+   "PaaS"
+  ],
+  "a": 2,
+  "e": "IaaS examples: AWS EC2, Azure Virtual Machines.",
+  "m": "3.7"
+ },
+ {
+  "q": "Retrying a failed request automatically is safest when the operation is:",
+  "o": [
+   "Non-idempotent payment creation without a key",
+   "Already succeeded",
+   "A DELETE of the database server",
+   "Idempotent"
+  ],
+  "a": 3,
+  "e": "Non-idempotent operations may be duplicated by retries; use idempotency keys.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which statement about a standard signed JWT is TRUE?",
+  "o": [
+   "It must be stored in the server's database and looked up on every API request",
+   "Its payload is encrypted and cannot be read by anyone without the secret key",
+   "Its payload can be read by anyone who decodes it, because signing is not encryption",
+   "It cannot contain an expiry time, so it must be checked against a session table"
+  ],
+  "a": 2,
+  "e": "JWS protects integrity; JWE is needed for confidentiality.",
+  "m": "3.5"
+ },
+ {
+  "q": "Disabling the 'Submit' button until all mandatory fields are valid is an example of:",
+  "o": [
+   "Affordance removal",
+   "Dark pattern",
+   "Error prevention",
+   "Information overload"
+  ],
+  "a": 2,
+  "e": "Preventing errors is better than good error messages.",
+  "m": "3.6"
+ },
+ {
+  "q": "A service worker CANNOT directly:",
+  "o": [
+   "Intercept network requests",
+   "Access or modify the DOM",
+   "Receive push events",
+   "Use the Cache Storage API"
+  ],
+  "a": 1,
+  "e": "It runs on a separate thread; it communicates with pages via postMessage.",
+  "m": "3.9"
+ },
+ {
+  "q": "From which Android version must dangerous permissions such as camera and location be requested at runtime?",
+  "o": [
+   "Android 4.4",
+   "Android 6.0 (Marshmallow)",
+   "Android 2.3",
+   "Android 14"
+  ],
+  "a": 1,
+  "e": "Runtime permissions began with API level 23.",
+  "m": "3.8"
+ },
+ {
+  "q": "In React Native's new architecture, JavaScript calls native code directly through:",
+  "o": [
+   "WebSockets",
+   "JSI (JavaScript Interface)",
+   "SOAP",
+   "The JSON bridge"
+  ],
+  "a": 1,
+  "e": "JSI replaces the asynchronous bridge; Fabric and TurboModules build on it.",
+  "m": "3.8"
+ },
+ {
+  "q": "How should passwords be stored in a database?",
+  "o": [
+   "As a fast MD5 hash without a salt so that logins are checked quickly",
+   "As a salted hash using a slow algorithm such as bcrypt or Argon2",
+   "Encrypted with AES so that administrators can decrypt them when needed",
+   "As plain text in a protected column that only the DBA account can read"
+  ],
+  "a": 1,
+  "e": "Slow salted hashes resist brute force and rainbow tables.",
+  "m": "3.5"
+ },
+ {
+  "q": "What is the result of the comparison \"5\" === 5 in JavaScript?",
+  "o": [
+   "false",
+   "true",
+   "It throws a TypeError",
+   "undefined"
+  ],
+  "a": 0,
+  "e": "=== compares without type conversion; string vs number is false. (\"5\" == 5 is true.)",
+  "m": "3.2"
+ },
+ {
+  "q": "From which iOS version did Safari support web push notifications for Home Screen web apps?",
+  "o": [
+   "iOS 16.4 (2023)",
+   "iOS 12",
+   "iOS 18.2",
+   "iOS 9"
+  ],
+  "a": 0,
+  "e": "Web push on iOS works only after the PWA is added to the Home Screen.",
+  "m": "3.9"
+ },
+ {
+  "q": "How does Express identify an error-handling middleware?",
+  "o": [
+   "Its function name must start with the word 'error'",
+   "It has four parameters: (err, req, res, next)",
+   "It is registered using a special app.error() method",
+   "It must be declared as an async function with await"
+  ],
+  "a": 1,
+  "e": "The four-argument signature marks it as an error handler.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which statement about the ID token and access token is correct?",
+  "o": [
+   "The access token describes the user's identity, so the client reads it for login",
+   "Both are meant to be sent as bearer tokens to every API that the client calls",
+   "The ID token tells the client who the user is; the access token is presented to APIs",
+   "The ID token grants database access, while the access token only proves login"
+  ],
+  "a": 2,
+  "e": "Do not use ID tokens as API access tokens.",
+  "m": "3.5"
+ },
+ {
+  "q": "Flutter release builds are compiled using which approach for fast startup and performance?",
+  "o": [
+   "Run inside a JavaScript bridge, like React Native",
+   "Interpreted line by line at runtime by the Dart VM",
+   "Transpiled into Java bytecode and run on the Android JVM",
+   "Ahead-of-time (AOT) compilation to native machine code"
+  ],
+  "a": 3,
+  "e": "Debug builds use JIT to enable hot reload.",
+  "m": "3.8"
+ },
+ {
+  "q": "A GraphQL server makes one database query for a list of posts and then one more query per post to fetch its author. This is known as the:",
+  "o": [
+   "N+1 query problem",
+   "Thundering herd",
+   "Split-brain problem",
+   "Cold start problem"
+  ],
+  "a": 0,
+  "e": "Batching tools such as DataLoader solve N+1.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which manifest display value makes a PWA look like a native app without browser UI such as the address bar?",
+  "o": [
+   "browser",
+   "tab",
+   "inline",
+   "standalone"
+  ],
+  "a": 3,
+  "e": "Other values: fullscreen, minimal-ui, browser.",
+  "m": "3.9"
+ },
+ {
+  "q": "How is a &lt;label&gt; explicitly linked to an input with id=\"email\"?",
+  "o": [
+   "&lt;label href=\"email\"&gt;",
+   "&lt;label for=\"email\"&gt;",
+   "&lt;label id=\"email\"&gt;",
+   "&lt;label name=\"email\"&gt;"
+  ],
+  "a": 1,
+  "e": "The for attribute must match the input's id.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which meta tag is essential for responsive design on mobile devices?",
+  "o": [
+   "&lt;meta charset=\"UTF-8\"&gt;",
+   "&lt;meta name=\"robots\" content=\"index\"&gt;",
+   "&lt;meta http-equiv=\"refresh\" content=\"5\"&gt;",
+   "&lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"&gt;"
+  ],
+  "a": 3,
+  "e": "Without it, mobile browsers render at desktop width and zoom out.",
+  "m": "3.2"
+ },
+ {
+  "q": "When a client exceeds the API's rate limit, the server should respond with 429 and ideally include which header?",
+  "o": [
+   "Content-Encoding",
+   "Set-Cookie",
+   "Accept-Language",
+   "Retry-After"
+  ],
+  "a": 3,
+  "e": "Retry-After tells the client when to try again.",
+  "m": "3.4"
+ },
+ {
+  "q": "ARIA attributes such as aria-label should be used:",
+  "o": [
+   "When native HTML elements cannot convey the needed meaning to assistive technology",
+   "To speed up page loading by telling the browser which parts to cache",
+   "Only to style elements visually, as a replacement for CSS classes",
+   "Instead of all semantic HTML elements, on every element of the page"
+  ],
+  "a": 0,
+  "e": "The first rule of ARIA: prefer native HTML when possible.",
+  "m": "3.6"
+ },
+ {
+  "q": "Google's preferred language for native Android app development is:",
+  "o": [
+   "Swift",
+   "Objective-C",
+   "Dart",
+   "Kotlin"
+  ],
+  "a": 3,
+  "e": "Google announced Kotlin-first Android development in 2019.",
+  "m": "3.8"
+ },
+ {
+  "q": "A client sends PUT /students/5 with the same body five times. What should be the final state?",
+  "o": [
+   "Five student records",
+   "An error after the first call",
+   "The record is deleted",
+   "The same as after sending it once"
+  ],
+  "a": 3,
+  "e": "PUT is idempotent: repeated identical requests have the same effect.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which HTTP method is used by browsers for a CORS 'preflight' request?",
+  "o": [
+   "GET",
+   "TRACE",
+   "HEAD",
+   "OPTIONS"
+  ],
+  "a": 3,
+  "e": "The preflight OPTIONS request asks the server which methods and headers are allowed.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which method asks users to group topic cards into categories to help design navigation?",
+  "o": [
+   "A/B testing",
+   "Tree testing",
+   "Card sorting",
+   "Eye tracking"
+  ],
+  "a": 2,
+  "e": "Card sorting builds IA; tree testing validates it.",
+  "m": "3.6"
+ },
+ {
+  "q": "Which mechanism lets a server allow a web page from another origin to read its responses?",
+  "o": [
+   "CORS headers such as Access-Control-Allow-Origin",
+   "The robots.txt file placed at the root of the API server",
+   "The HttpOnly and Secure flags on the session cookie",
+   "A DNS CNAME record pointing the page to the API domain"
+  ],
+  "a": 0,
+  "e": "CORS relaxes the browser's Same-Origin Policy using response headers.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which back-end responsibility means coordinating calls to several services to complete one request?",
+  "o": [
+   "Orchestration",
+   "Minification",
+   "Rendering",
+   "Hydration"
+  ],
+  "a": 0,
+  "e": "Orchestration combines results from DB, payment, notification services etc.",
+  "m": "3.3"
+ },
+ {
+  "q": "What is the default port for HTTPS?",
+  "o": [
+   "443",
+   "8080",
+   "21",
+   "80"
+  ],
+  "a": 0,
+  "e": "HTTP uses 80 and HTTPS uses 443 by default.",
+  "m": "3.1"
+ },
+ {
+  "q": "In the 'app shell' model of a PWA:",
+  "o": [
+   "The app runs only on a server, and the browser receives fully rendered HTML for every screen",
+   "The whole application database is stored inside the manifest file so it is available offline",
+   "The minimal UI skeleton is cached so it loads instantly, and content is fetched dynamically",
+   "The shell is a native Android component that wraps the web page inside an installed app"
+  ],
+  "a": 2,
+  "e": "This gives fast, reliable first paint.",
+  "m": "3.9"
+ },
+ {
+  "q": "The command docker run -p 8080:80 nginx means:",
+  "o": [
+   "Container port 8080 is mapped to host port 80",
+   "Limit memory to 8080 MB",
+   "Run 8080 containers on 80 hosts",
+   "Host port 8080 is mapped to container port 80"
+  ],
+  "a": 3,
+  "e": "Format is -p HOST:CONTAINER.",
+  "m": "3.7"
+ },
+ {
+  "q": "React updates the real DOM efficiently by comparing a new virtual tree with the previous one. This process is called:",
+  "o": [
+   "Transpilation",
+   "Hydration",
+   "Tree shaking",
+   "Reconciliation (diffing)"
+  ],
+  "a": 3,
+  "e": "React diffs the Virtual DOM and applies minimal changes.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which is a key characteristic of microservices?",
+  "o": [
+   "The whole system is built and deployed as one file for simpler releases",
+   "Each service is independently deployable and owns its data",
+   "Services must all be written in the same language and framework version",
+   "All services share one large database table so data stays consistent"
+  ],
+  "a": 1,
+  "e": "Independent deployment and database-per-service are core ideas.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which browser storage is best suited for large amounts of structured data with asynchronous access?",
+  "o": [
+   "sessionStorage",
+   "localStorage",
+   "IndexedDB",
+   "Cookies"
+  ],
+  "a": 2,
+  "e": "IndexedDB is an asynchronous, transactional database in the browser.",
+  "m": "3.1"
+ },
+ {
+  "q": "Why should serverless functions be stateless?",
+  "o": [
+   "Serverless platforms block all database connections, so state cannot be stored anywhere",
+   "Stateless functions are cheaper to write and are supported only in the Java runtime",
+   "Keeping state in memory makes cold starts disappear, so it should be avoided for speed",
+   "Instances can be created and destroyed at any time, so state must be kept in external storage"
+  ],
+  "a": 3,
+  "e": "In-memory data is not guaranteed between invocations.",
+  "m": "3.7"
+ },
+ {
+  "q": "In Kubernetes, the smallest deployable unit, which can contain one or more containers, is a:",
+  "o": [
+   "Namespace",
+   "Pod",
+   "Cluster",
+   "Node"
+  ],
+  "a": 1,
+  "e": "A pod's containers share network and storage.",
+  "m": "3.7"
+ },
+ {
+  "q": "According to Jakob Nielsen, roughly how many users in a qualitative usability test find most usability problems?",
+  "o": [
+   "1",
+   "500",
+   "5",
+   "50"
+  ],
+  "a": 2,
+  "e": "Small iterative tests of about 5 users reveal most issues.",
+  "m": "3.6"
+ },
+ {
+  "q": "A good data-fetching UI should explicitly handle which states?",
+  "o": [
+   "Loading, error, empty and success",
+   "Only the success state, since errors are rare in production",
+   "Compile, link and deploy states of the build pipeline",
+   "Only the loading state, shown as a spinner for every request"
+  ],
+  "a": 0,
+  "e": "Users need feedback for every possible outcome.",
+  "m": "3.2"
+ },
+ {
+  "q": "A user updates their profile but still sees the old name because the cache was not updated. This is a problem of:",
+  "o": [
+   "Cache invalidation (stale data)",
+   "Event bubbling",
+   "SQL injection",
+   "Cold start"
+  ],
+  "a": 0,
+  "e": "Caches must be invalidated or updated when the underlying data changes.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which cookie attribute prevents JavaScript (document.cookie) from reading the cookie?",
+  "o": [
+   "Domain",
+   "HttpOnly",
+   "SameSite",
+   "Secure"
+  ],
+  "a": 1,
+  "e": "HttpOnly cookies cannot be read by scripts, which limits theft through XSS.",
+  "m": "3.1"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Fact constellation schema is also known as",
+  "o": [
+   "Comet schema",
+   "Tree schema",
+   "Galaxy schema",
+   "Starburst schema"
+  ],
+  "a": 2,
+  "e": "It is commonly called the galaxy schema.",
+  "m": "7.5"
+ },
+ {
+  "q": "Selecting data where Year is 2023 or 2024 AND Region is Surat or Rajkot is",
+  "o": [
+   "Slice",
+   "Dice",
+   "Drill-down",
+   "Roll-up"
+  ],
+  "a": 1,
+  "e": "Selection on two or more dimensions produces a dice.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which OLAP operation can also be performed by removing a dimension (dimension reduction)?",
+  "o": [
+   "Pivot",
+   "Slice and dice together",
+   "Roll-up",
+   "Drill-through to OLTP"
+  ],
+  "a": 2,
+  "e": "Roll-up aggregates either by climbing a hierarchy or by dropping a dimension.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which system is optimised for complex, read-heavy aggregate queries on historical data?",
+  "o": [
+   "OLAP",
+   "Transaction Processing System",
+   "Point-of-sale database",
+   "OLTP"
+  ],
+  "a": 0,
+  "e": "OLAP is designed for analysis of large historical data.",
+  "m": "7.4"
+ },
+ {
+  "q": "Processing a whole day's stored records together at midnight is",
+  "o": [
+   "Stream processing",
+   "Edge rendering",
+   "Batch processing",
+   "Real-time processing"
+  ],
+  "a": 2,
+  "e": "Batch processing handles stored data in large chunks periodically.",
+  "m": "7.8"
+ },
+ {
+  "q": "Which SCD type preserves complete history of all changes?",
+  "o": [
+   "Type 3",
+   "Type 2",
+   "Type 0",
+   "Type 1"
+  ],
+  "a": 1,
+  "e": "Each change creates a new versioned row in Type 2.",
+  "m": "7.5"
+ },
+ {
+  "q": "Pearson's correlation coefficient r always lies between",
+  "o": [
+   "0 and 100",
+   "0 and 1",
+   "-1 and +1",
+   "-infinity and +infinity"
+  ],
+  "a": 2,
+  "e": "r is bounded between -1 and +1.",
+  "m": "7.3"
+ },
+ {
+  "q": "Automatically categorising thousands of grievance texts into departments is an example of",
+  "o": [
+   "Data archival",
+   "OLTP",
+   "Pivoting",
+   "Text mining (text classification)"
+  ],
+  "a": 3,
+  "e": "Extracting patterns from text to assign categories is text mining.",
+  "m": "7.6"
+ },
+ {
+  "q": "\"When a measure becomes a target, it ceases to be a good measure\" is known as",
+  "o": [
+   "Amdahl's law",
+   "Murphy's law",
+   "Goodhart's law",
+   "Moore's law"
+  ],
+  "a": 2,
+  "e": "Goodhart's law warns that targeted metrics can be gamed.",
+  "m": "7.7"
+ },
+ {
+  "q": "With Q1 = 20 and Q3 = 50, the upper outlier fence using the 1.5 x IQR rule is",
+  "o": [
+   "95",
+   "65",
+   "75",
+   "80"
+  ],
+  "a": 0,
+  "e": "IQR = 30; Q3 + 1.5 x 30 = 50 + 45 = 95.",
+  "m": "7.3"
+ },
+ {
+  "q": "DBSCAN is an algorithm used for",
+  "o": [
+   "Density-based clustering",
+   "Association rule mining",
+   "Linear regression",
+   "Star schema design"
+  ],
+  "a": 0,
+  "e": "DBSCAN groups dense regions and marks sparse points as noise.",
+  "m": "7.6"
+ },
+ {
+  "q": "In a data cube, Time, Product and Region are",
+  "o": [
+   "Cells",
+   "Facts",
+   "Dimensions",
+   "Measures"
+  ],
+  "a": 2,
+  "e": "Dimensions are perspectives along which measures are analysed.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which chart best shows the distribution of a single numeric variable such as ages?",
+  "o": [
+   "Scatter plot",
+   "Line chart",
+   "Pie chart",
+   "Histogram"
+  ],
+  "a": 3,
+  "e": "Histograms show frequency of values in bins.",
+  "m": "7.8"
+ },
+ {
+  "q": "In SCD Type 0, the attribute value",
+  "o": [
+   "Is moved into a previous-value column when it changes",
+   "Is retained as original and never changes",
+   "Is overwritten on every change",
+   "Is stored in a new row"
+  ],
+  "a": 1,
+  "e": "Type 0 keeps the original value fixed.",
+  "m": "7.5"
+ },
+ {
+  "q": "The HDFS master node that stores file system metadata is the",
+  "o": [
+   "DataNode",
+   "NameNode",
+   "TaskTracker",
+   "Mapper"
+  ],
+  "a": 1,
+  "e": "NameNode keeps the namespace and block locations.",
+  "m": "7.8"
+ },
+ {
+  "q": "\"Time-variant\" in a data warehouse means",
+  "o": [
+   "Data is stored with a time element to show history",
+   "Queries run only at night",
+   "The schema is redesigned daily as source systems change",
+   "Data is overwritten every second with the latest values"
+  ],
+  "a": 0,
+  "e": "Warehouse data keeps historical snapshots identified by time.",
+  "m": "7.4"
+ },
+ {
+  "q": "A transaction ID stored in the fact table with no separate dimension table is called a",
+  "o": [
+   "Role-playing dimension",
+   "Outrigger",
+   "Degenerate dimension",
+   "Conformed dimension"
+  ],
+  "a": 2,
+  "e": "Degenerate dimensions sit in the fact table without their own table.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which is the only measure of central tendency suitable for nominal data such as blood groups?",
+  "o": [
+   "Standard deviation",
+   "Median",
+   "Mode",
+   "Mean"
+  ],
+  "a": 2,
+  "e": "Categories cannot be averaged or ordered, but their frequency can be counted.",
+  "m": "7.3"
+ },
+ {
+  "q": "Monitoring a deployed model for data-quality issues and drift belongs to which phase?",
+  "o": [
+   "Problem definition",
+   "Data acquisition",
+   "Exploration",
+   "Deployment and monitoring"
+  ],
+  "a": 3,
+  "e": "Post-deployment monitoring checks drift and quality.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which algorithm is commonly used for clustering?",
+  "o": [
+   "Linear regression",
+   "k-means",
+   "Apriori",
+   "ID3"
+  ],
+  "a": 1,
+  "e": "k-means partitions data into k clusters.",
+  "m": "7.6"
+ },
+ {
+  "q": "Exploratory Data Analysis (EDA) mainly involves",
+  "o": [
+   "Encrypting the dataset before sharing with other departments",
+   "Deploying a trained model to production and monitoring drift",
+   "Profiling, summary statistics and visual inspection of data",
+   "Writing the final policy"
+  ],
+  "a": 2,
+  "e": "EDA explores distributions and patterns before modelling.",
+  "m": "7.2"
+ },
+ {
+  "q": "Find the median of 7, 3, 9, 5, 11.",
+  "o": [
+   "6",
+   "5",
+   "9",
+   "7"
+  ],
+  "a": 3,
+  "e": "Sorted: 3, 5, 7, 9, 11; middle value is 7.",
+  "m": "7.3"
+ },
+ {
+  "q": "In the DIKW hierarchy, which level comes immediately after Information?",
+  "o": [
+   "Wisdom",
+   "Data",
+   "Insight",
+   "Knowledge"
+  ],
+  "a": 3,
+  "e": "DIKW stands for Data, Information, Knowledge, Wisdom in that order.",
+  "m": "7.1"
+ },
+ {
+  "q": "Writing all dates in a single DD-MM-YYYY format across datasets is called",
+  "o": [
+   "Sampling",
+   "Standardisation",
+   "Clustering",
+   "Imputation"
+  ],
+  "a": 1,
+  "e": "Bringing values into a common format is standardisation.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which is a typical performance measure for OLTP systems?",
+  "o": [
+   "Number of dimensions",
+   "Transactions per second",
+   "Number of cuboids",
+   "Size of the fact table in terabytes"
+  ],
+  "a": 1,
+  "e": "OLTP is judged on transaction throughput and response time.",
+  "m": "7.4"
+ },
+ {
+  "q": "Insight that helps an officer decide to open extra counters on busy days represents",
+  "o": [
+   "Noise",
+   "Raw data",
+   "Knowledge",
+   "Metadata"
+  ],
+  "a": 2,
+  "e": "Actionable understanding derived from information is knowledge.",
+  "m": "7.1"
+ },
+ {
+  "q": "OLTP databases are usually designed in",
+  "o": [
+   "Normalised form (e.g. 3NF)",
+   "Data cube form",
+   "Snowflake schema with normalised dimensions",
+   "Star schema"
+  ],
+  "a": 0,
+  "e": "Normalisation avoids update anomalies for transactional systems.",
+  "m": "7.4"
+ },
+ {
+  "q": "The term \"Business Intelligence\" in its modern sense was popularised by",
+  "o": [
+   "Tim Berners-Lee",
+   "Bill Gates",
+   "Howard Dresner of Gartner",
+   "Doug Laney"
+  ],
+  "a": 2,
+  "e": "Dresner popularised BI in 1989 as an umbrella term.",
+  "m": "7.7"
+ },
+ {
+  "q": "Why is a hypothesis formed in the discovery phase?",
+  "o": [
+   "To give the analysis a testable direction linked to the objective",
+   "To decide the database vendor and hardware before data collection",
+   "To encrypt the data",
+   "To permanently delete data that does not support the expected answer"
+  ],
+  "a": 0,
+  "e": "Initial hypotheses guide what data and methods are needed.",
+  "m": "7.2"
+ },
+ {
+  "q": "The second quartile (Q2) is the same as the",
+  "o": [
+   "Median",
+   "Mean",
+   "Mode",
+   "Range"
+  ],
+  "a": 0,
+  "e": "Q2 is the 50th percentile, i.e. the median.",
+  "m": "7.3"
+ },
+ {
+  "q": "\"Integrated\" in a data warehouse means",
+  "o": [
+   "Only one source system is used so no conversion is ever needed",
+   "All tables are physically merged into a single large file on one disk",
+   "Data from multiple sources is made consistent in naming, units and formats",
+   "Data is encrypted"
+  ],
+  "a": 2,
+  "e": "Integration resolves inconsistencies across sources.",
+  "m": "7.4"
+ },
+ {
+  "q": "Splitting data into training and test sets helps to",
+  "o": [
+   "Create a star schema for faster model training queries",
+   "Evaluate model performance on unseen data",
+   "Increase the size of the training database for better accuracy",
+   "Encrypt sensitive fields"
+  ],
+  "a": 1,
+  "e": "Testing on held-out data estimates real-world accuracy.",
+  "m": "7.6"
+ },
+ {
+  "q": "A data lake stores data",
+  "o": [
+   "Only as summarised aggregates pre-computed into data cubes",
+   "Only in cleaned, conformed relational tables with a fixed schema",
+   "In raw native format: structured, semi-structured and unstructured",
+   "Only as printed reports"
+  ],
+  "a": 2,
+  "e": "Lakes keep raw data of all types.",
+  "m": "7.8"
+ },
+ {
+  "q": "Predicting disease outbreak hotspots from health surveillance data supports",
+  "o": [
+   "Network cabling",
+   "Database normalisation of employee tables",
+   "Payroll processing",
+   "Public health planning in e-Governance"
+  ],
+  "a": 3,
+  "e": "Predictive health analytics helps allocate resources early.",
+  "m": "7.2"
+ },
+ {
+  "q": "CCTV video footage collected by a smart-city project is an example of",
+  "o": [
+   "Unstructured data",
+   "Semi-structured data",
+   "Structured data",
+   "Transactional data"
+  ],
+  "a": 0,
+  "e": "Video has no predefined data model, so it is unstructured.",
+  "m": "7.1"
+ },
+ {
+  "q": "Which algorithm is classically used for frequent itemset and association rule mining?",
+  "o": [
+   "k-means",
+   "Apriori",
+   "Naive Bayes",
+   "Linear regression"
+  ],
+  "a": 1,
+  "e": "Apriori generates frequent itemsets level by level.",
+  "m": "7.6"
+ },
+ {
+  "q": "The level of detail represented by a single row of a fact table is called its",
+  "o": [
+   "Cardinality",
+   "Velocity",
+   "Grain",
+   "Lineage"
+  ],
+  "a": 2,
+  "e": "Grain defines what one fact row means.",
+  "m": "7.5"
+ },
+ {
+  "q": "A subject-specific subset of a data warehouse built for one department is a",
+  "o": [
+   "Staging area",
+   "Data lake",
+   "Operational data store",
+   "Data mart"
+  ],
+  "a": 3,
+  "e": "Data marts serve a particular subject area such as finance.",
+  "m": "7.4"
+ },
+ {
+  "q": "In SCD Type 3, history is handled by",
+  "o": [
+   "Overwriting values",
+   "Creating a new fact table",
+   "Adding a column to store the previous value",
+   "Adding a new row for every change with effective dates"
+  ],
+  "a": 2,
+  "e": "Type 3 keeps limited history in an extra column.",
+  "m": "7.5"
+ },
+ {
+  "q": "Raw facts and figures without any context are called",
+  "o": [
+   "Information",
+   "Data",
+   "Knowledge",
+   "Wisdom"
+  ],
+  "a": 1,
+  "e": "Data is unprocessed raw facts; processing and context turn it into information.",
+  "m": "7.1"
+ },
+ {
+  "q": "Find the mean of 4, 8, 6, 10, 12.",
+  "o": [
+   "8",
+   "7.5",
+   "6",
+   "10"
+  ],
+  "a": 0,
+  "e": "Sum = 40, n = 5, mean = 8.",
+  "m": "7.3"
+ },
+ {
+  "q": "Drilling down to find that applications fell in one taluka because its server was down is",
+  "o": [
+   "Descriptive analytics",
+   "Diagnostic analytics",
+   "Predictive analytics",
+   "Prescriptive analytics"
+  ],
+  "a": 1,
+  "e": "Finding the cause of an observed change is diagnostic.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which measure of central tendency is most affected by extreme values (outliers)?",
+  "o": [
+   "Interquartile range",
+   "Mode",
+   "Median",
+   "Mean"
+  ],
+  "a": 3,
+  "e": "The mean uses every value, so extremes pull it strongly.",
+  "m": "7.3"
+ },
+ {
+  "q": "A percentage or ratio such as profit margin is typically a",
+  "o": [
+   "Additive measure",
+   "Dimension key",
+   "Non-additive measure",
+   "Semi-additive measure"
+  ],
+  "a": 2,
+  "e": "Ratios cannot be meaningfully summed.",
+  "m": "7.5"
+ },
+ {
+  "q": "In SCD Type 2, a changed attribute is handled by",
+  "o": [
+   "Overwriting the old value in the same row and surrogate key",
+   "Deleting the old record",
+   "Inserting a new row with a new surrogate key and effective dates",
+   "Adding a previous-value column next to the current-value column"
+  ],
+  "a": 2,
+  "e": "Type 2 preserves full history through new rows.",
+  "m": "7.5"
+ },
+ {
+  "q": "Out of 100 transactions, 20 contain bread and 10 contain both bread and butter. Confidence of bread -> butter is",
+  "o": [
+   "200 percent",
+   "10 percent",
+   "20 percent",
+   "50 percent"
+  ],
+  "a": 3,
+  "e": "Confidence = 10/20 = 50 percent.",
+  "m": "7.6"
+ },
+ {
+  "q": "Which type of analytics answers \"What is likely to happen?\"",
+  "o": [
+   "Predictive analytics",
+   "Descriptive analytics",
+   "Prescriptive analytics",
+   "Diagnostic analytics"
+  ],
+  "a": 0,
+  "e": "Predictive analytics estimates future outcomes using models.",
+  "m": "7.3"
+ },
+ {
+  "q": "The term \"data about data\" refers to",
+  "o": [
+   "Master data",
+   "Microdata",
+   "Big data",
+   "Metadata"
+  ],
+  "a": 3,
+  "e": "Metadata describes data, e.g. column names, data type, owner and source.",
+  "m": "7.1"
+ },
+ {
+  "q": "Loading only records changed since the last run is called",
+  "o": [
+   "Full refresh",
+   "Pivot",
+   "Apex load",
+   "Incremental load"
+  ],
+  "a": 3,
+  "e": "Incremental (delta) loads move only new or changed data.",
+  "m": "7.4"
+ },
+ {
+  "q": "Values 10, 20, 30 have mean 20. If 5 is added to each value, the new mean is",
+  "o": [
+   "100",
+   "20",
+   "25",
+   "30"
+  ],
+  "a": 2,
+  "e": "Adding a constant to every value increases the mean by that constant.",
+  "m": "7.3"
+ }
+]

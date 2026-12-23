@@ -1,0 +1,602 @@
+[
+ {
+  "q": "UIDAI was established as a statutory authority on 12 July 2016 under:",
+  "o": [
+   "The Citizenship Act, 1955 and the National Population Register Rules",
+   "The Aadhaar Act, 2016",
+   "The Census Act, 1948 read with the Census Rules, 1990",
+   "The Information Technology Act, 2000 as amended in 2008"
+  ],
+  "a": 1,
+  "e": "UIDAI became statutory under the Aadhaar Act, 2016.",
+  "m": "11.2"
+ },
+ {
+  "q": "The proposed 'Semicon City' in Gujarat is at:",
+  "o": [
+   "Vapi",
+   "Dholera",
+   "Surat",
+   "Kutch"
+  ],
+  "a": 1,
+  "e": "Dholera SIR hosts the Semicon City.",
+  "m": "11.4"
+ },
+ {
+  "q": "Which classification is correct for BharatNet in Gujarat?",
+  "o": [
+   "Purely Gujarat portal",
+   "Private company product",
+   "International project",
+   "Central programme implemented through a state SPV (GFGNL)"
+  ],
+  "a": 3,
+  "e": "BharatNet is central; Gujarat implements Phase-II via GFGNL.",
+  "m": "11.7"
+ },
+ {
+  "q": "In the history of India's IT administration, 'DIT' refers to:",
+  "o": [
+   "Digital India Trust that funds the Digital India programme",
+   "Directorate of Income Tax under the Central Board of Direct Taxes",
+   "Department of Information Technology, predecessor of DeitY",
+   "Department of Industrial Training under the Ministry of Labour"
+  ],
+  "a": 2,
+  "e": "DIT was renamed DeitY in 2012, which became MeitY in 2016.",
+  "m": "11.5"
+ },
+ {
+  "q": "Arrange chronologically: (i) GSDC operational (ii) GSWAN implemented (iii) SWAGAT started",
+  "o": [
+   "(ii), (iii), (i)",
+   "(i), (ii), (iii)",
+   "(ii), (i), (iii)",
+   "(iii), (ii), (i)"
+  ],
+  "a": 0,
+  "e": "GSWAN 2001-02, SWAGAT 2003, GSDC 2008.",
+  "m": "11.3"
+ },
+ {
+  "q": "eOlakh is Gujarat's portal for:",
+  "o": [
+   "Farmer subsidies",
+   "Telecom right of way",
+   "Registration of births and deaths",
+   "Land records"
+  ],
+  "a": 2,
+  "e": "eOlakh is the birth and death registration portal.",
+  "m": "11.3"
+ },
+ {
+  "q": "CSC 2.0 aims to set up at least one CSC in each of:",
+  "o": [
+   "2.5 lakh Gram Panchayats",
+   "6,000 blocks only",
+   "100 smart cities",
+   "700 districts only"
+  ],
+  "a": 0,
+  "e": "CSC 2.0 targets all 2.5 lakh Gram Panchayats.",
+  "m": "11.6"
+ },
+ {
+  "q": "Match correctly: SWAGAT – ?, eOlakh – ?",
+  "o": [
+   "Land records; farmer schemes",
+   "Grievances; births and deaths",
+   "Network; data centre",
+   "Treasury; telecom permissions"
+  ],
+  "a": 1,
+  "e": "SWAGAT handles grievances; eOlakh registers births and deaths.",
+  "m": "11.3"
+ },
+ {
+  "q": "After four MMPs were added in 2011, the total number of NeGP MMPs became:",
+  "o": [
+   "35",
+   "31",
+   "27",
+   "44"
+  ],
+  "a": 1,
+  "e": "Health, Education, PDS and Posts were added in 2011, taking the total from 27 to 31.",
+  "m": "11.1"
+ },
+ {
+  "q": "Match: NIC – ?, STPI – ?",
+  "o": [
+   "Software export promotion; national cyber security response",
+   "Supercomputing; land records",
+   "Grievances; quantum mission",
+   "Govt ICT infrastructure; software export promotion"
+  ],
+  "a": 3,
+  "e": "NIC builds govt ICT; STPI promotes software exports.",
+  "m": "11.5"
+ },
+ {
+  "q": "Banks and courts generally accept which form of land record?",
+  "o": [
+   "Certified copy issued via e-Dhara/authorised process",
+   "A screenshot of the AnyROR page",
+   "An SMS message",
+   "A WhatsApp forward"
+  ],
+  "a": 0,
+  "e": "Certified copies, not plain online views, are generally accepted.",
+  "m": "11.3"
+ },
+ {
+  "q": "Land Records, Road Transport and Treasuries belong to which category of MMPs?",
+  "o": [
+   "State MMPs",
+   "Integrated MMPs",
+   "Central MMPs",
+   "Private MMPs"
+  ],
+  "a": 0,
+  "e": "These are implemented by state governments, so they are State MMPs.",
+  "m": "11.1"
+ },
+ {
+  "q": "CERT-In became operational in:",
+  "o": [
+   "July 2016",
+   "January 2004",
+   "January 1998",
+   "April 2022"
+  ],
+  "a": 1,
+  "e": "CERT-In has been operational since January 2004.",
+  "m": "11.5"
+ },
+ {
+  "q": "Cabinet approval of a mission means:",
+  "o": [
+   "Approved, but not proof that every component is operational",
+   "The mission has been converted into a state government portal",
+   "Every component of the mission is already fully operational",
+   "The mission has ended and its funds have lapsed"
+  ],
+  "a": 0,
+  "e": "Approved is not the same as fully operational.",
+  "m": "11.7"
+ },
+ {
+  "q": "The National Supercomputing Mission is implemented on the ground by:",
+  "o": [
+   "STPI and GIL",
+   "NIC and UIDAI",
+   "CERT-In and NPCI",
+   "C-DAC and IISc Bengaluru"
+  ],
+  "a": 3,
+  "e": "C-DAC, Pune and IISc, Bengaluru implement NSM.",
+  "m": "11.5"
+ },
+ {
+  "q": "Arrange in chronological order: (i) CERT-In operational (ii) DST established (iii) GIL nodal agency",
+  "o": [
+   "(ii), (i), (iii)",
+   "(iii), (i), (ii)",
+   "(i), (ii), (iii)",
+   "(ii), (iii), (i)"
+  ],
+  "a": 3,
+  "e": "DST 1971, GIL 1999, CERT-In 2004.",
+  "m": "11.5"
+ },
+ {
+  "q": "The Gujarat State Data Centre (GSDC) is located at:",
+  "o": [
+   "Rajkot",
+   "Surat",
+   "Gandhinagar",
+   "Vadodara"
+  ],
+  "a": 2,
+  "e": "GSDC is in Gandhinagar.",
+  "m": "11.3"
+ },
+ {
+  "q": "Under NeGP, the State Data Centre (SDC) primarily provides:",
+  "o": [
+   "Shared hosting of state applications and data",
+   "Digital signature certificates for state officers",
+   "Optical fibre connectivity up to gram panchayats",
+   "Last-mile assisted service counters in every village"
+  ],
+  "a": 0,
+  "e": "SDCs consolidate servers, storage and security for state e-Governance applications.",
+  "m": "11.1"
+ },
+ {
+  "q": "Can IT units with Gujarat-based work-from-home employees claim EGI and EPF support under the 2022-27 policy?",
+  "o": [
+   "No, only office-based staff qualify",
+   "Only for foreign employees",
+   "Only for units inside GIFT City",
+   "Yes, for incremental employees"
+  ],
+  "a": 3,
+  "e": "Work-from-home staff in Gujarat qualify for incremental employees.",
+  "m": "11.4"
+ },
+ {
+  "q": "eSarkar in Gujarat is mainly:",
+  "o": [
+   "An e-office system for paperless files and letters",
+   "A cloud data centre hosting state applications",
+   "A citizen grievance portal with monthly CM hearings",
+   "A land record viewing portal for 7/12 extracts"
+  ],
+  "a": 0,
+  "e": "eSarkar handles e-Tappal, e-File, notes and GRs.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which policy did the Gujarat IT/ITeS Policy 2022-27 replace?",
+  "o": [
+   "Gujarat Industrial Policy 2020",
+   "Gujarat IT/ITeS Policy 2016-21",
+   "National IT Policy 2012",
+   "Gujarat Semiconductor Policy 2022-27"
+  ],
+  "a": 1,
+  "e": "It succeeded the 2016-21 IT/ITeS policy.",
+  "m": "11.4"
+ },
+ {
+  "q": "Under the Gujarat Telecom Infrastructure Policy 2022, UTI and OTI stand for:",
+  "o": [
+   "Urban and Outer-area Telecom Infrastructure Installation",
+   "Underground and Overground Telegraph Infrastructure",
+   "Utility and Optical Telecom Installation",
+   "Unified and Open Telecom Interface"
+  ],
+  "a": 1,
+  "e": "Permissions for UTI and OTI are given through single window.",
+  "m": "11.3"
+ },
+ {
+  "q": "Arrange chronologically: (i) UMANG (ii) DigiLocker public launch (iii) ONDC incorporation",
+  "o": [
+   "(ii), (i), (iii)",
+   "(iii), (i), (ii)",
+   "(ii), (iii), (i)",
+   "(i), (ii), (iii)"
+  ],
+  "a": 0,
+  "e": "DigiLocker 2015, UMANG 2017, ONDC 2021.",
+  "m": "11.2"
+ },
+ {
+  "q": "Under MeghRaj policy, for new government-funded projects, departments should:",
+  "o": [
+   "First consider GI Cloud",
+   "Avoid cloud entirely",
+   "Always buy their own servers",
+   "Host only abroad"
+  ],
+  "a": 0,
+  "e": "MeghRaj asks departments to consider GI Cloud first for new projects.",
+  "m": "11.2"
+ },
+ {
+  "q": "The rule making DigiLocker-issued documents at par with originals is:",
+  "o": [
+   "Section 9 of the Aadhaar Act",
+   "Rule 9A of the DigiLocker Rules, 2016 (inserted in 2017)",
+   "Section 66A of the IT Act",
+   "Rule 3 of the eSign Rules"
+  ],
+  "a": 1,
+  "e": "Rule 9A was inserted in February 2017 into the IT (Preservation and Retention of Information by Intermediaries providing DigiLocker Facilities) Rules, 2016.",
+  "m": "11.2"
+ },
+ {
+  "q": "In the identity and credential layer, which correct sequence describes a fully digital application?",
+  "o": [
+   "DigiLocker → PARAM → AnyROR",
+   "Aadhaar auth → DigiLocker fetch → eSign",
+   "UPI → GSWAN → SWAGAT",
+   "eSign → BharatNet → ONDC"
+  ],
+  "a": 1,
+  "e": "Identity is verified, documents are fetched and the form is signed.",
+  "m": "11.6"
+ },
+ {
+  "q": "Which of these is a central (not Gujarat state) initiative?",
+  "o": [
+   "SWAGAT",
+   "UMANG",
+   "iKhedut",
+   "AnyROR"
+  ],
+  "a": 1,
+  "e": "UMANG is central; the others are Gujarat portals.",
+  "m": "11.3"
+ },
+ {
+  "q": "On what date did the Union Cabinet approve the approach and key components of e-Kranti?",
+  "o": [
+   "1 July 2015",
+   "25 March 2015",
+   "23 November 2017",
+   "18 May 2006"
+  ],
+  "a": 1,
+  "e": "The Cabinet approved e-Kranti (NeGP 2.0) on 25 March 2015.",
+  "m": "11.1"
+ },
+ {
+  "q": "Which cloud infrastructure besides data centres gets CAPEX support under the Gujarat IT/ITeS Policy 2022-27?",
+  "o": [
+   "Railway signalling",
+   "Satellite ground station only",
+   "Cable Landing Station",
+   "Mobile towers"
+  ],
+  "a": 2,
+  "e": "Cable Landing Stations get 25% capex support.",
+  "m": "11.4"
+ },
+ {
+  "q": "NeGD functions as an Independent Business Division under:",
+  "o": [
+   "NPCI",
+   "UIDAI",
+   "Digital India Corporation",
+   "NIC"
+  ],
+  "a": 2,
+  "e": "NeGD is an Independent Business Division of Digital India Corporation, a MeitY Section 8 company.",
+  "m": "11.1"
+ },
+ {
+  "q": "In eSign, what is sent to the eSign Service Provider to protect privacy?",
+  "o": [
+   "The full document in plain text",
+   "The user's bank password",
+   "The user's biometric image stored permanently",
+   "A one-way hash of the document"
+  ],
+  "a": 3,
+  "e": "Only a hash of the document is sent, protecting document contents.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which statement correctly distinguishes AnyROR and iKhedut?",
+  "o": [
+   "iKhedut changes land ownership; AnyROR handles subsidies",
+   "AnyROR: land records; iKhedut: farmer scheme applications",
+   "Both are used to register births and deaths in Gujarat",
+   "AnyROR gives farm subsidies; iKhedut shows 7/12 extracts"
+  ],
+  "a": 1,
+  "e": "They serve different purposes and departments.",
+  "m": "11.6"
+ },
+ {
+  "q": "Passport Seva, MCA21 and Income Tax belong to which category of NeGP MMPs?",
+  "o": [
+   "State MMPs",
+   "District MMPs",
+   "Integrated MMPs",
+   "Central MMPs"
+  ],
+  "a": 3,
+  "e": "These are implemented by central ministries, so they are Central MMPs.",
+  "m": "11.1"
+ },
+ {
+  "q": "Implementation Guidelines for the Gujarat IT/ITeS Policy 2022-27 were issued in:",
+  "o": [
+   "January 2024",
+   "July 2022",
+   "February 2021",
+   "March 2027"
+  ],
+  "a": 1,
+  "e": "A July 2022 GR issued the implementation guidelines.",
+  "m": "11.4"
+ },
+ {
+  "q": "DBT initially started as a pilot in how many districts?",
+  "o": [
+   "43",
+   "100",
+   "640",
+   "5"
+  ],
+  "a": 0,
+  "e": "DBT began in 43 identified districts.",
+  "m": "11.6"
+ },
+ {
+  "q": "The DBT Mission is now under which department?",
+  "o": [
+   "MeitY",
+   "Department of Expenditure, Ministry of Finance",
+   "Department of Telecommunications",
+   "DST"
+  ],
+  "a": 1,
+  "e": "DBT Mission moved to the Department of Expenditure in July 2013.",
+  "m": "11.6"
+ },
+ {
+  "q": "The IndiaAI Mission was approved by the Union Cabinet on:",
+  "o": [
+   "19 April 2023",
+   "1 July 2015",
+   "7 March 2024",
+   "21 December 2021"
+  ],
+  "a": 2,
+  "e": "Cabinet approved IndiaAI Mission on 7 March 2024.",
+  "m": "11.4"
+ },
+ {
+  "q": "In the eGram model, VCE stands for:",
+  "o": [
+   "Village Computer Entrepreneur",
+   "Village Citizen Executive",
+   "Virtual Computer Engine",
+   "Village Connectivity Engineer"
+  ],
+  "a": 0,
+  "e": "VCEs run eGram centres and deliver services.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which service is typically available at a Gujarat Jan Seva Kendra?",
+  "o": [
+   "Aadhaar number generation",
+   "Semiconductor subsidy",
+   "Passport printing",
+   "Affidavits, certificates and ration card related services"
+  ],
+  "a": 3,
+  "e": "JSKs provide affidavits, certificates, RTI and ration card services.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which combination represents identity, payment and data layers respectively?",
+  "o": [
+   "UPI, Aadhaar, BharatNet",
+   "Aadhaar, UPI, DigiLocker",
+   "BharatNet, GSWAN, GSDC",
+   "DigiLocker, ONDC, UPI"
+  ],
+  "a": 1,
+  "e": "Aadhaar = identity, UPI = payments, DigiLocker = data/documents.",
+  "m": "11.6"
+ },
+ {
+  "q": "C-DAC was established mainly because:",
+  "o": [
+   "To print Aadhaar cards",
+   "To regulate telecom",
+   "India wanted to manufacture mobile phones",
+   "Import of supercomputers was denied, so India built its own"
+  ],
+  "a": 3,
+  "e": "C-DAC was founded to build supercomputers after denial of imports.",
+  "m": "11.5"
+ },
+ {
+  "q": "Under the Gujarat IT/ITeS policy, EPF reimbursement of employer contribution for female employees is:",
+  "o": [
+   "50%",
+   "100%",
+   "75%",
+   "25%"
+  ],
+  "a": 1,
+  "e": "Employer EPF is reimbursed 100% for women and 75% for men.",
+  "m": "11.4"
+ },
+ {
+  "q": "In a typical Gujarat online service, the application hosted in GSDC reaches district offices mainly through:",
+  "o": [
+   "eSign",
+   "UPI",
+   "ONDC",
+   "GSWAN"
+  ],
+  "a": 3,
+  "e": "GSWAN provides the network connecting offices to GSDC-hosted apps.",
+  "m": "11.6"
+ },
+ {
+  "q": "GSWAN was upgraded to GSWAN 2.0 in:",
+  "o": [
+   "2001-02",
+   "2022-23",
+   "2016-17",
+   "2008-09"
+  ],
+  "a": 2,
+  "e": "GSWAN 2.0 was upgraded in 2016-17.",
+  "m": "11.3"
+ },
+ {
+  "q": "API Setu implements which policy of the Government of India?",
+  "o": [
+   "Policy on Open Application Programming Interfaces (Open API Policy)",
+   "Gujarat IT/ITeS Policy",
+   "National IT Policy 2012",
+   "National Telecom Policy 2018"
+  ],
+  "a": 0,
+  "e": "API Setu operationalises the 2015 Open API Policy.",
+  "m": "11.2"
+ },
+ {
+  "q": "Digital Gujarat is best described as:",
+  "o": [
+   "A grievance hearing system with the Chief Minister",
+   "An umbrella portal for citizen services of many departments",
+   "A portal only for viewing 7/12 and 8-A land records of villages",
+   "A state data centre hosting all department servers"
+  ],
+  "a": 1,
+  "e": "Digital Gujarat is the state's common online service portal.",
+  "m": "11.3"
+ },
+ {
+  "q": "Bharat Broadband Network Limited was incorporated in:",
+  "o": [
+   "2012",
+   "2015",
+   "2021",
+   "2006"
+  ],
+  "a": 0,
+  "e": "BBNL was incorporated on 25 February 2012.",
+  "m": "11.2"
+ },
+ {
+  "q": "The National Quantum Mission was approved on:",
+  "o": [
+   "7 March 2024",
+   "19 April 2023",
+   "27 July 2022",
+   "15 April 2015"
+  ],
+  "a": 1,
+  "e": "Cabinet approved NQM on 19 April 2023.",
+  "m": "11.4"
+ },
+ {
+  "q": "Which Gujarat department is associated with the Digital Gujarat portal?",
+  "o": [
+   "Revenue Department only",
+   "Department of Science & Technology",
+   "Agriculture Department",
+   "Home Department"
+  ],
+  "a": 1,
+  "e": "Digital Gujarat was launched by DST, Gujarat.",
+  "m": "11.3"
+ },
+ {
+  "q": "After applying on iKhedut, a farmer tracks the application using:",
+  "o": [
+   "Vehicle registration and chassis number of the tractor",
+   "Application reference number and mobile number",
+   "Passport number and date of issue",
+   "PAN number only"
+  ],
+  "a": 1,
+  "e": "Status is checked with the reference and mobile number.",
+  "m": "11.3"
+ }
+]

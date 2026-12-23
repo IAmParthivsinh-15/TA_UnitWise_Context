@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Software is best described as being:",
+  "o": [
+   "Costly mainly at the copying stage",
+   "Developed or engineered rather than manufactured",
+   "Mostly assembled from standard physical parts",
+   "Manufactured on an assembly line from parts"
+  ],
+  "a": 1,
+  "e": "Most software cost lies in engineering effort; producing copies costs almost nothing.",
+  "m": "2.1"
+ },
+ {
+  "q": "Software such as MS Office sold in the open market to any customer is an example of:",
+  "o": [
+   "Legacy system",
+   "Generic software product",
+   "Custom (bespoke) software product",
+   "Embedded firmware only"
+  ],
+  "a": 1,
+  "e": "Generic products are developed for a broad market; the developer controls the specification.",
+  "m": "2.1"
+ },
+ {
+  "q": "Which is NOT considered part of 'software' in the software engineering sense?",
+  "o": [
+   "The CPU on which the program runs",
+   "User and installation documentation",
+   "Configuration data and settings files",
+   "Source code of the programs"
+  ],
+  "a": 0,
+  "e": "Software includes programs, documentation, data and configuration; the CPU is hardware.",
+  "m": "2.1"
+ },
+ {
+  "q": "Which type of feasibility checks whether the project's benefits outweigh its costs?",
+  "o": [
+   "Operational feasibility",
+   "Technical feasibility",
+   "Schedule feasibility",
+   "Economic feasibility"
+  ],
+  "a": 3,
+  "e": "Economic feasibility uses cost-benefit analysis.",
+  "m": "2.2"
+ },
+ {
+  "q": "In the V-model, unit testing is paired with:",
+  "o": [
+   "Requirements analysis",
+   "System design",
+   "Feasibility study",
+   "Module (low-level) design"
+  ],
+  "a": 3,
+  "e": "Unit tests verify the detailed module design.",
+  "m": "2.2"
+ },
+ {
+  "q": "A prototype that is discarded after requirements are clarified is called:",
+  "o": [
+   "Release candidate",
+   "Evolutionary prototype",
+   "Incremental build",
+   "Throwaway (rapid) prototype"
+  ],
+  "a": 3,
+  "e": "Throwaway prototypes only explore requirements.",
+  "m": "2.2"
+ },
+ {
+  "q": "In the Spiral model, the radial dimension represents:",
+  "o": [
+   "Defect count",
+   "Lines of code",
+   "Cumulative cost",
+   "Number of developers"
+  ],
+  "a": 2,
+  "e": "Radius = cumulative cost; angular dimension = progress.",
+  "m": "2.2"
+ },
+ {
+  "q": "RAD is NOT suitable when:",
+  "o": [
+   "Requirements are well understood and clearly scoped in advance",
+   "Reusable components already exist for most functions",
+   "Technical risks are high and the system cannot be modularised",
+   "Users are available to give feedback throughout development"
+  ],
+  "a": 2,
+  "e": "RAD needs modular systems and low technical risk.",
+  "m": "2.2"
+ },
+ {
+  "q": "The 'cost of change' curve implies that a requirements error found during maintenance is:",
+  "o": [
+   "Far more expensive to fix than if found during requirements",
+   "Cheaper to fix than if it had been found during requirements",
+   "Equal in cost to fix whichever phase it is found in",
+   "Impossible to fix once the software is in production"
+  ],
+  "a": 0,
+  "e": "Defect-fix cost rises sharply in later phases.",
+  "m": "2.2"
+ },
+ {
+  "q": "'The system must comply with the IT Act 2000 and data-protection rules' is best classified as:",
+  "o": [
+   "Design pattern for the data layer",
+   "Functional requirement describing a user service",
+   "Test case for acceptance testing",
+   "Non-functional (compliance/legal) requirement"
+  ],
+  "a": 3,
+  "e": "Regulatory compliance is a non-functional/constraint requirement.",
+  "m": "2.3"
+ },
+ {
+  "q": "Studying existing forms, manuals and government circulars to derive requirements is called:",
+  "o": [
+   "Prototyping",
+   "Ethnography",
+   "Document analysis",
+   "Protocol analysis"
+  ],
+  "a": 2,
+  "e": "Document analysis extracts requirements from existing artefacts.",
+  "m": "2.3"
+ },
+ {
+  "q": "Requirements traceability means:",
+  "o": [
+   "Prioritising requirements by their estimated development cost",
+   "Linking each requirement to its source, design, code and tests",
+   "Encrypting the SRS document so that only approved staff can read it",
+   "Removing ambiguous words such as 'fast' from the SRS"
+  ],
+  "a": 1,
+  "e": "Traceability supports impact analysis and coverage checks.",
+  "m": "2.3"
+ },
+ {
+  "q": "If one SRS section says 'dates in DD/MM/YYYY' and another says 'dates in MM/DD/YYYY', the SRS is NOT:",
+  "o": [
+   "Complete",
+   "Traceable",
+   "Consistent",
+   "Modifiable"
+  ],
+  "a": 2,
+  "e": "Conflicting requirements make the SRS inconsistent.",
+  "m": "2.3"
+ },
+ {
+  "q": "Which body typically approves or rejects requirement changes in a formal process?",
+  "o": [
+   "Change Control Board (CCB)",
+   "Scrum Master",
+   "Database administrator (DBA)",
+   "Test automation tool"
+  ],
+  "a": 0,
+  "e": "The CCB evaluates and authorises changes.",
+  "m": "2.3"
+ },
+ {
+  "q": "In a 3-tier layered architecture, the tiers are:",
+  "o": [
+   "Presentation, business logic, data",
+   "Model, test, deploy",
+   "Client, router, switch",
+   "Kernel, shell, hardware"
+  ],
+  "a": 0,
+  "e": "Each layer serves the layer above it.",
+  "m": "2.4"
+ },
+ {
+  "q": "In an event-driven architecture:",
+  "o": [
+   "There is no communication of any kind between the components",
+   "Producers publish events and consumers react asynchronously, often via a broker",
+   "All calls are synchronous and the caller blocks until each one completes",
+   "Only one component exists, which processes all requests itself"
+  ],
+  "a": 1,
+  "e": "Event-driven systems decouple producers from consumers.",
+  "m": "2.4"
+ },
+ {
+  "q": "Which type of coupling is the WORST?",
+  "o": [
+   "Data coupling",
+   "Content coupling",
+   "Stamp coupling",
+   "Control coupling"
+  ],
+  "a": 1,
+  "e": "Content coupling: one module directly modifies or relies on another's internals.",
+  "m": "2.4"
+ },
+ {
+  "q": "Which design principle states that a class should have only one reason to change?",
+  "o": [
+   "Single Responsibility Principle",
+   "Dependency Inversion Principle",
+   "Interface Segregation Principle",
+   "Liskov Substitution Principle"
+  ],
+  "a": 0,
+  "e": "SRP is the 'S' in SOLID.",
+  "m": "2.4"
+ },
+ {
+  "q": "How many design patterns were catalogued in the 1994 'Gang of Four' book?",
+  "o": [
+   "23",
+   "32",
+   "7",
+   "12"
+  ],
+  "a": 0,
+  "e": "Gamma, Helm, Johnson and Vlissides catalogued 23 patterns.",
+  "m": "2.4"
+ },
+ {
+  "q": "A WBS is primarily a:",
+  "o": [
+   "Bar chart showing task durations against a time scale",
+   "Hierarchical decomposition of the total project scope into deliverables",
+   "Diagram of class relationships and their multiplicities",
+   "Ranked list of project risks with their probabilities"
+  ],
+  "a": 1,
+  "e": "WBS breaks scope down; Gantt charts schedule it.",
+  "m": "2.5"
+ },
+ {
+  "q": "COCOMO was developed by:",
+  "o": [
+   "Henry Gantt",
+   "Barry Boehm",
+   "Fred Brooks",
+   "Allan Albrecht"
+  ],
+  "a": 1,
+  "e": "Boehm published COCOMO in 1981 (COCOMO II in 2000).",
+  "m": "2.5"
+ },
+ {
+  "q": "The 'cone of uncertainty' indicates that estimates are:",
+  "o": [
+   "Exact from day one and never need to be revised during the project",
+   "Least accurate at the start of a project and improve as it progresses",
+   "Unaffected by how clear the requirements are",
+   "Least accurate at the end of the project and best at the start"
+  ],
+  "a": 1,
+  "e": "Uncertainty narrows as more is known.",
+  "m": "2.5"
+ },
+ {
+  "q": "Which statement about PERT and CPM is correct?",
+  "o": [
+   "Both PERT and CPM ignore dependencies between the activities",
+   "Neither technique can identify a critical path in a network",
+   "PERT uses three time estimates; CPM uses a single deterministic estimate",
+   "CPM uses three time estimates per activity; PERT uses only one"
+  ],
+  "a": 2,
+  "e": "PERT handles uncertainty with O, M, P estimates.",
+  "m": "2.5"
+ },
+ {
+  "q": "According to Brooks' Law, adding people to a late software project:",
+  "o": [
+   "Reduces communication overhead",
+   "Makes it later",
+   "Has no effect",
+   "Always finishes it on time"
+  ],
+  "a": 1,
+  "e": "New people need training and add communication paths n(n−1)/2.",
+  "m": "2.5"
+ },
+ {
+  "q": "A programmer's mistake that leads to a fault in code, which then causes wrong output at runtime. The wrong output is a:",
+  "o": [
+   "Defect report",
+   "Failure",
+   "Error",
+   "Fault"
+  ],
+  "a": 1,
+  "e": "Error (human) → fault/defect (in code) → failure (observed).",
+  "m": "2.6"
+ },
+ {
+  "q": "Testing the complete integrated system against the SRS, including non-functional requirements, is:",
+  "o": [
+   "Unit testing",
+   "Static analysis",
+   "Component testing",
+   "System testing"
+  ],
+  "a": 3,
+  "e": "System testing is usually performed by an independent test team.",
+  "m": "2.6"
+ },
+ {
+  "q": "Testing where testers simultaneously learn, design and execute tests without pre-written scripts is:",
+  "o": [
+   "Regression testing (automated)",
+   "Scripted testing",
+   "Exploratory testing",
+   "Static testing"
+  ],
+  "a": 2,
+  "e": "Exploratory testing relies on tester skill and creativity.",
+  "m": "2.6"
+ },
+ {
+  "q": "A control flow graph has 9 edges and 7 nodes (one connected component). Its cyclomatic complexity is:",
+  "o": [
+   "2",
+   "16",
+   "4",
+   "3"
+  ],
+  "a": 2,
+  "e": "V(G) = E − N + 2 = 9 − 7 + 2 = 4.",
+  "m": "2.6"
+ },
+ {
+  "q": "Testing that an ATM card gets blocked after three wrong PIN entries is best designed using:",
+  "o": [
+   "State transition testing",
+   "Statement coverage",
+   "Equivalence partitioning only",
+   "Compatibility testing"
+  ],
+  "a": 0,
+  "e": "Behaviour depends on states and sequences of events.",
+  "m": "2.6"
+ },
+ {
+  "q": "The company logo is misspelt on the home page of a citizen portal. This defect is typically:",
+  "o": [
+   "Low severity, low priority",
+   "High severity, high priority",
+   "High severity, low priority",
+   "Low severity, high priority"
+  ],
+  "a": 3,
+  "e": "Little functional impact but very visible, so it must be fixed quickly.",
+  "m": "2.6"
+ },
+ {
+  "q": "A baseline in SCM is:",
+  "o": [
+   "Any draft file saved on a developer's machine, which can be changed freely at any time",
+   "A temporary branch",
+   "The first line of source code in the main module",
+   "A formally reviewed and agreed version that can be changed only through formal change control"
+  ],
+  "a": 3,
+  "e": "Baselines serve as a stable reference for further work.",
+  "m": "2.7"
+ },
+ {
+  "q": "A branch in version control represents:",
+  "o": [
+   "An independent line of development",
+   "A compiled binary",
+   "A test case",
+   "A backup copy on tape"
+  ],
+  "a": 0,
+  "e": "Branches allow parallel work without affecting the main line.",
+  "m": "2.7"
+ },
+ {
+  "q": "Modifying software to work with a new operating system version is which maintenance type?",
+  "o": [
+   "Perfective",
+   "Corrective",
+   "Preventive",
+   "Adaptive"
+  ],
+  "a": 3,
+  "e": "Adaptive maintenance responds to environment changes.",
+  "m": "2.7"
+ },
+ {
+  "q": "Refactoring is defined as:",
+  "o": [
+   "Improving internal code structure without changing external behaviour",
+   "Adding new user-visible features and changing external behaviour",
+   "Rewriting the system in a new language with new features",
+   "Deleting old releases"
+  ],
+  "a": 0,
+  "e": "Refactoring preserves behaviour while improving design.",
+  "m": "2.7"
+ },
+ {
+  "q": "Which organisation maintains the UML standard?",
+  "o": [
+   "ISO only",
+   "W3C",
+   "IEEE",
+   "Object Management Group (OMG)"
+  ],
+  "a": 3,
+  "e": "OMG adopted UML in 1997; it was also published as ISO/IEC 19501/19505.",
+  "m": "2.8"
+ },
+ {
+  "q": "In a use case diagram, the system boundary is drawn as:",
+  "o": [
+   "A rectangle enclosing the use cases",
+   "A stick figure",
+   "A dashed lifeline",
+   "A diamond"
+  ],
+  "a": 0,
+  "e": "Use cases (ovals) sit inside the boundary; actors outside.",
+  "m": "2.8"
+ },
+ {
+  "q": "In a class diagram, '-balance: double' indicates balance is:",
+  "o": [
+   "Private",
+   "Public",
+   "Static",
+   "Protected"
+  ],
+  "a": 0,
+  "e": "The minus sign marks private visibility.",
+  "m": "2.8"
+ },
+ {
+  "q": "In a class diagram, an abstract class name is shown in:",
+  "o": [
+   "Red colour",
+   "All capitals",
+   "Bold underline",
+   "Italics"
+  ],
+  "a": 3,
+  "e": "Abstract classes/operations are italicised; static members are underlined.",
+  "m": "2.8"
+ },
+ {
+  "q": "Which combined fragment in a sequence diagram models if-else alternatives?",
+  "o": [
+   "alt",
+   "loop",
+   "ref",
+   "par"
+  ],
+  "a": 0,
+  "e": "alt = alternatives; opt = single optional; loop = repetition; par = parallel.",
+  "m": "2.8"
+ },
+ {
+  "q": "According to the Agile principles, the primary measure of progress is:",
+  "o": [
+   "Hours spent",
+   "Number of documents produced",
+   "Lines of code written",
+   "Working software"
+  ],
+  "a": 3,
+  "e": "Principle 7: working software is the primary measure of progress.",
+  "m": "2.9"
+ },
+ {
+  "q": "The Scrum Master is best described as:",
+  "o": [
+   "The person who assigns tasks to developers and tracks each individual's daily hours",
+   "The project manager with budget authority",
+   "A true leader who serves the team and organisation, coaching Scrum and removing impediments",
+   "The person who approves every code commit"
+  ],
+  "a": 2,
+  "e": "The Scrum Master is accountable for Scrum's effectiveness, not for directing work.",
+  "m": "2.9"
+ },
+ {
+  "q": "For a one-month Sprint, the Sprint Retrospective is time-boxed to:",
+  "o": [
+   "8 hours",
+   "3 hours",
+   "15 minutes",
+   "4 hours"
+  ],
+  "a": 1,
+  "e": "The Review is 4 hours; the Retrospective 3 hours.",
+  "m": "2.9"
+ },
+ {
+  "q": "The standard user story format is:",
+  "o": [
+   "Input–Process–Output",
+   "If–Then–Else",
+   "Given–When–Then only",
+   "As a &lt;role&gt;, I want &lt;goal&gt;, so that &lt;benefit&gt;"
+  ],
+  "a": 3,
+  "e": "Given–When–Then is commonly used for acceptance criteria.",
+  "m": "2.9"
+ },
+ {
+  "q": "The three main areas in a local Git workflow are:",
+  "o": [
+   "Issue, pull request, release",
+   "Client, server, browser",
+   "Working tree, staging area (index), repository",
+   "Trunk, branch, tag"
+  ],
+  "a": 2,
+  "e": "Changes move from working tree to staging to committed history.",
+  "m": "2.10"
+ },
+ {
+  "q": "Which command uploads local commits to a remote repository?",
+  "o": [
+   "git fetch",
+   "git push",
+   "git log",
+   "git stash"
+  ],
+  "a": 1,
+  "e": "Push sends commits to the remote such as origin.",
+  "m": "2.10"
+ },
+ {
+  "q": "Which file tells Git which files (e.g. build outputs, secrets) to leave untracked?",
+  "o": [
+   ".gitignore",
+   ".gitconfig",
+   ".github/workflows",
+   "README.md"
+  ],
+  "a": 0,
+  "e": "Patterns in .gitignore are excluded from tracking.",
+  "m": "2.10"
+ },
+ {
+  "q": "Continuous Integration (CI) means:",
+  "o": [
+   "Developers frequently merge code to a shared mainline, and each merge is automatically built and tested",
+   "Releasing to production once a year after a long manual integration and testing phase by a separate team",
+   "Manually testing before each merge only",
+   "Integrating hardware components"
+  ],
+  "a": 0,
+  "e": "CI catches integration problems early.",
+  "m": "2.10"
+ },
+ {
+  "q": "Which is a DORA metric for measuring DevOps performance?",
+  "o": [
+   "Deployment frequency",
+   "Lines of code per developer",
+   "Number of meetings",
+   "Number of UML diagrams"
+  ],
+  "a": 0,
+  "e": "DORA metrics: deployment frequency, lead time for changes, change failure rate, time to restore service.",
+  "m": "2.10"
+ },
+ {
+  "q": "Threat modelling is ideally performed mainly during:",
+  "o": [
+   "Design",
+   "Maintenance only",
+   "Retirement",
+   "After penetration testing"
+  ],
+  "a": 0,
+  "e": "Identifying threats early guides secure design decisions.",
+  "m": "2.11"
+ },
+ {
+  "q": "Which category was ranked #1 in the OWASP Top 10 (2021 edition)?",
+  "o": [
+   "Security Misconfiguration",
+   "Broken Access Control",
+   "Injection",
+   "Cross-Site Scripting"
+  ],
+  "a": 1,
+  "e": "In 2021 Broken Access Control moved to A01; Injection dropped to A03.",
+  "m": "2.11"
+ }
+]

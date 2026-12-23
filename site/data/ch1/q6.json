@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In an AVL tree, the balance factor of every node must be:",
+  "o": [
+   "−2 to +2",
+   "Any value as long as the root is balanced",
+   "0 only",
+   "−1, 0 or +1"
+  ],
+  "a": 3,
+  "e": "Balance factor = height(left) − height(right); |BF| ≤ 1.",
+  "m": "1.8"
+ },
+ {
+  "q": "The lower bound on the worst-case number of comparisons for any comparison-based sorting algorithm is:",
+  "o": [
+   "Ω(n²)",
+   "Ω(n log n)",
+   "Ω(log n)",
+   "Ω(n)"
+  ],
+  "a": 1,
+  "e": "A decision tree must have n! leaves, so its height is at least log₂(n!) = Θ(n log n).",
+  "m": "1.10"
+ },
+ {
+  "q": "What is the minimum possible height (in edges) of a binary tree with 15 nodes?",
+  "o": [
+   "3",
+   "4",
+   "14",
+   "7"
+  ],
+  "a": 0,
+  "e": "Minimum height = ⌊log₂ n⌋ = ⌊log₂ 15⌋ = 3 (a perfect tree).",
+  "m": "1.8"
+ },
+ {
+  "q": "When does the Java compiler automatically supply a default no-argument constructor?",
+  "o": [
+   "Only when the class has static methods",
+   "Only when the class declares no constructor at all",
+   "Only for abstract classes",
+   "Always, in addition to any declared constructors"
+  ],
+  "a": 1,
+  "e": "Declaring any constructor suppresses the implicit default constructor.",
+  "m": "1.5"
+ },
+ {
+  "q": "Which approach efficiently checks whether two strings are anagrams?",
+  "o": [
+   "Compare their first and last characters",
+   "Compare their lengths only",
+   "Compare character frequency counts",
+   "Binary search one string in the other"
+  ],
+  "a": 2,
+  "e": "Anagrams have identical character frequencies; counting is O(n).",
+  "m": "1.4"
+ },
+ {
+  "q": "Per the Böhm–Jacopini theorem, any algorithm can be expressed using only:",
+  "o": [
+   "Sequence, recursion and goto",
+   "Iteration, exceptions and classes",
+   "Sequence, selection and iteration",
+   "Selection, goto and functions"
+  ],
+  "a": 2,
+  "e": "Structured programming rests on these three control structures; goto is not needed.",
+  "m": "1.2"
+ },
+ {
+  "q": "By Cayley's formula, how many distinct spanning trees does the complete graph K₄ have?",
+  "o": [
+   "16",
+   "64",
+   "12",
+   "4"
+  ],
+  "a": 0,
+  "e": "K_n has n^(n−2) spanning trees: 4² = 16.",
+  "m": "1.9"
+ },
+ {
+  "q": "The maximum number of nodes in a binary tree of height 3 (height counted in edges, single node = height 0) is:",
+  "o": [
+   "7",
+   "8",
+   "15",
+   "16"
+  ],
+  "a": 2,
+  "e": "Maximum = 2^(h+1) − 1 = 2^4 − 1 = 15.",
+  "m": "1.8"
+ },
+ {
+  "q": "In C, what happens with the statement if (x = 0) { ... } ?",
+  "o": [
+   "x is unchanged and the body always runs",
+   "x is compared with 0 and the body runs when x is 0",
+   "x is assigned 0 and the body never executes",
+   "A compile-time error always occurs"
+  ],
+  "a": 2,
+  "e": "= is assignment; the expression's value is 0 (false), so the body is skipped and x is overwritten.",
+  "m": "1.2"
+ },
+ {
+  "q": "How many structurally different binary trees can be formed with 3 nodes?",
+  "o": [
+   "6",
+   "8",
+   "5",
+   "3"
+  ],
+  "a": 2,
+  "e": "The count is the Catalan number C₃ = 5.",
+  "m": "1.8"
+ },
+ {
+  "q": "What is the maximum number of edges in a simple directed graph with n vertices (no self-loops)?",
+  "o": [
+   "n(n − 1)/2",
+   "2n",
+   "n²/2",
+   "n(n − 1)"
+  ],
+  "a": 3,
+  "e": "Each ordered pair (u, v) with u ≠ v can be an edge.",
+  "m": "1.9"
+ },
+ {
+  "q": "Accessing the k-th element of a singly linked list requires:",
+  "o": [
+   "O(1) using the tail pointer",
+   "O(k) traversal from the head, O(n) in the worst case",
+   "O(log n) binary search",
+   "O(1) direct indexing"
+  ],
+  "a": 1,
+  "e": "Nodes are not contiguous, so you must follow links one by one.",
+  "m": "1.7"
+ },
+ {
+  "q": "A node of a doubly linked list contains:",
+  "o": [
+   "Data, a pointer to the previous node and a pointer to the next node",
+   "Data and one pointer to the next node",
+   "Data and a pointer to the head node",
+   "Only two pointers and no data"
+  ],
+  "a": 0,
+  "e": "The prev pointer enables backward traversal.",
+  "m": "1.7"
+ },
+ {
+  "q": "A GUI program whose code runs mainly in response to button clicks and key presses follows which paradigm?",
+  "o": [
+   "Logic",
+   "Declarative",
+   "Batch procedural",
+   "Event-driven"
+  ],
+  "a": 3,
+  "e": "Event-driven programs register handlers that run when events (clicks, messages) occur.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which statement comparing recursion and iteration is generally TRUE?",
+  "o": [
+   "Recursion uses extra memory for call frames, while a loop usually uses constant extra space",
+   "Recursion is always faster than iteration",
+   "Iteration can cause stack overflow while recursion cannot",
+   "Some recursive algorithms cannot be written iteratively"
+  ],
+  "a": 0,
+  "e": "Any recursion can be converted to iteration (with an explicit stack if needed); recursion has call overhead.",
+  "m": "1.6"
+ },
+ {
+  "q": "A function prototype in C mainly tells the compiler:",
+  "o": [
+   "The complete body of the function",
+   "Where the function is stored in memory",
+   "The function's name, return type and parameter types before it is used",
+   "How many times the function will be called"
+  ],
+  "a": 2,
+  "e": "Prototypes allow type checking of calls that appear before the definition.",
+  "m": "1.3"
+ },
+ {
+  "q": "Postorder traversal of an expression tree gives the expression in:",
+  "o": [
+   "Infix notation",
+   "Level-order notation",
+   "Postfix notation",
+   "Prefix notation"
+  ],
+  "a": 2,
+  "e": "Operators come after their operands, as in postfix.",
+  "m": "1.8"
+ },
+ {
+  "q": "The Singleton design pattern ensures that:",
+  "o": [
+   "A class has exactly one method",
+   "A class can create objects of any subclass on request",
+   "Objects are cloned instead of constructed",
+   "A class has only one instance and provides a global access point to it"
+  ],
+  "a": 3,
+  "e": "Singleton is a creational pattern for single-instance resources.",
+  "m": "1.10"
+ },
+ {
+  "q": "A stack defined only by push, pop, peek and isEmpty, without saying whether it uses an array or linked list, is an example of:",
+  "o": [
+   "An abstract data type",
+   "A hash function",
+   "A sorting algorithm",
+   "A primitive data type"
+  ],
+  "a": 0,
+  "e": "The definition gives behaviour only, which is what makes it an ADT.",
+  "m": "1.6"
+ },
+ {
+  "q": "What is printed?<pre>int x = 5;\nif (x &gt; 3)\n    if (x &gt; 10) printf(\"A\");\nelse printf(\"B\");</pre>",
+  "o": [
+   "AB",
+   "B",
+   "Nothing",
+   "A"
+  ],
+  "a": 1,
+  "e": "The else belongs to the inner if (x &gt; 10); since that is false and the outer is true, B is printed.",
+  "m": "1.2"
+ },
+ {
+  "q": "Evaluate the postfix expression: 5 3 - 2 *",
+  "o": [
+   "-4",
+   "4",
+   "13",
+   "7"
+  ],
+  "a": 1,
+  "e": "5 − 3 = 2 (first popped is right operand), then 2 × 2 = 4.",
+  "m": "1.7"
+ },
+ {
+  "q": "How many times is the statement inside executed?<pre>for (i = 0; i &lt; 4; i++)\n    for (j = 0; j &lt; 3; j++)\n        printf(\"*\");</pre>",
+  "o": [
+   "7",
+   "16",
+   "9",
+   "12"
+  ],
+  "a": 3,
+  "e": "Independent nested loops run outer × inner = 4 × 3 = 12 times.",
+  "m": "1.2"
+ },
+ {
+  "q": "Why does a lazily initialised Singleton need care in multithreaded programs?",
+  "o": [
+   "Two threads may simultaneously see the instance as null and create two objects",
+   "Garbage collection deletes the instance immediately",
+   "The constructor becomes public under threads",
+   "Threads cannot call static methods"
+  ],
+  "a": 0,
+  "e": "Synchronisation, double-checked locking or eager initialisation prevents duplicate instances.",
+  "m": "1.10"
+ },
+ {
+  "q": "To delete node curr whose predecessor is prev in a singly linked list, you set:",
+  "o": [
+   "prev = curr-&gt;next",
+   "prev-&gt;next = curr-&gt;next",
+   "curr-&gt;next = NULL only",
+   "curr-&gt;next = prev"
+  ],
+  "a": 1,
+  "e": "Bypassing curr unlinks it; then its memory can be freed.",
+  "m": "1.7"
+ },
+ {
+  "q": "A deque (double-ended queue) allows:",
+  "o": [
+   "Insertion only in sorted order",
+   "Access only to the maximum element",
+   "Insertion and deletion at both ends",
+   "Insertion only at the rear and deletion only at the front"
+  ],
+  "a": 2,
+  "e": "Deques generalise both stacks and queues.",
+  "m": "1.7"
+ },
+ {
+  "q": "Which traversal algorithm uses a queue?",
+  "o": [
+   "Binary search",
+   "Inorder traversal using recursion",
+   "Depth-first search",
+   "Breadth-first search"
+  ],
+  "a": 3,
+  "e": "BFS processes vertices level by level using a FIFO queue.",
+  "m": "1.7"
+ },
+ {
+  "q": "Which statement about constructors is TRUE?",
+  "o": [
+   "A constructor must return void",
+   "A class can have only one constructor",
+   "A constructor has the same name as the class and no return type",
+   "Constructors are inherited and can be overridden"
+  ],
+  "a": 2,
+  "e": "Constructors may be overloaded but are not inherited or overridden.",
+  "m": "1.5"
+ },
+ {
+  "q": "Taking the root at level 0, the maximum number of nodes at level 4 of a binary tree is:",
+  "o": [
+   "31",
+   "15",
+   "8",
+   "16"
+  ],
+  "a": 3,
+  "e": "Level i can have at most 2^i nodes: 2^4 = 16.",
+  "m": "1.8"
+ },
+ {
+  "q": "With prefix array P where P[0] = 0 and P[i] = A[0] + … + A[i−1], the sum A[l] + … + A[r] equals:",
+  "o": [
+   "P[r] − P[l]",
+   "P[r+1] − P[l]",
+   "P[r] + P[l]",
+   "P[r+1] − P[l+1]"
+  ],
+  "a": 1,
+  "e": "P[r+1] holds the sum up to index r; subtracting P[l] removes elements before l.",
+  "m": "1.4"
+ },
+ {
+  "q": "What does p(2, 5) return?<pre>int p(int b, int e) { return e == 0 ? 1 : b * p(b, e - 1); }</pre>",
+  "o": [
+   "10",
+   "25",
+   "32",
+   "64"
+  ],
+  "a": 2,
+  "e": "p computes b^e = 2^5 = 32.",
+  "m": "1.6"
+ },
+ {
+  "q": "Which problem is classically solved with dynamic programming rather than a greedy method?",
+  "o": [
+   "Fractional knapsack",
+   "0/1 knapsack",
+   "Kruskal's minimum spanning tree",
+   "Selecting the largest coin repeatedly in Indian currency"
+  ],
+  "a": 1,
+  "e": "Items cannot be split in 0/1 knapsack, so a greedy choice can fail; DP explores the capacity table.",
+  "m": "1.10"
+ },
+ {
+  "q": "The Java compiler (javac) converts .java source files into:",
+  "o": [
+   "Assembly language source",
+   "Bytecode (.class files) executed by the JVM",
+   "Python bytecode (.pyc)",
+   "Native machine code for the host CPU"
+  ],
+  "a": 1,
+  "e": "javac produces platform-independent bytecode which the Java Virtual Machine interprets or JIT-compiles.",
+  "m": "1.1"
+ },
+ {
+  "q": "Insert 15 into the min-heap [10, 20, 30, 40, 50] (array form). What is the resulting array?",
+  "o": [
+   "[10, 20, 15, 40, 50, 30]",
+   "[10, 15, 30, 40, 50, 20]",
+   "[10, 20, 30, 40, 50, 15]",
+   "[15, 10, 20, 30, 40, 50]"
+  ],
+  "a": 0,
+  "e": "15 goes to index 5; its parent (index 2) is 30 &gt; 15, so they swap; parent 10 &lt; 15 stops.",
+  "m": "1.8"
+ },
+ {
+  "q": "What does this Python code print?<pre>for i in range(2, 10, 3):\n    print(i, end=\" \")</pre>",
+  "o": [
+   "2 4 6 8",
+   "2 5 8",
+   "3 6 9",
+   "2 5 8 11"
+  ],
+  "a": 1,
+  "e": "range(start, stop, step) excludes stop: 2, 5, 8.",
+  "m": "1.2"
+ },
+ {
+  "q": "Class C extends B, and B extends A. This is:",
+  "o": [
+   "Multilevel inheritance",
+   "Hybrid inheritance",
+   "Multiple inheritance",
+   "Hierarchical inheritance"
+  ],
+  "a": 0,
+  "e": "A chain of single inheritances is multilevel; multiple inheritance means one class with several direct parents.",
+  "m": "1.5"
+ },
+ {
+  "q": "Which statement is TRUE about code written immediately after a return statement in the same block?",
+  "o": [
+   "It executes before the return",
+   "It executes after the function returns",
+   "It executes only if the return value is 0",
+   "It is unreachable and never executes"
+  ],
+  "a": 3,
+  "e": "Control leaves the function at return, so following statements in that block are dead code.",
+  "m": "1.2"
+ },
+ {
+  "q": "What is printed?<pre>for (i = 1; i &lt;= 5; i++) {\n    if (i == 3) continue;\n    printf(\"%d\", i);\n}</pre>",
+  "o": [
+   "12",
+   "12345",
+   "1245",
+   "345"
+  ],
+  "a": 2,
+  "e": "continue skips only the printf for i = 3; the loop then proceeds with 4 and 5.",
+  "m": "1.2"
+ },
+ {
+  "q": "An interpreter differs from a compiler mainly because it:",
+  "o": [
+   "Produces a separate executable file before running",
+   "Converts assembly language into machine code",
+   "Translates and executes the program one statement at a time",
+   "Combines object files into one program"
+  ],
+  "a": 2,
+  "e": "Interpreters execute line by line and stop at the first error; they do not produce a standalone executable.",
+  "m": "1.1"
+ },
+ {
+  "q": "Why does Java not allow a class to extend more than one class?",
+  "o": [
+   "Because interfaces are slower than classes",
+   "Because Java has no inheritance",
+   "To avoid ambiguity such as the diamond problem",
+   "Because constructors cannot be inherited"
+  ],
+  "a": 2,
+  "e": "Multiple class inheritance can create ambiguous member resolution; Java uses multiple interfaces instead.",
+  "m": "1.5"
+ },
+ {
+  "q": "In a min-heap:",
+  "o": [
+   "The left child is always smaller than the right child",
+   "Inorder traversal gives sorted order",
+   "Every parent is less than or equal to its children, so the root is the minimum",
+   "Every leaf is smaller than the root"
+  ],
+  "a": 2,
+  "e": "The heap property relates only parent and child, not siblings.",
+  "m": "1.8"
+ },
+ {
+  "q": "A DAG has edges A→B, A→C, B→D and C→D. Which is a valid topological order?",
+  "o": [
+   "A D B C",
+   "B A C D",
+   "A C B D",
+   "D C B A"
+  ],
+  "a": 2,
+  "e": "A must come first and D last; B and C may appear in either order between them.",
+  "m": "1.9"
+ },
+ {
+  "q": "For the division method h(k) = k mod m, a good choice of m is:",
+  "o": [
+   "A power of 2",
+   "A power of 10",
+   "Any even number",
+   "A prime number not close to a power of 2"
+  ],
+  "a": 3,
+  "e": "Prime table sizes spread keys more evenly.",
+  "m": "1.10"
+ },
+ {
+  "q": "Which pair of traversals is NOT, in general, sufficient to construct a unique binary tree?",
+  "o": [
+   "Inorder and preorder",
+   "Inorder and postorder",
+   "Inorder and level order",
+   "Preorder and postorder"
+  ],
+  "a": 3,
+  "e": "Without inorder you cannot tell whether a single child is a left or right child.",
+  "m": "1.8"
+ },
+ {
+  "q": "What is the time complexity of this code?<pre>for (i = n; i &gt; 0; i = i / 2)\n    for (j = 0; j &lt; i; j++)\n        count++;</pre>",
+  "o": [
+   "O(n²)",
+   "O(n)",
+   "O(n log n)",
+   "O(log n)"
+  ],
+  "a": 1,
+  "e": "Total work n + n/2 + n/4 + … &lt; 2n.",
+  "m": "1.10"
+ },
+ {
+  "q": "Showing only essential features of an object while hiding implementation complexity is:",
+  "o": [
+   "Encapsulation",
+   "Inheritance",
+   "Aggregation",
+   "Abstraction"
+  ],
+  "a": 3,
+  "e": "Abstraction focuses on what an object does, not how.",
+  "m": "1.5"
+ },
+ {
+  "q": "How many stars are printed?<pre>for (i = 1; i &lt;= 3; i++)\n    for (j = 1; j &lt;= i; j++)\n        printf(\"*\");</pre>",
+  "o": [
+   "9",
+   "3",
+   "4",
+   "6"
+  ],
+  "a": 3,
+  "e": "Row i prints i stars: 1 + 2 + 3 = 6.",
+  "m": "1.2"
+ },
+ {
+  "q": "What is the worst-case time complexity of binary search on n elements?",
+  "o": [
+   "O(n)",
+   "O(n log n)",
+   "O(1)",
+   "O(log n)"
+  ],
+  "a": 3,
+  "e": "The search range halves at every step.",
+  "m": "1.10"
+ },
+ {
+  "q": "Adjacency lists: A: [B, C], B: [D], C: [D], D: []. Starting at A and visiting neighbours in listed order, what is the DFS order?",
+  "o": [
+   "A B D C",
+   "A C D B",
+   "A B C D",
+   "A D B C"
+  ],
+  "a": 0,
+  "e": "From A go to B, then deep to D; backtrack to A and visit C (D already visited).",
+  "m": "1.9"
+ },
+ {
+  "q": "A recursive function calls itself once with n/2 until n reaches 1. Its recursion depth is:",
+  "o": [
+   "O(n²)",
+   "O(log n)",
+   "O(1)",
+   "O(n)"
+  ],
+  "a": 1,
+  "e": "Halving n each call gives about log₂ n levels.",
+  "m": "1.6"
+ },
+ {
+  "q": "Which statement about parameters and arguments is correct?",
+  "o": [
+   "Parameters appear in the function definition; arguments are the values passed in the call",
+   "Arguments appear in the definition; parameters are passed in the call",
+   "They are two names for the return value",
+   "Parameters exist only in recursive functions"
+  ],
+  "a": 0,
+  "e": "Formal parameters are declared in the definition; actual arguments are supplied at the call site.",
+  "m": "1.3"
+ }
+]

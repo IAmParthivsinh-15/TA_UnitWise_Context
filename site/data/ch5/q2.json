@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Buying one licence and installing it on many office computers is a form of piracy called:",
+  "o": [
+   "Counterfeiting",
+   "Softlifting",
+   "Hard-disk loading",
+   "Phishing"
+  ],
+  "a": 1,
+  "e": "Softlifting is installing a single-user licence on multiple machines.",
+  "m": "5.1"
+ },
+ {
+  "q": "Freedom 3 of free software is the freedom to:",
+  "o": [
+   "Run the program for any purpose you wish",
+   "Study how the program works internally",
+   "Distribute copies of your modified versions",
+   "Sell the copyright of the original program"
+  ],
+  "a": 2,
+  "e": "Freedom 3 lets you share your modified versions.",
+  "m": "5.2"
+ },
+ {
+  "q": "What happens to GPL rights if a licensee violates the GPLv3 terms but corrects the violation within 30 days of first notice (first offence)?",
+  "o": [
+   "Rights are lost permanently",
+   "The licensee must pay a fixed fine",
+   "The code becomes public domain",
+   "Rights are reinstated"
+  ],
+  "a": 3,
+  "e": "GPLv3 Section 8 offers a cure period and reinstatement.",
+  "m": "5.2"
+ },
+ {
+  "q": "Entitlement records in licence management show:",
+  "o": [
+   "Daily attendance of employees using the software",
+   "Hardware serial numbers only, without any software data",
+   "Which software is currently installed on each computer",
+   "Licences the organisation purchased and the rights they grant"
+  ],
+  "a": 3,
+  "e": "Entitlements = purchased rights; compared against deployments.",
+  "m": "5.3"
+ },
+ {
+  "q": "A per-device licence is most suitable when:",
+  "o": [
+   "The software runs only in the vendor's cloud",
+   "One person uses many different devices daily",
+   "Many shift workers share the same computer",
+   "The software is released into the public domain"
+  ],
+  "a": 2,
+  "e": "Per-device licensing covers any user on that machine.",
+  "m": "5.3"
+ },
+ {
+  "q": "The maximum disk size supported by MBR partitioning with 512-byte sectors is:",
+  "o": [
+   "32 GB",
+   "9.4 ZB",
+   "2 TB",
+   "128 GB"
+  ],
+  "a": 2,
+  "e": "MBR uses 32-bit sector addresses: 2^32 x 512 bytes = 2 TiB.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which relationship is always true for a single incident?",
+  "o": [
+   "Response time is always measured in months or years",
+   "Response and resolution times are always exactly equal",
+   "Response time is less than or equal to resolution time",
+   "Resolution time is always less than response time"
+  ],
+  "a": 2,
+  "e": "You must respond before you can resolve.",
+  "m": "5.4"
+ },
+ {
+  "q": "An AMC is usually taken:",
+  "o": [
+   "Before purchasing hardware, to decide which model to buy",
+   "Instead of buying hardware, as a rental arrangement",
+   "After the warranty period ends, to keep equipment maintained",
+   "Only for software licences, never for computer hardware"
+  ],
+  "a": 2,
+  "e": "AMCs typically start when warranty expires.",
+  "m": "5.4"
+ },
+ {
+  "q": "The boot signature at the end of a valid MBR is:",
+  "o": [
+   "0x55AA",
+   "0xEFI1",
+   "0xFFFF",
+   "0x0000"
+  ],
+  "a": 0,
+  "e": "The last two bytes of the MBR are 0x55 0xAA.",
+  "m": "5.5"
+ },
+ {
+  "q": "Updating the firmware of a motherboard is commonly called:",
+  "o": [
+   "Formatting the disk",
+   "Flashing the BIOS/UEFI",
+   "Defragmenting the drive",
+   "Partitioning the disk"
+  ],
+  "a": 1,
+  "e": "Writing new firmware to flash memory is \"flashing\".",
+  "m": "5.5"
+ },
+ {
+  "q": "Scheduled cleaning, inspection and checks done periodically to prevent failure are called:",
+  "o": [
+   "Preventive maintenance",
+   "Emergency maintenance",
+   "Corrective maintenance",
+   "Breakdown maintenance"
+  ],
+  "a": 0,
+  "e": "Preventive maintenance is planned to avoid failures.",
+  "m": "5.4"
+ },
+ {
+  "q": "GPT improves reliability over MBR because:",
+  "o": [
+   "It requires no firmware at all to read the partition table",
+   "It stores the partition data inside the CMOS memory chip",
+   "It keeps a backup header at the disk end and uses CRC checks",
+   "It allows only 4 partitions, which reduces table corruption"
+  ],
+  "a": 2,
+  "e": "Redundant headers and CRC32 help detect and recover corruption.",
+  "m": "5.5"
+ },
+ {
+  "q": "Which licence metric would be most cost-effective for software used occasionally by many staff, but rarely by more than a few at once?",
+  "o": [
+   "Named-user licence for everyone",
+   "Per-core licence",
+   "OEM licence",
+   "Concurrent licence"
+  ],
+  "a": 3,
+  "e": "Concurrent licensing matches peak simultaneous usage.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which statement is TRUE?",
+  "o": [
+   "All open-source software must be distributed free of charge",
+   "All freeware is open source and can be modified freely",
+   "Shareware gives its full source code to every registered user",
+   "Free of charge does not necessarily mean open source"
+  ],
+  "a": 3,
+  "e": "Price and source availability are independent; freeware can be closed source and open-source software can be sold.",
+  "m": "5.1"
+ },
+ {
+  "q": "In the FSF phrase \"free as in freedom, not free as in beer\", the word free refers to:",
+  "o": [
+   "The user's liberty to run, study, change and share the software",
+   "The price of the software being zero for every user",
+   "Freedom from viruses and malware in downloaded copies",
+   "Freedom from copyright law and all licence conditions"
+  ],
+  "a": 0,
+  "e": "Free software focuses on user freedoms, not on price.",
+  "m": "5.1"
+ },
+ {
+  "q": "Under a subscription licence, if the organisation stops paying:",
+  "o": [
+   "The software continues to receive updates free",
+   "Access to the software ends",
+   "The software converts to a perpetual licence",
+   "The source code is released to the user"
+  ],
+  "a": 1,
+  "e": "Subscription rights exist only while the subscription is paid.",
+  "m": "5.1"
+ },
+ {
+  "q": "In UEFI Secure Boot, the top-level key that establishes trust between the platform owner and firmware is the:",
+  "o": [
+   "Client Access Licence (CAL)",
+   "Forbidden database (dbx)",
+   "Platform Key (PK)",
+   "Windows Product Key"
+  ],
+  "a": 2,
+  "e": "PK is the root of the Secure Boot key hierarchy.",
+  "m": "5.5"
+ },
+ {
+  "q": "The BIOS setup utility on most PCs is opened at startup by pressing:",
+  "o": [
+   "Windows + L or Windows + D",
+   "Ctrl+C or Ctrl+V together",
+   "Alt+F4 or Alt+Tab together",
+   "Del, F2 or F10 (vendor-specific)"
+  ],
+  "a": 3,
+  "e": "Common setup keys are Del, F2, F10, depending on the vendor.",
+  "m": "5.5"
+ },
+ {
+  "q": "AMC stands for:",
+  "o": [
+   "Asset Management Certificate",
+   "Advanced Memory Controller",
+   "Annual Maintenance Contract",
+   "Automatic Machine Check"
+  ],
+  "a": 2,
+  "e": "AMC = Annual Maintenance Contract.",
+  "m": "5.4"
+ },
+ {
+  "q": "A laptop under warranty stops working because of a faulty RAM module (manufacturing defect). The vendor should:",
+  "o": [
+   "Ask the user to buy an AMC before repairing",
+   "Charge for both spare parts and labour",
+   "Refuse, because RAM is treated as a consumable",
+   "Repair or replace the RAM free of cost"
+  ],
+  "a": 3,
+  "e": "Manufacturing defects within warranty are fixed free.",
+  "m": "5.4"
+ },
+ {
+  "q": "Uptime is calculated as:",
+  "o": [
+   "MTTR / MTBF x 100 for the period",
+   "(Total time - Downtime) / Total time x 100",
+   "Response time / Resolution time x 100",
+   "Downtime / Total time x 100"
+  ],
+  "a": 1,
+  "e": "Uptime % is the fraction of time service was available.",
+  "m": "5.4"
+ },
+ {
+  "q": "MIT License is classified as a:",
+  "o": [
+   "Proprietary licence",
+   "Strong copyleft licence",
+   "Weak copyleft licence",
+   "Permissive licence"
+  ],
+  "a": 3,
+  "e": "MIT imposes minimal conditions, so it is permissive.",
+  "m": "5.2"
+ },
+ {
+  "q": "The size of the Master Boot Record sector is:",
+  "o": [
+   "1 MB (1,024 KB)",
+   "4 KB (4,096 bytes)",
+   "64 bytes",
+   "512 bytes"
+  ],
+  "a": 3,
+  "e": "The classic MBR is one 512-byte sector.",
+  "m": "5.5"
+ },
+ {
+  "q": "A proprietary application dynamically links to an LGPL library. Generally:",
+  "o": [
+   "The LGPL library itself becomes proprietary code",
+   "The whole application must be relicensed under the GPL",
+   "Allowed without open-sourcing the application, subject to LGPL terms",
+   "It is completely prohibited by the LGPL in all cases"
+  ],
+  "a": 2,
+  "e": "LGPL lets non-free programs link to the library.",
+  "m": "5.2"
+ },
+ {
+  "q": "GPT stands for:",
+  "o": [
+   "Global Primary Table",
+   "Graphical Partition Tool",
+   "General Partition Table",
+   "GUID Partition Table"
+  ],
+  "a": 3,
+  "e": "GPT = GUID (Globally Unique Identifier) Partition Table.",
+  "m": "5.5"
+ },
+ {
+  "q": "Why is Apache 2.0 considered incompatible with GPLv2-only?",
+  "o": [
+   "GPLv2 forbids all software that is covered by any patents",
+   "Apache 2.0 is a proprietary licence that forbids sharing code",
+   "Apache's patent termination terms are extra restrictions under GPLv2",
+   "Apache 2.0 forbids any commercial use of the licensed software"
+  ],
+  "a": 2,
+  "e": "GPLv2 forbids additional restrictions; Apache's patent terms count as such.",
+  "m": "5.2"
+ },
+ {
+  "q": "Under Section 3(k) of the Indian Patents Act, 1970, which of the following is NOT patentable?",
+  "o": [
+   "A new mechanical device for farming",
+   "A computer programme per se",
+   "A new chemical process for making drugs",
+   "A new medical device for diagnosis"
+  ],
+  "a": 1,
+  "e": "Section 3(k) excludes mathematical/business methods and computer programmes per se.",
+  "m": "5.1"
+ },
+ {
+  "q": "Which of these is a weak copyleft licence?",
+  "o": [
+   "GNU GPL",
+   "GNU LGPL",
+   "MIT License",
+   "Apache License 2.0"
+  ],
+  "a": 1,
+  "e": "LGPL applies copyleft to the library but allows linking from other licences.",
+  "m": "5.2"
+ },
+ {
+  "q": "UEFI originated from Intel's EFI and is now maintained by the:",
+  "o": [
+   "Open Source Initiative",
+   "Apache Software Foundation",
+   "Free Software Foundation",
+   "UEFI Forum"
+  ],
+  "a": 3,
+  "e": "The UEFI Forum (industry consortium) maintains the specification.",
+  "m": "5.5"
+ },
+ {
+  "q": "In a perpetual licence model, the annual \"maintenance\" or \"support\" fee usually provides:",
+  "o": [
+   "Updates/new versions and technical support",
+   "The right to continue using the software at all",
+   "Unlimited extra installations",
+   "Ownership of the copyright"
+  ],
+  "a": 0,
+  "e": "Usage is perpetual; the optional annual fee buys updates and support.",
+  "m": "5.1"
+ },
+ {
+  "q": "Degaussing is NOT an effective sanitisation method for:",
+  "o": [
+   "Magnetic backup tapes",
+   "Magnetic floppy disks",
+   "Magnetic hard disk drives",
+   "Solid-state drives (SSDs)"
+  ],
+  "a": 3,
+  "e": "SSDs store data in flash cells, unaffected by magnetic fields.",
+  "m": "5.5"
+ },
+ {
+  "q": "An EULA clause stating the publisher is not responsible for data loss beyond the price paid is a:",
+  "o": [
+   "Limitation of liability clause",
+   "Patent retaliation clause",
+   "Grant of licence clause",
+   "Attribution and notice clause"
+  ],
+  "a": 0,
+  "e": "Limitation of liability caps or excludes the vendor's responsibility for damages.",
+  "m": "5.1"
+ },
+ {
+  "q": "An SLA-based contract states a penalty of 1% of the quarterly fee for every 4 hours of delay beyond resolution time. This clause is a:",
+  "o": [
+   "Shrinkwrap acceptance clause",
+   "Penalty / service credit clause",
+   "Copyleft reciprocity clause",
+   "Warranty disclaimer clause"
+  ],
+  "a": 1,
+  "e": "It compensates the customer for missed service levels.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which tool helps automatically discover installed software across all computers for licence management?",
+  "o": [
+   "Screen saver policy set by group policy",
+   "Software inventory/asset management tool",
+   "Disk defragmenter run on the server",
+   "BIOS setup utility on each computer"
+  ],
+  "a": 1,
+  "e": "Discovery/inventory tools feed SAM processes.",
+  "m": "5.3"
+ },
+ {
+  "q": "Who normally holds the copyright of a commercial software product?",
+  "o": [
+   "The end user who bought a licensed copy",
+   "The retailer or dealer who sold the copy",
+   "The government of the country where it is sold",
+   "The publisher or author who created it"
+  ],
+  "a": 3,
+  "e": "Copyright vests in the author/publisher; customers only receive usage rights.",
+  "m": "5.1"
+ },
+ {
+  "q": "Which of the following is a requirement common to GPL, MIT and Apache 2.0?",
+  "o": [
+   "Include a NOTICE file in every copy",
+   "Preserve copyright and licence notices",
+   "Release source code of all modifications",
+   "Provide installation information for devices"
+  ],
+  "a": 1,
+  "e": "All three require keeping copyright/licence notices.",
+  "m": "5.2"
+ },
+ {
+  "q": "Why does a GPT disk contain a \"protective MBR\" in sector 0?",
+  "o": [
+   "To make legacy BIOS boot faster than UEFI does",
+   "To stop MBR-only tools from treating the disk as empty",
+   "To store the BIOS administrator password securely",
+   "To hold the CMOS settings when the battery fails"
+  ],
+  "a": 1,
+  "e": "The protective MBR marks the whole disk as in use for legacy tools.",
+  "m": "5.5"
+ },
+ {
+  "q": "The MBR is located in:",
+  "o": [
+   "The first sector (sector 0) of the disk",
+   "The EFI System Partition of the disk",
+   "The CMOS chip on the motherboard",
+   "The last sector at the end of the disk"
+  ],
+  "a": 0,
+  "e": "MBR occupies LBA 0.",
+  "m": "5.5"
+ },
+ {
+  "q": "Shareware that repeatedly shows reminder screens asking the user to register is often called:",
+  "o": [
+   "Firmware",
+   "Middleware",
+   "Nagware",
+   "Copyleft"
+  ],
+  "a": 2,
+  "e": "Nagware displays repeated nag screens urging payment or registration.",
+  "m": "5.1"
+ },
+ {
+  "q": "AMC charges are commonly calculated as:",
+  "o": [
+   "A share of the office's electricity bills",
+   "The same price as the original warranty",
+   "A percentage of the equipment's value per year",
+   "A fixed fee charged per key on the keyboard"
+  ],
+  "a": 2,
+  "e": "AMC rates are usually a percentage of equipment cost.",
+  "m": "5.4"
+ },
+ {
+  "q": "Knowingly using an infringing (pirated) copy of a computer program on a computer in India is an offence under:",
+  "o": [
+   "Section 3(k) of the Patents Act, 1970",
+   "Article 21 of the Constitution",
+   "Section 29 of the Trade Marks Act, 1999",
+   "Section 63B of the Copyright Act, 1957"
+  ],
+  "a": 3,
+  "e": "Section 63B penalises knowing use of an infringing copy of a computer program.",
+  "m": "5.1"
+ },
+ {
+  "q": "Windows 11 official system requirements include:",
+  "o": [
+   "UEFI firmware with Secure Boot capability and TPM 2.0",
+   "TPM 1.0 chip with legacy BIOS and Secure Boot disabled",
+   "No firmware requirement, as any PC with 4 GB RAM works",
+   "Legacy BIOS firmware with an MBR-partitioned system disk"
+  ],
+  "a": 0,
+  "e": "Microsoft requires UEFI, Secure Boot capable, and TPM 2.0.",
+  "m": "5.5"
+ },
+ {
+  "q": "An EULA clause specifying the courts and laws of a particular state or country for disputes is the:",
+  "o": [
+   "Warranty and support clause",
+   "Attribution and notice clause",
+   "Termination for convenience by either party clause",
+   "Governing law / jurisdiction clause"
+  ],
+  "a": 3,
+  "e": "Governing law clauses fix which legal system applies to disputes.",
+  "m": "5.1"
+ },
+ {
+  "q": "Which statement correctly differentiates permissive and copyleft licences?",
+  "o": [
+   "Permissive requires source release; copyleft does not require source",
+   "Permissive forbids commercial use; copyleft allows commercial use freely",
+   "They are identical; both allow closing the source of derivatives",
+   "Permissive allows any licence for derivatives; copyleft requires the same"
+  ],
+  "a": 3,
+  "e": "That is the core distinction.",
+  "m": "5.2"
+ },
+ {
+  "q": "Which Indian law (2023) governs processing of digital personal data that may be stored in SaaS applications?",
+  "o": [
+   "Digital Personal Data Protection Act, 2023",
+   "Copyright (Amendment) Act, 2012",
+   "Indian Telegraph Act, 1885",
+   "Information Technology (Amendment) Act, 2008"
+  ],
+  "a": 0,
+  "e": "The DPDP Act, 2023 regulates digital personal data.",
+  "m": "5.3"
+ },
+ {
+  "q": "Software on which the creator has given up all copyright, allowing anyone to use it for any purpose, is:",
+  "o": [
+   "Freeware with a licence",
+   "Proprietary software",
+   "Shareware for evaluation",
+   "Public domain software"
+  ],
+  "a": 3,
+  "e": "Public domain software carries no copyright restrictions at all.",
+  "m": "5.1"
+ },
+ {
+  "q": "In the cloud shared responsibility model for SaaS, the customer is usually responsible for:",
+  "o": [
+   "Managing its users, access rights and its own data",
+   "Physical security of the provider's data centre buildings",
+   "Maintaining the provider's power supply and cooling",
+   "Patching the operating systems of the provider's servers"
+  ],
+  "a": 0,
+  "e": "Providers secure the platform; customers manage identities and data.",
+  "m": "5.3"
+ },
+ {
+  "q": "Does the Apache License 2.0 grant permission to use the licensor's trademarks?",
+  "o": [
+   "Yes, but only when the software is used commercially",
+   "No, trademark rights are not granted except to describe origin",
+   "Yes, full trademark rights are granted to every licensee",
+   "Only after paying a yearly trademark fee to the Apache foundation"
+  ],
+  "a": 1,
+  "e": "Section 6 explicitly withholds trademark rights.",
+  "m": "5.2"
+ },
+ {
+  "q": "In BIOS setup, the \"boot order\" or \"boot priority\" setting determines:",
+  "o": [
+   "The order in which desktop icons are arranged",
+   "The clock speed at which the CPU runs after startup",
+   "The screen resolution used by Windows after login",
+   "Which device the system tries first to load an OS from"
+  ],
+  "a": 3,
+  "e": "Boot order lists devices in the sequence the firmware searches.",
+  "m": "5.5"
+ },
+ {
+  "q": "Under the MIT License, if a user omits the copyright and permission notice while redistributing the code:",
+  "o": [
+   "The user breaches the only condition of the licence",
+   "The user gains the copyright of the original code",
+   "It is fully allowed because MIT has no conditions",
+   "The code automatically becomes licensed under GPL"
+  ],
+  "a": 0,
+  "e": "Keeping the notice is the MIT condition; omitting it is a breach.",
+  "m": "5.2"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In the hierarchical data model, records are organised as a:",
+  "o": [
+   "Set of unrelated tables",
+   "Collection of key-value pairs",
+   "Tree in which each child has exactly one parent",
+   "Graph in which a child can have many parents"
+  ],
+  "a": 2,
+  "e": "Hierarchical model = parent-child tree (e.g., IBM IMS).",
+  "m": "4.2"
+ },
+ {
+  "q": "For UNION to work, the two SELECT statements must have:",
+  "o": [
+   "The same number of rows returned by each SELECT statement",
+   "The same number of columns with compatible data types",
+   "Identical WHERE clauses",
+   "The same table names"
+  ],
+  "a": 1,
+  "e": "Set operations require union-compatible result sets.",
+  "m": "4.5"
+ },
+ {
+  "q": "In Oracle PL/SQL, cursors automatically created for single DML statements (with attributes like SQL%ROWCOUNT) are:",
+  "o": [
+   "Implicit cursors",
+   "Ref cursors only",
+   "Scrollable cursors",
+   "Explicit cursors"
+  ],
+  "a": 0,
+  "e": "Oracle creates implicit cursors for each DML/SELECT INTO.",
+  "m": "4.7"
+ },
+ {
+  "q": "A bitmap index is most suitable for:",
+  "o": [
+   "OLTP tables with heavy concurrent inserts",
+   "Low-cardinality columns such as gender in a data warehouse",
+   "Unique primary keys of OLTP tables with frequent concurrent updates",
+   "Free-text documents"
+  ],
+  "a": 1,
+  "e": "Bitmaps are compact for few distinct values but costly under concurrent writes.",
+  "m": "4.9"
+ },
+ {
+  "q": "In the wound-wait scheme, if an OLDER transaction requests a lock held by a YOUNGER one:",
+  "o": [
+   "The older one is restarted with a new timestamp",
+   "The older one dies",
+   "The younger transaction is rolled back (wounded)",
+   "Both wait forever"
+  ],
+  "a": 2,
+  "e": "Wound-wait is preemptive: older wounds younger.",
+  "m": "4.7"
+ },
+ {
+  "q": "Which characteristic is typical of an RDBMS rather than most NoSQL systems?",
+  "o": [
+   "No query language at all",
+   "Eventual consistency by default across all distributed replicas",
+   "Schema-less documents",
+   "Predefined schema with strong ACID transactions and joins"
+  ],
+  "a": 3,
+  "e": "RDBMS use fixed schemas, SQL joins and ACID transactions.",
+  "m": "4.2"
+ },
+ {
+  "q": "The number of attributes (columns) in a relation is its:",
+  "o": [
+   "Domain",
+   "Degree",
+   "Cardinality",
+   "Arity of rows"
+  ],
+  "a": 1,
+  "e": "Degree = number of columns; cardinality = number of rows.",
+  "m": "4.2"
+ },
+ {
+  "q": "How is a 1:N relationship between DEPARTMENT (1) and EMPLOYEE (N) usually implemented in relational tables?",
+  "o": [
+   "Merge both tables into one",
+   "Always create a junction table",
+   "Put DEPARTMENT's primary key as a foreign key in EMPLOYEE",
+   "Put EMPLOYEE's primary key as a foreign key in DEPARTMENT"
+  ],
+  "a": 2,
+  "e": "The FK goes on the 'many' side.",
+  "m": "4.3"
+ },
+ {
+  "q": "In a file-processing system, writing a new program for every new type of query reflects the problem of:",
+  "o": [
+   "Atomicity",
+   "Difficulty in accessing data",
+   "Normalisation",
+   "Data independence"
+  ],
+  "a": 1,
+  "e": "File systems lack a general query language, so each query needs new code.",
+  "m": "4.1"
+ },
+ {
+  "q": "In relational terminology, a row of a table is called a:",
+  "o": [
+   "Domain",
+   "Attribute",
+   "Tuple",
+   "Relation schema"
+  ],
+  "a": 2,
+  "e": "Row = tuple; column = attribute; table = relation.",
+  "m": "4.2"
+ },
+ {
+  "q": "'Age' calculated from 'DateOfBirth' is an example of a:",
+  "o": [
+   "Derived attribute",
+   "Composite attribute",
+   "Multivalued attribute",
+   "Key attribute"
+  ],
+  "a": 0,
+  "e": "Derived attributes are computed from other stored attributes (dashed ellipse).",
+  "m": "4.3"
+ },
+ {
+  "q": "If A → B and B → C hold, then A → C holds by Armstrong's rule of:",
+  "o": [
+   "Transitivity",
+   "Reflexivity",
+   "Augmentation",
+   "Decomposition"
+  ],
+  "a": 0,
+  "e": "Transitivity: A→B, B→C ⟹ A→C.",
+  "m": "4.4"
+ },
+ {
+  "q": "A relationship in which an entity set is related to itself (e.g., Employee manages Employee) is a:",
+  "o": [
+   "Weak relationship",
+   "Unary (recursive) relationship",
+   "Ternary (degree-three) relationship",
+   "Binary relationship"
+  ],
+  "a": 1,
+  "e": "Recursive relationships have degree 1 and use role names.",
+  "m": "4.3"
+ },
+ {
+  "q": "Any relation with exactly two attributes is always in:",
+  "o": [
+   "1NF only",
+   "BCNF",
+   "2NF only",
+   "3NF but never BCNF"
+  ],
+  "a": 1,
+  "e": "Any non-trivial FD in a 2-attribute relation has a single attribute determinant that is a key.",
+  "m": "4.4"
+ },
+ {
+  "q": "When a weak entity DEPENDENT (owner EMPLOYEE) is mapped to a table, its primary key is:",
+  "o": [
+   "Only the owner's primary key",
+   "Owner's primary key + the partial key",
+   "Only the partial key",
+   "A random surrogate always"
+  ],
+  "a": 1,
+  "e": "Weak entity's PK combines owner PK (as FK) with its discriminator.",
+  "m": "4.3"
+ },
+ {
+  "q": "A trigger that fires once for each row affected by an UPDATE is a:",
+  "o": [
+   "Logon trigger",
+   "Schema trigger",
+   "Statement-level trigger",
+   "Row-level trigger"
+  ],
+  "a": 3,
+  "e": "FOR EACH ROW makes it row-level.",
+  "m": "4.7"
+ },
+ {
+  "q": "Which function converts a value from one data type to another in standard SQL?",
+  "o": [
+   "ROUND",
+   "CONCAT",
+   "TRIM",
+   "CAST"
+  ],
+  "a": 3,
+  "e": "CAST(expr AS type) is the ANSI conversion function.",
+  "m": "4.6"
+ },
+ {
+  "q": "Query: SELECT * FROM A LEFT JOIN B ON A.id = B.aid WHERE B.status = 'X'. What is the effect of the WHERE condition?",
+  "o": [
+   "It becomes a cross join",
+   "All A rows are still kept, with NULL B columns for non-matches",
+   "It causes a syntax error",
+   "Unmatched A rows are removed, so it acts like an inner join"
+  ],
+  "a": 3,
+  "e": "NULL = 'X' is not true; put the filter in ON to preserve unmatched rows.",
+  "m": "4.6"
+ },
+ {
+  "q": "mysqldump and pg_dump, which produce SQL statements to recreate data, create:",
+  "o": [
+   "Hardware RAID mirrors",
+   "Logical backups",
+   "Physical block-level backups",
+   "Storage snapshots"
+  ],
+  "a": 1,
+  "e": "Logical backups export objects as SQL/data.",
+  "m": "4.9"
+ },
+ {
+  "q": "SQL is best described as a ____ language.",
+  "o": [
+   "Machine",
+   "Declarative",
+   "Object-oriented markup",
+   "Procedural assembly"
+  ],
+  "a": 1,
+  "e": "SQL specifies what data is needed, not how to retrieve it.",
+  "m": "4.5"
+ },
+ {
+  "q": "The EXISTS operator returns TRUE when:",
+  "o": [
+   "The subquery returns no rows",
+   "The subquery returns at least one row",
+   "The outer query returns no rows",
+   "The subquery returns exactly one NULL"
+  ],
+  "a": 1,
+  "e": "EXISTS checks only whether any row exists.",
+  "m": "4.5"
+ },
+ {
+  "q": "Strict two-phase locking holds which locks until the transaction commits or aborts?",
+  "o": [
+   "No locks",
+   "Only shared locks",
+   "All exclusive (write) locks",
+   "Only index locks"
+  ],
+  "a": 2,
+  "e": "Holding X locks until commit prevents cascading rollbacks.",
+  "m": "4.7"
+ },
+ {
+  "q": "A multivalued attribute such as 'PhoneNumbers' is shown in an ER diagram as a:",
+  "o": [
+   "Dashed ellipse",
+   "Double rectangle",
+   "Diamond",
+   "Double ellipse"
+  ],
+  "a": 3,
+  "e": "Double ellipse = multivalued; dashed ellipse = derived.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which application can MOST safely tolerate eventual consistency?",
+  "o": [
+   "Stock exchange order matching",
+   "Railway seat reservation",
+   "Counting likes on a social media post",
+   "Bank account balance transfer"
+  ],
+  "a": 2,
+  "e": "Slightly stale like counts are acceptable.",
+  "m": "4.8"
+ },
+ {
+  "q": "In MySQL versions before 8.0.16, a CHECK constraint in CREATE TABLE was:",
+  "o": [
+   "Enforced exactly like Oracle",
+   "Parsed but ignored (not enforced)",
+   "Converted into a trigger automatically",
+   "A syntax error"
+  ],
+  "a": 1,
+  "e": "MySQL began enforcing CHECK constraints from 8.0.16.",
+  "m": "4.4"
+ },
+ {
+  "q": "Deleting the last student of a course also removes the information that the course exists. This is a/an:",
+  "o": [
+   "Insertion anomaly",
+   "Update anomaly",
+   "Deletion anomaly",
+   "Lost update"
+  ],
+  "a": 2,
+  "e": "Deletion anomalies lose unrelated facts.",
+  "m": "4.4"
+ },
+ {
+  "q": "Transaction T1 reads a value written by T2 before T2 commits; T2 then rolls back. This problem is:",
+  "o": [
+   "Non-repeatable read",
+   "Deadlock",
+   "Phantom read",
+   "Dirty read"
+  ],
+  "a": 3,
+  "e": "Reading uncommitted data is a dirty read.",
+  "m": "4.7"
+ },
+ {
+  "q": "Attributes that are part of at least one candidate key are called:",
+  "o": [
+   "Derived attributes",
+   "Determinants only",
+   "Prime attributes",
+   "Non-prime attributes"
+  ],
+  "a": 2,
+  "e": "Prime = member of some candidate key.",
+  "m": "4.4"
+ },
+ {
+  "q": "Deliberately storing 'CustomerName' in the ORDERS table to avoid joins in a reporting database is called:",
+  "o": [
+   "Fragmentation",
+   "Denormalisation",
+   "Normalisation",
+   "Sharding"
+  ],
+  "a": 1,
+  "e": "Denormalisation introduces controlled redundancy to speed reads.",
+  "m": "4.4"
+ },
+ {
+  "q": "Data about data (e.g., table names, column types, constraints) is called:",
+  "o": [
+   "Metadata",
+   "Schema instance",
+   "Information",
+   "Instance"
+  ],
+  "a": 0,
+  "e": "Metadata describes data and is stored in the data dictionary/system catalog.",
+  "m": "4.1"
+ },
+ {
+  "q": "Table T(x) has values 1, 2, NULL. What does SELECT * FROM T WHERE x NOT IN (1, NULL) return?",
+  "o": [
+   "Row with x = 2",
+   "No rows",
+   "Rows 2 and NULL",
+   "All three rows"
+  ],
+  "a": 1,
+  "e": "x NOT IN (1, NULL) means x&lt;&gt;1 AND x&lt;&gt;NULL; the second part is UNKNOWN, so nothing is returned.",
+  "m": "4.5"
+ },
+ {
+  "q": "In the wait-die scheme, if an OLDER transaction requests a lock held by a YOUNGER one, the older transaction:",
+  "o": [
+   "Wounds the younger",
+   "Dies (is rolled back)",
+   "Waits",
+   "Is committed immediately"
+  ],
+  "a": 2,
+  "e": "Wait-die: older waits, younger dies (non-preemptive).",
+  "m": "4.7"
+ },
+ {
+  "q": "Transferring ₹500 from A to B must keep the total (A + B) unchanged. This mainly reflects:",
+  "o": [
+   "Consistency",
+   "Partition tolerance",
+   "Isolation",
+   "Durability"
+  ],
+  "a": 0,
+  "e": "Consistency means a transaction takes the DB from one valid state to another.",
+  "m": "4.8"
+ },
+ {
+  "q": "Which command displays the execution plan of a query in MySQL and PostgreSQL?",
+  "o": [
+   "SHOW PLAN TABLE",
+   "TRACE QUERY",
+   "EXPLAIN",
+   "DESCRIBE INDEX"
+  ],
+  "a": 2,
+  "e": "EXPLAIN shows access paths and join methods (Oracle: EXPLAIN PLAN FOR).",
+  "m": "4.9"
+ },
+ {
+  "q": "Which value is returned by WHERE price BETWEEN 100 AND 200?",
+  "o": [
+   "Rows with price from 100 to 200, both inclusive",
+   "Rows with price 100 only",
+   "Rows with price strictly between 100 and 200",
+   "Rows with price below 100 or above 200"
+  ],
+  "a": 0,
+  "e": "BETWEEN is inclusive of both bounds.",
+  "m": "4.5"
+ },
+ {
+  "q": "A(id): 1, 2, 3 and B(id): 2, 3, 4. How many rows does A FULL OUTER JOIN B ON A.id = B.id return?",
+  "o": [
+   "3",
+   "6",
+   "9",
+   "4"
+  ],
+  "a": 3,
+  "e": "Matches 2, 3 plus unmatched 1 (from A) and 4 (from B).",
+  "m": "4.6"
+ },
+ {
+  "q": "The 'C' in CAP refers to:",
+  "o": [
+   "All database constraints and integrity rules remaining satisfied, exactly as in ACID",
+   "Concurrency of transactions",
+   "Every read receiving the most recent write (linearizable view across nodes)",
+   "Compression of data"
+  ],
+  "a": 2,
+  "e": "CAP consistency differs from ACID consistency.",
+  "m": "4.8"
+ },
+ {
+  "q": "Which join algorithm is generally best for joining two large tables on an equality condition without useful indexes?",
+  "o": [
+   "Cartesian join",
+   "Nested loop join",
+   "Index-only scan",
+   "Hash join"
+  ],
+  "a": 3,
+  "e": "Hash join builds a hash table on the smaller input and probes it.",
+  "m": "4.9"
+ },
+ {
+  "q": "Which query finds employees earning more than the average salary?",
+  "o": [
+   "SELECT name FROM emp WHERE AVG(sal) &lt; sal;",
+   "SELECT name FROM emp HAVING sal &gt; AVG(sal) GROUP BY name, sal;",
+   "SELECT name FROM emp WHERE sal &gt; (SELECT AVG(sal) FROM emp);",
+   "SELECT name FROM emp WHERE sal &gt; AVG(sal);"
+  ],
+  "a": 2,
+  "e": "Aggregates in WHERE must be in a subquery.",
+  "m": "4.5"
+ },
+ {
+  "q": "A dependency where a non-prime attribute depends on only PART of a composite candidate key is a:",
+  "o": [
+   "Transitive dependency",
+   "Multivalued dependency",
+   "Trivial dependency",
+   "Partial dependency"
+  ],
+  "a": 3,
+  "e": "Partial dependencies violate 2NF.",
+  "m": "4.4"
+ },
+ {
+  "q": "Output of SELECT NULLIF(10, 10), NULLIF(10, 20)?",
+  "o": [
+   "10, 20",
+   "NULL, 10",
+   "0, 10",
+   "10, NULL"
+  ],
+  "a": 1,
+  "e": "NULLIF returns NULL if both arguments are equal, otherwise the first.",
+  "m": "4.6"
+ },
+ {
+  "q": "Which is a common risk of sharding?",
+  "o": [
+   "Too few servers available, since all data stays on one machine",
+   "Automatic loss of all indexes",
+   "Inability to store data",
+   "Hot spots and expensive cross-shard queries/transactions"
+  ],
+  "a": 3,
+  "e": "A poor shard key overloads one shard; cross-shard ops are costly.",
+  "m": "4.8"
+ },
+ {
+  "q": "A(k): 1, 1 and B(k): 1, 1, 1. How many rows does A JOIN B ON A.k = B.k return?",
+  "o": [
+   "6",
+   "5",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Each of 2 A rows matches 3 B rows: 2 × 3 = 6.",
+  "m": "4.6"
+ },
+ {
+  "q": "SAVEPOINT belongs to:",
+  "o": [
+   "DQL",
+   "TCL",
+   "DCL",
+   "DDL"
+  ],
+  "a": 1,
+  "e": "Transaction Control Language: COMMIT, ROLLBACK, SAVEPOINT.",
+  "m": "4.5"
+ },
+ {
+  "q": "RPO (Recovery Point Objective) refers to:",
+  "o": [
+   "The maximum acceptable downtime before service must be restored",
+   "The maximum acceptable amount of data loss, measured in time",
+   "The number of replicas",
+   "The backup file size"
+  ],
+  "a": 1,
+  "e": "RTO is the maximum acceptable downtime.",
+  "m": "4.9"
+ },
+ {
+  "q": "In a three-tier architecture, the client communicates with the database through:",
+  "o": [
+   "A network switch only",
+   "Directly via the internal schema",
+   "An application server (middle tier)",
+   "The DBA's terminal"
+  ],
+  "a": 2,
+  "e": "Three-tier: client (presentation) -&gt; application server (business logic) -&gt; database server.",
+  "m": "4.1"
+ },
+ {
+  "q": "SQLite, which runs inside the application process without a separate server, is an example of a/an:",
+  "o": [
+   "Mainframe hierarchical database",
+   "Distributed database",
+   "Cloud data warehouse",
+   "Embedded database"
+  ],
+  "a": 3,
+  "e": "SQLite is a serverless embedded database library.",
+  "m": "4.1"
+ },
+ {
+  "q": "Copying the actual data files, control files and logs (e.g., Oracle RMAN) is a:",
+  "o": [
+   "Logical backup",
+   "View backup",
+   "Masked backup",
+   "Physical backup"
+  ],
+  "a": 3,
+  "e": "Physical backups copy storage-level files.",
+  "m": "4.9"
+ },
+ {
+  "q": "The relational model was proposed by:",
+  "o": [
+   "E. F. Codd",
+   "Peter Chen",
+   "Eric Brewer",
+   "Charles Bachman"
+  ],
+  "a": 0,
+  "e": "Edgar F. Codd proposed the relational model in 1970 at IBM.",
+  "m": "4.2"
+ },
+ {
+  "q": "Output of SELECT MOD(23, 5)?",
+  "o": [
+   "4",
+   "18",
+   "5",
+   "3"
+  ],
+  "a": 3,
+  "e": "23 = 4×5 + 3.",
+  "m": "4.6"
+ }
+]

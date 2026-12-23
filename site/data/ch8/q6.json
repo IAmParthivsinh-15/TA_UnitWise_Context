@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Fog computing is best described as:",
+  "o": [
+   "A cooling method that uses water mist in the data hall",
+   "Cloud computing operated only in humid or foggy climates",
+   "A type of RAID that spreads data across edge devices",
+   "A middle layer between edge devices and the cloud"
+  ],
+  "a": 3,
+  "e": "Fog nodes aggregate and process data near the edge.",
+  "m": "8.9"
+ },
+ {
+  "q": "Which of the following is the fastest in the storage/memory hierarchy?",
+  "o": [
+   "RAM",
+   "CPU cache",
+   "SSD",
+   "HDD"
+  ],
+  "a": 1,
+  "e": "Cache sits on/near the CPU and is faster than main memory.",
+  "m": "8.2"
+ },
+ {
+  "q": "In a public cloud, an Availability Zone is:",
+  "o": [
+   "Isolated data centre(s) within a region",
+   "A user's home network connected to the cloud",
+   "A single server rack inside one data hall",
+   "A country-level legal boundary for cloud data"
+  ],
+  "a": 0,
+  "e": "Deploying across AZs protects against a single-site failure.",
+  "m": "8.8"
+ },
+ {
+  "q": "The main architectural difference between containers and VMs is that containers:",
+  "o": [
+   "Share the host OS kernel, no full guest OS",
+   "Need a Type 2 hypervisor in order to run",
+   "Cannot run full applications, only scripts",
+   "Include their own separate kernel per container"
+  ],
+  "a": 0,
+  "e": "This makes containers lightweight.",
+  "m": "8.5"
+ },
+ {
+  "q": "Disaster Recovery (DR) is best described as:",
+  "o": [
+   "Routine antivirus scanning of all production servers",
+   "Restoring IT systems and data after a disaster",
+   "Hiring new employees after a disaster has occurred",
+   "Preventing all possible disasters from ever happening"
+  ],
+  "a": 1,
+  "e": "DR is the IT-focused part of business continuity.",
+  "m": "8.4"
+ },
+ {
+  "q": "Excessively high humidity in a data centre mainly risks:",
+  "o": [
+   "Faster hard-disk spin speeds",
+   "Condensation and corrosion",
+   "Lower UPS battery voltage",
+   "Electrostatic discharge (ESD)"
+  ],
+  "a": 1,
+  "e": "Moist air can condense on cool surfaces and corrode components.",
+  "m": "8.1"
+ },
+ {
+  "q": "Writing infrastructure definitions in code using tools like Terraform or AWS CloudFormation is called:",
+  "o": [
+   "Infrastructure as Code (IaC)",
+   "Platform as a Service",
+   "Code obfuscation",
+   "Software as a Service"
+  ],
+  "a": 0,
+  "e": "IaC gives repeatable, version-controlled deployments.",
+  "m": "8.8"
+ },
+ {
+  "q": "For a write-intensive database, RAID 10 is often preferred over RAID 5 because:",
+  "o": [
+   "It has no parity calculation, so the write penalty is lower",
+   "It gives more usable capacity than RAID 5 for the same disks",
+   "It cannot fail under any circumstance, even multiple failures",
+   "It needs fewer disks than RAID 5 to build an array"
+  ],
+  "a": 0,
+  "e": "RAID 10 write penalty is 2 versus 4 for RAID 5.",
+  "m": "8.2"
+ },
+ {
+  "q": "Grandfather-Father-Son (GFS) is a:",
+  "o": [
+   "Cooling layout with grandfather, father and son CRAC units",
+   "Network topology with three tiers of core and access switches",
+   "RAID configuration that mirrors three generations of disks",
+   "Backup rotation of monthly, weekly and daily sets"
+  ],
+  "a": 3,
+  "e": "GFS balances retention with media use.",
+  "m": "8.3"
+ },
+ {
+  "q": "Azure App Service is mainly a:",
+  "o": [
+   "Hypervisor",
+   "SaaS email product",
+   "PaaS for hosting web apps and APIs",
+   "Physical storage array"
+  ],
+  "a": 2,
+  "e": "Developers deploy code without managing servers.",
+  "m": "8.8"
+ },
+ {
+  "q": "Which pair of protocols is typically used by NAS?",
+  "o": [
+   "NFS and SMB/CIFS",
+   "BGP and OSPF",
+   "Fibre Channel and FCoE",
+   "SATA and SAS"
+  ],
+  "a": 0,
+  "e": "NAS uses file-sharing protocols.",
+  "m": "8.2"
+ },
+ {
+  "q": "In an active-passive configuration, the passive node:",
+  "o": [
+   "Performs backups only and never takes over load",
+   "Stays on standby; takes over on failure",
+   "Is permanently disconnected from shared storage",
+   "Handles half of the user traffic at all times"
+  ],
+  "a": 1,
+  "e": "The standby is idle until failover.",
+  "m": "8.4"
+ },
+ {
+  "q": "VXLAN overcomes the VLAN limit by using a 24-bit identifier, allowing about:",
+  "o": [
+   "4094 segments",
+   "1 billion segments",
+   "16 million network segments",
+   "65,536 segments"
+  ],
+  "a": 2,
+  "e": "2^24 ≈ 16.7 million VNIs.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which of the following is a PHYSICAL security control in a data centre?",
+  "o": [
+   "Firewall access-control list",
+   "Antivirus software on all hosts",
+   "Biometric access to data hall",
+   "Full-disk encryption on servers"
+  ],
+  "a": 2,
+  "e": "Biometric doors restrict physical entry; the others are logical controls.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which storage type is generally best for a transactional database or a VM's system disk?",
+  "o": [
+   "Object storage",
+   "Tape storage",
+   "Block storage",
+   "Optical disc storage"
+  ],
+  "a": 2,
+  "e": "Databases need low-latency random block access.",
+  "m": "8.2"
+ },
+ {
+  "q": "In PaaS, the customer mainly manages:",
+  "o": [
+   "Hypervisor and storage hardware",
+   "Physical servers and cooling",
+   "Operating system kernel patches",
+   "Applications and data"
+  ],
+  "a": 3,
+  "e": "Runtime, middleware and OS are managed by the provider.",
+  "m": "8.6"
+ },
+ {
+  "q": "Which is an example of SaaS?",
+  "o": [
+   "Amazon EC2",
+   "OpenStack Nova",
+   "Azure Virtual Machines",
+   "Microsoft 365"
+  ],
+  "a": 3,
+  "e": "Complete applications are delivered to end users.",
+  "m": "8.6"
+ },
+ {
+  "q": "A raised floor in a traditional data centre is mainly used for:",
+  "o": [
+   "Underfloor cold-air delivery and cable routing",
+   "Storing backup tapes safely below the equipment",
+   "Increasing usable rack height for more servers",
+   "Mounting CCTV cameras and motion sensors underneath"
+  ],
+  "a": 0,
+  "e": "The underfloor plenum delivers cold air through perforated tiles.",
+  "m": "8.1"
+ },
+ {
+  "q": "LUN in SAN terminology stands for:",
+  "o": [
+   "Local Unified Network",
+   "Large User Namespace",
+   "Linked Unit Node",
+   "Logical Unit Number"
+  ],
+  "a": 3,
+  "e": "A LUN is a logical disk presented by the storage array.",
+  "m": "8.2"
+ },
+ {
+  "q": "Which technique can provide an RPO of nearly zero?",
+  "o": [
+   "Weekly full backup",
+   "Synchronous replication",
+   "Manual copying to USB drives",
+   "Asynchronous replication every 24 hours"
+  ],
+  "a": 1,
+  "e": "Writes are confirmed only after both sites store them.",
+  "m": "8.4"
+ },
+ {
+  "q": "NFS was originally developed by:",
+  "o": [
+   "Cisco",
+   "Microsoft",
+   "Sun Microsystems",
+   "IBM"
+  ],
+  "a": 2,
+  "e": "NFS is common on Unix/Linux; SMB is the Windows equivalent.",
+  "m": "8.2"
+ },
+ {
+  "q": "In SaaS, the customer is still responsible for:",
+  "o": [
+   "Maintaining the servers",
+   "Patching the application code",
+   "Its data and user access management",
+   "Managing the hypervisor"
+  ],
+  "a": 2,
+  "e": "Data and identities remain the customer's responsibility in all models.",
+  "m": "8.6"
+ },
+ {
+  "q": "Under the National e-Governance Plan (NeGP), which three formed the core infrastructure pillars?",
+  "o": [
+   "LAN, WAN and MAN",
+   "ISRO, DRDO and BARC",
+   "SWAN, SDC and CSC",
+   "GSTN, UPI and IRCTC"
+  ],
+  "a": 2,
+  "e": "State Wide Area Network, State Data Centre, Common Services Centres.",
+  "m": "8.7"
+ },
+ {
+  "q": "Vendor lock-in in cloud computing refers to:",
+  "o": [
+   "Encrypting data using only vendor-supplied keys",
+   "A contract that bans the customer from using any cloud",
+   "Difficulty moving to another provider",
+   "Locking the server room door to stop physical access"
+  ],
+  "a": 2,
+  "e": "Open standards and portability reduce lock-in.",
+  "m": "8.6"
+ },
+ {
+  "q": "Which company completed the acquisition of VMware in November 2023?",
+  "o": [
+   "Microsoft",
+   "Oracle",
+   "Dell",
+   "Broadcom"
+  ],
+  "a": 3,
+  "e": "Broadcom closed the VMware deal in November 2023.",
+  "m": "8.8"
+ },
+ {
+  "q": "Which DR site option typically has the lowest cost and the longest recovery time?",
+  "o": [
+   "Warm site",
+   "Active-active second data centre",
+   "Hot site",
+   "Cold site"
+  ],
+  "a": 3,
+  "e": "Lower readiness means lower cost and longer RTO.",
+  "m": "8.4"
+ },
+ {
+  "q": "The main purpose of a UPS in a data centre is to:",
+  "o": [
+   "Cool the server room when the CRAC units fail",
+   "Supply power for several days during long utility outages",
+   "Bridge power instantly until the generator takes over",
+   "Convert DC power from servers back into utility-grade AC"
+  ],
+  "a": 2,
+  "e": "UPS batteries bridge the short gap; generators handle long outages.",
+  "m": "8.1"
+ },
+ {
+  "q": "In an active-active cluster:",
+  "o": [
+   "Only one node serves while the other is switched off",
+   "Nodes take turns every 24 hours",
+   "No load balancer can be used",
+   "All nodes serve workload simultaneously"
+  ],
+  "a": 3,
+  "e": "Active-active gives better resource utilisation.",
+  "m": "8.4"
+ },
+ {
+  "q": "Which AWS service manages users, roles and permissions?",
+  "o": [
+   "S3",
+   "CloudFront",
+   "EC2",
+   "IAM"
+  ],
+  "a": 3,
+  "e": "Identity and Access Management controls who can do what.",
+  "m": "8.8"
+ },
+ {
+  "q": "Which pair of protocols is typically used to build a SAN?",
+  "o": [
+   "HTTP and FTP",
+   "Fibre Channel and iSCSI",
+   "SMTP and IMAP",
+   "NFS and SMB"
+  ],
+  "a": 1,
+  "e": "SAN protocols carry block-level SCSI commands.",
+  "m": "8.2"
+ },
+ {
+  "q": "Multi-tenancy in public cloud means:",
+  "o": [
+   "Each customer gets a separate building for its servers",
+   "Tenants share the same login credentials to the console",
+   "Only one customer can use a given cloud region at a time",
+   "Many customers share infrastructure, isolated logically"
+  ],
+  "a": 3,
+  "e": "Isolation is enforced by software.",
+  "m": "8.6"
+ },
+ {
+  "q": "Prometheus is primarily used for:",
+  "o": [
+   "Collecting time-series metrics for alerting",
+   "Drawing architectural and network diagrams for teams",
+   "Encrypting disks and managing encryption key rotation",
+   "Word processing and document collaboration in teams"
+  ],
+  "a": 0,
+  "e": "It scrapes (pulls) metrics from targets.",
+  "m": "8.9"
+ },
+ {
+  "q": "Azure Blob Storage is used for:",
+  "o": [
+   "Identity management",
+   "Managing DNS zones",
+   "Running virtual machines",
+   "Object storage of unstructured data"
+  ],
+  "a": 3,
+  "e": "Blob = Binary Large Object.",
+  "m": "8.8"
+ },
+ {
+  "q": "Running code as small functions triggered by events and billed per execution is called:",
+  "o": [
+   "Serverless / Function as a Service",
+   "Bare-metal hosting",
+   "Mainframe batch processing",
+   "Colocation"
+  ],
+  "a": 0,
+  "e": "AWS Lambda is a well-known example.",
+  "m": "8.6"
+ },
+ {
+  "q": "Data residency refers to:",
+  "o": [
+   "The speed at which data is transferred over the network",
+   "Who owns the encryption algorithm used for the data",
+   "The file format in which the data is saved",
+   "The physical location where data is stored"
+  ],
+  "a": 3,
+  "e": "Residency is about location only.",
+  "m": "8.7"
+ },
+ {
+  "q": "An AWS VPC is:",
+  "o": [
+   "An isolated private network within AWS",
+   "A type of virtual CPU offered on EC2",
+   "A monthly billing report in AWS",
+   "A backup policy for EBS volumes"
+  ],
+  "a": 0,
+  "e": "VPC = Virtual Private Cloud.",
+  "m": "8.8"
+ },
+ {
+  "q": "Why can data stored in India by a foreign-headquartered cloud provider still raise sovereignty concerns?",
+  "o": [
+   "Foreign laws like the US CLOUD Act (2018) can compel disclosure",
+   "Data stored in India automatically becomes public information",
+   "Encryption of cloud data is banned in India for all providers",
+   "Indian law does not apply to any data stored in a cloud"
+  ],
+  "a": 0,
+  "e": "Residency does not guarantee freedom from foreign legal access.",
+  "m": "8.7"
+ },
+ {
+  "q": "In a hot aisle/cold aisle layout, the front (air intake) of servers faces the:",
+  "o": [
+   "Cold aisle",
+   "Ceiling return plenum",
+   "Rear wall of the room",
+   "Hot aisle"
+  ],
+  "a": 0,
+  "e": "Racks are arranged front-to-front so intakes draw cool air from the cold aisle.",
+  "m": "8.1"
+ },
+ {
+  "q": "Cloud bursting refers to:",
+  "o": [
+   "A fire or explosion inside a cloud provider's data centre",
+   "Deleting all cloud resources at once to reduce the bill",
+   "Sudden price increases announced by a public cloud provider",
+   "Overflowing peak load from private to public cloud"
+  ],
+  "a": 3,
+  "e": "It is a common hybrid-cloud pattern.",
+  "m": "8.6"
+ },
+ {
+  "q": "A synthetic full backup is:",
+  "o": [
+   "A differential backup written directly to tape every night",
+   "A full built from an old full plus incrementals",
+   "A backup that contains test or fake data instead of real files",
+   "A snapshot stored on the same disk as the production volume"
+  ],
+  "a": 1,
+  "e": "It reduces load on production systems.",
+  "m": "8.3"
+ },
+ {
+  "q": "In OpenStack, the compute service is called:",
+  "o": [
+   "Neutron",
+   "Swift",
+   "Keystone",
+   "Nova"
+  ],
+  "a": 3,
+  "e": "Nova manages VM lifecycles.",
+  "m": "8.8"
+ },
+ {
+  "q": "What is the relationship between BCP and DR?",
+  "o": [
+   "They are unrelated activities",
+   "DR replaces BCP in large organisations",
+   "DR is a subset of BCP",
+   "BCP is a subset of DR"
+  ],
+  "a": 2,
+  "e": "BCP is broader; DR handles the technology recovery.",
+  "m": "8.4"
+ },
+ {
+  "q": "Two 1 TB disks in RAID 1 provide how much usable storage?",
+  "o": [
+   "1.5 TB",
+   "0.5 TB",
+   "2 TB",
+   "1 TB"
+  ],
+  "a": 3,
+  "e": "Mirroring keeps two copies, so usable capacity is one disk.",
+  "m": "8.2"
+ },
+ {
+  "q": "A Storage Area Network (SAN) provides access at the:",
+  "o": [
+   "File level using SMB over the office LAN",
+   "Page level using DNS name resolution",
+   "Block level over a dedicated network",
+   "Application level using HTTP web requests"
+  ],
+  "a": 2,
+  "e": "SAN presents LUNs that appear as local disks.",
+  "m": "8.2"
+ },
+ {
+  "q": "1U (one rack unit) is equal to:",
+  "o": [
+   "2.5 inches (63.5 mm)",
+   "19 inches (482.6 mm)",
+   "1.75 inches (44.45 mm)",
+   "1 inch (25.4 mm)"
+  ],
+  "a": 2,
+  "e": "19 inches is the rack width; 1U is the height unit of 1.75 inches.",
+  "m": "8.1"
+ },
+ {
+  "q": "How does archiving differ from backup?",
+  "o": [
+   "Archiving and backup are identical terms for the same process",
+   "Backup is only for inactive data; archiving is for active data",
+   "Archiving always creates three copies of data by legal rule",
+   "Archive moves inactive data; backup is a recovery copy"
+  ],
+  "a": 3,
+  "e": "Archive = retention of the primary copy; backup = recovery copy.",
+  "m": "8.3"
+ },
+ {
+  "q": "Five 2 TB disks are configured in RAID 5. What is the usable capacity?",
+  "o": [
+   "10 TB",
+   "5 TB",
+   "6 TB",
+   "8 TB"
+  ],
+  "a": 3,
+  "e": "RAID 5 usable = (n−1) × size = 4 × 2 TB.",
+  "m": "8.2"
+ },
+ {
+  "q": "In IaaS, who is responsible for patching the guest operating system?",
+  "o": [
+   "The cloud provider",
+   "The hardware manufacturer",
+   "The customer",
+   "The internet service provider"
+  ],
+  "a": 2,
+  "e": "IaaS provider manages infrastructure up to the hypervisor.",
+  "m": "8.6"
+ },
+ {
+  "q": "'Measured service' in cloud computing refers to:",
+  "o": [
+   "Counting the number of user logins only for security audits",
+   "Metered usage for pay-per-use billing",
+   "Measuring the physical size and weight of the provider's servers",
+   "Testing the length of network cables inside the data centre"
+  ],
+  "a": 1,
+  "e": "It enables utility-style billing.",
+  "m": "8.6"
+ },
+ {
+  "q": "Approximately how much downtime per year does 99.999% (five nines) availability allow?",
+  "o": [
+   "About 8.76 hours",
+   "About 3.65 days",
+   "About 5.26 minutes",
+   "About 52.6 minutes"
+  ],
+  "a": 2,
+  "e": "0.001% of 525,600 minutes ≈ 5.26 minutes.",
+  "m": "8.4"
+ }
+]

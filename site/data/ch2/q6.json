@@ -1,0 +1,602 @@
+[
+ {
+  "q": "How many product quality characteristics are defined in ISO/IEC 25010:2011?",
+  "o": [
+   "5",
+   "8",
+   "6",
+   "10"
+  ],
+  "a": 1,
+  "e": "25010:2011 defines 8: functional suitability, performance efficiency, compatibility, usability, reliability, security, maintainability, portability.",
+  "m": "2.1"
+ },
+ {
+  "q": "A state government procures an online certificate system used by citizens. Here the citizens are the:",
+  "o": [
+   "Operators",
+   "Users",
+   "Developers",
+   "Customers"
+  ],
+  "a": 1,
+  "e": "Users operate the software; the government department that pays is the customer.",
+  "m": "2.1"
+ },
+ {
+  "q": "'Co-existence' and 'interoperability' are sub-characteristics of which ISO/IEC 25010 characteristic?",
+  "o": [
+   "Maintainability",
+   "Functional suitability",
+   "Compatibility",
+   "Portability"
+  ],
+  "a": 2,
+  "e": "Compatibility = ability to share environment and exchange information with other products.",
+  "m": "2.1"
+ },
+ {
+  "q": "The Waterfall model is generally credited to which 1970 paper?",
+  "o": [
+   "Barry W. Boehm",
+   "Winston Royce",
+   "Fred Brooks",
+   "Kent Beck"
+  ],
+  "a": 1,
+  "e": "Royce's 1970 paper described the sequential model (and actually warned about its risks).",
+  "m": "2.2"
+ },
+ {
+  "q": "The 'V' in V-model stands for:",
+  "o": [
+   "Vertical and Vector",
+   "Version and Variant",
+   "Verification and Validation",
+   "Value and Velocity"
+  ],
+  "a": 2,
+  "e": "It is also called the Verification and Validation model.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which is a known risk of the prototyping model?",
+  "o": [
+   "It forbids any user interface design until coding finishes",
+   "Requirements become more unclear after users see the prototype",
+   "Customers may mistake the prototype for the finished product",
+   "No user involvement is possible during the prototyping phase"
+  ],
+  "a": 2,
+  "e": "Users may push to deploy a quick-and-dirty prototype.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which is NOT one of the quadrant activities in a typical Spiral loop?",
+  "o": [
+   "Plan the next iteration",
+   "Freezing all requirements permanently",
+   "Evaluate alternatives and resolve risks",
+   "Determine objectives, alternatives and constraints"
+  ],
+  "a": 1,
+  "e": "Spiral loops revisit requirements; nothing is frozen permanently.",
+  "m": "2.2"
+ },
+ {
+  "q": "A startup with rapidly changing requirements and an available customer should prefer:",
+  "o": [
+   "Big-bang",
+   "Agile",
+   "V-model",
+   "Waterfall"
+  ],
+  "a": 1,
+  "e": "Agile handles frequent change with continuous feedback.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which standard currently covers requirements engineering and SRS content, replacing IEEE 830?",
+  "o": [
+   "ISO/IEC 27001",
+   "ISO/IEC 25010:2011",
+   "ISO/IEC 12207",
+   "ISO/IEC/IEEE 29148"
+  ],
+  "a": 3,
+  "e": "IEEE 830-1998 was superseded by ISO/IEC/IEEE 29148 (2011, revised 2018).",
+  "m": "2.3"
+ },
+ {
+  "q": "Which elicitation technique is best for discovering tacit knowledge users cannot easily explain?",
+  "o": [
+   "Document analysis",
+   "Brainstorming",
+   "Observation (ethnography)",
+   "Questionnaire"
+  ],
+  "a": 2,
+  "e": "Watching users work reveals practices they take for granted.",
+  "m": "2.3"
+ },
+ {
+  "q": "'The billing module shall exchange data with the bank gateway using an HTTPS REST API' is a(n):",
+  "o": [
+   "Usability requirement",
+   "Interface requirement",
+   "Acceptance test",
+   "Business requirement"
+  ],
+  "a": 1,
+  "e": "It specifies interaction with an external system.",
+  "m": "2.3"
+ },
+ {
+  "q": "Requirements validation primarily checks that:",
+  "o": [
+   "The source code compiles without any errors or compiler warnings",
+   "The production servers are secured against attacks",
+   "The requirements actually reflect what stakeholders need",
+   "The project is running on budget and on schedule"
+  ],
+  "a": 2,
+  "e": "Validation asks whether these are the right requirements.",
+  "m": "2.3"
+ },
+ {
+  "q": "Which SRS quality makes it easy to change the document consistently, e.g. no redundancy and a good index?",
+  "o": [
+   "Unambiguous",
+   "Modifiable",
+   "Correct",
+   "Verifiable"
+  ],
+  "a": 1,
+  "e": "Modifiability depends on structure and lack of redundancy.",
+  "m": "2.3"
+ },
+ {
+  "q": "Use cases and user stories are typically examples of which level of requirements?",
+  "o": [
+   "User requirements",
+   "Hardware requirements",
+   "Interface requirements",
+   "Business requirements"
+  ],
+  "a": 0,
+  "e": "They describe what users need to accomplish.",
+  "m": "2.3"
+ },
+ {
+  "q": "Which architecture packages the whole application as a single deployable unit?",
+  "o": [
+   "Event-driven",
+   "Monolithic",
+   "Service-oriented",
+   "Microservices"
+  ],
+  "a": 1,
+  "e": "A monolith is built and deployed as one unit.",
+  "m": "2.4"
+ },
+ {
+  "q": "In MVC, which component handles user input and updates the model?",
+  "o": [
+   "View",
+   "Router table",
+   "Model",
+   "Controller"
+  ],
+  "a": 3,
+  "e": "The controller interprets input; the view renders the model.",
+  "m": "2.4"
+ },
+ {
+  "q": "Two modules share a global variable. This is:",
+  "o": [
+   "Data coupling",
+   "Common coupling",
+   "Stamp coupling",
+   "Content cohesion"
+  ],
+  "a": 1,
+  "e": "Shared global data creates common coupling.",
+  "m": "2.4"
+ },
+ {
+  "q": "Singleton and Factory Method belong to which GoF pattern family?",
+  "o": [
+   "Architectural",
+   "Creational",
+   "Structural",
+   "Behavioural"
+  ],
+  "a": 1,
+  "e": "Creational patterns deal with object creation.",
+  "m": "2.4"
+ },
+ {
+  "q": "Why are well-defined interface/API contracts important?",
+  "o": [
+   "They remove the need for unit, integration and system testing",
+   "Clients depend only on public behaviour, so implementations can change and be tested independently",
+   "They force every team in the project to use a single programming language",
+   "They make the code run faster because the compiler can optimise each call"
+  ],
+  "a": 1,
+  "e": "Contracts enable predictable integration, mocking and contract testing.",
+  "m": "2.4"
+ },
+ {
+  "q": "The most common dependency type between project activities is:",
+  "o": [
+   "Finish-to-Start",
+   "Finish-to-Finish",
+   "Start-to-Finish",
+   "Start-to-Start"
+  ],
+  "a": 0,
+  "e": "Successor starts only after predecessor finishes.",
+  "m": "2.5"
+ },
+ {
+  "q": "Using Basic COCOMO for an organic project of 10 KLOC (E = 2.4 × KLOC^1.05), effort is approximately:",
+  "o": [
+   "50 person-months",
+   "27 person-months",
+   "10 person-months",
+   "105 person-months"
+  ],
+  "a": 1,
+  "e": "10^1.05 ≈ 11.22; 2.4 × 11.22 ≈ 26.9 PM.",
+  "m": "2.5"
+ },
+ {
+  "q": "The critical path in a project network is the:",
+  "o": [
+   "Path with the highest total cost",
+   "Longest path, which determines the minimum project duration",
+   "Shortest path through the network, which sets the earliest finish",
+   "Path containing the activities with the most resources assigned"
+  ],
+  "a": 1,
+  "e": "Any delay on the critical path delays the project.",
+  "m": "2.5"
+ },
+ {
+  "q": "Buying insurance or outsourcing a risky component to a specialist vendor is which risk response?",
+  "o": [
+   "Transfer",
+   "Avoid",
+   "Mitigate",
+   "Accept"
+  ],
+  "a": 0,
+  "e": "Transfer shifts the impact to a third party.",
+  "m": "2.5"
+ },
+ {
+  "q": "Which activity is an example of Quality Control (QC)?",
+  "o": [
+   "Conducting a process audit",
+   "Training staff on the process",
+   "Defining organisation-wide coding standards",
+   "Executing test cases on a build"
+  ],
+  "a": 3,
+  "e": "QC detects defects in the product.",
+  "m": "2.6"
+ },
+ {
+  "q": "Testing an individual function or class in isolation is:",
+  "o": [
+   "Unit testing",
+   "Integration testing",
+   "System testing",
+   "Acceptance testing"
+  ],
+  "a": 0,
+  "e": "Unit testing is usually done by developers.",
+  "m": "2.6"
+ },
+ {
+  "q": "Beta testing is performed:",
+  "o": [
+   "By the developers themselves at the developer's own site before release",
+   "By real users in their own environment before final release",
+   "During requirements gathering with selected users",
+   "Only on hardware prototypes in a laboratory"
+  ],
+  "a": 1,
+  "e": "Beta testing gathers feedback from the field.",
+  "m": "2.6"
+ },
+ {
+  "q": "Running a system under normal load for a long period (e.g. 48 hours) to find memory leaks is:",
+  "o": [
+   "Spike testing",
+   "Unit testing",
+   "Soak (endurance) testing",
+   "Sanity testing"
+  ],
+  "a": 2,
+  "e": "Soak testing reveals degradation over time.",
+  "m": "2.6"
+ },
+ {
+  "q": "Valid age range is 18–60. Using equivalence partitioning, how many partitions exist (valid + invalid)?",
+  "o": [
+   "6",
+   "4",
+   "2",
+   "3"
+  ],
+  "a": 3,
+  "e": "Below 18 (invalid), 18–60 (valid), above 60 (invalid).",
+  "m": "2.6"
+ },
+ {
+  "q": "Which document describes the scope, approach, resources and schedule of testing?",
+  "o": [
+   "Traceability matrix",
+   "Test case",
+   "Test plan",
+   "Defect report"
+  ],
+  "a": 2,
+  "e": "Test plan is defined in IEEE 829 / ISO/IEC/IEEE 29119.",
+  "m": "2.6"
+ },
+ {
+  "q": "A test that passes and fails intermittently without any code change is called a:",
+  "o": [
+   "Regression test",
+   "Sanity test",
+   "Flaky test",
+   "Smoke test"
+  ],
+  "a": 2,
+  "e": "Flaky tests erode trust in CI pipelines and should be fixed or quarantined.",
+  "m": "2.6"
+ },
+ {
+  "q": "Recording and reporting the status of configuration items and change requests is called:",
+  "o": [
+   "Configuration status accounting",
+   "Configuration audit",
+   "Configuration identification",
+   "Release planning"
+  ],
+  "a": 0,
+  "e": "Status accounting keeps everyone informed of CI states.",
+  "m": "2.7"
+ },
+ {
+  "q": "Under Semantic Versioning, a backward-compatible bug fix to version 1.3.2 should produce:",
+  "o": [
+   "1.4.0",
+   "1.3.2.1",
+   "1.3.3",
+   "2.0.0"
+  ],
+  "a": 2,
+  "e": "PATCH increments for backward-compatible bug fixes.",
+  "m": "2.7"
+ },
+ {
+  "q": "Fixing a calculation bug reported by users after release is:",
+  "o": [
+   "Adaptive maintenance",
+   "Perfective maintenance",
+   "Corrective maintenance",
+   "Preventive maintenance"
+  ],
+  "a": 2,
+  "e": "Corrective maintenance removes faults.",
+  "m": "2.7"
+ },
+ {
+  "q": "Which best describes technical debt?",
+  "o": [
+   "Future cost created by taking shortcuts or expedient design decisions now",
+   "Licence fees for compilers",
+   "Budget of the testing team",
+   "Money owed by the organisation to its commercial software vendors"
+  ],
+  "a": 0,
+  "e": "Debt accumulates 'interest' as extra effort for future change.",
+  "m": "2.7"
+ },
+ {
+  "q": "How many diagram types are defined in UML 2.x?",
+  "o": [
+   "21",
+   "9",
+   "7",
+   "14"
+  ],
+  "a": 3,
+  "e": "UML 2.x (2.2 onwards) has 14: 7 structural and 7 behavioural.",
+  "m": "2.8"
+ },
+ {
+  "q": "'Print Receipt' optionally adds behaviour to 'Withdraw Cash' when the user requests it. The relationship is:",
+  "o": [
+   "Aggregation",
+   "Realisation",
+   "«include»",
+   "«extend»"
+  ],
+  "a": 3,
+  "e": "Extend represents optional/conditional behaviour at an extension point.",
+  "m": "2.8"
+ },
+ {
+  "q": "Inheritance in a class diagram is shown by:",
+  "o": [
+   "A solid line with a filled diamond at the parent class end",
+   "A solid line with a hollow triangle pointing to the parent class",
+   "A hollow diamond at the child class end",
+   "A dashed line with an open arrow pointing to the parent"
+  ],
+  "a": 1,
+  "e": "Generalisation uses a hollow triangle arrowhead.",
+  "m": "2.8"
+ },
+ {
+  "q": "In a sequence diagram, a 'lifeline' is:",
+  "o": [
+   "A dashed vertical line representing an object's existence over time",
+   "A use case oval",
+   "A horizontal arrow showing a message sent from one object to another",
+   "A filled diamond"
+  ],
+  "a": 0,
+  "e": "Lifelines show participants in the interaction.",
+  "m": "2.8"
+ },
+ {
+  "q": "To show the time-ordered exchange of messages between objects during online payment, use a:",
+  "o": [
+   "Use case diagram",
+   "Package diagram",
+   "Class diagram",
+   "Sequence diagram"
+  ],
+  "a": 3,
+  "e": "Sequence diagrams emphasise the order of interactions.",
+  "m": "2.8"
+ },
+ {
+  "q": "The three pillars of Scrum's empiricism are:",
+  "o": [
+   "Scope, time, cost",
+   "Transparency, inspection, adaptation",
+   "Commitment, focus, courage",
+   "Planning, coding, testing"
+  ],
+  "a": 1,
+  "e": "Scrum is founded on empirical process control.",
+  "m": "2.9"
+ },
+ {
+  "q": "According to the Scrum Guide 2020, a Scrum Team is typically:",
+  "o": [
+   "Unlimited in size",
+   "At least 20 people",
+   "10 or fewer people",
+   "Exactly 3 people"
+  ],
+  "a": 2,
+  "e": "Smaller teams communicate better and are more productive.",
+  "m": "2.9"
+ },
+ {
+  "q": "The purpose of the Sprint Review is to:",
+  "o": [
+   "Assign blame for missed work",
+   "Inspect the Increment with stakeholders and adapt the Product Backlog",
+   "Plan the next release budget",
+   "Improve the team's processes, tools and working agreements only"
+  ],
+  "a": 1,
+  "e": "Process improvement is the Retrospective's purpose.",
+  "m": "2.9"
+ },
+ {
+  "q": "A very large user story that must be split into smaller stories is called an:",
+  "o": [
+   "Epic",
+   "Artefact",
+   "Spike",
+   "Increment"
+  ],
+  "a": 0,
+  "e": "Epics are broken down into stories that fit a Sprint.",
+  "m": "2.9"
+ },
+ {
+  "q": "Which command records staged changes as a new snapshot in the local repository?",
+  "o": [
+   "git commit",
+   "git add",
+   "git stash",
+   "git clone"
+  ],
+  "a": 0,
+  "e": "Commits are local until pushed.",
+  "m": "2.10"
+ },
+ {
+  "q": "In Git, HEAD refers to:",
+  "o": [
+   "The very first commit ever made in the repository's history",
+   "A pointer to the currently checked-out branch or commit",
+   "The remote server",
+   "The staging area"
+  ],
+  "a": 1,
+  "e": "HEAD moves when you switch branches or commit.",
+  "m": "2.10"
+ },
+ {
+  "q": "A 'fork' on GitHub is:",
+  "o": [
+   "A type of commit",
+   "A merge conflict that arises between two long-lived branches",
+   "A copy of another user's repository under your own account",
+   "A deleted branch"
+  ],
+  "a": 2,
+  "e": "Forks are common for contributing to open-source projects.",
+  "m": "2.10"
+ },
+ {
+  "q": "Releasing a new version to a small percentage of users before full rollout is called a:",
+  "o": [
+   "Hotfix branch",
+   "Canary release",
+   "Big-bang release",
+   "Blue-green rollback"
+  ],
+  "a": 1,
+  "e": "Canary releases limit the impact of faulty changes.",
+  "m": "2.10"
+ },
+ {
+  "q": "In STRIDE threat modelling, the 'T' stands for:",
+  "o": [
+   "Tracing",
+   "Tampering",
+   "Trust",
+   "Timing attack"
+  ],
+  "a": 1,
+  "e": "Tampering threatens integrity.",
+  "m": "2.11"
+ },
+ {
+  "q": "The most effective defence against SQL injection is:",
+  "o": [
+   "Parameterised queries (prepared statements)",
+   "Hiding the database name",
+   "Using longer passwords",
+   "Disabling HTTPS"
+  ],
+  "a": 0,
+  "e": "Parameters separate code from data so input cannot change the query.",
+  "m": "2.11"
+ },
+ {
+  "q": "Which is a mandatory prerequisite before conducting a penetration test on a system?",
+  "o": [
+   "Written authorisation defining scope from the system owner",
+   "Disabling all logs",
+   "Publishing all suspected vulnerabilities online first",
+   "Deploying to production without backups"
+  ],
+  "a": 0,
+  "e": "Unauthorised testing is illegal; scope and permission must be agreed.",
+  "m": "2.11"
+ }
+]

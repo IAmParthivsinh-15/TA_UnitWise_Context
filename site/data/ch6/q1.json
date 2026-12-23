@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A device that permits or blocks traffic based on configured rules such as IP, port and protocol is a:",
+  "o": [
+   "Firewall",
+   "Hub",
+   "Repeater",
+   "Modem"
+  ],
+  "a": 0,
+  "e": "A firewall enforces traffic policy between zones.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which network type typically covers an entire city?",
+  "o": [
+   "MAN",
+   "PAN",
+   "LAN",
+   "CAN"
+  ],
+  "a": 0,
+  "e": "Metropolitan Area Network spans a city or large town.",
+  "m": "6.1"
+ },
+ {
+  "q": "Which of the following is a private IPv4 address?",
+  "o": [
+   "11.0.0.1",
+   "172.16.10.1",
+   "172.32.10.1",
+   "192.169.1.1"
+  ],
+  "a": 1,
+  "e": "Private ranges are 10/8, 172.16.0.0-172.31.255.255 and 192.168/16.",
+  "m": "6.5"
+ },
+ {
+  "q": "In IPv6, fragmentation is performed by:",
+  "o": [
+   "Only the destination",
+   "Every router on the path",
+   "The DNS server",
+   "The source host only"
+  ],
+  "a": 3,
+  "e": "IPv6 routers do not fragment; the sender uses Path MTU Discovery.",
+  "m": "6.5"
+ },
+ {
+  "q": "Which OSI layer is the only one that directly interacts with the transmission medium?",
+  "o": [
+   "Data Link",
+   "Session",
+   "Physical",
+   "Network"
+  ],
+  "a": 2,
+  "e": "Layer 1 places bits on the medium.",
+  "m": "6.4"
+ },
+ {
+  "q": "Which pair of devices both work at the Data Link layer?",
+  "o": [
+   "Router and gateway",
+   "Bridge and switch",
+   "Hub and repeater",
+   "Modem and hub"
+  ],
+  "a": 1,
+  "e": "Bridges and switches use MAC addresses at Layer 2.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which Wi-Fi standard operated only in the 5 GHz band with a maximum rate of 54 Mbps?",
+  "o": [
+   "802.11b",
+   "802.11g",
+   "802.11a",
+   "802.11n"
+  ],
+  "a": 2,
+  "e": "802.11a: 5 GHz, 54 Mbps; 802.11g: 2.4 GHz, 54 Mbps.",
+  "m": "6.8"
+ },
+ {
+  "q": "In the 2.4 GHz Wi-Fi band, the three non-overlapping channels commonly used are:",
+  "o": [
+   "4, 8 and 12",
+   "1, 6 and 11",
+   "2, 7 and 12",
+   "1, 2 and 3"
+  ],
+  "a": 1,
+  "e": "Channels 1, 6 and 11 do not overlap (20 MHz).",
+  "m": "6.8"
+ },
+ {
+  "q": "A single parity bit can detect:",
+  "o": [
+   "Any number of errors",
+   "An odd number of bit errors",
+   "All burst errors",
+   "Errors and also correct them"
+  ],
+  "a": 1,
+  "e": "Simple parity fails when an even number of bits flip.",
+  "m": "6.3"
+ },
+ {
+  "q": "GSM uses which multiple access combination?",
+  "o": [
+   "CDMA only",
+   "OFDMA only",
+   "FDMA and TDMA",
+   "SDMA only"
+  ],
+  "a": 2,
+  "e": "GSM divides spectrum into 200 kHz carriers, each with 8 time slots.",
+  "m": "6.8"
+ },
+ {
+  "q": "Encryption, compression and data format translation are functions of which OSI layer?",
+  "o": [
+   "Session",
+   "Presentation",
+   "Transport",
+   "Application"
+  ],
+  "a": 1,
+  "e": "Layer 6 handles syntax, encryption and compression.",
+  "m": "6.4"
+ },
+ {
+  "q": "Hop-to-hop (node-to-node) delivery is the responsibility of the:",
+  "o": [
+   "Session layer",
+   "Data Link layer",
+   "Transport layer",
+   "Application layer"
+  ],
+  "a": 1,
+  "e": "Layer 2 delivers frames across a single link.",
+  "m": "6.4"
+ },
+ {
+  "q": "Windows Remote Desktop Protocol (RDP) uses which default port?",
+  "o": [
+   "3389",
+   "22",
+   "8080",
+   "443"
+  ],
+  "a": 0,
+  "e": "RDP listens on TCP 3389.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which protocol is used to synchronise clocks of network devices?",
+  "o": [
+   "SMTP",
+   "NTP",
+   "ARP",
+   "SNMP"
+  ],
+  "a": 1,
+  "e": "Network Time Protocol uses UDP port 123.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which device is used to connect a computer to a network and holds the MAC address?",
+  "o": [
+   "Repeater",
+   "Modem",
+   "Router",
+   "NIC"
+  ],
+  "a": 3,
+  "e": "The Network Interface Card provides the physical connection and MAC address.",
+  "m": "6.2"
+ },
+ {
+  "q": "In IP headers, QoS marking is commonly done using the:",
+  "o": [
+   "Checksum field",
+   "DSCP field",
+   "TTL field",
+   "Source port"
+  ],
+  "a": 1,
+  "e": "Differentiated Services Code Point marks priority in the IP header.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which is the correct order of network types from smallest to largest coverage?",
+  "o": [
+   "LAN, MAN, PAN, WAN",
+   "LAN, PAN, MAN, WAN",
+   "PAN, LAN, MAN, WAN",
+   "PAN, MAN, LAN, WAN"
+  ],
+  "a": 2,
+  "e": "Coverage grows PAN < LAN < MAN < WAN.",
+  "m": "6.1"
+ },
+ {
+  "q": "An overlay network is:",
+  "o": [
+   "A second physical cable laid over the first",
+   "A satellite-only network",
+   "A logical network built on top of an existing physical (underlay) network",
+   "A network with no routers"
+  ],
+  "a": 2,
+  "e": "Overlays like VXLAN tunnel traffic across the underlay.",
+  "m": "6.9"
+ },
+ {
+  "q": "Software Defined Networking (SDN) mainly separates:",
+  "o": [
+   "TCP from UDP",
+   "The control plane from the data plane",
+   "The Physical layer from the Data Link layer",
+   "IPv4 from IPv6"
+  ],
+  "a": 1,
+  "e": "SDN centralises control logic in a controller; switches just forward.",
+  "m": "6.9"
+ },
+ {
+  "q": "A MAC address is how many bits long?",
+  "o": [
+   "128 bits",
+   "32 bits",
+   "64 bits",
+   "48 bits"
+  ],
+  "a": 3,
+  "e": "Ethernet MAC addresses are 48 bits (6 bytes).",
+  "m": "6.2"
+ },
+ {
+  "q": "Which two hosts are in the SAME subnet with mask 255.255.255.240?",
+  "o": [
+   "192.168.1.31 and 192.168.1.33",
+   "192.168.1.14 and 192.168.1.16",
+   "192.168.1.15 and 192.168.1.17",
+   "192.168.1.17 and 192.168.1.30"
+  ],
+  "a": 3,
+  "e": "Block size 16: .16-.31 is one subnet, so .17 and .30 match.",
+  "m": "6.5"
+ },
+ {
+  "q": "Which prefix gives exactly 2 usable hosts, ideal for a point-to-point router link?",
+  "o": [
+   "/30",
+   "/29",
+   "/28",
+   "/32"
+  ],
+  "a": 0,
+  "e": "/30 has 4 addresses minus network and broadcast = 2 hosts.",
+  "m": "6.5"
+ },
+ {
+  "q": "The main reason for developing IPv6 was:",
+  "o": [
+   "To make addresses shorter",
+   "To remove the need for routers",
+   "To replace Ethernet",
+   "Exhaustion of IPv4 address space"
+  ],
+  "a": 3,
+  "e": "IPv4's ~4.3 billion addresses were insufficient.",
+  "m": "6.5"
+ },
+ {
+  "q": "A keyboard sending data to a computer is an example of:",
+  "o": [
+   "Multiplex",
+   "Half-duplex",
+   "Simplex",
+   "Full-duplex"
+  ],
+  "a": 2,
+  "e": "Data flows only one way.",
+  "m": "6.3"
+ },
+ {
+  "q": "DHCP server and client use which UDP ports respectively?",
+  "o": [
+   "67 and 68",
+   "20 and 21",
+   "68 and 67",
+   "53 and 54"
+  ],
+  "a": 0,
+  "e": "Server listens on UDP 67; client uses UDP 68.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which is the primary purpose of QoS?",
+  "o": [
+   "Translate domain names",
+   "Prioritise delay-sensitive traffic such as voice and video",
+   "Encrypt all network traffic",
+   "Assign IP addresses automatically"
+  ],
+  "a": 1,
+  "e": "QoS manages delay, jitter and loss by prioritising traffic.",
+  "m": "6.6"
+ },
+ {
+  "q": "The ITU-R framework for 6G is called:",
+  "o": [
+   "IMT-2000",
+   "IMT-2020",
+   "IMT-Advanced",
+   "IMT-2030"
+  ],
+  "a": 3,
+  "e": "ITU-R Recommendation M.2160 (2023) sets the IMT-2030 framework.",
+  "m": "6.9"
+ },
+ {
+  "q": "Which error detection method is used in the Ethernet frame check sequence?",
+  "o": [
+   "Simple parity",
+   "CRC",
+   "Hamming code",
+   "Two-dimensional parity"
+  ],
+  "a": 1,
+  "e": "Ethernet uses a 32-bit CRC in the FCS field.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which extension allows email to carry attachments such as images and PDFs?",
+  "o": [
+   "MX",
+   "MIME",
+   "SNMP",
+   "SSL"
+  ],
+  "a": 1,
+  "e": "Multipurpose Internet Mail Extensions encode non-text content.",
+  "m": "6.7"
+ },
+ {
+  "q": "A Windows PC that fails to get an address from DHCP assigns itself an address from:",
+  "o": [
+   "127.0.0.0/8",
+   "224.0.0.0/4",
+   "169.254.0.0/16",
+   "10.0.0.0/8"
+  ],
+  "a": 2,
+  "e": "APIPA uses the link-local range 169.254.0.0/16.",
+  "m": "6.5"
+ },
+ {
+  "q": "A link rated at 100 Mbps actually transfers 70 Mbps of useful data. Here 100 Mbps is the:",
+  "o": [
+   "Goodput",
+   "Bandwidth",
+   "Latency",
+   "Throughput"
+  ],
+  "a": 1,
+  "e": "Rated capacity is bandwidth; measured useful rate is throughput or goodput.",
+  "m": "6.1"
+ },
+ {
+  "q": "The World Wide Web was invented by:",
+  "o": [
+   "Bill Gates",
+   "Ray Tomlinson",
+   "Tim Berners-Lee",
+   "Vint Cerf"
+  ],
+  "a": 2,
+  "e": "Tim Berners-Lee proposed the WWW at CERN in 1989.",
+  "m": "6.7"
+ },
+ {
+  "q": "Starlink and OneWeb satellite broadband systems mainly use which orbit?",
+  "o": [
+   "Geostationary orbit (GEO)",
+   "Low Earth Orbit (LEO)",
+   "Medium Earth Orbit only",
+   "Lunar orbit"
+  ],
+  "a": 1,
+  "e": "LEO constellations give lower latency than GEO.",
+  "m": "6.9"
+ },
+ {
+  "q": "The default subnet mask of a Class C network is:",
+  "o": [
+   "255.255.255.255",
+   "255.0.0.0",
+   "255.255.0.0",
+   "255.255.255.0"
+  ],
+  "a": 3,
+  "e": "Class C uses /24.",
+  "m": "6.5"
+ },
+ {
+  "q": "A socket is identified by the combination of:",
+  "o": [
+   "IP address and port number",
+   "MAC address and IP address",
+   "Port number and MAC address",
+   "Domain name and MAC address"
+  ],
+  "a": 0,
+  "e": "A socket = IP address + port.",
+  "m": "6.4"
+ },
+ {
+  "q": "The UDP header size is:",
+  "o": [
+   "40 bytes",
+   "60 bytes",
+   "20 bytes",
+   "8 bytes"
+  ],
+  "a": 3,
+  "e": "UDP's header has only 4 fields of 2 bytes each.",
+  "m": "6.6"
+ },
+ {
+  "q": "Store-and-forward of an entire message at each intermediate node describes:",
+  "o": [
+   "Packet switching",
+   "Message switching",
+   "Circuit switching",
+   "Space-division switching"
+  ],
+  "a": 1,
+  "e": "Message switching stores the complete message at each node before forwarding.",
+  "m": "6.1"
+ },
+ {
+  "q": "In SDN, applications communicate with the controller through the:",
+  "o": [
+   "Data plane",
+   "Eastbound cable",
+   "Southbound API",
+   "Northbound API"
+  ],
+  "a": 3,
+  "e": "Northbound APIs (often REST) expose the controller to applications.",
+  "m": "6.9"
+ },
+ {
+  "q": "Which multiplexing technique is used in optical fibre to send multiple light wavelengths?",
+  "o": [
+   "WDM",
+   "FDM over copper",
+   "TDM",
+   "CDM"
+  ],
+  "a": 0,
+  "e": "Wavelength Division Multiplexing carries many colours of light on one fibre.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which HTTP method is normally used to submit form data to a server?",
+  "o": [
+   "HEAD",
+   "POST",
+   "TRACE",
+   "GET"
+  ],
+  "a": 1,
+  "e": "POST sends data in the request body.",
+  "m": "6.7"
+ },
+ {
+  "q": "VXLAN can support about how many logical segments due to its 24-bit identifier?",
+  "o": [
+   "65,536",
+   "256",
+   "4094",
+   "About 16 million"
+  ],
+  "a": 3,
+  "e": "2^24 = 16,777,216 segments versus 4094 VLANs.",
+  "m": "6.9"
+ },
+ {
+  "q": "A DHCP client normally tries to renew its lease when what fraction of the lease time has passed?",
+  "o": [
+   "75%",
+   "100%",
+   "10%",
+   "50%"
+  ],
+  "a": 3,
+  "e": "Renewal timer T1 defaults to 50% of the lease; rebinding T2 is 87.5%.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which technique allows the receiver to correct errors without retransmission?",
+  "o": [
+   "Stop-and-Wait ARQ",
+   "Forward Error Correction (e.g., Hamming code)",
+   "Checksum",
+   "Go-Back-N ARQ"
+  ],
+  "a": 1,
+  "e": "FEC adds redundancy so the receiver can fix errors.",
+  "m": "6.3"
+ },
+ {
+  "q": "A topology in which each node connects to exactly two neighbours forming a closed loop is:",
+  "o": [
+   "Bus",
+   "Star",
+   "Ring",
+   "Tree"
+  ],
+  "a": 2,
+  "e": "Ring topology forms a closed loop; data passes node to node.",
+  "m": "6.1"
+ },
+ {
+  "q": "Optical fibre carries data using:",
+  "o": [
+   "Sound waves",
+   "Light pulses",
+   "Radio waves",
+   "Electrical current"
+  ],
+  "a": 1,
+  "e": "Fibre transmits light through glass or plastic.",
+  "m": "6.3"
+ },
+ {
+  "q": "Round Trip Time (RTT) measures:",
+  "o": [
+   "Time to resolve a domain name only",
+   "Maximum data rate of a link",
+   "Number of hops to a destination",
+   "Time for a signal to go to the destination and its reply to return"
+  ],
+  "a": 3,
+  "e": "RTT is the total time for a request and its response, as shown by ping.",
+  "m": "6.1"
+ },
+ {
+  "q": "Framing, physical (MAC) addressing and error detection using CRC occur at the:",
+  "o": [
+   "Transport layer",
+   "Network layer",
+   "Physical layer",
+   "Data Link layer"
+  ],
+  "a": 3,
+  "e": "Layer 2 builds frames with MAC addresses and an FCS.",
+  "m": "6.4"
+ },
+ {
+  "q": "Which short-range technology works at 13.56 MHz within a few centimetres and is used for contactless payments?",
+  "o": [
+   "Zigbee",
+   "WiMAX",
+   "NFC",
+   "Bluetooth Classic"
+  ],
+  "a": 2,
+  "e": "Near Field Communication operates at 13.56 MHz, about 4 cm.",
+  "m": "6.8"
+ },
+ {
+  "q": "Which DNS record is used for reverse lookup (IP to name)?",
+  "o": [
+   "TXT",
+   "PTR",
+   "CNAME",
+   "A"
+  ],
+  "a": 1,
+  "e": "Pointer records map IPs back to names.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which cable category supports 10 Gbps up to the full 100 metres?",
+  "o": [
+   "Cat5e",
+   "Cat5",
+   "Cat6a",
+   "Cat3"
+  ],
+  "a": 2,
+  "e": "Cat6a (500 MHz) supports 10GBASE-T to 100 m; Cat6 only to about 55 m.",
+  "m": "6.3"
+ }
+]

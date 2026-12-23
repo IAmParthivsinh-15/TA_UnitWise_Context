@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The PDU at the Network layer is called a:",
+  "o": [
+   "Segment",
+   "Bit",
+   "Frame",
+   "Packet"
+  ],
+  "a": 3,
+  "e": "Layer 3 PDU is a packet (datagram).",
+  "m": "6.4"
+ },
+ {
+  "q": "Non-Standalone (NSA) 5G deployment uses:",
+  "o": [
+   "5G radio with an existing 4G LTE core (EPC)",
+   "3G core and 2G radio",
+   "Only the 5G core with no radio",
+   "Wi-Fi instead of cellular"
+  ],
+  "a": 0,
+  "e": "NSA anchors 5G NR on the 4G core; Standalone uses 5GC.",
+  "m": "6.9"
+ },
+ {
+  "q": "Using the same frequencies in non-adjacent cells to increase capacity is called:",
+  "o": [
+   "Frequency reuse",
+   "Roaming",
+   "Handover",
+   "Multiplexing by wavelength"
+  ],
+  "a": 0,
+  "e": "Frequency reuse lets limited spectrum serve many users.",
+  "m": "6.8"
+ },
+ {
+  "q": "HTTP is called a stateless protocol because:",
+  "o": [
+   "It cannot transfer images",
+   "It never uses TCP",
+   "Each request is independent and the server keeps no memory of previous requests by default",
+   "It encrypts every request"
+  ],
+  "a": 2,
+  "e": "State must be added via cookies or sessions.",
+  "m": "6.7"
+ },
+ {
+  "q": "A web page generated on request by running PHP code that reads a database is:",
+  "o": [
+   "A cookie",
+   "Static content",
+   "Cached content only",
+   "Dynamic content"
+  ],
+  "a": 3,
+  "e": "Dynamic pages are built per request.",
+  "m": "6.7"
+ },
+ {
+  "q": "An IPv4 address is how many bits long?",
+  "o": [
+   "32",
+   "64",
+   "48",
+   "128"
+  ],
+  "a": 0,
+  "e": "IPv4 uses 32-bit addresses in 4 octets.",
+  "m": "6.5"
+ },
+ {
+  "q": "A network that spans a single office building is best classified as a:",
+  "o": [
+   "WAN",
+   "MAN",
+   "PAN",
+   "LAN"
+  ],
+  "a": 3,
+  "e": "A Local Area Network covers a room, floor or building.",
+  "m": "6.1"
+ },
+ {
+  "q": "6LoWPAN enables:",
+  "o": [
+   "IPv6 over low-power wireless personal area networks",
+   "IPv4 over fibre",
+   "Six-layer OSI model",
+   "6G radio"
+  ],
+  "a": 0,
+  "e": "6LoWPAN compresses IPv6 headers for low-power radios like 802.15.4.",
+  "m": "6.9"
+ },
+ {
+  "q": "A private network accessible only to an organisation's employees using Internet technologies is an:",
+  "o": [
+   "Intranet",
+   "Darknet",
+   "Extranet",
+   "Internet"
+  ],
+  "a": 0,
+  "e": "An intranet is internal-only.",
+  "m": "6.7"
+ },
+ {
+  "q": "SSL/TLS encryption is usually mapped to which OSI layer in exam questions?",
+  "o": [
+   "Network",
+   "Presentation",
+   "Data Link",
+   "Physical"
+  ],
+  "a": 1,
+  "e": "Encryption is a Presentation-layer function, so TLS is commonly placed at Layer 6.",
+  "m": "6.4"
+ },
+ {
+  "q": "The maximum recommended segment length for copper twisted-pair Ethernet (e.g., Cat5e/Cat6) is:",
+  "o": [
+   "100 metres",
+   "185 metres",
+   "500 metres",
+   "2 kilometres"
+  ],
+  "a": 0,
+  "e": "Twisted-pair Ethernet channels are limited to 100 m.",
+  "m": "6.3"
+ },
+ {
+  "q": "Transferring an ongoing call from one cell to another as the user moves is called:",
+  "o": [
+   "Roaming",
+   "Paging",
+   "Attenuation",
+   "Handover (handoff)"
+  ],
+  "a": 3,
+  "e": "Handover keeps the call connected across cells.",
+  "m": "6.8"
+ },
+ {
+  "q": "A switch receives a frame whose destination MAC is not in its MAC table. It will:",
+  "o": [
+   "Forward it to the default gateway only",
+   "Drop the frame",
+   "Flood the frame out all ports except the incoming one",
+   "Send it back to the sender"
+  ],
+  "a": 2,
+  "e": "Unknown unicast frames are flooded.",
+  "m": "6.2"
+ },
+ {
+  "q": "Mozilla Firefox uses which rendering engine?",
+  "o": [
+   "Trident",
+   "WebKit",
+   "Gecko",
+   "Blink"
+  ],
+  "a": 2,
+  "e": "Firefox uses Gecko; Chrome and Edge use Blink; Safari uses WebKit.",
+  "m": "6.7"
+ },
+ {
+  "q": "When a hub receives a frame on one port, it:",
+  "o": [
+   "Drops it if destination is unknown",
+   "Sends it only to the destination port",
+   "Sends it out of all other ports",
+   "Routes it using IP address"
+  ],
+  "a": 2,
+  "e": "A hub is a multiport repeater and floods every frame.",
+  "m": "6.2"
+ },
+ {
+  "q": "Delivery of a packet to the nearest one of several servers sharing the same address is called:",
+  "o": [
+   "Anycast",
+   "Broadcast",
+   "Unicast",
+   "Multicast"
+  ],
+  "a": 0,
+  "e": "Anycast routes to the topologically nearest member, used by root DNS servers.",
+  "m": "6.1"
+ },
+ {
+  "q": "A service with 99.9% availability can be down for roughly how long in a year?",
+  "o": [
+   "About 3.65 days",
+   "About 5 minutes",
+   "About 8.8 hours",
+   "About 52 minutes"
+  ],
+  "a": 2,
+  "e": "0.1% of 8760 hours is about 8.76 hours.",
+  "m": "6.1"
+ },
+ {
+  "q": "What is the broadcast address of 192.168.10.77/26?",
+  "o": [
+   "192.168.10.255",
+   "192.168.10.127",
+   "192.168.10.95",
+   "192.168.10.63"
+  ],
+  "a": 1,
+  "e": "Block .64-.127; broadcast is the last address .127.",
+  "m": "6.5"
+ },
+ {
+  "q": "Which statement about a repeater is FALSE?",
+  "o": [
+   "It works at the Physical layer",
+   "It filters frames by MAC address",
+   "It regenerates signals",
+   "It extends the distance of a segment"
+  ],
+  "a": 1,
+  "e": "Repeaters do no filtering; that's a bridge's job.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which pairing of protocol and OSI layer is INCORRECT?",
+  "o": [
+   "UDP - Network layer",
+   "IP - Network layer",
+   "Ethernet - Data Link layer",
+   "DNS - Application layer"
+  ],
+  "a": 0,
+  "e": "UDP is a Transport-layer protocol.",
+  "m": "6.4"
+ },
+ {
+  "q": "The initial DHCP Discover message is sent as a:",
+  "o": [
+   "Multicast to DNS",
+   "Broadcast",
+   "Unicast to the router",
+   "Anycast"
+  ],
+  "a": 1,
+  "e": "The client has no IP yet, so it broadcasts to find a server.",
+  "m": "6.6"
+ },
+ {
+  "q": "In cellular networks, the coverage area is divided into hexagon-shaped regions called:",
+  "o": [
+   "Sectors of fibre",
+   "Cells",
+   "Clusters of hubs",
+   "Zones of WAN"
+  ],
+  "a": 1,
+  "e": "Each cell is served by a base station; this enables frequency reuse.",
+  "m": "6.8"
+ },
+ {
+  "q": "Correct order of layers in a coaxial cable from centre outward is:",
+  "o": [
+   "Insulator, shield, conductor, jacket",
+   "Copper conductor, dielectric insulator, metal shield, outer jacket",
+   "Shield, copper conductor, jacket, insulator",
+   "Cladding, core, jacket, shield"
+  ],
+  "a": 1,
+  "e": "Coax has central conductor, dielectric, braided shield, then jacket.",
+  "m": "6.3"
+ },
+ {
+  "q": "The unique 15-digit number that identifies a mobile handset is the:",
+  "o": [
+   "IMSI",
+   "ICCID",
+   "IMEI",
+   "MSISDN"
+  ],
+  "a": 2,
+  "e": "IMEI identifies the device; IMSI identifies the subscriber on the SIM.",
+  "m": "6.8"
+ },
+ {
+  "q": "Which is an example of LPWAN technology for IoT?",
+  "o": [
+   "Gigabit Ethernet",
+   "Bluetooth Classic",
+   "Wi-Fi 6",
+   "LoRaWAN"
+  ],
+  "a": 3,
+  "e": "LoRaWAN, NB-IoT and Sigfox give long range at low power.",
+  "m": "6.9"
+ },
+ {
+  "q": "The three main usage scenarios of 5G defined by ITU are:",
+  "o": [
+   "LAN, MAN and WAN",
+   "SMS, MMS and VoLTE",
+   "eMBB, mMTC and URLLC",
+   "GPRS, EDGE and HSPA"
+  ],
+  "a": 2,
+  "e": "Enhanced mobile broadband, massive machine-type communications and ultra-reliable low-latency communications.",
+  "m": "6.8"
+ },
+ {
+  "q": "The Regional Internet Registry that allocates IP addresses for the Asia-Pacific region, including India, is:",
+  "o": [
+   "APNIC",
+   "ARIN",
+   "RIPE NCC",
+   "LACNIC"
+  ],
+  "a": 0,
+  "e": "APNIC serves Asia-Pacific; ARIN North America; RIPE NCC Europe.",
+  "m": "6.5"
+ },
+ {
+  "q": "Voltages, pin layouts, cables and bit timing are defined at the:",
+  "o": [
+   "Physical layer",
+   "Data Link layer",
+   "Presentation layer",
+   "Network layer"
+  ],
+  "a": 0,
+  "e": "Layer 1 deals with the physical transmission of bits.",
+  "m": "6.4"
+ },
+ {
+  "q": "Which statement about Internet and WWW is correct?",
+  "o": [
+   "The WWW is a service that runs on the Internet",
+   "WWW was created before the Internet",
+   "The Internet runs on top of the WWW",
+   "The Internet and WWW are the same thing"
+  ],
+  "a": 0,
+  "e": "The Internet is the network; the Web is one service using HTTP on it.",
+  "m": "6.7"
+ },
+ {
+  "q": "DHCP assigns which of the following to a client?",
+  "o": [
+   "Domain name registration",
+   "SSL certificate",
+   "IP address, subnet mask, default gateway and DNS server",
+   "MAC address only"
+  ],
+  "a": 2,
+  "e": "DHCP delivers complete IP configuration.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which connector is commonly used with coaxial cable in CCTV and old thin Ethernet?",
+  "o": [
+   "RJ-45",
+   "BNC",
+   "USB-C",
+   "LC"
+  ],
+  "a": 1,
+  "e": "BNC connectors are used with coaxial cable.",
+  "m": "6.3"
+ },
+ {
+  "q": "Stateful inspection, a firewall capability, means the firewall:",
+  "o": [
+   "Inspects only the physical cable",
+   "Tracks connection state and allows return traffic of established sessions",
+   "Assigns IP addresses dynamically",
+   "Forwards all frames to all ports"
+  ],
+  "a": 1,
+  "e": "Stateful firewalls remember sessions and permit matching replies.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which term refers to the actual rate of successful data delivery achieved over a link?",
+  "o": [
+   "Latency",
+   "Jitter",
+   "Bandwidth",
+   "Throughput"
+  ],
+  "a": 3,
+  "e": "Throughput is the real achieved rate; bandwidth is the theoretical maximum.",
+  "m": "6.1"
+ },
+ {
+  "q": "A 24-port switch without VLANs has:",
+  "o": [
+   "1 collision domain and 24 broadcast domains",
+   "24 collision domains and 24 broadcast domains",
+   "24 collision domains and 1 broadcast domain",
+   "1 collision domain and 1 broadcast domain"
+  ],
+  "a": 2,
+  "e": "Each switch port is its own collision domain; broadcasts reach all ports.",
+  "m": "6.2"
+ },
+ {
+  "q": "The TCP/IP Network Access (Link) layer maps to which OSI layers?",
+  "o": [
+   "Data Link and Physical",
+   "Physical only",
+   "Network and Data Link",
+   "Network and Transport"
+  ],
+  "a": 0,
+  "e": "It combines OSI Layers 1 and 2.",
+  "m": "6.4"
+ },
+ {
+  "q": "The organisation that operates Internet Exchange Points and the .in domain registry in India is:",
+  "o": [
+   "CERT-In",
+   "TRAI",
+   "BSNL",
+   "NIXI"
+  ],
+  "a": 3,
+  "e": "National Internet Exchange of India runs IXPs, .IN registry and IRINN.",
+  "m": "6.5"
+ },
+ {
+  "q": "HTTP status codes in the 5xx range indicate:",
+  "o": [
+   "Server errors",
+   "Redirections",
+   "Success",
+   "Client errors"
+  ],
+  "a": 0,
+  "e": "5xx means the server failed to fulfil a valid request, e.g. 500, 503.",
+  "m": "6.7"
+ },
+ {
+  "q": "How many layers are in the original TCP/IP (DoD) model?",
+  "o": [
+   "4",
+   "3",
+   "7",
+   "5"
+  ],
+  "a": 0,
+  "e": "Application, Transport, Internet and Link/Network Access.",
+  "m": "6.4"
+ },
+ {
+  "q": "A telephone conversation where both speak and listen simultaneously is:",
+  "o": [
+   "Full-duplex",
+   "Serial-only",
+   "Simplex",
+   "Half-duplex"
+  ],
+  "a": 0,
+  "e": "Full-duplex allows simultaneous two-way transfer.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which protocol works at the OSI Network layer?",
+  "o": [
+   "FTP",
+   "Ethernet",
+   "ICMP",
+   "SMTP"
+  ],
+  "a": 2,
+  "e": "ICMP (used by ping) is a Layer 3 protocol carried in IP.",
+  "m": "6.4"
+ },
+ {
+  "q": "How many usable hosts does a /16 network provide?",
+  "o": [
+   "65,534",
+   "16,777,214",
+   "254",
+   "65,536"
+  ],
+  "a": 0,
+  "e": "2^16 - 2 = 65,534.",
+  "m": "6.5"
+ },
+ {
+  "q": "In an optical fibre, the refractive index of the core compared to the cladding is:",
+  "o": [
+   "Higher",
+   "Zero",
+   "Lower",
+   "Equal"
+  ],
+  "a": 0,
+  "e": "A higher core index is required for total internal reflection.",
+  "m": "6.3"
+ },
+ {
+  "q": "Process-to-process (end-to-end) delivery using port numbers is provided by the:",
+  "o": [
+   "Transport layer",
+   "Network layer",
+   "Data Link layer",
+   "Application layer"
+  ],
+  "a": 0,
+  "e": "Layer 4 delivers data between application processes.",
+  "m": "6.4"
+ },
+ {
+  "q": "Each GSM carrier of 200 kHz is divided into how many time slots?",
+  "o": [
+   "4",
+   "8",
+   "2",
+   "16"
+  ],
+  "a": 1,
+  "e": "A GSM TDMA frame has 8 timeslots.",
+  "m": "6.8"
+ },
+ {
+  "q": "Small pieces of data stored by a website in the browser to remember login sessions or preferences are called:",
+  "o": [
+   "Cookies",
+   "Cache lines",
+   "Certificates",
+   "Plugins"
+  ],
+  "a": 0,
+  "e": "Cookies store state for the stateless HTTP protocol.",
+  "m": "6.7"
+ },
+ {
+  "q": "Which statement about physical and logical topology is correct?",
+  "o": [
+   "Both terms always mean the same layout",
+   "Physical topology describes IP addressing",
+   "Physical topology is the cabling layout; logical topology is how data flows",
+   "Logical topology refers only to wireless networks"
+  ],
+  "a": 2,
+  "e": "Physical = real wiring; logical = signal/data path.",
+  "m": "6.1"
+ },
+ {
+  "q": "Which of these is an unguided (wireless) transmission medium?",
+  "o": [
+   "Optical fibre",
+   "Twisted pair",
+   "Coaxial cable",
+   "Microwave"
+  ],
+  "a": 3,
+  "e": "Microwave travels through air; the others are guided cables.",
+  "m": "6.3"
+ },
+ {
+  "q": "Wavelength (lambda) of a signal is related to frequency by:",
+  "o": [
+   "lambda = c / f",
+   "lambda = c x f",
+   "lambda = f / c",
+   "lambda = 1 / c"
+  ],
+  "a": 0,
+  "e": "Wavelength equals propagation speed divided by frequency.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which browser component converts HTML and CSS into the visible page?",
+  "o": [
+   "Rendering engine",
+   "Cookie store",
+   "JavaScript sandbox only",
+   "DNS resolver"
+  ],
+  "a": 0,
+  "e": "Rendering engines (Blink, Gecko, WebKit) lay out and paint pages.",
+  "m": "6.7"
+ },
+ {
+  "q": "1G mobile systems were:",
+  "o": [
+   "Digital with SMS",
+   "Analog, voice only",
+   "All-IP broadband",
+   "Packet-based data only"
+  ],
+  "a": 1,
+  "e": "1G (e.g. AMPS) was analog voice.",
+  "m": "6.8"
+ }
+]

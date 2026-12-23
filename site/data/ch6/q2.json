@@ -1,0 +1,602 @@
+[
+ {
+  "q": "JPEG, ASCII and MPEG formats are associated with which OSI layer?",
+  "o": [
+   "Session",
+   "Data Link",
+   "Presentation",
+   "Application"
+  ],
+  "a": 2,
+  "e": "Data representation formats belong to Layer 6.",
+  "m": "6.4"
+ },
+ {
+  "q": "Asynchronous transmission uses which bits around each character?",
+  "o": [
+   "Parity and CRC bits",
+   "Sync and flag bytes only",
+   "Start and stop bits",
+   "Header and trailer only"
+  ],
+  "a": 2,
+  "e": "Async framing adds start and stop bits per character.",
+  "m": "6.3"
+ },
+ {
+  "q": "A software switch inside a hypervisor that connects virtual machines is called a:",
+  "o": [
+   "Hub",
+   "Virtual switch (vSwitch)",
+   "Patch panel",
+   "Modem"
+  ],
+  "a": 1,
+  "e": "vSwitches provide Layer 2 connectivity between VMs.",
+  "m": "6.9"
+ },
+ {
+  "q": "A modem transmits 2400 baud with each symbol carrying 4 bits. The bit rate is:",
+  "o": [
+   "2400 bps",
+   "600 bps",
+   "9600 bps",
+   "4800 bps"
+  ],
+  "a": 2,
+  "e": "Bit rate = baud x bits per symbol = 2400 x 4 = 9600 bps.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which wireless medium cannot penetrate walls and is used in TV remote controls?",
+  "o": [
+   "Infrared",
+   "Microwave",
+   "Satellite",
+   "Radio waves"
+  ],
+  "a": 0,
+  "e": "Infrared is short-range and line-of-sight; blocked by walls.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which statement about 6G is accurate as of today?",
+  "o": [
+   "It was launched before 5G",
+   "It is a Wi-Fi standard by IEEE",
+   "It is in research and standardisation, with commercial launch expected around 2030",
+   "It is fully deployed across India"
+  ],
+  "a": 2,
+  "e": "6G is still being specified; it is not a deployed product.",
+  "m": "6.9"
+ },
+ {
+  "q": "What is the broadcast address of the network 10.1.1.32/28?",
+  "o": [
+   "10.1.1.63",
+   "10.1.1.33",
+   "10.1.1.255",
+   "10.1.1.47"
+  ],
+  "a": 3,
+  "e": "/28 block size 16: 32 to 47.",
+  "m": "6.5"
+ },
+ {
+  "q": "SNMP is mainly used for:",
+  "o": [
+   "Transferring large files",
+   "Monitoring and managing network devices",
+   "Resolving hostnames",
+   "Sending emails"
+  ],
+  "a": 1,
+  "e": "SNMP (UDP 161, traps 162) polls device status.",
+  "m": "6.6"
+ },
+ {
+  "q": "A switch port that carries traffic for multiple VLANs between switches is called a:",
+  "o": [
+   "Trunk port",
+   "Mirror port",
+   "Console port",
+   "Access port"
+  ],
+  "a": 0,
+  "e": "Trunks carry tagged frames for many VLANs.",
+  "m": "6.6"
+ },
+ {
+  "q": "When a frame's source and destination MAC are on the same switch port (e.g., behind a hub), the switch:",
+  "o": [
+   "Converts it to a packet",
+   "Sends it to the router",
+   "Floods it to all ports",
+   "Filters (drops) the frame"
+  ],
+  "a": 3,
+  "e": "No forwarding is needed, so the switch filters it.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which device simply regenerates a weakened signal to extend cable length?",
+  "o": [
+   "Gateway",
+   "Router",
+   "Bridge",
+   "Repeater"
+  ],
+  "a": 3,
+  "e": "A repeater regenerates signals at Layer 1 without filtering.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which address type does NOT exist in IPv6?",
+  "o": [
+   "Broadcast",
+   "Multicast",
+   "Unicast",
+   "Anycast"
+  ],
+  "a": 0,
+  "e": "IPv6 replaced broadcast with multicast.",
+  "m": "6.5"
+ },
+ {
+  "q": "How does a switch build its MAC address table?",
+  "o": [
+   "From manual entries only",
+   "By reading destination IP addresses",
+   "By querying the DNS server",
+   "By reading the source MAC of incoming frames"
+  ],
+  "a": 3,
+  "e": "Switches learn by recording the source MAC and incoming port.",
+  "m": "6.2"
+ },
+ {
+  "q": "Slow start and congestion avoidance are features of:",
+  "o": [
+   "UDP error recovery",
+   "DNS caching",
+   "TCP congestion control",
+   "DHCP leasing"
+  ],
+  "a": 2,
+  "e": "TCP adjusts its congestion window to avoid overloading the network.",
+  "m": "6.6"
+ },
+ {
+  "q": "Recipients added in the BCC field of an email:",
+  "o": [
+   "Cannot open attachments",
+   "Are hidden from other recipients",
+   "Receive the mail only after the TO recipients reply",
+   "Are visible to all recipients"
+  ],
+  "a": 1,
+  "e": "Blind Carbon Copy hides those addresses.",
+  "m": "6.7"
+ },
+ {
+  "q": "Using Nyquist, a noiseless 3000 Hz channel with 2 signal levels has a maximum bit rate of:",
+  "o": [
+   "6000 bps",
+   "3000 bps",
+   "1500 bps",
+   "12000 bps"
+  ],
+  "a": 0,
+  "e": "C = 2 x 3000 x log2(2) = 6000 bps.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which cable type is used to connect a PC directly to a switch (without Auto-MDIX consideration)?",
+  "o": [
+   "Rollover",
+   "Straight-through",
+   "Crossover",
+   "Coaxial"
+  ],
+  "a": 1,
+  "e": "Unlike devices use straight-through; like devices use crossover.",
+  "m": "6.3"
+ },
+ {
+  "q": "Which Wi-Fi security protocol replaces the pre-shared key handshake with SAE (Simultaneous Authentication of Equals)?",
+  "o": [
+   "WEP",
+   "WPA3",
+   "WPA",
+   "WPA2"
+  ],
+  "a": 1,
+  "e": "WPA3-Personal uses SAE, resisting offline dictionary attacks.",
+  "m": "6.8"
+ },
+ {
+  "q": "Logical addressing and routing are functions of which OSI layer?",
+  "o": [
+   "Data Link layer",
+   "Session layer",
+   "Transport layer",
+   "Network layer"
+  ],
+  "a": 3,
+  "e": "Layer 3 handles IP addressing and path selection.",
+  "m": "6.4"
+ },
+ {
+  "q": "Which device connects different networks and forwards packets using IP addresses?",
+  "o": [
+   "Repeater",
+   "Router",
+   "Hub",
+   "Switch"
+  ],
+  "a": 1,
+  "e": "Routers work at Layer 3 and use routing tables.",
+  "m": "6.2"
+ },
+ {
+  "q": "Which port number is matched INCORRECTLY?",
+  "o": [
+   "IMAP - 110",
+   "HTTPS - 443",
+   "DNS - 53",
+   "SSH - 22"
+  ],
+  "a": 0,
+  "e": "IMAP uses 143; 110 is POP3.",
+  "m": "6.6"
+ },
+ {
+  "q": "A switch makes forwarding decisions based on:",
+  "o": [
+   "Port number of the application",
+   "Destination MAC address",
+   "Destination IP address",
+   "Domain name"
+  ],
+  "a": 1,
+  "e": "Layer 2 switches forward frames using MAC addresses.",
+  "m": "6.2"
+ },
+ {
+  "q": "Well-known port numbers range from:",
+  "o": [
+   "1024 to 49151",
+   "0 to 255",
+   "49152 to 65535",
+   "0 to 1023"
+  ],
+  "a": 3,
+  "e": "IANA well-known ports are 0-1023.",
+  "m": "6.6"
+ },
+ {
+  "q": "The traditional landline telephone network (PSTN) uses which switching technique?",
+  "o": [
+   "Circuit switching",
+   "Cell switching",
+   "Packet switching",
+   "Message switching"
+  ],
+  "a": 0,
+  "e": "PSTN reserves a dedicated circuit for the entire call.",
+  "m": "6.1"
+ },
+ {
+  "q": "The correct sequence of the TCP three-way handshake is:",
+  "o": [
+   "SYN, SYN-ACK, ACK",
+   "SYN, ACK, FIN",
+   "ACK, SYN, SYN-ACK",
+   "SYN, FIN, ACK"
+  ],
+  "a": 0,
+  "e": "Client SYN, server SYN-ACK, client ACK.",
+  "m": "6.6"
+ },
+ {
+  "q": "Which DNS record type lists the authoritative name servers for a zone?",
+  "o": [
+   "AAAA",
+   "PTR",
+   "NS",
+   "MX"
+  ],
+  "a": 2,
+  "e": "NS records delegate a zone to its name servers.",
+  "m": "6.6"
+ },
+ {
+  "q": "Correct order of encapsulation as data moves down the stack is:",
+  "o": [
+   "Bits, Frame, Packet, Segment, Data",
+   "Data, Packet, Segment, Frame, Bits",
+   "Data, Segment, Packet, Frame, Bits",
+   "Data, Frame, Packet, Segment, Bits"
+  ],
+  "a": 2,
+  "e": "Each layer adds its header going down: L4 segment, L3 packet, L2 frame, L1 bits.",
+  "m": "6.4"
+ },
+ {
+  "q": "At the top of the DNS hierarchy are the:",
+  "o": [
+   "Local resolvers",
+   "Authoritative servers for each company",
+   "Root servers",
+   "TLD servers"
+  ],
+  "a": 2,
+  "e": "Root (.) servers point to TLD servers like .com and .in.",
+  "m": "6.6"
+ },
+ {
+  "q": "A hub operates at which OSI layer?",
+  "o": [
+   "Transport layer",
+   "Physical layer",
+   "Network layer",
+   "Data Link layer"
+  ],
+  "a": 1,
+  "e": "A hub just repeats electrical signals: Layer 1.",
+  "m": "6.2"
+ },
+ {
+  "q": "The main function of DNS is to:",
+  "o": [
+   "Encrypt web traffic",
+   "Assign IP addresses to hosts",
+   "Translate domain names into IP addresses",
+   "Translate private IPs to public IPs"
+  ],
+  "a": 2,
+  "e": "DNS works like the Internet's phonebook.",
+  "m": "6.6"
+ },
+ {
+  "q": "In CIDR notation 10.0.0.0/8, the '/8' indicates:",
+  "o": [
+   "Number of subnets",
+   "The class of the address",
+   "Number of hosts",
+   "Number of network (prefix) bits"
+  ],
+  "a": 3,
+  "e": "The prefix length counts the leading 1-bits of the mask.",
+  "m": "6.5"
+ },
+ {
+  "q": "USB transmits data one bit after another over a line. This is:",
+  "o": [
+   "Simplex transmission",
+   "Serial transmission",
+   "Parallel transmission",
+   "Analog transmission"
+  ],
+  "a": 1,
+  "e": "Serial sends bits sequentially on a single channel.",
+  "m": "6.3"
+ },
+ {
+  "q": "Light stays inside an optical fibre core because of:",
+  "o": [
+   "Total internal reflection",
+   "Diffraction",
+   "Electromagnetic induction",
+   "Refraction into the cladding"
+  ],
+  "a": 0,
+  "e": "The core's higher refractive index causes total internal reflection at the core-cladding boundary.",
+  "m": "6.3"
+ },
+ {
+  "q": "A network built by combining star and ring topologies is called a:",
+  "o": [
+   "Mesh topology",
+   "Bus topology",
+   "Hybrid topology",
+   "Logical topology"
+  ],
+  "a": 2,
+  "e": "Combining two or more different topologies creates a hybrid topology.",
+  "m": "6.1"
+ },
+ {
+  "q": "Which statement comparing GSM and CDMA is correct?",
+  "o": [
+   "GSM uses SIM cards and TDMA; CDMA uses spread spectrum codes",
+   "CDMA uses 8 time slots per carrier",
+   "GSM was developed by Qualcomm",
+   "GSM supports soft handover; CDMA only hard handover"
+  ],
+  "a": 0,
+  "e": "GSM = TDMA/SIM; CDMA (Qualcomm) = spread spectrum.",
+  "m": "6.8"
+ },
+ {
+  "q": "DNS normally uses which port?",
+  "o": [
+   "80",
+   "53",
+   "25",
+   "67"
+  ],
+  "a": 1,
+  "e": "DNS uses port 53 (UDP, and TCP for zone transfers/large responses).",
+  "m": "6.6"
+ },
+ {
+  "q": "How many usable host addresses are available in a /26 subnet?",
+  "o": [
+   "62",
+   "30",
+   "64",
+   "126"
+  ],
+  "a": 0,
+  "e": "2^(32-26) - 2 = 64 - 2 = 62.",
+  "m": "6.5"
+ },
+ {
+  "q": "The first 24 bits of a MAC address identify the:",
+  "o": [
+   "Network ID",
+   "Manufacturer (OUI)",
+   "VLAN number",
+   "Host serial within a subnet"
+  ],
+  "a": 1,
+  "e": "The Organizationally Unique Identifier identifies the vendor.",
+  "m": "6.2"
+ },
+ {
+  "q": "In a full mesh of 8 nodes, how many I/O ports does each node need?",
+  "o": [
+   "8",
+   "28",
+   "7",
+   "56"
+  ],
+  "a": 2,
+  "e": "Each node connects to every other node, needing n-1 = 7 ports.",
+  "m": "6.1"
+ },
+ {
+  "q": "In a star topology, failure of which component brings down the whole network?",
+  "o": [
+   "The terminator",
+   "Any single patch cable",
+   "Central hub or switch",
+   "Any one end computer"
+  ],
+  "a": 2,
+  "e": "The central device is the single point of failure in a star.",
+  "m": "6.1"
+ },
+ {
+  "q": "The name broadcast by a Wi-Fi network for clients to identify it is the:",
+  "o": [
+   "MAC",
+   "BSSID",
+   "SSID",
+   "PIN"
+  ],
+  "a": 2,
+  "e": "SSID is the human-readable network name.",
+  "m": "6.2"
+ },
+ {
+  "q": "An organisation allows its suppliers to log in to a part of its private network to view orders. This is an:",
+  "o": [
+   "Intranet",
+   "Internet",
+   "Extranet",
+   "PAN"
+  ],
+  "a": 2,
+  "e": "An extranet extends intranet access to authorised outsiders.",
+  "m": "6.7"
+ },
+ {
+  "q": "The TCP/IP Application layer combines which OSI layers?",
+  "o": [
+   "Presentation and Network",
+   "Session and Transport",
+   "Application and Transport",
+   "Application, Presentation and Session"
+  ],
+  "a": 3,
+  "e": "TCP/IP merges OSI layers 5, 6 and 7.",
+  "m": "6.4"
+ },
+ {
+  "q": "The Internet is the largest example of a:",
+  "o": [
+   "MAN",
+   "CAN",
+   "WLAN",
+   "WAN"
+  ],
+  "a": 3,
+  "e": "The Internet is a global Wide Area Network of interconnected networks.",
+  "m": "6.1"
+ },
+ {
+  "q": "Which DNS record maps a hostname to an IPv6 address?",
+  "o": [
+   "A",
+   "AAAA",
+   "MX",
+   "PTR"
+  ],
+  "a": 1,
+  "e": "AAAA (quad-A) holds IPv6; A holds IPv4.",
+  "m": "6.6"
+ },
+ {
+  "q": "The 'default gateway' configured on a PC is usually the:",
+  "o": [
+   "Address of the DNS server",
+   "Public IP of the website",
+   "MAC address of the switch",
+   "IP address of the local router interface"
+  ],
+  "a": 3,
+  "e": "Hosts send off-subnet traffic to the default gateway router.",
+  "m": "6.2"
+ },
+ {
+  "q": "CoAP, designed for constrained IoT devices, runs over:",
+  "o": [
+   "Ethernet directly",
+   "TCP only",
+   "UDP",
+   "ICMP"
+  ],
+  "a": 2,
+  "e": "Constrained Application Protocol is REST-like over UDP.",
+  "m": "6.9"
+ },
+ {
+  "q": "Which address is used at the Transport layer to identify an application process?",
+  "o": [
+   "IP address",
+   "Port number",
+   "URL",
+   "MAC address"
+  ],
+  "a": 1,
+  "e": "Ports (16-bit) identify processes at Layer 4.",
+  "m": "6.4"
+ },
+ {
+  "q": "A Layer 3 (multilayer) switch can:",
+  "o": [
+   "Only resolve DNS names",
+   "Switch frames and also route between VLANs",
+   "Only repeat bits",
+   "Only convert digital to analog"
+  ],
+  "a": 1,
+  "e": "Multilayer switches add IP routing to switching.",
+  "m": "6.2"
+ },
+ {
+  "q": "A router decides the next hop for a packet by consulting its:",
+  "o": [
+   "ARP cache only",
+   "MAC address table",
+   "DNS cache",
+   "Routing table"
+  ],
+  "a": 3,
+  "e": "The routing table lists destination networks and next hops.",
+  "m": "6.2"
+ }
+]

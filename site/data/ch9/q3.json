@@ -1,0 +1,602 @@
+[
+ {
+  "q": "An attacker sets up a fake Wi-Fi hotspot named 'Airport_Free_WiFi' identical to the real one to intercept traffic. This is:",
+  "o": [
+   "Evil twin attack",
+   "SYN flood",
+   "SQL injection",
+   "Rainbow table attack"
+  ],
+  "a": 0,
+  "e": "An evil twin is a rogue AP impersonating a legitimate network.",
+  "m": "9.5"
+ },
+ {
+  "q": "In India, Certifying Authorities issuing digital signature certificates are licensed by the:",
+  "o": [
+   "Reserve Bank of India (RBI)",
+   "Controller of Certifying Authorities (CCA)",
+   "Indian Computer Emergency Response Team (CERT-In)",
+   "Unique Identification Authority of India"
+  ],
+  "a": 1,
+  "e": "CCA, appointed under the IT Act 2000, licenses and regulates CAs.",
+  "m": "9.3"
+ },
+ {
+  "q": "The Bell-LaPadula model, focused on confidentiality, enforces:",
+  "o": [
+   "No read down, no write up",
+   "No read up, no write down",
+   "Read everything, write nothing",
+   "No read, no write"
+  ],
+  "a": 1,
+  "e": "Bell-LaPadula prevents reading higher-classified data and leaking data downward.",
+  "m": "9.4"
+ },
+ {
+  "q": "Which protocol adds an identity/authentication layer on top of OAuth 2.0 using ID tokens (JWT)?",
+  "o": [
+   "OpenID Connect",
+   "SAML 1.0 assertions",
+   "Kerberos",
+   "LDAP"
+  ],
+  "a": 0,
+  "e": "OIDC provides authentication using OAuth 2.0 flows.",
+  "m": "9.4"
+ },
+ {
+  "q": "Analysts ignoring alerts because of an overwhelming number of false positives is called:",
+  "o": [
+   "Privilege creep",
+   "Alert fatigue",
+   "Shadow IT",
+   "Key escrow"
+  ],
+  "a": 1,
+  "e": "Excessive noisy alerts desensitise analysts; tuning reduces it.",
+  "m": "9.6"
+ },
+ {
+  "q": "Under the CERT-In Directions of 28 April 2022, specified cyber incidents must be reported to CERT-In within:",
+  "o": [
+   "6 hours of noticing",
+   "72 hours of noticing",
+   "24 hours",
+   "7 days"
+  ],
+  "a": 0,
+  "e": "The 2022 Directions under Sec 70B(6) mandate reporting within 6 hours.",
+  "m": "9.7"
+ },
+ {
+  "q": "The CERT-In plan that guides ministries and departments in handling cyber crises is the:",
+  "o": [
+   "National Data Governance Plan",
+   "Digital India Land Records Plan",
+   "Business Continuity Model Canvas",
+   "Cyber Crisis Management Plan (CCMP)"
+  ],
+  "a": 3,
+  "e": "CCMP provides a framework for responding to cyber crises in government.",
+  "m": "9.8"
+ },
+ {
+  "q": "In PKI, the entity that verifies the identity of an applicant before a certificate is issued is the:",
+  "o": [
+   "Certificate Revocation List",
+   "Registration Authority (RA)",
+   "Root DNS server",
+   "Key escrow agent"
+  ],
+  "a": 1,
+  "e": "RA performs identity verification; CA issues and signs the certificate.",
+  "m": "9.3"
+ },
+ {
+  "q": "Granting administrator rights only for a limited time window when needed is called:",
+  "o": [
+   "Standing (permanent) privilege",
+   "Just-in-Time (JIT) access",
+   "Privilege creep",
+   "Shadow IT"
+  ],
+  "a": 1,
+  "e": "JIT access removes permanent admin rights, reducing exposure.",
+  "m": "9.4"
+ },
+ {
+  "q": "The Digital Personal Data Protection Rules, 2025 were notified on:",
+  "o": [
+   "11 August 2023, all provisions immediately",
+   "1 April 2024, all provisions immediately",
+   "14 November 2025, with phased commencement",
+   "17 October 2000"
+  ],
+  "a": 2,
+  "e": "The Rules (G.S.R. 777(E)) apply in phases; most obligations start after 18 months.",
+  "m": "9.9"
+ },
+ {
+  "q": "Volatility is an open-source tool used mainly for:",
+  "o": [
+   "Memory (RAM) forensics",
+   "Wi-Fi password cracking",
+   "Website hosting",
+   "Email encryption"
+  ],
+  "a": 0,
+  "e": "The Volatility Framework analyses memory dumps.",
+  "m": "9.7"
+ },
+ {
+  "q": "Which statement correctly distinguishes an event from an incident?",
+  "o": [
+   "Every event is an incident, regardless of its impact",
+   "Incidents are harmless events that need no response",
+   "Every incident is an event, but not every event is an incident",
+   "Events occur only during attacks, never in normal use"
+  ],
+  "a": 2,
+  "e": "An incident is an event that harms or threatens CIA or violates policy.",
+  "m": "9.7"
+ },
+ {
+  "q": "The CERT-In Directions of April 2022 require service providers to maintain logs of ICT systems for a rolling period of:",
+  "o": [
+   "30 days on any server worldwide",
+   "180 days within Indian jurisdiction",
+   "7 years on servers located abroad only",
+   "No retention period is specified"
+  ],
+  "a": 1,
+  "e": "Logs must be kept securely for 180 days in India.",
+  "m": "9.8"
+ },
+ {
+  "q": "A decoy system deliberately set up to attract and study attackers is a:",
+  "o": [
+   "Bastion host",
+   "Proxy",
+   "Load balancer",
+   "Honeypot"
+  ],
+  "a": 3,
+  "e": "Honeypots lure attackers away from real assets and collect intelligence.",
+  "m": "9.5"
+ },
+ {
+  "q": "Section 66A of the IT Act was struck down by the Supreme Court in:",
+  "o": [
+   "K.S. Puttaswamy v. Union of India (2017)",
+   "Kesavananda Bharati (1973)",
+   "Shreya Singhal v. Union of India (2015)",
+   "Maneka Gandhi (1978)"
+  ],
+  "a": 2,
+  "e": "Sec 66A (offensive messages) was declared unconstitutional in 2015.",
+  "m": "9.9"
+ },
+ {
+  "q": "The SolarWinds Orion incident (2020), in which attackers inserted malicious code into a software update, is an example of:",
+  "o": [
+   "Shoulder surfing",
+   "Password spraying attack",
+   "Smishing",
+   "Supply-chain attack"
+  ],
+  "a": 3,
+  "e": "Attackers compromised a vendor's build/update channel to reach thousands of customers.",
+  "m": "9.2"
+ },
+ {
+  "q": "Restoring data from backup after a ransomware attack is an example of a:",
+  "o": [
+   "Corrective control",
+   "Preventive control",
+   "Deterrent control",
+   "Detective control"
+  ],
+  "a": 0,
+  "e": "Corrective controls fix or restore after an incident.",
+  "m": "9.1"
+ },
+ {
+  "q": "The most effective preparation for recovering from ransomware without paying is:",
+  "o": [
+   "Keeping offline or immutable backups that are regularly tested",
+   "Installing additional browser extensions on every system",
+   "Disabling all event logs to save storage space",
+   "Reducing password length so users remember them easily"
+  ],
+  "a": 0,
+  "e": "Offline/immutable backups allow restoration even if online data is encrypted.",
+  "m": "9.2"
+ },
+ {
+  "q": "An attacker creates a fake story, claiming to be from IT support doing an audit, to obtain information. This is:",
+  "o": [
+   "Baiting",
+   "Watering hole",
+   "Brute force",
+   "Pretexting"
+  ],
+  "a": 3,
+  "e": "Pretexting uses a fabricated scenario (pretext) to gain trust.",
+  "m": "9.2"
+ },
+ {
+  "q": "A decreasing MTTR (Mean Time To Respond) over successive quarters indicates:",
+  "o": [
+   "More incidents are occurring each quarter",
+   "Logs are being deleted before review",
+   "Security posture is getting steadily worse",
+   "The team is responding to incidents faster"
+  ],
+  "a": 3,
+  "e": "Lower MTTR means quicker response and containment.",
+  "m": "9.6"
+ },
+ {
+  "q": "Encrypting a file so that only authorised users can read it mainly protects which property?",
+  "o": [
+   "Integrity",
+   "Availability",
+   "Confidentiality",
+   "Accountability of users"
+  ],
+  "a": 2,
+  "e": "Encryption prevents unauthorised disclosure, i.e. protects confidentiality.",
+  "m": "9.1"
+ },
+ {
+  "q": "DKIM protects email by:",
+  "o": [
+   "Adding a digital signature to messages that receivers verify using a public key in DNS",
+   "Listing the IP addresses permitted to send mail for the domain",
+   "Encrypting the entire mailbox stored on the mail server",
+   "Blocking all attachments larger than a set size limit"
+  ],
+  "a": 0,
+  "e": "DKIM signs headers/body; the public key is published in DNS.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which Wi-Fi feature should be disabled because its PIN method is vulnerable to brute force?",
+  "o": [
+   "WPA3 with SAE handshake",
+   "WPS (Wi-Fi Protected Setup)",
+   "AES encryption",
+   "802.1X"
+  ],
+  "a": 1,
+  "e": "WPS PIN can be brute-forced quickly.",
+  "m": "9.5"
+ },
+ {
+  "q": "CERT-In was designated as the national agency for incident response under which section of the IT Act?",
+  "o": [
+   "Section 70A",
+   "Section 66F",
+   "Section 43A",
+   "Section 70B"
+  ],
+  "a": 3,
+  "e": "Sec 70B (added by the 2008 amendment) designates CERT-In.",
+  "m": "9.8"
+ },
+ {
+  "q": "Which process answers the question 'What are you allowed to do?'",
+  "o": [
+   "Authentication",
+   "Identification",
+   "Authorisation",
+   "Encryption"
+  ],
+  "a": 2,
+  "e": "Authorisation grants permissions after identity is verified.",
+  "m": "9.4"
+ },
+ {
+  "q": "Exposing Remote Desktop Protocol (RDP) directly to the internet is risky. RDP's default port is:",
+  "o": [
+   "22",
+   "443",
+   "8080",
+   "3389"
+  ],
+  "a": 3,
+  "e": "RDP uses TCP 3389 and is a common ransomware entry point.",
+  "m": "9.5"
+ },
+ {
+  "q": "Adding a random 'salt' to passwords before hashing mainly defends against:",
+  "o": [
+   "Rainbow table attacks",
+   "DDoS attacks",
+   "Shoulder surfing at terminals",
+   "Tailgating"
+  ],
+  "a": 0,
+  "e": "Salts make precomputed hash tables useless.",
+  "m": "9.2"
+ },
+ {
+  "q": "Which of the following is an administrative (managerial) security control?",
+  "o": [
+   "Perimeter firewall",
+   "Biometric door lock at the server room",
+   "Information security policy",
+   "Full-disk encryption on laptops"
+  ],
+  "a": 2,
+  "e": "Policies, procedures and training are administrative controls.",
+  "m": "9.1"
+ },
+ {
+  "q": "A network zone that hosts public-facing servers, separated from the internal LAN, is called a:",
+  "o": [
+   "VLAN trunk",
+   "DMZ",
+   "SAN",
+   "Honeypot"
+  ],
+  "a": 1,
+  "e": "The demilitarised zone isolates internet-facing services.",
+  "m": "9.5"
+ },
+ {
+  "q": "Encoding user-supplied data before displaying it in a web page mainly prevents:",
+  "o": [
+   "SYN flood",
+   "Cross-Site Scripting (XSS)",
+   "Brute-force attacks",
+   "Power outages at the server"
+  ],
+  "a": 1,
+  "e": "Output encoding stops browsers from executing injected scripts.",
+  "m": "9.10"
+ },
+ {
+  "q": "Consent under the DPDP Act must be:",
+  "o": [
+   "Assumed by default when a user visits the website",
+   "Free, specific, informed, unconditional and unambiguous with clear affirmative action",
+   "Permanent once given and impossible to withdraw later",
+   "Given only on paper with a witness signature"
+  ],
+  "a": 1,
+  "e": "Sec 6 sets these conditions and allows withdrawal at any time.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which malware is designed to hide its presence and maintain privileged access, often modifying the OS kernel?",
+  "o": [
+   "Rootkit",
+   "Adware",
+   "Worm",
+   "Keylogger"
+  ],
+  "a": 0,
+  "e": "Rootkits conceal themselves and provide root/admin-level access.",
+  "m": "9.2"
+ },
+ {
+  "q": "A targeted phishing email addressed to a named employee using details about their project is:",
+  "o": [
+   "Mass phishing campaign",
+   "Pharming",
+   "Spear phishing",
+   "Quishing"
+  ],
+  "a": 2,
+  "e": "Spear phishing is personalised for a specific individual or group.",
+  "m": "9.2"
+ },
+ {
+  "q": "Under the DPDP Act, 2023, cross-border transfer of personal data is:",
+  "o": [
+   "Completely prohibited for all personal data",
+   "Allowed only to European Union member countries",
+   "Permitted except to countries restricted by Central Government notification",
+   "Allowed only with prior permission from the RBI"
+  ],
+  "a": 2,
+  "e": "The Act follows a negative-list approach (Sec 16).",
+  "m": "9.9"
+ },
+ {
+  "q": "In India, CERT-In maintains a panel of organisations for conducting security audits. This is called:",
+  "o": [
+   "NCIIPC certification of auditors",
+   "Empanelment of IT security auditing organisations",
+   "CCA licensing of security firms",
+   "Aadhaar-based registration of testers"
+  ],
+  "a": 1,
+  "e": "Government bodies typically use CERT-In empanelled auditors for VAPT.",
+  "m": "9.7"
+ },
+ {
+  "q": "Management formally decides to live with a low risk because control cost exceeds the possible loss. This is:",
+  "o": [
+   "Risk avoidance",
+   "Risk transfer",
+   "Risk mitigation",
+   "Risk acceptance"
+  ],
+  "a": 3,
+  "e": "Documented acceptance by management of a risk within appetite is risk acceptance.",
+  "m": "9.1"
+ },
+ {
+  "q": "Which of the following is best described as a 'threat' rather than a vulnerability?",
+  "o": [
+   "A hacker group targeting the department",
+   "An unpatched web server on the LAN",
+   "A default admin password left unchanged",
+   "An open unused port on the firewall"
+  ],
+  "a": 0,
+  "e": "A threat is a potential cause of harm (actor or event); the other options are weaknesses (vulnerabilities).",
+  "m": "9.1"
+ },
+ {
+  "q": "Symmetric encryption uses:",
+  "o": [
+   "A public key for both encryption and decryption",
+   "A public key to encrypt and a private key to decrypt",
+   "The same secret key for encryption and decryption",
+   "Two unrelated passwords chosen by each party"
+  ],
+  "a": 2,
+  "e": "Symmetric ciphers share a single secret key.",
+  "m": "9.3"
+ },
+ {
+  "q": "An attacker leaves infected USB drives labelled 'Salary 2026' in an office parking area. This social engineering technique is:",
+  "o": [
+   "Pretexting",
+   "Tailgating",
+   "Baiting",
+   "Shoulder surfing"
+  ],
+  "a": 2,
+  "e": "Baiting lures victims with an attractive physical or digital item.",
+  "m": "9.2"
+ },
+ {
+  "q": "To send a confidential message to Ravi using asymmetric encryption, the sender encrypts it with:",
+  "o": [
+   "Ravi's private key",
+   "The sender's private key",
+   "The sender's public key",
+   "Ravi's public key"
+  ],
+  "a": 3,
+  "e": "Only Ravi's private key can decrypt data encrypted with his public key.",
+  "m": "9.3"
+ },
+ {
+  "q": "'Double extortion' in ransomware refers to:",
+  "o": [
+   "Demanding ransom twice from the same victim for one key",
+   "Encrypting data twice with two different keys so it cannot be recovered",
+   "Attacking two separate companies at the same time",
+   "Encrypting data and also threatening to leak stolen data"
+  ],
+  "a": 3,
+  "e": "Attackers exfiltrate data before encryption and threaten publication.",
+  "m": "9.2"
+ },
+ {
+  "q": "A file submitted to a CA containing the applicant's public key and identity details to request a certificate is called a:",
+  "o": [
+   "Certificate Revocation List (CRL)",
+   "OCSP response",
+   "Certificate Signing Request (CSR)",
+   "Self-signed root certificate"
+  ],
+  "a": 2,
+  "e": "The CSR is generated by the applicant and signed with its private key.",
+  "m": "9.3"
+ },
+ {
+  "q": "Showing a full stack trace and database error to end users violates which secure coding practice?",
+  "o": [
+   "Input validation with an allow-list",
+   "Least privilege for database accounts",
+   "Safe error handling without information disclosure",
+   "Code signing of release binaries"
+  ],
+  "a": 2,
+  "e": "Detailed errors reveal internals; show generic messages and log details securely.",
+  "m": "9.10"
+ },
+ {
+  "q": "A stateless packet-filtering firewall makes decisions based on:",
+  "o": [
+   "Header information such as source/destination IP, port and protocol",
+   "Full application-layer content of every packet",
+   "User's biometric data captured at login time",
+   "Email subject line and attachment file names"
+  ],
+  "a": 0,
+  "e": "Packet filters inspect L3/L4 headers without tracking connection state.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which detection outcome is generally the MOST dangerous for an organisation?",
+  "o": [
+   "False positive",
+   "False negative",
+   "True negative",
+   "True positive"
+  ],
+  "a": 1,
+  "e": "A false negative means a real attack went unnoticed.",
+  "m": "9.6"
+ },
+ {
+  "q": "Which statement best differentiates information security from cyber security?",
+  "o": [
+   "They are completely unrelated fields with no overlap in objectives",
+   "Cyber security covers paper records while information security covers networks only",
+   "Information security is a narrow subset of cyber security limited to databases",
+   "Infosec protects information in all forms; cyber security focuses on digital systems"
+  ],
+  "a": 3,
+  "e": "Infosec is broader (paper, verbal, digital); cyber security is the digital subset.",
+  "m": "9.1"
+ },
+ {
+  "q": "A careless employee emails a confidential file to the wrong recipient. This insider type is:",
+  "o": [
+   "Malicious insider",
+   "Compromised insider",
+   "External hacker",
+   "Negligent insider"
+  ],
+  "a": 3,
+  "e": "Negligent insiders cause harm unintentionally through carelessness.",
+  "m": "9.2"
+ },
+ {
+  "q": "Section 66C of the IT Act deals with:",
+  "o": [
+   "Cyber terrorism",
+   "Obscene material",
+   "Identity theft",
+   "Intermediary safe harbour"
+  ],
+  "a": 2,
+  "e": "Fraudulent use of another person's password or e-signature is punishable under Sec 66C.",
+  "m": "9.9"
+ },
+ {
+  "q": "Security guards, fences and locked server rooms are examples of:",
+  "o": [
+   "Technical controls",
+   "Administrative controls",
+   "Logical controls",
+   "Physical controls"
+  ],
+  "a": 3,
+  "e": "Controls that physically restrict access are physical controls.",
+  "m": "9.1"
+ },
+ {
+  "q": "Which is the correct starting phase of Lockheed Martin's Cyber Kill Chain?",
+  "o": [
+   "Reconnaissance",
+   "Exploitation",
+   "Command and Control",
+   "Actions on Objectives"
+  ],
+  "a": 0,
+  "e": "The chain begins with Reconnaissance, followed by Weaponisation and Delivery.",
+  "m": "9.6"
+ }
+]

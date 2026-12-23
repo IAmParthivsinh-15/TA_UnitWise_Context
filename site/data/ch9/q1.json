@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Analysing application source code for vulnerabilities without running it is called:",
+  "o": [
+   "DAST",
+   "Load testing",
+   "SAST (Static Application Security Testing)",
+   "Smoke testing"
+  ],
+  "a": 2,
+  "e": "SAST is white-box static analysis; DAST tests a running application.",
+  "m": "9.10"
+ },
+ {
+  "q": "Which psychological lever is most commonly exploited in phishing messages like 'Your account will be blocked in 2 hours'?",
+  "o": [
+   "Reciprocity of gifts",
+   "Urgency",
+   "Boredom",
+   "Patience"
+  ],
+  "a": 1,
+  "e": "Creating time pressure prevents victims from verifying the request.",
+  "m": "9.2"
+ },
+ {
+  "q": "A small change in input producing a completely different hash is known as the:",
+  "o": [
+   "Collision effect",
+   "Domino effect",
+   "Avalanche effect",
+   "Salt effect"
+  ],
+  "a": 2,
+  "e": "The avalanche effect makes hashes unpredictable.",
+  "m": "9.3"
+ },
+ {
+  "q": "Which body adjudicates personal data breaches and imposes penalties under the DPDP Act?",
+  "o": [
+   "Data Protection Board of India",
+   "CERT-In",
+   "Supreme Court directly",
+   "NCIIPC under NTRO (Sec 70A)"
+  ],
+  "a": 0,
+  "e": "The Data Protection Board inquires into breaches and imposes penalties; appeals go to TDSAT.",
+  "m": "9.9"
+ },
+ {
+  "q": "CERT-In started operations in the year:",
+  "o": [
+   "2000",
+   "2004",
+   "2013",
+   "2017"
+  ],
+  "a": 1,
+  "e": "CERT-In became operational in January 2004.",
+  "m": "9.8"
+ },
+ {
+  "q": "SIEM stands for:",
+  "o": [
+   "System Integrity and Error Monitoring",
+   "Security Information and Event Management",
+   "Secure Internet and Email Messaging",
+   "Security Incident and Encryption Module (SIEM)"
+  ],
+  "a": 1,
+  "e": "SIEM combines SIM (log storage/analysis) and SEM (real-time monitoring).",
+  "m": "9.6"
+ },
+ {
+  "q": "Which pair is INCORRECTLY matched?",
+  "o": [
+   "CERT-In – Section 70B",
+   "NCIIPC – NTRO",
+   "Cyber Swachhta Kendra – Botnet cleaning",
+   "I4C – Ministry of Electronics and IT"
+  ],
+  "a": 3,
+  "e": "I4C is under the Ministry of Home Affairs, not MeitY.",
+  "m": "9.8"
+ },
+ {
+  "q": "Under the DPDP Rules, 2025, most Data Fiduciary obligations (notice, security safeguards, breach intimation) come into force:",
+  "o": [
+   "On the day of notification",
+   "10 years after notification",
+   "Only after a referendum is held",
+   "18 months after notification"
+  ],
+  "a": 3,
+  "e": "Rules on the Board apply immediately, Consent Managers after one year, and most obligations after 18 months.",
+  "m": "9.9"
+ },
+ {
+  "q": "The DAD triad, the opposite of CIA, stands for:",
+  "o": [
+   "Denial, Access, Deletion",
+   "Disclosure, Alteration, Destruction",
+   "Detection, Analysis, Defence",
+   "Distribution, Authorisation, Decryption"
+  ],
+  "a": 1,
+  "e": "DAD = Disclosure (vs Confidentiality), Alteration (vs Integrity), Destruction/Denial (vs Availability).",
+  "m": "9.1"
+ },
+ {
+  "q": "The SIEM function that links related events from multiple sources (e.g., failed VPN logins followed by a successful login from abroad) is:",
+  "o": [
+   "Compression",
+   "Encryption",
+   "Defragmentation",
+   "Correlation"
+  ],
+  "a": 3,
+  "e": "Correlation rules connect events across sources to raise meaningful alerts.",
+  "m": "9.6"
+ },
+ {
+  "q": "An employee transfers departments several times and keeps old access rights each time. This problem is called:",
+  "o": [
+   "Least privilege",
+   "Separation of duties",
+   "Privilege creep",
+   "Federation"
+  ],
+  "a": 2,
+  "e": "Accumulated unnecessary access is privilege creep; periodic access reviews fix it.",
+  "m": "9.4"
+ },
+ {
+  "q": "A hardened server through which administrators must connect before reaching sensitive data-centre systems is called a:",
+  "o": [
+   "Mail relay",
+   "Proxy cache",
+   "Jump server (bastion host)",
+   "Print server"
+  ],
+  "a": 2,
+  "e": "Bastion/jump hosts centralise and monitor privileged access.",
+  "m": "9.10"
+ },
+ {
+  "q": "In which access control model does the owner of a file decide who can access it?",
+  "o": [
+   "Mandatory Access Control (MAC)",
+   "Discretionary Access Control (DAC)",
+   "Role-Based Access Control (RBAC)",
+   "Rule-based access control (firewall ACL)"
+  ],
+  "a": 1,
+  "e": "DAC lets resource owners grant permissions at their discretion.",
+  "m": "9.4"
+ },
+ {
+  "q": "Threat intelligence about long-term trends and risks, prepared for senior management, is called:",
+  "o": [
+   "Strategic threat intelligence",
+   "Technical threat intelligence",
+   "Tactical IOC feeds",
+   "Packet capture"
+  ],
+  "a": 0,
+  "e": "Strategic intelligence is high-level and non-technical for decision makers.",
+  "m": "9.6"
+ },
+ {
+  "q": "Risk that remains after security controls have been applied is called:",
+  "o": [
+   "Inherent risk",
+   "Total risk",
+   "Zero risk",
+   "Residual risk"
+  ],
+  "a": 3,
+  "e": "Residual risk is what is left after controls; inherent risk is before any controls.",
+  "m": "9.1"
+ },
+ {
+  "q": "The right to privacy was declared a fundamental right under Article 21 in which case?",
+  "o": [
+   "Shreya Singhal v. Union of India (2015)",
+   "Vishaka v. State of Rajasthan (1997)",
+   "Navtej Singh Johar v. Union of India (2018)",
+   "Justice K.S. Puttaswamy v. Union of India (2017)"
+  ],
+  "a": 3,
+  "e": "A nine-judge bench recognised privacy as a fundamental right in 2017.",
+  "m": "9.9"
+ },
+ {
+  "q": "Giving users only the minimum access required to do their job is the principle of:",
+  "o": [
+   "Separation of duties",
+   "Least privilege",
+   "Defence in depth",
+   "Open design"
+  ],
+  "a": 1,
+  "e": "Least privilege limits damage from mistakes or compromise.",
+  "m": "9.4"
+ },
+ {
+  "q": "Split tunnelling in a VPN means:",
+  "o": [
+   "All traffic, corporate and internet, is blocked by the VPN",
+   "Only corporate-bound traffic goes through the VPN while internet traffic goes directly",
+   "Two separate VPN connections are used simultaneously",
+   "The VPN uses two encryption keys for every packet"
+  ],
+  "a": 1,
+  "e": "Split tunnelling improves performance but reduces visibility/control.",
+  "m": "9.5"
+ },
+ {
+  "q": "Snort and Suricata are examples of:",
+  "o": [
+   "Enterprise password managers",
+   "Web browsers for secure surfing",
+   "Relational database servers",
+   "Network intrusion detection/prevention systems"
+  ],
+  "a": 3,
+  "e": "Both are open-source NIDS/NIPS engines.",
+  "m": "9.5"
+ },
+ {
+  "q": "In a treasury system, one officer creates a payment bill and a different officer approves it. This applies:",
+  "o": [
+   "Separation of duties",
+   "Least privilege only",
+   "Single sign-on",
+   "Job enlargement"
+  ],
+  "a": 0,
+  "e": "Splitting critical tasks across people prevents fraud by one individual.",
+  "m": "9.4"
+ },
+ {
+  "q": "Which email authentication mechanism lists the mail servers authorised to send email for a domain?",
+  "o": [
+   "DKIM",
+   "DMARC",
+   "SPF",
+   "S/MIME"
+  ],
+  "a": 2,
+  "e": "SPF is a DNS TXT record listing permitted sending IPs.",
+  "m": "9.5"
+ },
+ {
+  "q": "Collecting only the personal data that is necessary for a specified purpose follows the privacy principle of:",
+  "o": [
+   "Data minimisation",
+   "Data maximisation",
+   "Open data",
+   "Data monetisation"
+  ],
+  "a": 0,
+  "e": "Minimisation limits collection to what is needed.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which TLS version, published in 2018, removed older insecure ciphers and made forward secrecy mandatory?",
+  "o": [
+   "SSL 3.0",
+   "TLS 1.0",
+   "TLS 1.3",
+   "TLS 1.1"
+  ],
+  "a": 2,
+  "e": "TLS 1.3 (RFC 8446) simplified the handshake and mandates (EC)DHE key exchange.",
+  "m": "9.3"
+ },
+ {
+  "q": "A stateful firewall differs from a stateless one because it:",
+  "o": [
+   "Inspects only MAC addresses at the data-link layer",
+   "Does not use any rules and blocks all traffic",
+   "Works only on wireless networks and access points",
+   "Tracks the state of active connections and allows related return traffic"
+  ],
+  "a": 3,
+  "e": "Stateful firewalls maintain a connection state table.",
+  "m": "9.5"
+ },
+ {
+  "q": "OAuth 2.0 is primarily a framework for:",
+  "o": [
+   "User authentication only",
+   "Full-disk encryption",
+   "Email signing and encryption",
+   "Delegated authorisation"
+  ],
+  "a": 3,
+  "e": "OAuth grants third-party apps limited access via tokens; OIDC adds authentication.",
+  "m": "9.4"
+ },
+ {
+  "q": "Cyber Surakshit Bharat, launched by MeitY in 2018, mainly focuses on:",
+  "o": [
+   "Building a satellite communication network for ministries",
+   "Issuing Aadhaar cards to citizens in rural areas",
+   "Regulating banks and payment systems against fraud",
+   "Training Chief Information Security Officers (CISOs) and IT officials of government departments"
+  ],
+  "a": 3,
+  "e": "It is a PPP capacity-building programme for government cybersecurity officials.",
+  "m": "9.8"
+ },
+ {
+  "q": "Which property ensures that actions on a system can be traced to a specific individual?",
+  "o": [
+   "Availability",
+   "Confidentiality",
+   "Scalability",
+   "Accountability"
+  ],
+  "a": 3,
+  "e": "Accountability is achieved through unique IDs and audit logs.",
+  "m": "9.1"
+ },
+ {
+  "q": "One stated objective of the National Cyber Security Policy 2013 was to create a workforce of:",
+  "o": [
+   "50,000 ethical hackers within 1 year",
+   "1 crore trained cyber police officers",
+   "5 lakh skilled cyber security professionals in 5 years",
+   "100 CISOs in every state government"
+  ],
+  "a": 2,
+  "e": "The policy targeted 500,000 skilled professionals over five years.",
+  "m": "9.9"
+ },
+ {
+  "q": "Which log source would best reveal repeated failed login attempts on Windows domain accounts?",
+  "o": [
+   "Active Directory / domain controller security event logs",
+   "Printer toner and paper usage logs",
+   "CPU temperature logs from the server BIOS",
+   "Media player error logs on user desktops"
+  ],
+  "a": 0,
+  "e": "Authentication events are recorded on domain controllers.",
+  "m": "9.6"
+ },
+ {
+  "q": "Appeals against orders of the Data Protection Board under the DPDP Act lie with:",
+  "o": [
+   "Cyber Appellate Tribunal",
+   "TDSAT",
+   "CERT-In",
+   "Lok Adalat"
+  ],
+  "a": 1,
+  "e": "The Telecom Disputes Settlement and Appellate Tribunal hears appeals.",
+  "m": "9.9"
+ },
+ {
+  "q": "The output size of SHA-256 is:",
+  "o": [
+   "128 bits",
+   "160 bits",
+   "512 bits",
+   "256 bits"
+  ],
+  "a": 3,
+  "e": "SHA-256 produces a 256-bit (32-byte) digest.",
+  "m": "9.3"
+ },
+ {
+  "q": "A fraudster calls pretending to be a bank official and asks for an OTP. This is:",
+  "o": [
+   "Smishing",
+   "Pharming",
+   "Vishing",
+   "Baiting"
+  ],
+  "a": 2,
+  "e": "Voice phishing over phone calls is vishing.",
+  "m": "9.2"
+ },
+ {
+  "q": "In a tiered SOC, initial alert triage is usually performed by:",
+  "o": [
+   "L1 analysts",
+   "L3 threat hunters",
+   "The CEO",
+   "External auditors"
+  ],
+  "a": 0,
+  "e": "L1 handles triage; L2 investigates; L3 does advanced hunting and forensics.",
+  "m": "9.6"
+ },
+ {
+  "q": "How many keys are needed for 10 users using asymmetric encryption (each with its own key pair)?",
+  "o": [
+   "20",
+   "45",
+   "10",
+   "90"
+  ],
+  "a": 0,
+  "e": "Each user has a public and a private key: 2n = 20.",
+  "m": "9.3"
+ },
+ {
+  "q": "ZTNA (Zero Trust Network Access) differs from a traditional VPN because it:",
+  "o": [
+   "Gives full network access to the user after login",
+   "Does not require any user authentication",
+   "Works only on Wi-Fi and not on wired networks",
+   "Grants access to specific applications rather than the whole network"
+  ],
+  "a": 3,
+  "e": "ZTNA provides per-application, context-based access.",
+  "m": "9.5"
+ },
+ {
+  "q": "Which statement about 2FA and MFA is correct?",
+  "o": [
+   "2FA is a specific form of MFA that uses exactly two factors",
+   "MFA always uses exactly two factors, never more",
+   "2FA always requires a biometric factor such as a fingerprint",
+   "MFA and 2FA both mean using two separate passwords"
+  ],
+  "a": 0,
+  "e": "MFA = two or more factors; 2FA = exactly two.",
+  "m": "9.4"
+ },
+ {
+  "q": "NIST Cybersecurity Framework 2.0 (2024) added which new core function?",
+  "o": [
+   "Identify",
+   "Protect",
+   "Govern",
+   "Recover"
+  ],
+  "a": 2,
+  "e": "CSF 2.0 has six functions: Govern, Identify, Protect, Detect, Respond, Recover.",
+  "m": "9.8"
+ },
+ {
+  "q": "Which Uptime Institute data-centre tier is fully fault tolerant?",
+  "o": [
+   "Tier I",
+   "Tier II",
+   "Tier IV",
+   "Tier III"
+  ],
+  "a": 2,
+  "e": "Tier IV offers fault tolerance with fully redundant paths.",
+  "m": "9.10"
+ },
+ {
+  "q": "Forensic analysis should normally be performed on:",
+  "o": [
+   "The original evidence directly, to save time",
+   "A screenshot of the desktop only",
+   "A verified forensic copy (image) of the original media",
+   "The attacker's own computer, accessed remotely"
+  ],
+  "a": 2,
+  "e": "Working on an image protects the original evidence.",
+  "m": "9.7"
+ },
+ {
+  "q": "Readable data before encryption is called:",
+  "o": [
+   "Plaintext",
+   "Ciphertext",
+   "Hash",
+   "Digest"
+  ],
+  "a": 0,
+  "e": "Plaintext is the original readable message; ciphertext is the encrypted output.",
+  "m": "9.3"
+ },
+ {
+  "q": "The IT (Amendment) Act, 2008 introduced the technology-neutral term:",
+  "o": [
+   "Digital currency",
+   "Cyber cafe registration",
+   "Electronic signature",
+   "Domain name"
+  ],
+  "a": 2,
+  "e": "Sec 3A on electronic signatures was added in 2008 alongside digital signatures.",
+  "m": "9.9"
+ },
+ {
+  "q": "Kerckhoffs's principle states that a cryptosystem should be secure even if:",
+  "o": [
+   "Everything about the system except the key is public",
+   "The secret key is published along with the algorithm",
+   "The algorithm is kept secret from all attackers",
+   "No key is used and only the algorithm matters"
+  ],
+  "a": 0,
+  "e": "Security should rest on key secrecy, not algorithm secrecy.",
+  "m": "9.3"
+ },
+ {
+  "q": "Malware disguised as a useful program that hides a malicious function is a:",
+  "o": [
+   "Worm",
+   "Trojan horse",
+   "Rootkit",
+   "Logic bomb trigger"
+  ],
+  "a": 1,
+  "e": "Trojans trick users by appearing legitimate; they do not self-replicate.",
+  "m": "9.2"
+ },
+ {
+  "q": "The 'post-incident activity' or 'lessons learned' phase mainly aims to:",
+  "o": [
+   "Identify and punish the IT staff responsible",
+   "Improve processes and controls to prevent recurrence",
+   "Delete all incident records to protect reputation",
+   "Restart the attack to confirm the vulnerability still exists"
+  ],
+  "a": 1,
+  "e": "Lessons learned feeds improvements back into preparation.",
+  "m": "9.7"
+ },
+ {
+  "q": "The CERT-In 2022 Directions require ICT systems to synchronise clocks with NTP servers of:",
+  "o": [
+   "NIC or NPL",
+   "Google",
+   "ISRO only",
+   "Any foreign server"
+  ],
+  "a": 0,
+  "e": "Clock sync with NIC/NPL (or traceable sources) ensures consistent timestamps.",
+  "m": "9.8"
+ },
+ {
+  "q": "A network of compromised computers controlled remotely by an attacker is called a:",
+  "o": [
+   "VPN",
+   "Botnet",
+   "Honeynet",
+   "Intranet"
+  ],
+  "a": 1,
+  "e": "A botnet is a group of bots (zombies) controlled via a C2 server.",
+  "m": "9.2"
+ },
+ {
+  "q": "A receiver verifies a digital signature using:",
+  "o": [
+   "The sender's public key",
+   "The receiver's private key",
+   "The sender's private key",
+   "A shared symmetric key"
+  ],
+  "a": 0,
+  "e": "The signer's public key verifies the signature.",
+  "m": "9.3"
+ },
+ {
+  "q": "NCIIPC functions under which organisation?",
+  "o": [
+   "National Technical Research Organisation (NTRO)",
+   "MeitY",
+   "Ministry of Home Affairs",
+   "RBI"
+  ],
+  "a": 0,
+  "e": "NCIIPC is a unit of NTRO.",
+  "m": "9.8"
+ },
+ {
+  "q": "Removing malware, deleting attacker-created accounts and closing the exploited vulnerability is part of:",
+  "o": [
+   "Containment",
+   "Eradication",
+   "Preparation",
+   "Detection"
+  ],
+  "a": 1,
+  "e": "Eradication removes the root cause and attacker artefacts.",
+  "m": "9.7"
+ },
+ {
+  "q": "Which NIST publication defines Zero Trust Architecture?",
+  "o": [
+   "SP 800-61 Rev. 2",
+   "SP 800-207",
+   "SP 800-53",
+   "FIPS 197"
+  ],
+  "a": 1,
+  "e": "NIST SP 800-207 (2020) describes Zero Trust Architecture; SP 800-61 covers incident handling.",
+  "m": "9.5"
+ }
+]

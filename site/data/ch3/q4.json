@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which semantic element is intended for a block of major navigation links?",
+  "o": [
+   "&lt;header&gt;",
+   "&lt;link&gt;",
+   "&lt;menu&gt;",
+   "&lt;nav&gt;"
+  ],
+  "a": 3,
+  "e": "&lt;nav&gt; marks major navigation blocks.",
+  "m": "3.2"
+ },
+ {
+  "q": "Two CSS rules have identical specificity and importance. Which one applies?",
+  "o": [
+   "The one that appears first",
+   "The one that appears later in the source",
+   "The browser picks randomly",
+   "The one with more properties"
+  ],
+  "a": 1,
+  "e": "Source order is the final tiebreaker in the cascade.",
+  "m": "3.2"
+ },
+ {
+  "q": "When a domain is not cached anywhere, which DNS server does the recursive resolver contact FIRST?",
+  "o": [
+   "Root name server",
+   "Authoritative server of the domain",
+   "The web server itself",
+   "TLD server"
+  ],
+  "a": 0,
+  "e": "Order: root &rarr; TLD (.in) &rarr; authoritative server.",
+  "m": "3.1"
+ },
+ {
+  "q": "In a message queue system, the component that takes jobs from the queue and processes them is the:",
+  "o": [
+   "Consumer (worker)",
+   "Broker URL",
+   "Publisher",
+   "Producer"
+  ],
+  "a": 0,
+  "e": "Producers enqueue; consumers/workers dequeue and process.",
+  "m": "3.3"
+ },
+ {
+  "q": "In OAuth 2.0, the end user who owns the data and grants access is the:",
+  "o": [
+   "Authorization server",
+   "Client",
+   "Resource owner",
+   "Relying API"
+  ],
+  "a": 2,
+  "e": "The client is the application requesting access.",
+  "m": "3.5"
+ },
+ {
+  "q": "Why does Docker build faster when you copy package files and install dependencies BEFORE copying the rest of the source code?",
+  "o": [
+   "It disables the registry, so base images do not need to be pulled again",
+   "Docker compresses source code better when it is copied in a separate step",
+   "Unchanged earlier layers are reused from the build cache",
+   "Later layers are never rebuilt, so source changes are ignored by the build"
+  ],
+  "a": 2,
+  "e": "Only layers after a change are rebuilt.",
+  "m": "3.7"
+ },
+ {
+  "q": "What does a router do in a web framework?",
+  "o": [
+   "Assigns IP addresses to clients that connect to the server",
+   "Encrypts database rows before they are written to disk",
+   "Maps a URL path and HTTP method to a handler function",
+   "Minifies JavaScript and CSS files before sending them"
+  ],
+  "a": 2,
+  "e": "For example, GET /users/:id maps to getUser().",
+  "m": "3.3"
+ },
+ {
+  "q": "WCAG 2.2 was published as a W3C Recommendation in which year?",
+  "o": [
+   "2025",
+   "2008",
+   "2023",
+   "2018"
+  ],
+  "a": 2,
+  "e": "WCAG 2.0 was 2008, 2.1 was 2018 and 2.2 was October 2023.",
+  "m": "3.6"
+ },
+ {
+  "q": "The ID token in OpenID Connect is always in which format?",
+  "o": [
+   "Plain session cookie",
+   "CSV",
+   "XML assertion",
+   "JWT"
+  ],
+  "a": 3,
+  "e": "The ID token is a JWT with identity claims such as sub and email.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which is the correct order of the Design Thinking process?",
+  "o": [
+   "Empathise, Define, Ideate, Prototype, Test",
+   "Define, Test, Ideate, Empathise, Prototype",
+   "Prototype, Test, Define, Empathise, Ideate",
+   "Ideate, Empathise, Prototype, Define, Test"
+  ],
+  "a": 0,
+  "e": "The Stanford d.school model starts with empathy.",
+  "m": "3.6"
+ },
+ {
+  "q": "For frequently changing content such as live prices, which strategy is preferred?",
+  "o": [
+   "Cache first forever, ignoring new prices",
+   "Network first, falling back to cache",
+   "Never use the network, only local storage",
+   "Cache only, never contacting the server"
+  ],
+  "a": 1,
+  "e": "Fresh data when online, cached data when offline.",
+  "m": "3.9"
+ },
+ {
+  "q": "A Kubernetes readiness probe that fails causes:",
+  "o": [
+   "The entire cluster to restart all of its nodes immediately",
+   "DNS to be disabled for all services running in that namespace",
+   "The container image to be deleted from the image registry",
+   "The pod to stop receiving traffic until it is ready"
+  ],
+  "a": 3,
+  "e": "A failing liveness probe restarts the container; a failing readiness probe removes it from load balancing.",
+  "m": "3.7"
+ },
+ {
+  "q": "Accessing a let variable before its declaration throws a ReferenceError because of the:",
+  "o": [
+   "Prototype chain",
+   "Strict equality rule",
+   "Event loop",
+   "Temporal Dead Zone"
+  ],
+  "a": 3,
+  "e": "let/const are hoisted but not initialised until the declaration runs.",
+  "m": "3.2"
+ },
+ {
+  "q": "HS256 and RS256 differ in that:",
+  "o": [
+   "HS256 encrypts the whole token payload, while RS256 only compresses it before it is sent over the network",
+   "They are identical algorithms with different names; both use the same shared secret and the same keys",
+   "HS256 uses one shared secret (symmetric), while RS256 signs with a private key and verifies with a public key",
+   "RS256 is a symmetric algorithm using one shared secret, while HS256 is asymmetric with a key pair"
+  ],
+  "a": 2,
+  "e": "RS256 lets many services verify without holding the signing key.",
+  "m": "3.5"
+ },
+ {
+  "q": "In a Flexbox container with flex-direction: row, justify-content aligns items along the:",
+  "o": [
+   "Horizontal (main) axis",
+   "Baseline only",
+   "Vertical (cross) axis",
+   "Z-axis"
+  ],
+  "a": 0,
+  "e": "justify-content = main axis; align-items = cross axis.",
+  "m": "3.2"
+ },
+ {
+  "q": "The fetch() API returns a Promise that rejects when:",
+  "o": [
+   "Any non-200 status is received, such as 404 Not Found or 500 Server Error",
+   "A network failure occurs, but not for HTTP 404 or 500 responses",
+   "The response body is JSON instead of HTML or plain text",
+   "The request uses the POST method instead of the default GET method"
+  ],
+  "a": 1,
+  "e": "You must check response.ok or response.status for HTTP errors.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which combination is true multi-factor authentication?",
+  "o": [
+   "Password + OTP on a registered phone",
+   "Password + a security question about your first school",
+   "Two different passwords entered one after the other",
+   "A PIN + your date of birth typed on the same form"
+  ],
+  "a": 0,
+  "e": "MFA needs factors from different categories (know, have, are).",
+  "m": "3.5"
+ },
+ {
+  "q": "Which storage type is used for files such as images and backups accessed via HTTP APIs, like Amazon S3?",
+  "o": [
+   "Register storage",
+   "Object storage",
+   "Block storage",
+   "CPU cache"
+  ],
+  "a": 1,
+  "e": "Object storage holds objects with metadata in buckets.",
+  "m": "3.7"
+ },
+ {
+  "q": "A comment containing &lt;script&gt; is saved in the database and runs for every visitor. This is:",
+  "o": [
+   "Session fixation",
+   "Stored (persistent) XSS",
+   "CSRF",
+   "Reflected XSS"
+  ],
+  "a": 1,
+  "e": "Stored XSS is persisted on the server; reflected XSS comes from the current request.",
+  "m": "3.5"
+ },
+ {
+  "q": "Showing a progress bar while a file uploads follows which usability heuristic?",
+  "o": [
+   "Visibility of system status",
+   "Aesthetic and minimalist design",
+   "Flexibility and efficiency of use",
+   "Recognition rather than recall"
+  ],
+  "a": 0,
+  "e": "Users should always know what the system is doing.",
+  "m": "3.6"
+ },
+ {
+  "q": "Which Dockerfile instruction specifies the default command that runs when the container starts (and can be overridden by docker run arguments)?",
+  "o": [
+   "COPY",
+   "CMD",
+   "WORKDIR",
+   "RUN"
+  ],
+  "a": 1,
+  "e": "RUN executes during image build; CMD is the default runtime command.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which keyword pauses an async function until a Promise settles?",
+  "o": [
+   "await",
+   "defer",
+   "yield",
+   "then"
+  ],
+  "a": 0,
+  "e": "await can be used inside async functions (and top-level modules).",
+  "m": "3.2"
+ },
+ {
+  "q": "Which request correctly filters and sorts a REST collection?",
+  "o": [
+   "POST /students/filter/city/Surat/sort",
+   "DELETE /students?city=Surat",
+   "GET /students?city=Surat&amp;sort=name",
+   "GET /students#city=Surat"
+  ],
+  "a": 2,
+  "e": "Query parameters are the standard way to filter, sort and paginate.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which status code indicates that a cached copy is still valid and the body is not sent again?",
+  "o": [
+   "304 Not Modified",
+   "302 Found",
+   "301 Moved Permanently",
+   "307 Temporary Redirect"
+  ],
+  "a": 0,
+  "e": "304 is returned for conditional requests (If-None-Match/If-Modified-Since) when content is unchanged.",
+  "m": "3.1"
+ },
+ {
+  "q": "A low-fidelity wireframe mainly shows:",
+  "o": [
+   "The final colour palette, typography and real images",
+   "Layout and structure without detailed visuals",
+   "The production database schema with all foreign keys",
+   "The server deployment topology and network diagram"
+  ],
+  "a": 1,
+  "e": "Wireframes focus on placement and hierarchy.",
+  "m": "3.6"
+ },
+ {
+  "q": "Attaching a single click listener on a &lt;ul&gt; to handle clicks on all its &lt;li&gt; items is called:",
+  "o": [
+   "Event delegation",
+   "Event throttling",
+   "Event capturing",
+   "Event sourcing"
+  ],
+  "a": 0,
+  "e": "Delegation relies on bubbling and works for dynamically added children.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which is a common way of versioning a REST API?",
+  "o": [
+   "Using different HTML doctypes in each response for each API version",
+   "Renaming the database so old and new clients read different tables",
+   "Changing the server's IP address whenever the API contract changes",
+   "Including the version in the URL path, e.g. /api/v2/"
+  ],
+  "a": 3,
+  "e": "URL path, custom header and query parameter versioning are common approaches.",
+  "m": "3.4"
+ },
+ {
+  "q": "Prometheus is mainly used to collect:",
+  "o": [
+   "Time-series metrics",
+   "TLS certificates",
+   "Docker images",
+   "Source code"
+  ],
+  "a": 0,
+  "e": "Prometheus scrapes numeric metrics; Grafana visualises them.",
+  "m": "3.7"
+ },
+ {
+  "q": "When a user clicks 'Logout', what should a secure session-based app do?",
+  "o": [
+   "Change the user's password so that the old session can no longer be used",
+   "Invalidate the session on the server, not just delete the cookie",
+   "Only hide the logout button and keep the cookie for faster future logins",
+   "Keep the session alive on the server so the user can resume it quickly"
+  ],
+  "a": 1,
+  "e": "Server-side revocation prevents reuse of a stolen session ID.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which HTTP method is NOT idempotent according to HTTP semantics?",
+  "o": [
+   "GET",
+   "DELETE",
+   "POST",
+   "PUT"
+  ],
+  "a": 2,
+  "e": "Repeating a POST may create multiple resources.",
+  "m": "3.4"
+ },
+ {
+  "q": "The Cache-Control directive that forbids storing a response in any cache is:",
+  "o": [
+   "public",
+   "max-age=0",
+   "no-cache",
+   "no-store"
+  ],
+  "a": 3,
+  "e": "no-cache allows storing but requires revalidation before each use.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which browser storage is automatically sent to the server with every matching request?",
+  "o": [
+   "localStorage",
+   "IndexedDB",
+   "sessionStorage",
+   "Cookies"
+  ],
+  "a": 3,
+  "e": "Only cookies are attached to HTTP requests automatically.",
+  "m": "3.1"
+ },
+ {
+  "q": "An offline-first mobile app should:",
+  "o": [
+   "Use only synchronous network calls on the UI thread so data is always current",
+   "Delete local data on every launch and download everything again from the API",
+   "Store data locally, show cached data offline and sync changes when the network returns",
+   "Refuse to open without internet and show an error until the network returns"
+  ],
+  "a": 2,
+  "e": "Offline-first needs local cache plus a sync and conflict strategy.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which is the most accurate description of serverless computing?",
+  "o": [
+   "Applications run without any servers at all, directly on the users' devices and browsers",
+   "You must manually patch the OS of each function and decide how many servers to run",
+   "The cloud provider manages servers and scaling; you deploy functions triggered by events and pay per execution",
+   "It works only on mobile phones, where functions are executed by the device's own OS"
+  ],
+  "a": 2,
+  "e": "Servers still exist, but they are abstracted away.",
+  "m": "3.7"
+ },
+ {
+  "q": "Recalculating the size and position of elements after a DOM change is called:",
+  "o": [
+   "Repaint only",
+   "Reflow (layout)",
+   "Tree shaking",
+   "Hydration"
+  ],
+  "a": 1,
+  "e": "Reflow recalculates geometry; repaint only redraws pixels.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which component in a web stack is mainly used to keep frequently read data in memory for fast access?",
+  "o": [
+   "Cache such as Redis",
+   "Load-balancer health check",
+   "Certificate authority",
+   "DNS resolver"
+  ],
+  "a": 0,
+  "e": "In-memory caches like Redis/Memcached reduce database load and latency.",
+  "m": "3.1"
+ },
+ {
+  "q": "Why should an API secret key never be placed in a front-end environment variable bundled into the app?",
+  "o": [
+   "Front-end bundles are downloaded to the user's browser, so anyone can read the key",
+   "Bundlers automatically delete environment variables, so the key would simply disappear",
+   "Environment variables slow down CSS rendering when they are bundled into the app",
+   "Browsers block all environment variables, so the application would fail to start"
+  ],
+  "a": 0,
+  "e": "Anything shipped to the client is public; keep secrets on the server.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which ORM is commonly used with Java/Spring applications?",
+  "o": [
+   "Hibernate (JPA)",
+   "Sequelize",
+   "SQLAlchemy",
+   "Eloquent"
+  ],
+  "a": 0,
+  "e": "Hibernate implements JPA; Eloquent is PHP, Sequelize is Node, SQLAlchemy is Python.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which deployment option gives the MOST control over the operating system?",
+  "o": [
+   "Serverless function",
+   "PaaS",
+   "Virtual machine",
+   "SaaS"
+  ],
+  "a": 2,
+  "e": "VMs give full OS control but need the most maintenance.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which HTTP header tells the server what data format the client wants in the response?",
+  "o": [
+   "Origin",
+   "Accept",
+   "User-Agent",
+   "Content-Type"
+  ],
+  "a": 1,
+  "e": "Content-Type describes the body being sent; Accept states the desired response format.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which service worker event lets it intercept network requests and respond from the cache?",
+  "o": [
+   "fetch",
+   "submit",
+   "load",
+   "popstate"
+  ],
+  "a": 0,
+  "e": "event.respondWith() returns a cached or network response.",
+  "m": "3.9"
+ },
+ {
+  "q": "React Native renders its UI using:",
+  "o": [
+   "Its own pixel-drawing engine, exactly like Flutter does",
+   "Server-side HTML that is streamed to the phone on demand",
+   "An embedded WebView that displays HTML and CSS pages",
+   "Real native platform components (e.g., UIView/Android View)"
+  ],
+  "a": 3,
+  "e": "&lt;View&gt; becomes a native view on each platform.",
+  "m": "3.8"
+ },
+ {
+  "q": "Service discovery in microservices is used to:",
+  "o": [
+   "Discover security vulnerabilities in the running containers",
+   "Dynamically find the network location of service instances",
+   "Locate bugs in code by scanning each service's repository",
+   "Find unused CSS and JavaScript in the front-end bundle"
+  ],
+  "a": 1,
+  "e": "Instances come and go, so addresses must be looked up (Consul, Eureka, Kubernetes DNS).",
+  "m": "3.7"
+ },
+ {
+  "q": "Which problem is GraphQL specifically designed to reduce compared with fixed REST responses?",
+  "o": [
+   "Over-fetching and under-fetching of data",
+   "Slow TLS handshake latency on every new connection",
+   "DNS resolution delays for each separate API domain",
+   "CSS specificity conflicts between client components"
+  ],
+  "a": 0,
+  "e": "Clients select exactly the fields they need in one request.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which is NOT a typical responsibility of an API gateway?",
+  "o": [
+   "Logging and monitoring of API calls",
+   "Request routing to back-end services",
+   "Authentication and rate limiting",
+   "Running the database query optimiser"
+  ],
+  "a": 3,
+  "e": "Gateways handle cross-cutting concerns at the edge, not database internals.",
+  "m": "3.4"
+ },
+ {
+  "q": "The Background Sync API is used to:",
+  "o": [
+   "Synchronise the device clock with network time servers using NTP",
+   "Synchronise CSS and layout changes across all open tabs of the same site",
+   "Update the operating system and browser in the background while offline",
+   "Defer an action, such as sending a form, until the device has connectivity"
+  ],
+  "a": 3,
+  "e": "It is supported mainly in Chromium-based browsers.",
+  "m": "3.9"
+ },
+ {
+  "q": "Which method notifies Flutter that a StatefulWidget's state changed and it must rebuild?",
+  "o": [
+   "notifyDOM()",
+   "useEffect()",
+   "render()",
+   "setState()"
+  ],
+  "a": 3,
+  "e": "setState schedules a rebuild of that widget.",
+  "m": "3.8"
+ },
+ {
+  "q": "A web development team with strong JavaScript/React skills wants to build a mobile app quickly. The most natural choice is:",
+  "o": [
+   "React Native",
+   "Native Swift and Kotlin apps",
+   "Objective-C",
+   "Flutter"
+  ],
+  "a": 0,
+  "e": "React Native reuses JavaScript/TypeScript and React knowledge.",
+  "m": "3.8"
+ },
+ {
+  "q": "Testing an API together with its real database and dependent services is called:",
+  "o": [
+   "Static analysis",
+   "Usability testing",
+   "Unit testing",
+   "Integration testing"
+  ],
+  "a": 3,
+  "e": "Unit tests isolate code; integration tests check components working together.",
+  "m": "3.4"
+ },
+ {
+  "q": "During a TLS session, after the handshake, bulk data is encrypted using:",
+  "o": [
+   "Symmetric encryption with a negotiated session key",
+   "The server's RSA private key for every packet",
+   "No encryption, only hashing",
+   "The user's password"
+  ],
+  "a": 0,
+  "e": "Asymmetric crypto is used for key exchange/authentication; symmetric for speed.",
+  "m": "3.5"
+ }
+]

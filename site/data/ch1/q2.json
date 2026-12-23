@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Given int a = 0, b = 5; what happens when the condition (a != 0 &amp;&amp; b / a &gt; 1) is evaluated?",
+  "o": [
+   "It evaluates to true",
+   "It evaluates to false without performing the division",
+   "It causes a compilation error",
+   "It causes a division-by-zero runtime error"
+  ],
+  "a": 1,
+  "e": "&amp;&amp; short-circuits: since a != 0 is false, b / a is never evaluated.",
+  "m": "1.1"
+ },
+ {
+  "q": "A subclass that does not implement all inherited abstract methods must be:",
+  "o": [
+   "Declared final",
+   "Converted to an interface automatically",
+   "Declared static",
+   "Declared abstract itself"
+  ],
+  "a": 3,
+  "e": "A concrete class must implement every abstract method it inherits.",
+  "m": "1.5"
+ },
+ {
+  "q": "For the C declaration int a[10]; what is the index of the last element?",
+  "o": [
+   "9",
+   "11",
+   "1",
+   "10"
+  ],
+  "a": 0,
+  "e": "Indices start at 0, so a 10-element array uses indices 0 to 9.",
+  "m": "1.4"
+ },
+ {
+  "q": "A binary tree in which every node has either 0 or 2 children is called:",
+  "o": [
+   "Skewed binary tree",
+   "Full (strict) binary tree",
+   "Complete binary tree",
+   "Degenerate tree"
+  ],
+  "a": 1,
+  "e": "Complete refers to level-by-level, left-to-right filling instead.",
+  "m": "1.8"
+ },
+ {
+  "q": "What is printed?<pre>for (i = 1; i &lt;= 5; i++) {\n    if (i == 3) break;\n    printf(\"%d\", i);\n}</pre>",
+  "o": [
+   "12",
+   "1245",
+   "345",
+   "123"
+  ],
+  "a": 0,
+  "e": "break leaves the loop as soon as i becomes 3, so only 1 and 2 are printed.",
+  "m": "1.2"
+ },
+ {
+  "q": "SQL, where you state what result you want rather than how to compute it, is an example of which paradigm?",
+  "o": [
+   "Procedural",
+   "Event-driven",
+   "Object-oriented",
+   "Declarative"
+  ],
+  "a": 3,
+  "e": "Declarative languages (SQL, HTML) describe the desired result; the engine decides the steps.",
+  "m": "1.1"
+ },
+ {
+  "q": "The main intent of the Factory pattern is to:",
+  "o": [
+   "Create objects without exposing the concrete class to the client",
+   "Guarantee only one instance of a class",
+   "Notify observers of state changes",
+   "Add behaviour to objects at run time by wrapping them"
+  ],
+  "a": 0,
+  "e": "The client asks a factory (by type/parameter) and works through a common interface.",
+  "m": "1.10"
+ },
+ {
+  "q": "Standard ASCII uses how many bits per character and defines how many characters?",
+  "o": [
+   "8 bits, 256 characters",
+   "6 bits, 64 characters",
+   "16 bits, 65,536 characters",
+   "7 bits, 128 characters"
+  ],
+  "a": 3,
+  "e": "ASCII is a 7-bit code (0–127); 8-bit 'extended ASCII' sets are separate.",
+  "m": "1.4"
+ },
+ {
+  "q": "Which ordering of growth rates is correct (slowest to fastest)?",
+  "o": [
+   "n &lt; log n &lt; n log n &lt; 2ⁿ &lt; n²",
+   "n² &lt; n log n &lt; n &lt; log n &lt; 2ⁿ",
+   "log n &lt; n &lt; n log n &lt; n² &lt; 2ⁿ",
+   "log n &lt; n log n &lt; n &lt; n² &lt; 2ⁿ"
+  ],
+  "a": 2,
+  "e": "Logarithmic &lt; linear &lt; linearithmic &lt; quadratic &lt; exponential.",
+  "m": "1.10"
+ },
+ {
+  "q": "Operator overloading in C++ is an example of:",
+  "o": [
+   "Multiple inheritance",
+   "Compile-time polymorphism",
+   "Encapsulation",
+   "Runtime polymorphism"
+  ],
+  "a": 1,
+  "e": "The operator function is selected at compile time; Java does not allow user-defined operator overloading.",
+  "m": "1.5"
+ },
+ {
+  "q": "A topological ordering of vertices exists only for:",
+  "o": [
+   "Graphs with at least one cycle",
+   "Complete graphs",
+   "Directed acyclic graphs (DAGs)",
+   "Undirected connected graphs"
+  ],
+  "a": 2,
+  "e": "A cycle makes it impossible for every edge to point forward.",
+  "m": "1.9"
+ },
+ {
+  "q": "Installing software packages so that each dependency is installed before the packages needing it is an application of:",
+  "o": [
+   "Minimum spanning tree",
+   "Hashing with chaining",
+   "Binary search",
+   "Topological sorting"
+  ],
+  "a": 3,
+  "e": "Dependencies form a DAG; a topological order satisfies all prerequisites.",
+  "m": "1.9"
+ },
+ {
+  "q": "What is printed?<pre>char s[] = \"abc\";\nprintf(\"%zu %zu\", strlen(s), sizeof(s));</pre>",
+  "o": [
+   "3 3",
+   "4 3",
+   "3 4",
+   "4 4"
+  ],
+  "a": 2,
+  "e": "strlen counts characters before '\\0' (3); sizeof counts the whole array including '\\0' (4).",
+  "m": "1.4"
+ },
+ {
+  "q": "Using Euclid's recursive algorithm gcd(a, b) = gcd(b, a mod b), what is gcd(48, 18)?",
+  "o": [
+   "18",
+   "9",
+   "6",
+   "3"
+  ],
+  "a": 2,
+  "e": "gcd(48,18) → gcd(18,12) → gcd(12,6) → gcd(6,0) = 6.",
+  "m": "1.6"
+ },
+ {
+  "q": "Which is a disadvantage of linked lists compared with arrays?",
+  "o": [
+   "Fixed size decided at compile time",
+   "No random access and extra memory for pointers",
+   "They cannot store integers",
+   "Costly insertion at the head"
+  ],
+  "a": 1,
+  "e": "Arrays allow O(1) indexing and have no pointer overhead.",
+  "m": "1.7"
+ },
+ {
+  "q": "In call by value, changes made to a parameter inside the function:",
+  "o": [
+   "Affect all variables with the same name",
+   "Are copied back to the caller on return",
+   "Always cause a compilation error",
+   "Do not affect the caller's variable"
+  ],
+  "a": 3,
+  "e": "The function works on a copy of the argument.",
+  "m": "1.3"
+ },
+ {
+  "q": "Binary search for 23 in [2, 5, 8, 12, 16, 23, 38, 56, 72, 91] (mid = ⌊(low+high)/2⌋). How many elements are compared before 23 is found?",
+  "o": [
+   "4",
+   "2",
+   "6",
+   "3"
+  ],
+  "a": 3,
+  "e": "mid=4 (16) → low=5; mid=7 (56) → high=6; mid=5 (23) found.",
+  "m": "1.10"
+ },
+ {
+  "q": "Which is NOT a property of a Red-Black tree?",
+  "o": [
+   "Every root-to-NIL path has the same number of black nodes",
+   "The root is black",
+   "A red node cannot have a red child",
+   "All leaves must be at the same depth"
+  ],
+  "a": 3,
+  "e": "Red-Black trees allow leaves at different depths; they guarantee height ≤ 2 log₂(n+1).",
+  "m": "1.8"
+ },
+ {
+  "q": "The degree of a node in a tree is:",
+  "o": [
+   "The number of edges from the root",
+   "The number of children it has",
+   "The number of nodes in its subtree",
+   "Its level number"
+  ],
+  "a": 1,
+  "e": "Degree counts children; depth counts edges from the root.",
+  "m": "1.8"
+ },
+ {
+  "q": "What is printed when g() is called three times?<pre>void g() { int c = 0; c++; printf(\"%d\", c); }</pre>",
+  "o": [
+   "111",
+   "000",
+   "123",
+   "012"
+  ],
+  "a": 0,
+  "e": "An automatic local is re-created and initialised to 0 on every call.",
+  "m": "1.3"
+ },
+ {
+  "q": "Big-Θ notation describes:",
+  "o": [
+   "Only an upper bound",
+   "A tight bound (both upper and lower)",
+   "Only a lower bound",
+   "The exact running time in seconds"
+  ],
+  "a": 1,
+  "e": "f(n) = Θ(g(n)) when f is both O(g) and Ω(g).",
+  "m": "1.10"
+ },
+ {
+  "q": "What is printed?<pre>int x = 5;\nint y = x++;\nprintf(\"%d %d\", x, y);</pre>",
+  "o": [
+   "5 5",
+   "5 6",
+   "6 5",
+   "6 6"
+  ],
+  "a": 2,
+  "e": "Post-increment returns the old value (5) to y and then increments x to 6.",
+  "m": "1.1"
+ },
+ {
+  "q": "What is the prefix form of A + B * C?",
+  "o": [
+   "+ A * B C",
+   "* + A B C",
+   "+ * A B C",
+   "A B C * +"
+  ],
+  "a": 0,
+  "e": "Multiplication binds first: * B C, then + A (* B C).",
+  "m": "1.7"
+ },
+ {
+  "q": "Arrange the C build-and-run stages in the correct order.",
+  "o": [
+   "Compiler → Assembler → Preprocessor → Linker → Loader",
+   "Preprocessor → Compiler → Assembler → Linker → Loader",
+   "Compiler → Preprocessor → Linker → Assembler → Loader",
+   "Preprocessor → Assembler → Compiler → Loader → Linker"
+  ],
+  "a": 1,
+  "e": "Macros/#includes are expanded first, then compiled to assembly, assembled to object code, linked into an executable and finally loaded.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which data structure is most efficient for implementing a priority queue?",
+  "o": [
+   "Simple queue",
+   "Stack",
+   "Unsorted linked list",
+   "Binary heap"
+  ],
+  "a": 3,
+  "e": "A heap supports insert and remove-highest-priority in O(log n).",
+  "m": "1.7"
+ },
+ {
+  "q": "The extern keyword in C is used to:",
+  "o": [
+   "Allocate memory on the heap",
+   "Keep a local variable alive between calls",
+   "Make a variable read-only",
+   "Declare a variable that is defined in another file or elsewhere"
+  ],
+  "a": 3,
+  "e": "extern declares without defining, so separate translation units can share a global.",
+  "m": "1.3"
+ },
+ {
+  "q": "Merge sort's worst-case time and auxiliary space for arrays are:",
+  "o": [
+   "O(n log n) time, O(n) extra space",
+   "O(n log n) time, O(1) space",
+   "O(n²) time, O(1) space",
+   "O(n) time, O(log n) space"
+  ],
+  "a": 0,
+  "e": "Merging needs a temporary array of size n.",
+  "m": "1.10"
+ },
+ {
+  "q": "What value does m receive?<pre>int m = (4 &gt; 7) ? 4 : 7;</pre>",
+  "o": [
+   "1",
+   "4",
+   "0",
+   "7"
+  ],
+  "a": 3,
+  "e": "4 &gt; 7 is false, so the conditional operator returns the third operand, 7.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which type of cohesion is considered the worst?",
+  "o": [
+   "Coincidental cohesion",
+   "Communicational cohesion",
+   "Sequential cohesion",
+   "Functional cohesion"
+  ],
+  "a": 0,
+  "e": "Coincidental cohesion groups unrelated tasks together arbitrarily.",
+  "m": "1.3"
+ },
+ {
+  "q": "Keys 50, 30, 70, 20, 40, 60, 80 are inserted into an empty BST in that order. What is the preorder traversal?",
+  "o": [
+   "20 40 30 60 80 70 50",
+   "50 30 70 20 40 60 80",
+   "20 30 40 50 60 70 80",
+   "50 30 20 40 70 60 80"
+  ],
+  "a": 3,
+  "e": "50 is root; 30 and 70 its children; 20, 40 under 30; 60, 80 under 70. Preorder: Root-L-R.",
+  "m": "1.8"
+ },
+ {
+  "q": "Which C statement creates an infinite loop?",
+  "o": [
+   "do { } while (0);",
+   "for (;;) { }",
+   "for (i = 0; i &lt; 0; i++) { }",
+   "while (0) { }"
+  ],
+  "a": 1,
+  "e": "A for loop with an empty condition is treated as always true; the others run zero or one time.",
+  "m": "1.2"
+ },
+ {
+  "q": "A[3][4] (3 rows, 4 columns) is stored in column-major order, base 100, element size 4 bytes, 0-based indices. What is the address of A[1][2]?",
+  "o": [
+   "128",
+   "136",
+   "124",
+   "112"
+  ],
+  "a": 0,
+  "e": "Column-major: base + (j × rows + i) × w = 100 + (2×3 + 1) × 4 = 128.",
+  "m": "1.4"
+ },
+ {
+  "q": "Returning early from a function as soon as an invalid input is detected is known as a:",
+  "o": [
+   "Dangling else",
+   "Guard clause",
+   "Fall-through",
+   "Sentinel loop"
+  ],
+  "a": 1,
+  "e": "Guard clauses validate preconditions at the top and exit early, reducing nesting.",
+  "m": "1.2"
+ },
+ {
+  "q": "Which algorithm builds an MST by sorting all edges by weight and adding the smallest edge that does not form a cycle?",
+  "o": [
+   "Kruskal's algorithm",
+   "Bellman-Ford algorithm",
+   "Dijkstra's algorithm",
+   "Prim's algorithm"
+  ],
+  "a": 0,
+  "e": "Kruskal uses a union-find (disjoint set) structure for cycle checks.",
+  "m": "1.9"
+ },
+ {
+  "q": "In a typical Singleton implementation, the constructor is declared:",
+  "o": [
+   "public",
+   "private",
+   "virtual",
+   "abstract"
+  ],
+  "a": 1,
+  "e": "A private constructor prevents outside code from calling new; access goes through getInstance().",
+  "m": "1.10"
+ },
+ {
+  "q": "Deleting the last node of a singly linked list when only the head pointer is available takes:",
+  "o": [
+   "O(log n)",
+   "O(1)",
+   "O(n²)",
+   "O(n)"
+  ],
+  "a": 3,
+  "e": "You must traverse to the second-last node to set its next to NULL.",
+  "m": "1.7"
+ },
+ {
+  "q": "Function A calls function B, and B calls A. This is:",
+  "o": [
+   "Tail recursion",
+   "Iteration",
+   "Direct recursion",
+   "Indirect recursion"
+  ],
+  "a": 3,
+  "e": "Recursion through another function is indirect (mutual) recursion.",
+  "m": "1.6"
+ },
+ {
+  "q": "Which principle does a stack follow?",
+  "o": [
+   "LIFO (Last In, First Out)",
+   "Priority-based removal",
+   "FIFO (First In, First Out)",
+   "Random access"
+  ],
+  "a": 0,
+  "e": "The last item pushed is the first popped.",
+  "m": "1.7"
+ },
+ {
+  "q": "Good modular design aims for:",
+  "o": [
+   "High cohesion and high coupling",
+   "Low cohesion and low coupling",
+   "High cohesion and low coupling",
+   "Low cohesion and high coupling"
+  ],
+  "a": 2,
+  "e": "Modules should be internally focused and minimally dependent on each other.",
+  "m": "1.3"
+ },
+ {
+  "q": "Which component is essential for a recursive function to terminate?",
+  "o": [
+   "A base case",
+   "A loop",
+   "A global variable",
+   "A static variable"
+  ],
+  "a": 0,
+  "e": "The base case stops further recursive calls; each call must move toward it.",
+  "m": "1.3"
+ },
+ {
+  "q": "Weighted undirected edges: A–B 4, A–C 1, C–B 2, B–D 1, C–D 5. What is the shortest distance from A to D?",
+  "o": [
+   "5",
+   "3",
+   "4",
+   "6"
+  ],
+  "a": 2,
+  "e": "A→C (1) → B (2) → D (1) = 4, better than A→B→D = 5 or A→C→D = 6.",
+  "m": "1.9"
+ },
+ {
+  "q": "The guideline 'favour composition over inheritance' mainly addresses which risk of inheritance?",
+  "o": [
+   "Slower compilation",
+   "Tight coupling and fragile base classes",
+   "Inability to use interfaces",
+   "Too many objects being created"
+  ],
+  "a": 1,
+  "e": "Changes in a base class can unexpectedly break subclasses; composition keeps parts loosely coupled.",
+  "m": "1.5"
+ },
+ {
+  "q": "What is printed by this C code?<pre>int x = 10;\n{ int x = 20; }\nprintf(\"%d\", x);</pre>",
+  "o": [
+   "20",
+   "Compilation error",
+   "10",
+   "30"
+  ],
+  "a": 2,
+  "e": "The inner x exists only inside the braces; the outer x is still 10 when printed.",
+  "m": "1.1"
+ },
+ {
+  "q": "What does this Python expression evaluate to?<pre>\"GSSSB\"[1:4]</pre>",
+  "o": [
+   "\"SS\"",
+   "\"GSS\"",
+   "\"SSSB\"",
+   "\"SSS\""
+  ],
+  "a": 3,
+  "e": "Slicing includes index 1 and excludes index 4: characters 1, 2, 3 = 'SSS'.",
+  "m": "1.4"
+ },
+ {
+  "q": "In an unweighted graph, BFS from a source finds:",
+  "o": [
+   "Topological order",
+   "Shortest paths in terms of number of edges",
+   "Longest simple paths",
+   "Minimum spanning tree"
+  ],
+  "a": 1,
+  "e": "BFS explores in increasing distance layers.",
+  "m": "1.9"
+ },
+ {
+  "q": "To insert node N at the front of a singly linked list, which sequence is correct?",
+  "o": [
+   "head-&gt;next = N; N-&gt;next = NULL;",
+   "head = N; N-&gt;next = head;",
+   "N-&gt;next = head; head = N;",
+   "N-&gt;next = NULL; head = N;"
+  ],
+  "a": 2,
+  "e": "If head is updated first, the link to the old list is lost (N would point to itself).",
+  "m": "1.7"
+ },
+ {
+  "q": "A[3][4] is stored in row-major order with base address 2000 and 2-byte elements (0-based indices). What is the address of A[2][1]?",
+  "o": [
+   "2018",
+   "2010",
+   "2009",
+   "2016"
+  ],
+  "a": 0,
+  "e": "Row-major: base + (i × cols + j) × w = 2000 + (2×4 + 1) × 2 = 2018.",
+  "m": "1.4"
+ },
+ {
+  "q": "What is the Big-O of f(n) = 3n² + 5n + 100?",
+  "o": [
+   "O(n)",
+   "O(1)",
+   "O(3n²+5n)",
+   "O(n²)"
+  ],
+  "a": 3,
+  "e": "Keep the dominant term and drop constants.",
+  "m": "1.10"
+ },
+ {
+  "q": "In the Gang of Four classification, Singleton and Factory Method belong to which category?",
+  "o": [
+   "Behavioural patterns",
+   "Structural patterns",
+   "Concurrency patterns",
+   "Creational patterns"
+  ],
+  "a": 3,
+  "e": "Creational patterns deal with object creation mechanisms.",
+  "m": "1.10"
+ },
+ {
+  "q": "In Java, when an object is passed to a method and the method assigns a brand-new object to its parameter, the caller's variable:",
+  "o": [
+   "Causes a compile-time error",
+   "Now refers to the new object",
+   "Still refers to the original object",
+   "Becomes null"
+  ],
+  "a": 2,
+  "e": "Java passes the reference by value; reassigning the local copy does not change the caller's reference.",
+  "m": "1.3"
+ }
+]

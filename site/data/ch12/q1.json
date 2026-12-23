@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A technician wearing smart glasses that display step-by-step repair instructions over a machine is using AR for:",
+  "o": [
+   "Industrial maintenance",
+   "Cryptocurrency trading",
+   "Weather forecasting",
+   "Data encryption"
+  ],
+  "a": 0,
+  "e": "AR-guided maintenance is a major industrial application.",
+  "m": "12.9"
+ },
+ {
+  "q": "Shor's algorithm threatens current public-key cryptography because it can efficiently:",
+  "o": [
+   "Search an unsorted list with exponential speed-up",
+   "Generate truly random numbers for key creation",
+   "Compress data far below its information limit",
+   "Factor large integers and compute discrete logs"
+  ],
+  "a": 3,
+  "e": "Large fault-tolerant quantum computers running Shor could break RSA and ECC.",
+  "m": "12.8"
+ },
+ {
+  "q": "An LLM states a non-existent court judgment with a realistic citation. This is an example of:",
+  "o": [
+   "Grounding",
+   "Tokenisation error",
+   "Embedding",
+   "Hallucination"
+  ],
+  "a": 3,
+  "e": "Fabricated but plausible output is hallucination; always verify sources.",
+  "m": "12.3"
+ },
+ {
+  "q": "The principle of 'least privilege' for AI agents means:",
+  "o": [
+   "Giving the agent administrator access so it never gets blocked",
+   "Using the smallest possible language model to reduce compute cost",
+   "Granting only the minimum permissions and tools the task needs",
+   "Running agents only at night when fewer human users are online"
+  ],
+  "a": 2,
+  "e": "Limiting permissions reduces damage from errors or misuse.",
+  "m": "12.4"
+ },
+ {
+  "q": "The current era of quantum hardware, with noisy machines of tens to a few thousand qubits and no full error correction, is called:",
+  "o": [
+   "Exascale",
+   "Post-quantum",
+   "NISQ (Noisy Intermediate-Scale Quantum)",
+   "Fault-tolerant era"
+  ],
+  "a": 2,
+  "e": "John Preskill coined NISQ in 2018.",
+  "m": "12.8"
+ },
+ {
+  "q": "In reinforcement learning, the 'policy' is:",
+  "o": [
+   "The reward signal from the environment",
+   "The strategy mapping states to actions",
+   "The labelled training dataset",
+   "The loss function used for regression"
+  ],
+  "a": 1,
+  "e": "A policy tells the agent which action to take in each state.",
+  "m": "12.2"
+ },
+ {
+  "q": "XR (Extended Reality) is:",
+  "o": [
+   "A new version of Windows",
+   "A type of X-ray machine",
+   "A blockchain consensus",
+   "An umbrella term covering AR, VR and MR"
+  ],
+  "a": 3,
+  "e": "XR collectively refers to immersive technologies.",
+  "m": "12.9"
+ },
+ {
+  "q": "An exascale computer performs at least:",
+  "o": [
+   "10^15 FLOPS",
+   "10^18 FLOPS",
+   "10^12 FLOPS",
+   "10^21 FLOPS"
+  ],
+  "a": 1,
+  "e": "Exa = 10^18.",
+  "m": "12.7"
+ },
+ {
+  "q": "The term 'fog computing' was popularised by:",
+  "o": [
+   "Cisco",
+   "Microsoft",
+   "ISRO",
+   "Tesla"
+  ],
+  "a": 0,
+  "e": "Cisco introduced the fog computing concept around 2012.",
+  "m": "12.6"
+ },
+ {
+  "q": "Which 5G usage scenario targets remote surgery and autonomous vehicles requiring around 1 ms latency?",
+  "o": [
+   "eMBB",
+   "URLLC",
+   "mMTC",
+   "LPWAN"
+  ],
+  "a": 1,
+  "e": "Ultra-Reliable Low-Latency Communications serves mission-critical applications.",
+  "m": "12.10"
+ },
+ {
+  "q": "Which quantum gate is commonly used to create entanglement between two qubits?",
+  "o": [
+   "Pauli-X alone",
+   "Measurement gate",
+   "CNOT",
+   "Classical AND gate"
+  ],
+  "a": 2,
+  "e": "H followed by CNOT creates a Bell (entangled) state.",
+  "m": "12.8"
+ },
+ {
+  "q": "SHAP explanations are based on concepts from:",
+  "o": [
+   "Quantum entanglement",
+   "Blockchain hashing",
+   "Cooperative game theory (Shapley values)",
+   "Signal modulation"
+  ],
+  "a": 2,
+  "e": "SHAP uses Shapley values to attribute contribution of each feature.",
+  "m": "12.4"
+ },
+ {
+  "q": "Which is the correct distinction between M2M and IoT?",
+  "o": [
+   "M2M is mostly point-to-point machine links; IoT is a broader IP-based ecosystem of cloud, analytics and apps",
+   "M2M and IoT are identical terms that can always be used interchangeably in any technical context",
+   "IoT is a narrow subset of M2M that uses only wired links and never connects to the internet",
+   "M2M always depends on cloud analytics platforms, whereas IoT devices never use the cloud at all"
+  ],
+  "a": 0,
+  "e": "IoT extends M2M into an open, scalable, data-driven service ecosystem.",
+  "m": "12.6"
+ },
+ {
+  "q": "According to the bias-variance trade-off, increasing model complexity generally:",
+  "o": [
+   "Increases both bias and variance",
+   "Decreases both bias and variance",
+   "Decreases bias but increases variance",
+   "Increases bias but decreases variance"
+  ],
+  "a": 2,
+  "e": "Complex models fit training data closely (low bias) but vary more on new data.",
+  "m": "12.2"
+ },
+ {
+  "q": "LIME and SHAP are examples of:",
+  "o": [
+   "Consensus algorithms",
+   "IoT messaging protocols",
+   "Post-hoc explanation methods",
+   "Quantum gate operations"
+  ],
+  "a": 2,
+  "e": "They explain predictions of already-trained black-box models.",
+  "m": "12.4"
+ },
+ {
+  "q": "Byte Pair Encoding (BPE) in LLMs is a method of:",
+  "o": [
+   "Encrypting model weights",
+   "Tokenisation into sub-word units",
+   "Compressing images for diffusion",
+   "Scheduling GPU jobs"
+  ],
+  "a": 1,
+  "e": "BPE merges frequent character pairs to build a sub-word vocabulary.",
+  "m": "12.3"
+ },
+ {
+  "q": "5G services were officially launched in India on:",
+  "o": [
+   "15 August 2020",
+   "1 October 2022",
+   "26 January 2023",
+   "1 April 2021"
+  ],
+  "a": 1,
+  "e": "PM launched 5G at India Mobile Congress on 1 October 2022.",
+  "m": "12.10"
+ },
+ {
+  "q": "Which workload is better suited to traditional HPC than to elastic cloud?",
+  "o": [
+   "A public website whose visitor traffic rises and falls sharply during the day",
+   "A small office email server handling a few hundred messages each day",
+   "A tightly coupled simulation needing low-latency communication across thousands of cores",
+   "Occasional batch resizing of photographs uploaded by department staff"
+  ],
+  "a": 2,
+  "e": "HPC suits tightly coupled jobs; cloud suits elastic, loosely coupled workloads.",
+  "m": "12.7"
+ },
+ {
+  "q": "Which is a permissionless blockchain?",
+  "o": [
+   "Hyperledger Fabric private network",
+   "R3 Corda consortium network",
+   "Bitcoin",
+   "A bank's internal ledger"
+  ],
+  "a": 2,
+  "e": "Anyone can join Bitcoin to transact or mine.",
+  "m": "12.5"
+ },
+ {
+  "q": "Despite its name, logistic regression is primarily used for:",
+  "o": [
+   "Clustering",
+   "Classification",
+   "Predicting continuous values only",
+   "Dimensionality reduction"
+  ],
+  "a": 1,
+  "e": "Logistic regression outputs a probability via the sigmoid function and is used for classification.",
+  "m": "12.2"
+ },
+ {
+  "q": "Predictive maintenance using vibration sensors on factory motors is an application of:",
+  "o": [
+   "Blockchain mining",
+   "Virtual reality gaming",
+   "Industrial IoT (IIoT)",
+   "Quantum key distribution"
+  ],
+  "a": 2,
+  "e": "IIoT monitors equipment to predict failures before they happen.",
+  "m": "12.6"
+ },
+ {
+  "q": "Which is an example of excessive agency risk?",
+  "o": [
+   "An agent that can only read public documents on a website",
+   "An email-summarising agent that also has permission to send money",
+   "An agent whose every action is logged and reviewed later",
+   "An agent that asks for approval before deleting any files"
+  ],
+  "a": 1,
+  "e": "Unneeded powerful permissions increase potential harm.",
+  "m": "12.4"
+ },
+ {
+  "q": "Network slicing in 5G allows operators to:",
+  "o": [
+   "Create multiple virtual networks with different characteristics on shared hardware",
+   "Physically cut fibre cables into segments for different mobile operators",
+   "Divide each smartphone's hardware into parts for separate network users",
+   "Slice frequency bands that are reserved only for FM radio broadcasting"
+  ],
+  "a": 0,
+  "e": "Each slice can be tuned for eMBB, URLLC or mMTC needs.",
+  "m": "12.10"
+ },
+ {
+  "q": "Predicting the selling price of a house in rupees is a:",
+  "o": [
+   "Regression task",
+   "Classification task",
+   "Clustering task",
+   "Dimensionality reduction task"
+  ],
+  "a": 0,
+  "e": "Regression predicts a continuous numeric value.",
+  "m": "12.2"
+ },
+ {
+  "q": "On Ethereum, the fee paid for executing smart contract operations is called:",
+  "o": [
+   "Gas",
+   "Stake",
+   "Hashrate",
+   "Nonce"
+  ],
+  "a": 0,
+  "e": "Gas measures computational work and is paid in ETH.",
+  "m": "12.5"
+ },
+ {
+  "q": "Lustre, commonly used in supercomputers, is a:",
+  "o": [
+   "Job scheduler",
+   "CPU architecture",
+   "Parallel distributed file system",
+   "Interconnect cable"
+  ],
+  "a": 2,
+  "e": "Lustre provides high-throughput shared storage to compute nodes.",
+  "m": "12.7"
+ },
+ {
+  "q": "Which capability is NOT generally listed under the scope of AI tasks?",
+  "o": [
+   "Hand-manufacturing silicon wafers",
+   "Perception",
+   "Reasoning",
+   "Natural language understanding"
+  ],
+  "a": 0,
+  "e": "AI scope includes perception, reasoning, learning, language and decision support.",
+  "m": "12.1"
+ },
+ {
+  "q": "Which organisations implement the National Supercomputing Mission?",
+  "o": [
+   "C-DAC Pune and IISc Bengaluru",
+   "ISRO and BARC",
+   "IIT Bombay and IIT Delhi",
+   "NIC Delhi and STPI Noida"
+  ],
+  "a": 0,
+  "e": "C-DAC and IISc are the implementing agencies.",
+  "m": "12.7"
+ },
+ {
+  "q": "A key residual risk of synthetic data is that:",
+  "o": [
+   "It is always exactly identical to the real data it was generated from",
+   "It may copy real people's records or carry over source-data bias",
+   "It can never be used for software testing or research of any kind",
+   "It is illegal to create or use in every country under data protection laws"
+  ],
+  "a": 1,
+  "e": "Poorly generated synthetic data can leak privacy and inherit bias.",
+  "m": "12.10"
+ },
+ {
+  "q": "Using computer vision to detect crop disease from leaf photographs is an AI application in:",
+  "o": [
+   "Agriculture",
+   "Finance",
+   "Transportation",
+   "Cyber law"
+  ],
+  "a": 0,
+  "e": "Image-based crop disease detection is a common agricultural AI use case.",
+  "m": "12.1"
+ },
+ {
+  "q": "The Bitcoin whitepaper was published in 2008 under the name:",
+  "o": [
+   "Vitalik Buterin",
+   "Nick Szabo",
+   "Satoshi Nakamoto",
+   "Hal Finney, cypherpunk"
+  ],
+  "a": 2,
+  "e": "Satoshi Nakamoto authored 'Bitcoin: A Peer-to-Peer Electronic Cash System' (2008).",
+  "m": "12.5"
+ },
+ {
+  "q": "Which is a common vector GIS file format?",
+  "o": [
+   "Shapefile",
+   "GeoTIFF",
+   "JPEG image",
+   "MP4"
+  ],
+  "a": 0,
+  "e": "Shapefile and GeoJSON store vector features; GeoTIFF stores raster.",
+  "m": "12.9"
+ },
+ {
+  "q": "Decoherence in quantum computers refers to:",
+  "o": [
+   "Speeding up a quantum algorithm by adding more qubits to the circuit",
+   "Cooling qubits down to near absolute zero inside a dilution refrigerator",
+   "Loss of quantum state through interaction with the environment (noise)",
+   "Encrypting quantum data so that eavesdroppers cannot read the qubits"
+  ],
+  "a": 2,
+  "e": "Decoherence destroys superposition and entanglement, causing errors.",
+  "m": "12.8"
+ },
+ {
+  "q": "Which department implements India's National Quantum Mission?",
+  "o": [
+   "Department of Telecommunications only",
+   "Ministry of Home Affairs (MHA)",
+   "Department of Space (ISRO), Bengaluru",
+   "Department of Science & Technology (DST)"
+  ],
+  "a": 3,
+  "e": "DST is the nodal department for NQM.",
+  "m": "12.8"
+ },
+ {
+  "q": "The term 'Distributed Ledger Technology (DLT)' is:",
+  "o": [
+   "Exactly identical to Bitcoin and its public ledger",
+   "Broader than blockchain; blockchain is one type of DLT",
+   "A specific type of relational SQL database product",
+   "Narrower than blockchain; DLT is one type of blockchain"
+  ],
+  "a": 1,
+  "e": "Not every DLT organises data in chained blocks.",
+  "m": "12.5"
+ },
+ {
+  "q": "Which learning type uses a small set of labelled data along with a large set of unlabelled data?",
+  "o": [
+   "Reinforcement learning",
+   "Semi-supervised learning",
+   "Purely supervised learning",
+   "Rule-based learning"
+  ],
+  "a": 1,
+  "e": "Semi-supervised learning combines limited labels with abundant unlabelled data.",
+  "m": "12.2"
+ },
+ {
+  "q": "The Model Context Protocol (MCP), introduced in 2024, is used for:",
+  "o": [
+   "Routing IP packets between routers on the internet",
+   "Mining cryptocurrency using spare GPU capacity",
+   "Transmitting quantum keys over optical fibre links",
+   "Connecting AI models/agents to external tools and data sources"
+  ],
+  "a": 3,
+  "e": "MCP is an open protocol introduced by Anthropic for tool/data integration.",
+  "m": "12.4"
+ },
+ {
+  "q": "The 'harvest now, decrypt later' threat means:",
+  "o": [
+   "Adversaries store encrypted data now to decrypt once large quantum computers exist",
+   "Farmers using IoT soil sensors to decide the best time to harvest crops",
+   "Mining Bitcoin today and selling the coins later when prices are higher",
+   "Deleting old backups now and restoring them later from a cloud provider"
+  ],
+  "a": 0,
+  "e": "This is why PQC migration is urgent for long-lived secrets.",
+  "m": "12.8"
+ },
+ {
+  "q": "'Garbage in, garbage out' in AI refers to:",
+  "o": [
+   "Deleting unnecessary model files to free up server storage",
+   "Hardware failures in data centres corrupting stored results",
+   "Compressing large datasets before they are used for training",
+   "Poor-quality training data producing poor model outputs"
+  ],
+  "a": 3,
+  "e": "AI output quality depends heavily on input data quality.",
+  "m": "12.1"
+ },
+ {
+  "q": "In Proof of Stake, the chance to validate a block depends mainly on:",
+  "o": [
+   "The amount of cryptocurrency staked by the validator",
+   "The computing power and hash rate of the validator",
+   "The validator's geographic location and time zone",
+   "The age and model of the validator's server hardware"
+  ],
+  "a": 0,
+  "e": "PoS selects validators in proportion to their stake.",
+  "m": "12.5"
+ },
+ {
+  "q": "The 'blockchain trilemma' refers to the difficulty of simultaneously achieving:",
+  "o": [
+   "Security, decentralisation and scalability",
+   "Speed, colour and size",
+   "Privacy, profit and power",
+   "Mining, minting and burning"
+  ],
+  "a": 0,
+  "e": "Improving one property often weakens another.",
+  "m": "12.5"
+ },
+ {
+  "q": "Which is the correct RAG pipeline order?",
+  "o": [
+   "Generate answer → retrieve → embed → chunk → store in vector DB",
+   "Retrain model → chunk → delete index → retrieve → generate answer",
+   "Chunk → embed → store in vector DB → retrieve → generate answer",
+   "Retrieve → pre-train → tokenise → chunk → store in vector DB"
+  ],
+  "a": 2,
+  "e": "RAG indexes chunked documents as embeddings, retrieves relevant chunks and feeds them to the LLM.",
+  "m": "12.3"
+ },
+ {
+  "q": "Which is a service robot?",
+  "o": [
+   "A welding arm on a car assembly line",
+   "A CNC milling machine",
+   "A hospital robot that delivers medicines to wards",
+   "A stationary painting arm in a car factory"
+  ],
+  "a": 2,
+  "e": "Service robots assist humans outside traditional industrial manufacturing.",
+  "m": "12.10"
+ },
+ {
+  "q": "The common algorithm for combining client updates in federated learning is:",
+  "o": [
+   "Federated Averaging (FedAvg)",
+   "Proof of Work",
+   "k-means",
+   "Shor's algorithm"
+  ],
+  "a": 0,
+  "e": "FedAvg averages locally trained model weights, weighted by data size.",
+  "m": "12.10"
+ },
+ {
+  "q": "5G is defined by ITU under which framework?",
+  "o": [
+   "IMT-2020",
+   "IMT-2000",
+   "IMT-Advanced",
+   "IMT-2030"
+  ],
+  "a": 0,
+  "e": "IMT-2020 = 5G; IMT-Advanced = 4G; IMT-2030 = 6G.",
+  "m": "12.10"
+ },
+ {
+  "q": "A device that converts an electrical signal into physical action, such as opening a valve, is a:",
+  "o": [
+   "Sensor",
+   "Actuator",
+   "Gateway",
+   "MQTT broker"
+  ],
+  "a": 1,
+  "e": "Sensors measure; actuators act on the physical world.",
+  "m": "12.6"
+ },
+ {
+  "q": "The world's first officially recognised exascale supercomputer (TOP500, 2022) was:",
+  "o": [
+   "Fugaku (Japan)",
+   "Sunway TaihuLight (China)",
+   "PARAM Siddhi-AI (India)",
+   "Frontier (USA)"
+  ],
+  "a": 3,
+  "e": "Frontier at Oak Ridge National Laboratory crossed 1 exaflop on the June 2022 TOP500.",
+  "m": "12.7"
+ },
+ {
+  "q": "The primary programming language for Ethereum smart contracts is:",
+  "o": [
+   "COBOL",
+   "Kotlin",
+   "Solidity",
+   "Rust-Lite"
+  ],
+  "a": 2,
+  "e": "Solidity compiles to bytecode for the Ethereum Virtual Machine.",
+  "m": "12.5"
+ },
+ {
+  "q": "Which is NOT a commonly listed principle of Responsible AI?",
+  "o": [
+   "Accountability",
+   "Maximising data collection regardless of consent",
+   "Fairness",
+   "Transparency"
+  ],
+  "a": 1,
+  "e": "Responsible AI emphasises privacy and consent, not unlimited data collection.",
+  "m": "12.4"
+ },
+ {
+  "q": "AI-based traffic signal control that adapts signal timing to live vehicle counts is an application in:",
+  "o": [
+   "Healthcare",
+   "Education",
+   "Transport",
+   "Agriculture"
+  ],
+  "a": 2,
+  "e": "Adaptive traffic management is a transport-sector AI application.",
+  "m": "12.1"
+ }
+]

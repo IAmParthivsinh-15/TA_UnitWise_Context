@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In Brooks' 'No Silver Bullet' (1986), which is NOT one of the essential difficulties of software?",
+  "o": [
+   "Portability",
+   "Changeability",
+   "Invisibility",
+   "Complexity"
+  ],
+  "a": 0,
+  "e": "Brooks listed complexity, conformity, changeability and invisibility as essential difficulties.",
+  "m": "2.1"
+ },
+ {
+  "q": "For a custom (bespoke) software product, who typically controls the specification?",
+  "o": [
+   "The developer organisation alone",
+   "The operating system vendor",
+   "The open market",
+   "The customer who commissions it"
+  ],
+  "a": 3,
+  "e": "Bespoke software is built to the specific customer's requirements.",
+  "m": "2.1"
+ },
+ {
+  "q": "Under ISO/IEC 25010, 'time behaviour' and 'resource utilisation' are sub-characteristics of:",
+  "o": [
+   "Compatibility",
+   "Usability",
+   "Reliability",
+   "Performance efficiency"
+  ],
+  "a": 3,
+  "e": "Performance efficiency covers time behaviour, resource utilisation and capacity.",
+  "m": "2.1"
+ },
+ {
+  "q": "Which SDLC phase usually consumes the largest share of total lifecycle cost?",
+  "o": [
+   "Requirements",
+   "Testing",
+   "Coding",
+   "Maintenance"
+  ],
+  "a": 3,
+  "e": "Maintenance often accounts for 60% or more of lifecycle cost.",
+  "m": "2.2"
+ },
+ {
+  "q": "In the V-model, integration testing verifies the output of which phase?",
+  "o": [
+   "Requirements analysis",
+   "Architectural (high-level) design",
+   "Deployment",
+   "Coding"
+  ],
+  "a": 1,
+  "e": "Integration tests check the interfaces defined in high-level design.",
+  "m": "2.2"
+ },
+ {
+  "q": "In evolutionary prototyping:",
+  "o": [
+   "The prototype is continuously refined into the final system",
+   "The prototype is always discarded once requirements are clear",
+   "Only the database schema is prototyped, never the interface",
+   "No user feedback is taken while the prototype is being built"
+  ],
+  "a": 0,
+  "e": "Evolutionary prototypes grow into the delivered product.",
+  "m": "2.2"
+ },
+ {
+  "q": "Why is the Spiral model called a meta-model?",
+  "o": [
+   "It models only the metadata of databases used in the system",
+   "It can incorporate other models such as waterfall and prototyping within its loops",
+   "It is used only for designing database-centric business systems",
+   "It has no phases at all and relies only on informal coding cycles"
+  ],
+  "a": 1,
+  "e": "Each spiral loop can use any other process model.",
+  "m": "2.2"
+ },
+ {
+  "q": "Agile process models emphasise:",
+  "o": [
+   "Complete upfront design and documentation before any coding starts",
+   "Fixed scope with no change allowed once the contract is signed",
+   "Short feedback cycles and incremental delivery of working software",
+   "Zero customer involvement until the final acceptance test"
+  ],
+  "a": 2,
+  "e": "Agile values adaptation, collaboration and frequent delivery.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which is the correct order of requirements engineering activities?",
+  "o": [
+   "Elicitation → Analysis → Specification → Validation",
+   "Analysis → Validation → Elicitation → Specification",
+   "Specification → Elicitation → Validation → Analysis",
+   "Validation → Analysis → Elicitation → Specification"
+  ],
+  "a": 0,
+  "e": "Requirements are gathered, analysed, documented, then validated; management continues throughout.",
+  "m": "2.3"
+ },
+ {
+  "q": "'The system shall be available 99.9% of the time' specifies:",
+  "o": [
+   "Portability",
+   "Availability",
+   "Usability",
+   "Functionality"
+  ],
+  "a": 1,
+  "e": "This is an availability NFR.",
+  "m": "2.3"
+ },
+ {
+  "q": "'Reduce passport processing time by 30% within one year' is a:",
+  "o": [
+   "Unit test",
+   "Business requirement",
+   "System requirement",
+   "Interface requirement"
+  ],
+  "a": 1,
+  "e": "Business requirements state organisational objectives.",
+  "m": "2.3"
+ },
+ {
+  "q": "Backward traceability links a requirement to:",
+  "o": [
+   "Only the test cases that verify it",
+   "Its origin, such as a stakeholder or regulation",
+   "Deployment servers on which it will run",
+   "Future releases planned for the product"
+  ],
+  "a": 1,
+  "e": "Backward = towards the source; forward = towards design, code and tests.",
+  "m": "2.3"
+ },
+ {
+  "q": "An SRS is 'complete' when:",
+  "o": [
+   "It has been printed and filed in the project office",
+   "It contains the source code for all modules",
+   "All significant requirements and responses to all inputs are included",
+   "It is longer than 100 pages and signed by every developer on the team"
+  ],
+  "a": 2,
+  "e": "Completeness means nothing required is missing, including responses to valid and invalid inputs.",
+  "m": "2.3"
+ },
+ {
+  "q": "Two stakeholders demand conflicting features. During requirements analysis this should be handled by:",
+  "o": [
+   "Letting the coder decide during implementation",
+   "Implementing both features silently",
+   "Ignoring both requests entirely",
+   "Negotiation and prioritisation with stakeholders"
+  ],
+  "a": 3,
+  "e": "Analysis resolves conflicts via negotiation and prioritisation.",
+  "m": "2.3"
+ },
+ {
+  "q": "A key rule of strict layered architecture is that:",
+  "o": [
+   "The data layer calls the user interface layer directly",
+   "Every layer may freely call every other layer in the system",
+   "All layers share global variables for passing data",
+   "A layer uses services only of the layer directly below it"
+  ],
+  "a": 3,
+  "e": "Strict layering limits dependencies to adjacent lower layers.",
+  "m": "2.4"
+ },
+ {
+  "q": "Unix shell commands joined like 'cat file | grep x | sort' illustrate which style?",
+  "o": [
+   "Pipe-and-filter",
+   "Client-server",
+   "Layered (n-tier)",
+   "Blackboard"
+  ],
+  "a": 0,
+  "e": "Each filter transforms data passed along pipes.",
+  "m": "2.4"
+ },
+ {
+  "q": "Two modules communicate only by passing simple parameters. This is:",
+  "o": [
+   "Common coupling",
+   "Control coupling",
+   "Data coupling",
+   "Content coupling"
+  ],
+  "a": 2,
+  "e": "Data coupling is the loosest (best) form.",
+  "m": "2.4"
+ },
+ {
+  "q": "'Software entities should be open for extension but closed for modification' is the:",
+  "o": [
+   "Single Responsibility Principle",
+   "Open/Closed Principle",
+   "Law of Demeter",
+   "Interface Segregation Principle"
+  ],
+  "a": 1,
+  "e": "OCP is the 'O' in SOLID (Bertrand Meyer).",
+  "m": "2.4"
+ },
+ {
+  "q": "Adding a cache in front of a database mainly trades:",
+  "o": [
+   "Lower security in exchange for a lower hosting cost only",
+   "More features for end users in exchange for reduced usability",
+   "Better performance against possible stale data and added complexity",
+   "Higher coupling between modules in exchange for better cohesion"
+  ],
+  "a": 2,
+  "e": "Caching improves speed but risks inconsistency.",
+  "m": "2.4"
+ },
+ {
+  "q": "A milestone in a project schedule has a duration of:",
+  "o": [
+   "Equal to the longest task",
+   "One day",
+   "One week",
+   "Zero"
+  ],
+  "a": 3,
+  "e": "Milestones are points in time marking significant events.",
+  "m": "2.5"
+ },
+ {
+  "q": "Which is NOT a mode of Basic COCOMO?",
+  "o": [
+   "Agile",
+   "Organic",
+   "Embedded",
+   "Semi-detached"
+  ],
+  "a": 0,
+  "e": "Basic COCOMO modes are organic, semi-detached and embedded.",
+  "m": "2.5"
+ },
+ {
+  "q": "A Gantt chart primarily shows:",
+  "o": [
+   "Message flow between objects",
+   "Tasks as bars against a time scale",
+   "Class relationships and their multiplicity",
+   "Risk probabilities"
+  ],
+  "a": 1,
+  "e": "Gantt charts visualise schedules; they show dependencies only weakly.",
+  "m": "2.5"
+ },
+ {
+  "q": "Risk exposure is calculated as:",
+  "o": [
+   "Impact of the risk − its probability",
+   "Probability of the risk × its impact (loss)",
+   "Total project cost ÷ planned schedule",
+   "Number of risks × team size"
+  ],
+  "a": 1,
+  "e": "RE = P × L, used to prioritise risks.",
+  "m": "2.5"
+ },
+ {
+  "q": "Quality Assurance (QA) is best described as:",
+  "o": [
+   "Process-oriented and focused on preventing defects",
+   "Product-oriented and focused on finding and detecting defects",
+   "Only executing test cases on each new build",
+   "Only fixing the bugs reported by customers"
+  ],
+  "a": 0,
+  "e": "QA improves the process; QC inspects the product.",
+  "m": "2.6"
+ },
+ {
+  "q": "Dijkstra's statement about testing is that testing can show:",
+  "o": [
+   "The absence of all bugs if enough tests are run",
+   "The presence of bugs, but not their absence",
+   "That software is 100% correct",
+   "Nothing useful about software quality"
+  ],
+  "a": 1,
+  "e": "Testing cannot prove correctness; exhaustive testing is impossible.",
+  "m": "2.6"
+ },
+ {
+  "q": "Alpha testing is performed:",
+  "o": [
+   "By users at their own site after release",
+   "Only by automated tools",
+   "By users at the developer's site",
+   "Before unit testing"
+  ],
+  "a": 2,
+  "e": "Beta testing is done by real users in their own environment.",
+  "m": "2.6"
+ },
+ {
+  "q": "Testing a system beyond its maximum expected load to find its breaking point is:",
+  "o": [
+   "Stress testing",
+   "Load testing",
+   "Smoke testing",
+   "Usability testing"
+  ],
+  "a": 0,
+  "e": "Load testing checks expected load; stress testing goes beyond it.",
+  "m": "2.6"
+ },
+ {
+  "q": "A function has 3 simple decision (if) statements and no loops. Its cyclomatic complexity is:",
+  "o": [
+   "8",
+   "3",
+   "6",
+   "4"
+  ],
+  "a": 3,
+  "e": "V(G) = number of decision points + 1 = 4.",
+  "m": "2.6"
+ },
+ {
+  "q": "Which test design technique derives tests from the main and alternate flows of user interactions?",
+  "o": [
+   "Path coverage",
+   "Use-case testing",
+   "Mutation testing",
+   "Decision table testing"
+  ],
+  "a": 1,
+  "e": "Each flow of a use case becomes a test scenario.",
+  "m": "2.6"
+ },
+ {
+  "q": "Who usually sets the priority of a defect?",
+  "o": [
+   "Only the tester alone in all cases",
+   "The compiler, based on the error code it reports",
+   "The end user's browser automatically",
+   "Project/product manager or business stakeholder"
+  ],
+  "a": 3,
+  "e": "Severity is technical impact (often tester); priority is business urgency.",
+  "m": "2.6"
+ },
+ {
+  "q": "Which is NOT one of the four core SCM activities?",
+  "o": [
+   "Configuration identification",
+   "Configuration status accounting",
+   "Change control",
+   "Code obfuscation"
+  ],
+  "a": 3,
+  "e": "The four are identification, change control, status accounting and audit.",
+  "m": "2.7"
+ },
+ {
+  "q": "Under Semantic Versioning (MAJOR.MINOR.PATCH), moving from 2.4.7 to 3.0.0 indicates:",
+  "o": [
+   "A small bug fix",
+   "Only documentation change",
+   "A new backward-compatible feature",
+   "A backward-incompatible (breaking) change"
+  ],
+  "a": 3,
+  "e": "MAJOR is incremented for incompatible API changes.",
+  "m": "2.7"
+ },
+ {
+  "q": "Updating payroll software because the government changed income-tax slab rules is:",
+  "o": [
+   "Emergency testing",
+   "Corrective maintenance",
+   "Preventive maintenance",
+   "Adaptive maintenance"
+  ],
+  "a": 3,
+  "e": "A change in the external (legal) environment requires adaptation.",
+  "m": "2.7"
+ },
+ {
+  "q": "The metaphor 'technical debt' was coined by:",
+  "o": [
+   "Barry W. Boehm",
+   "Ward Cunningham",
+   "Linus Torvalds",
+   "Martin Fowler"
+  ],
+  "a": 1,
+  "e": "Cunningham introduced the metaphor in 1992.",
+  "m": "2.7"
+ },
+ {
+  "q": "The 'Three Amigos' who created UML are:",
+  "o": [
+   "Grady Booch, James Rumbaugh and Ivar Jacobson",
+   "Royce, Boehm and Brooks",
+   "Kent Beck, Ward Cunningham and Martin Fowler",
+   "Erich Gamma, Richard Helm and Ralph Johnson"
+  ],
+  "a": 0,
+  "e": "They unified their methods at Rational Software.",
+  "m": "2.8"
+ },
+ {
+  "q": "'Withdraw Cash' always requires 'Validate PIN'. The relationship between them is:",
+  "o": [
+   "Generalisation",
+   "«extend»",
+   "Composition",
+   "«include»"
+  ],
+  "a": 3,
+  "e": "Include represents mandatory, reused behaviour.",
+  "m": "2.8"
+ },
+ {
+  "q": "A multiplicity of '1..*' on an association end means:",
+  "o": [
+   "One or more",
+   "Zero or one",
+   "Zero or more",
+   "Exactly one"
+  ],
+  "a": 0,
+  "e": "1..* = at least one; 0..* (or *) = zero or more.",
+  "m": "2.8"
+ },
+ {
+  "q": "In a sequence diagram, time flows:",
+  "o": [
+   "From left to right",
+   "From top to bottom",
+   "In a circle",
+   "From bottom to top"
+  ],
+  "a": 1,
+  "e": "Messages lower in the diagram occur later.",
+  "m": "2.8"
+ },
+ {
+  "q": "To show the functional scope of a library system and which users access which functions, use a:",
+  "o": [
+   "Class diagram",
+   "Use case diagram",
+   "Deployment diagram",
+   "Sequence diagram"
+  ],
+  "a": 1,
+  "e": "Use case diagrams capture system scope and actors.",
+  "m": "2.8"
+ },
+ {
+  "q": "Which statement about Agile is a common misconception?",
+  "o": [
+   "Agile means no documentation and no planning",
+   "Agile values customer collaboration",
+   "Agile welcomes changing requirements",
+   "Agile delivers working software frequently, in weeks"
+  ],
+  "a": 0,
+  "e": "Agile values documentation and planning, just less than working software and responding to change.",
+  "m": "2.9"
+ },
+ {
+  "q": "Who owns the Sprint Backlog and decides how to turn backlog items into an Increment?",
+  "o": [
+   "Customer",
+   "Scrum Master",
+   "Developers",
+   "Product Owner"
+  ],
+  "a": 2,
+  "e": "Developers create the plan for the Sprint.",
+  "m": "2.9"
+ },
+ {
+  "q": "Which Scrum event concludes the Sprint?",
+  "o": [
+   "Sprint Review",
+   "Sprint Retrospective",
+   "Daily Scrum",
+   "Sprint Planning meeting"
+  ],
+  "a": 1,
+  "e": "The Retrospective comes after the Review and ends the Sprint.",
+  "m": "2.9"
+ },
+ {
+  "q": "In the INVEST criteria for good user stories, 'T' stands for:",
+  "o": [
+   "Technical",
+   "Timely",
+   "Traceable",
+   "Testable"
+  ],
+  "a": 3,
+  "e": "INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable.",
+  "m": "2.9"
+ },
+ {
+  "q": "Which command moves changes from the working tree to the staging area?",
+  "o": [
+   "git add",
+   "git commit",
+   "git fetch",
+   "git push"
+  ],
+  "a": 0,
+  "e": "git add stages changes for the next commit.",
+  "m": "2.10"
+ },
+ {
+  "q": "The default name Git gives to the remote you cloned from is:",
+  "o": [
+   "HEAD",
+   "origin",
+   "master",
+   "upstream"
+  ],
+  "a": 1,
+  "e": "origin is a conventional default remote name.",
+  "m": "2.10"
+ },
+ {
+  "q": "On GitHub, a pull request is used to:",
+  "o": [
+   "Create a new user account",
+   "Download a repository and its complete history to your local machine",
+   "Propose changes from a branch and get them reviewed before merging",
+   "Delete a repository"
+  ],
+  "a": 2,
+  "e": "PRs enable code review and discussion.",
+  "m": "2.10"
+ },
+ {
+  "q": "The key difference between Continuous Delivery and Continuous Deployment is:",
+  "o": [
+   "Continuous Deployment has no pipeline",
+   "Continuous Delivery skips automated testing, while Continuous Deployment runs the full test suite before release",
+   "Continuous Deployment releases to production automatically; Continuous Delivery requires a manual approval step",
+   "They are identical"
+  ],
+  "a": 2,
+  "e": "In Continuous Delivery the software is always releasable but release is a business decision.",
+  "m": "2.10"
+ },
+ {
+  "q": "'Shift left' in secure software development means:",
+  "o": [
+   "Deleting old code",
+   "Addressing security earlier in the lifecycle, from requirements and design",
+   "Using left-aligned code formatting",
+   "Moving all security testing to the period after production deployment"
+  ],
+  "a": 1,
+  "e": "Fixing security issues early is cheaper and more effective.",
+  "m": "2.11"
+ },
+ {
+  "q": "Giving each user or process only the minimum permissions needed for its task is the principle of:",
+  "o": [
+   "Security through obscurity",
+   "Open design",
+   "Defence in depth",
+   "Least privilege"
+  ],
+  "a": 3,
+  "e": "Least privilege limits damage from compromise.",
+  "m": "2.11"
+ },
+ {
+  "q": "An SBOM (Software Bill of Materials) is:",
+  "o": [
+   "A UML class diagram",
+   "A bill listing the licence fees payable for all commercial software used by the organisation",
+   "A test plan",
+   "A list of all components, libraries and versions included in a software product"
+  ],
+  "a": 3,
+  "e": "SBOMs (SPDX, CycloneDX) support supply-chain risk management.",
+  "m": "2.11"
+ }
+]

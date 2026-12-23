@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Who was re-elected ITU Secretary-General at PP-26 in November 2026?",
+  "o": [
+   "Houlin Zhao",
+   "Doreen Bogdan-Martin",
+   "Tomas Lamanauskas",
+   "Mario Maniewicz"
+  ],
+  "a": 1,
+  "e": "She was re-elected on 12 November 2026 for a second four-year term.",
+  "m": "13.8"
+ },
+ {
+  "q": "What did the UN General Assembly's WSIS+20 outcome (December 2025) decide about the Internet Governance Forum?",
+  "o": [
+   "Turned the IGF into a binding regulator",
+   "Made the IGF a permanent UN forum",
+   "Merged the IGF into the ITU Council",
+   "Abolished the IGF with immediate effect"
+  ],
+  "a": 1,
+  "e": "Resolution A/RES/80/173 of 17 December 2025 gave the IGF a permanent mandate.",
+  "m": "13.8"
+ },
+ {
+  "q": "According to the WSIS+20 outcome adopted in December 2025, the next overall review of WSIS will be held in:",
+  "o": [
+   "2028",
+   "2035",
+   "2045",
+   "2030"
+  ],
+  "a": 1,
+  "e": "The UNGA asked for a high-level review meeting in 2035.",
+  "m": "13.8"
+ },
+ {
+  "q": "The Internet Governance Forum 2025 (June 2025) was hosted by:",
+  "o": [
+   "Norway",
+   "Japan",
+   "Brazil",
+   "Saudi Arabia"
+  ],
+  "a": 0,
+  "e": "IGF 2025 was held at Lillestrøm, Norway; IGF 2024 was in Riyadh.",
+  "m": "13.8"
+ },
+ {
+  "q": "Internet standards such as TCP, DNS, HTTP and TLS are published by the IETF as:",
+  "o": [
+   "ISO/IEC international standards",
+   "RFCs (Requests for Comments)",
+   "ITU-T Recommendations (Y-series)",
+   "FIPS publications (Federal)"
+  ],
+  "a": 1,
+  "e": "IETF documents are numbered RFCs.",
+  "m": "13.8"
+ },
+ {
+  "q": "Which body publishes the Web Content Accessibility Guidelines (WCAG)?",
+  "o": [
+   "ICANN",
+   "W3C",
+   "IEEE",
+   "IETF"
+  ],
+  "a": 1,
+  "e": "WCAG is a W3C Recommendation; WCAG 2.2 came in October 2023.",
+  "m": "13.8"
+ },
+ {
+  "q": "ICANN is mainly responsible for:",
+  "o": [
+   "Licensing mobile operators in every country",
+   "Writing Wi-Fi and Ethernet hardware standards",
+   "Prosecuting cyber criminals across national borders",
+   "Coordinating the DNS and unique internet identifiers"
+  ],
+  "a": 3,
+  "e": "ICANN oversees domain names and the IANA functions.",
+  "m": "13.8"
+ },
+ {
+  "q": "Which statement about NIST is correct?",
+  "o": [
+   "It is a specialised agency of the United Nations",
+   "It is a forum of G7 telecom ministers",
+   "It is a US federal agency, not a UN body",
+   "It is India's national standards institute"
+  ],
+  "a": 2,
+  "e": "NIST is part of the US Department of Commerce, but its standards are used worldwide.",
+  "m": "13.8"
+ },
+ {
+  "q": "On which date did the UN General Assembly adopt the UN Convention against Cybercrime?",
+  "o": [
+   "17 December 2025",
+   "22 September 2024",
+   "23 November 2001",
+   "24 December 2024"
+  ],
+  "a": 3,
+  "e": "It was adopted by consensus on 24 December 2024 after five years of talks.",
+  "m": "13.8"
+ },
+ {
+  "q": "Where was the UN Convention against Cybercrime opened for signature in October 2025?",
+  "o": [
+   "Hanoi, Viet Nam",
+   "New York, USA",
+   "Budapest, Hungary",
+   "Vienna, Austria"
+  ],
+  "a": 0,
+  "e": "72 states signed at the Hanoi ceremony on 25–26 October 2025.",
+  "m": "13.8"
+ },
+ {
+  "q": "When will the UN Convention against Cybercrime (adopted 2024) enter into force?",
+  "o": [
+   "After all 193 UN members ratify it",
+   "Immediately on adoption by the UNGA",
+   "90 days after the 40th ratification",
+   "On a fixed date of 1 January 2026"
+  ],
+  "a": 2,
+  "e": "Signature alone is not enough; 40 ratifications are needed.",
+  "m": "13.8"
+ },
+ {
+  "q": "What is India's status regarding the Council of Europe's Budapest Convention on Cybercrime (2001)?",
+  "o": [
+   "India is not a party",
+   "India hosts its secretariat",
+   "India drafted it alone",
+   "India ratified it in 2001"
+  ],
+  "a": 0,
+  "e": "India has not joined the Budapest Convention.",
+  "m": "13.8"
+ },
+ {
+  "q": "Which statement about the G20 is correct?",
+  "o": [
+   "It writes binding telecom technical standards",
+   "It is a UN specialised agency for ICT matters",
+   "It issues internet domain names to member states",
+   "It is a political-economic forum, not a standards body"
+  ],
+  "a": 3,
+  "e": "G20 declarations, e.g. on DPI, are political commitments.",
+  "m": "13.8"
+ },
+ {
+  "q": "In WTO digital-trade discussions, the long-standing 'moratorium' refers to:",
+  "o": [
+   "A suspension of all mobile spectrum auctions",
+   "No customs duties on electronic transmissions",
+   "A ban on all e-commerce across national borders",
+   "A freeze on new internet domain registrations"
+  ],
+  "a": 1,
+  "e": "Members have periodically renewed the moratorium on duties on electronic transmissions.",
+  "m": "13.8"
+ },
+ {
+  "q": "Which of the following is NOT an organisational partner of 3GPP?",
+  "o": [
+   "ARIB",
+   "TSDSI",
+   "IETF",
+   "ETSI"
+  ],
+  "a": 2,
+  "e": "3GPP partners are regional SDOs such as ETSI (Europe), ARIB (Japan) and TSDSI (India); IETF is separate.",
+  "m": "13.8"
+ },
+ {
+  "q": "From which date did the first set of provisions of India's Telecommunications Act, 2023 come into force?",
+  "o": [
+   "1 January 2024",
+   "24 December 2023",
+   "15 August 2024",
+   "26 June 2024"
+  ],
+  "a": 3,
+  "e": "A notification of 21 June 2024 brought selected sections into force on 26 June 2024.",
+  "m": "13.9"
+ },
+ {
+  "q": "The Telecommunications Act, 2023 replaced which old law?",
+  "o": [
+   "Indian Telegraph Act, 1885",
+   "Indian Post Office Act, 1898",
+   "TRAI Act, 1997",
+   "Information Technology Act, 2000"
+  ],
+  "a": 0,
+  "e": "It replaces the colonial-era Telegraph Act (along with the Wireless Telegraphy Act).",
+  "m": "13.9"
+ },
+ {
+  "q": "Under the Telecommunications Act, 2023 (in force from 2024), the Universal Service Obligation Fund was renamed:",
+  "o": [
+   "Digital India Fund",
+   "Sanchar Vikas Fund",
+   "Digital Bharat Nidhi",
+   "Bharat Broadband Kosh"
+  ],
+  "a": 2,
+  "e": "Digital Bharat Nidhi now funds rural connectivity such as BharatNet.",
+  "m": "13.9"
+ },
+ {
+  "q": "The National Quantum Mission approved in April 2023 has a total outlay of:",
+  "o": [
+   "₹76,000 crore",
+   "₹6,003.65 crore",
+   "₹10,371.92 crore",
+   "₹1,39,579 crore"
+  ],
+  "a": 1,
+  "e": "It runs from 2023-24 to 2030-31 under DST.",
+  "m": "13.9"
+ },
+ {
+  "q": "Under the National Quantum Mission, the thematic hub (T-Hub) for quantum computing is at:",
+  "o": [
+   "IIT Madras",
+   "IIT Bombay",
+   "IISc Bengaluru",
+   "IIT Delhi"
+  ],
+  "a": 2,
+  "e": "IISc leads quantum computing; IIT Madras (with C-DOT) leads communication.",
+  "m": "13.9"
+ },
+ {
+  "q": "Which institution leads the quantum communication hub of the National Quantum Mission, along with C-DOT?",
+  "o": [
+   "IIT Madras",
+   "IISc Bengaluru",
+   "IIT Kanpur",
+   "IIT Bombay"
+  ],
+  "a": 0,
+  "e": "IIT Madras and C-DOT host the quantum communication T-Hub.",
+  "m": "13.9"
+ },
+ {
+  "q": "Which National Quantum Mission hub focuses on quantum sensing and metrology?",
+  "o": [
+   "IIT Bombay",
+   "IIT Delhi",
+   "IIT Madras",
+   "IISc Bengaluru"
+  ],
+  "a": 0,
+  "e": "IIT Bombay hosts the sensing & metrology hub.",
+  "m": "13.9"
+ },
+ {
+  "q": "Which institution hosts the National Quantum Mission hub for quantum materials and devices?",
+  "o": [
+   "IIT Bombay",
+   "IIT Delhi",
+   "IIT Roorkee",
+   "IIT Madras"
+  ],
+  "a": 1,
+  "e": "IIT Delhi leads the materials & devices hub.",
+  "m": "13.9"
+ },
+ {
+  "q": "On which date was the Sanchar Saathi mobile app launched by DoT?",
+  "o": [
+   "17 January 2025",
+   "1 October 2022",
+   "16 May 2023",
+   "26 June 2024"
+  ],
+  "a": 0,
+  "e": "The app was launched on 17 January 2025, with versions in 21 regional languages added in July 2025.",
+  "m": "13.9"
+ },
+ {
+  "q": "What is the purpose of CEIR under Sanchar Saathi?",
+  "o": [
+   "Registering domain names for government websites in India",
+   "Blocking and tracing lost or stolen mobile handsets",
+   "Allocating access spectrum to private telecom operators",
+   "Issuing digital signature certificates to individual citizens"
+  ],
+  "a": 1,
+  "e": "CEIR blocks stolen phones by IMEI across networks.",
+  "m": "13.9"
+ },
+ {
+  "q": "The 'Chakshu' facility on Sanchar Saathi lets citizens:",
+  "o": [
+   "Apply online for a new fibre broadband connection from BSNL",
+   "Download their Aadhaar card and PAN card together in one place",
+   "Check the balance and validity of their prepaid mobile accounts",
+   "Report suspected fraud calls, SMS and WhatsApp messages"
+  ],
+  "a": 3,
+  "e": "Chakshu reports feed DoT's fraud-detection systems.",
+  "m": "13.9"
+ },
+ {
+  "q": "C-DOT is best described as:",
+  "o": [
+   "A state-owned mobile operator like BSNL",
+   "The government's telecom testing lab only",
+   "India's telecom regulator for tariffs and QoS",
+   "The Government of India's telecom R&D centre"
+  ],
+  "a": 3,
+  "e": "C-DOT develops indigenous telecom technology; TRAI regulates; TEC tests and certifies.",
+  "m": "13.9"
+ },
+ {
+  "q": "Which body handles mandatory testing and certification of telecom equipment (MTCTE) in India?",
+  "o": [
+   "Telecom Regulatory Authority of India (TRAI)",
+   "Telecommunication Engineering Centre (TEC)",
+   "Centre for Development of Telematics (C-DOT)",
+   "Telecom Disputes Settlement Appellate Tribunal"
+  ],
+  "a": 1,
+  "e": "TEC is DoT's technical body for standards and certification.",
+  "m": "13.9"
+ },
+ {
+  "q": "Which body manages platforms such as DigiLocker and UMANG under MeitY?",
+  "o": [
+   "National e-Governance Division (NeGD)",
+   "Indian Computer Emergency Response Team",
+   "Controller of Certifying Authorities (CCA)",
+   "National Informatics Centre Services Inc"
+  ],
+  "a": 0,
+  "e": "NeGD runs national e-governance products under Digital India Corporation.",
+  "m": "13.9"
+ },
+ {
+  "q": "The PARAM series of supercomputers is developed by:",
+  "o": [
+   "C-DAC",
+   "NIC",
+   "C-DOT",
+   "ISRO"
+  ],
+  "a": 0,
+  "e": "C-DAC builds PARAM systems under the National Supercomputing Mission.",
+  "m": "13.9"
+ },
+ {
+  "q": "What outlay did the Union Cabinet approve for the Amended BharatNet Programme in August 2023?",
+  "o": [
+   "₹10,371.92 crore",
+   "₹5,629 crore",
+   "₹76,000 crore",
+   "₹1,39,579 crore"
+  ],
+  "a": 3,
+  "e": "The amended programme aims to connect all gram panchayats with a ring network.",
+  "m": "13.9"
+ },
+ {
+  "q": "Which network topology does the Amended BharatNet Programme adopt for better reliability?",
+  "o": [
+   "Linear chain topology",
+   "Ring topology",
+   "Star topology",
+   "Bus topology"
+  ],
+  "a": 1,
+  "e": "A ring gives an alternate path if one fibre segment fails.",
+  "m": "13.9"
+ },
+ {
+  "q": "In June 2025, a four-party agreement for Amended BharatNet in Gujarat was signed between DBN (DoT), Government of Gujarat, BSNL and:",
+  "o": [
+   "Gujarat Fibre Grid Network Limited (GFGNL)",
+   "Gujarat Informatics Limited (GIL)",
+   "Gujarat Energy Transmission Corporation",
+   "Gujarat Industrial Development Corporation"
+  ],
+  "a": 0,
+  "e": "GFGNL is the state-led implementing agency for BharatNet in Gujarat.",
+  "m": "13.9"
+ },
+ {
+  "q": "GFGNL, which implements BharatNet in Gujarat (2025–26), stands for:",
+  "o": [
+   "Gujarat Fibre Grid Network Limited",
+   "Gujarat Free Gram Network Limited",
+   "Gujarat Fast Gigabit Network Limited",
+   "Government Fibre Grid National Link"
+  ],
+  "a": 0,
+  "e": "GFGNL is a Gujarat government company for rural fibre.",
+  "m": "13.9"
+ },
+ {
+  "q": "How much financial support was approved for the Amended BharatNet rollout in Gujarat under the addendum reported in July 2026?",
+  "o": [
+   "₹5,629 crore",
+   "₹563 crore",
+   "₹91,000 crore",
+   "₹1,39,579 crore"
+  ],
+  "a": 0,
+  "e": "PIB reported ₹5,629 crore for Gujarat's state-led BharatNet rollout.",
+  "m": "13.9"
+ },
+ {
+  "q": "How many gram panchayats in Gujarat are covered by the July 2026 Amended BharatNet addendum?",
+  "o": [
+   "6,000",
+   "2,64,000",
+   "14,287",
+   "1,400"
+  ],
+  "a": 2,
+  "e": "The addendum covers 14,287 GPs, upgrading existing links from linear to ring.",
+  "m": "13.9"
+ },
+ {
+  "q": "Where was the regional pre-summit 'AI for Good Governance' held on 11 December 2025, ahead of the India AI Impact Summit?",
+  "o": [
+   "Bharat Mandapam, New Delhi",
+   "Science City, Ahmedabad",
+   "GIFT City Club, Gandhinagar",
+   "Mahatma Mandir, Gandhinagar"
+  ],
+  "a": 3,
+  "e": "The IndiaAI Mission and Government of Gujarat hosted it at Mahatma Mandir.",
+  "m": "13.9"
+ },
+ {
+  "q": "Which academic institution partnered the IndiaAI Mission and Government of Gujarat for the December 2025 AI pre-summit?",
+  "o": [
+   "Gujarat University",
+   "IIM Ahmedabad",
+   "NIT Surat",
+   "IIT Gandhinagar"
+  ],
+  "a": 3,
+  "e": "IIT Gandhinagar co-convened the regional pre-summit event.",
+  "m": "13.9"
+ },
+ {
+  "q": "Which Gujarat initiative was announced at the December 2025 AI for Good Governance conference in Gandhinagar?",
+  "o": [
+   "Gujarat AI Stack and Cloud Adoption Guidelines",
+   "Gujarat Data Center Policy 2026–29 final approval",
+   "Gujarat Fibre Grid Network Limited incorporation",
+   "Gujarat Semiconductor Policy 2022–27 launch event"
+  ],
+  "a": 0,
+  "e": "The Chief Minister referred to the launch of the Gujarat AI Stack and Cloud Adoption Guidelines.",
+  "m": "13.9"
+ },
+ {
+  "q": "What is the policy period of the Viksit Gujarat Data Center Policy launched in July 2026?",
+  "o": [
+   "2026–29",
+   "2025–30",
+   "2026–31",
+   "2022–27"
+  ],
+  "a": 0,
+  "e": "It is a three-year policy, 2026–29.",
+  "m": "13.9"
+ },
+ {
+  "q": "What installed data-centre capacity target does the Viksit Gujarat Data Center Policy 2026–29 aim for?",
+  "o": [
+   "About 75 GW",
+   "About 750 MW",
+   "About 7.5 GW",
+   "About 150 MW"
+  ],
+  "a": 2,
+  "e": "Gujarat aims for about 7.5 GW and ₹6 lakh crore investment.",
+  "m": "13.9"
+ },
+ {
+  "q": "Under the Viksit Gujarat Data Center Policy 2026–29, the minimum approved IT load for incentive eligibility is:",
+  "o": [
+   "15 MW",
+   "150 MW",
+   "1.5 GW",
+   "500 kW"
+  ],
+  "a": 1,
+  "e": "Only large projects of at least 150 MW IT load qualify.",
+  "m": "13.9"
+ },
+ {
+  "q": "What share of electricity must come from green/renewable sources to qualify under Gujarat's Data Center Policy 2026–29?",
+  "o": [
+   "10%",
+   "100%",
+   "51%",
+   "25%"
+  ],
+  "a": 2,
+  "e": "Core data-centre operations must source at least 51% green power.",
+  "m": "13.9"
+ },
+ {
+  "q": "Where was the Gujarat Global Capability Centre (GCC) Policy 2025–30 launched in February 2025?",
+  "o": [
+   "GIFT City, Gandhinagar",
+   "Dholera SIR, Ahmedabad",
+   "Mahatma Mandir, Gandhinagar",
+   "Science City, Ahmedabad"
+  ],
+  "a": 0,
+  "e": "CM Bhupendra Patel launched it at GIFT City on 11 February 2025.",
+  "m": "13.9"
+ },
+ {
+  "q": "What employment target did Gujarat's GCC Policy 2025–30 set?",
+  "o": [
+   "5,000 jobs through at least 25 new GCCs",
+   "50,000 jobs through at least 250 new GCCs",
+   "5 lakh jobs through at least 2,500 GCCs",
+   "10,000 jobs through at least 1,000 GCCs"
+  ],
+  "a": 1,
+  "e": "Both the 2025 policy and its 2026 successor target 250 GCCs and 50,000 jobs.",
+  "m": "13.9"
+ },
+ {
+  "q": "In December 2026, Gujarat replaced its GCC Policy 2025–30 with GCC Policy 2.0 covering which period?",
+  "o": [
+   "2027–32",
+   "2025–30",
+   "2026–29",
+   "2026–31"
+  ],
+  "a": 3,
+  "e": "GCC Policy 2.0 (2026–31) was unveiled with Gujarat's first Fintech Policy.",
+  "m": "13.9"
+ },
+ {
+  "q": "The Digital India State Consultation Workshop held in Gandhinagar on 29–30 April 2026 was organised by NeGD with:",
+  "o": [
+   "Gujarat Industrial Development Corporation",
+   "Department of Science & Technology, Gujarat",
+   "Department of Telecommunications, Gujarat LSA",
+   "Gujarat Technological University only"
+  ],
+  "a": 1,
+  "e": "NeGD (MeitY) and DST Gujarat focused on DigiLocker and related Digital India services.",
+  "m": "13.9"
+ },
+ {
+  "q": "SWAGAT in Gujarat is:",
+  "o": [
+   "A semiconductor capital-subsidy incentive scheme for Dholera",
+   "A rural broadband scheme run jointly by the state and BSNL",
+   "A tourism portal for welcoming foreign visitors to the state",
+   "The Chief Minister's online public grievance redressal system"
+  ],
+  "a": 3,
+  "e": "SWAGAT (since 2003) lets citizens raise grievances heard by senior officials via video conferencing.",
+  "m": "13.9"
+ },
+ {
+  "q": "AnyROR in Gujarat provides online access to:",
+  "o": [
+   "School results",
+   "Electricity bills",
+   "Land records",
+   "Driving licences"
+  ],
+  "a": 2,
+  "e": "AnyROR (Any Record of Rights Anywhere) gives land-record extracts online.",
+  "m": "13.9"
+ },
+ {
+  "q": "Gujarat's 'Digital Seva Setu' initiative mainly aims to:",
+  "o": [
+   "Provide free smartphones and data packs to every rural household",
+   "Offer subsidised data-centre power to large companies in GIFT City",
+   "Build sea bridges linking Gujarat's coastal districts to its islands",
+   "Deliver government services at village level using BharatNet"
+  ],
+  "a": 3,
+  "e": "Citizens get certificates and services at gram panchayat level.",
+  "m": "13.9"
+ }
+]

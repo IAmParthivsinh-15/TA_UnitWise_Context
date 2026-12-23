@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A monthly report showing the number of birth certificates issued per district is",
+  "o": [
+   "Diagnostic analytics",
+   "Prescriptive analytics",
+   "Descriptive analytics",
+   "Predictive analytics"
+  ],
+  "a": 2,
+  "e": "It summarises what already happened.",
+  "m": "7.3"
+ },
+ {
+  "q": "If heights are measured in cm, the variance is measured in",
+  "o": [
+   "Centimetres, same as the data",
+   "Metres",
+   "No unit",
+   "Square centimetres (cm^2)"
+  ],
+  "a": 3,
+  "e": "Variance squares deviations, so its unit is the square of the data unit.",
+  "m": "7.3"
+ },
+ {
+  "q": "\"Number of road accidents last year\" is an example of a",
+  "o": [
+   "Surrogate key",
+   "Data mart",
+   "Lagging indicator",
+   "Leading indicator"
+  ],
+  "a": 2,
+  "e": "Lagging indicators measure outcomes that have already occurred.",
+  "m": "7.7"
+ },
+ {
+  "q": "An Operational Data Store (ODS) mainly holds",
+  "o": [
+   "Only unstructured video",
+   "Current, integrated data for operational reporting",
+   "Encrypted backups only",
+   "Ten or more years of historical, summarised data for trend analysis"
+  ],
+  "a": 1,
+  "e": "ODS is near-real-time integrated data, not long history.",
+  "m": "7.4"
+ },
+ {
+  "q": "The IT role responsible for technical storage, backup and security of data is the",
+  "o": [
+   "Data steward",
+   "Data custodian",
+   "Data owner",
+   "Data analyst"
+  ],
+  "a": 1,
+  "e": "Custodians maintain the technical environment.",
+  "m": "7.8"
+ },
+ {
+  "q": "PRAGATI, used by the Prime Minister's Office to review projects, is an example of",
+  "o": [
+   "Data-driven governance and monitoring platform",
+   "An OLTP core banking system for processing transactions",
+   "A data compression standard",
+   "A clustering algorithm"
+  ],
+  "a": 0,
+  "e": "PRAGATI enables evidence-based review of projects and grievances.",
+  "m": "7.7"
+ },
+ {
+  "q": "Combining an \"anonymised\" health dataset with public voter lists to identify individuals is called",
+  "o": [
+   "Imputation",
+   "Re-identification",
+   "Slicing",
+   "Normalisation"
+  ],
+  "a": 1,
+  "e": "Linking datasets can re-identify supposedly anonymous people.",
+  "m": "7.6"
+ },
+ {
+  "q": "Which type of analytics answers the question \"What happened?\"",
+  "o": [
+   "Descriptive analytics",
+   "Predictive analytics",
+   "Prescriptive analytics",
+   "Diagnostic analytics"
+  ],
+  "a": 0,
+  "e": "Descriptive analytics summarises historical data.",
+  "m": "7.3"
+ },
+ {
+  "q": "Data lineage is MOST useful for",
+  "o": [
+   "Compressing large data files to reduce storage cost",
+   "Increasing network bandwidth between data centres and offices",
+   "Encrypting passwords",
+   "Tracing errors back to the source system and impact analysis"
+  ],
+  "a": 3,
+  "e": "Lineage enables traceability, audit and impact analysis.",
+  "m": "7.1"
+ },
+ {
+  "q": "Which is the correct typical BI architecture flow?",
+  "o": [
+   "Data sources, dashboards, OLAP/analysis, data warehouse, ETL",
+   "OLAP, sources, ETL, reports",
+   "Warehouse, sources, dashboards, ETL",
+   "Data sources, ETL, data warehouse, OLAP/analysis, dashboards"
+  ],
+  "a": 3,
+  "e": "Data flows from sources through ETL into the warehouse and then to analysis tools.",
+  "m": "7.7"
+ },
+ {
+  "q": "Which are the 5 Vs of Big Data?",
+  "o": [
+   "Volume, Velocity, Variety, Veracity, Value",
+   "Variety, Visibility, Volume, Vector, Veracity",
+   "Volume, Vision, Variety, Validity, Value",
+   "Velocity, Version, Volume, Virtual, Value"
+  ],
+  "a": 0,
+  "e": "The five Vs are Volume, Velocity, Variety, Veracity and Value.",
+  "m": "7.8"
+ },
+ {
+  "q": "India's Open Government Data platform launched under NDSAP 2012 is",
+  "o": [
+   "data.gov.in",
+   "digilocker.gov.in",
+   "mygov.in",
+   "umang.gov.in"
+  ],
+  "a": 0,
+  "e": "data.gov.in publishes government datasets under NDSAP.",
+  "m": "7.8"
+ },
+ {
+  "q": "Approximately what share of enterprise data is commonly estimated to be unstructured?",
+  "o": [
+   "About 50 percent",
+   "About 10 percent",
+   "About 80 percent",
+   "About 30 percent"
+  ],
+  "a": 2,
+  "e": "Industry estimates commonly put unstructured data at around 80 percent of all enterprise data.",
+  "m": "7.1"
+ },
+ {
+  "q": "The standard deviation of 5, 5, 5, 5 is",
+  "o": [
+   "0",
+   "1",
+   "20",
+   "5"
+  ],
+  "a": 0,
+  "e": "All values equal the mean, so there is no spread.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which data type is most easily queried using standard SQL?",
+  "o": [
+   "Video data",
+   "Unstructured data",
+   "Semi-structured data",
+   "Structured data"
+  ],
+  "a": 3,
+  "e": "SQL works directly on fixed-schema relational (structured) data.",
+  "m": "7.1"
+ },
+ {
+  "q": "The interquartile range covers the middle",
+  "o": [
+   "25 percent of the data",
+   "75 percent of the data",
+   "100 percent of the data",
+   "50 percent of the data"
+  ],
+  "a": 3,
+  "e": "IQR spans from the 25th to the 75th percentile.",
+  "m": "7.3"
+ },
+ {
+  "q": "The three main components of a DSS are",
+  "o": [
+   "Extract, transform and load",
+   "Fact table, dimension table and data cube",
+   "Database, model base and user interface",
+   "CPU, RAM and disk"
+  ],
+  "a": 2,
+  "e": "DSS combines data management, model management and a dialogue interface.",
+  "m": "7.7"
+ },
+ {
+  "q": "In Hadoop, the storage layer is",
+  "o": [
+   "HDFS",
+   "MapReduce",
+   "YARN",
+   "Hive"
+  ],
+  "a": 0,
+  "e": "HDFS is the Hadoop Distributed File System.",
+  "m": "7.8"
+ },
+ {
+  "q": "In k-Nearest Neighbours (k-NN), \"k\" refers to",
+  "o": [
+   "The number of nearest neighbours considered",
+   "The learning rate",
+   "The number of clusters to be formed in the data",
+   "The number of dimensions (features) in the dataset"
+  ],
+  "a": 0,
+  "e": "k-NN classifies using the k closest training points.",
+  "m": "7.6"
+ },
+ {
+  "q": "Survey data, transaction records, sensors and public datasets are all examples of",
+  "o": [
+   "OLAP operations",
+   "Schema types",
+   "Data-quality dimensions to be measured",
+   "Data sources for acquisition"
+  ],
+  "a": 3,
+  "e": "These are typical sources used in the data acquisition phase.",
+  "m": "7.2"
+ },
+ {
+  "q": "A correlation coefficient of r = -0.9 indicates",
+  "o": [
+   "Proof that one variable causes the other",
+   "A weak positive linear relationship",
+   "No relationship",
+   "A strong negative linear relationship"
+  ],
+  "a": 3,
+  "e": "Values near -1 mean strong inverse linear association.",
+  "m": "7.3"
+ },
+ {
+  "q": "A fact table contains measures and",
+  "o": [
+   "Only primary keys of other fact tables in the warehouse",
+   "No keys at all",
+   "Foreign keys referencing dimension tables",
+   "Only text descriptions"
+  ],
+  "a": 2,
+  "e": "Fact rows link to dimensions through foreign keys.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which of the following is NOT an example of unstructured data?",
+  "o": [
+   "An Excel sheet of employee salaries with fixed columns",
+   "Audio recording of a grievance call",
+   "Scanned PDF copies of district court orders and judgments",
+   "Photographs of damaged crops"
+  ],
+  "a": 0,
+  "e": "A spreadsheet with fixed columns is structured; the others lack a predefined model.",
+  "m": "7.1"
+ },
+ {
+  "q": "FP-Growth improves on Apriori mainly by",
+  "o": [
+   "Predicting numeric values of item sales with a regression tree",
+   "Drawing dendrograms",
+   "Mining frequent itemsets without explicit candidate generation using an FP-tree",
+   "Using labelled training data to classify the transactions into groups"
+  ],
+  "a": 2,
+  "e": "FP-Growth compresses data into an FP-tree and avoids candidate generation.",
+  "m": "7.6"
+ },
+ {
+  "q": "Columns such as \"effective_from\", \"effective_to\" and \"is_current\" in a dimension indicate",
+  "o": [
+   "SCD Type 1",
+   "A factless fact table",
+   "SCD Type 2",
+   "A star join"
+  ],
+  "a": 2,
+  "e": "These columns version rows in Type 2 SCD.",
+  "m": "7.5"
+ },
+ {
+  "q": "Adding 10 to every value in a dataset changes the standard deviation by",
+  "o": [
+   "Increase of 100",
+   "No change",
+   "Increase of 10",
+   "Decrease of 10"
+  ],
+  "a": 1,
+  "e": "Shifting all values does not change spread.",
+  "m": "7.3"
+ },
+ {
+  "q": "For a dataset of household incomes with a few very rich households, the best measure of typical income is",
+  "o": [
+   "Median",
+   "Variance",
+   "Range",
+   "Mean"
+  ],
+  "a": 0,
+  "e": "The median is robust to extreme values.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which of the following is a common way to handle duplicate records during data cleaning?",
+  "o": [
+   "Pivoting the table",
+   "De-duplication using a unique key",
+   "Min-max scaling",
+   "Imputing missing values with the mode of the column"
+  ],
+  "a": 1,
+  "e": "Duplicates are removed by matching on unique identifiers.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which chart is best for showing a trend over time such as monthly tax collection?",
+  "o": [
+   "Choropleth map",
+   "Scatter plot",
+   "Pie chart",
+   "Line chart"
+  ],
+  "a": 3,
+  "e": "Line charts display change over continuous time.",
+  "m": "7.8"
+ },
+ {
+  "q": "Selecting the sub-cube where Year = 2024 only is",
+  "o": [
+   "Dice",
+   "Pivot",
+   "Slice",
+   "Roll-up"
+  ],
+  "a": 2,
+  "e": "Fixing a single dimension to one value is a slice.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which chart is best for showing the relationship between two numeric variables?",
+  "o": [
+   "Pie chart",
+   "Scatter plot",
+   "Line chart of one variable",
+   "Bar chart of categories"
+  ],
+  "a": 1,
+  "e": "Scatter plots show correlation between two variables.",
+  "m": "7.8"
+ },
+ {
+  "q": "When the statistical distribution of incoming data changes after a model is deployed, it is called",
+  "o": [
+   "Data mart",
+   "Data swamp",
+   "Data drift",
+   "Data lineage"
+  ],
+  "a": 2,
+  "e": "Data drift is the change in input data distribution over time.",
+  "m": "7.2"
+ },
+ {
+  "q": "Inmon's approach to building a data warehouse is",
+  "o": [
+   "Bottom-up, dimensional data marts built first and integrated later",
+   "Using NoSQL only",
+   "Top-down, normalised enterprise warehouse first",
+   "Only using flat files"
+  ],
+  "a": 2,
+  "e": "Inmon proposes a central normalised EDW feeding dependent marts.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which is the usual order of design steps in dimensional modelling?",
+  "o": [
+   "Choose dimensions, delete facts, define grain",
+   "Identify facts, identify dimensions, declare grain, choose business process",
+   "Create cube, normalise, add grain, pick process",
+   "Choose business process, declare grain, identify dimensions, identify facts"
+  ],
+  "a": 3,
+  "e": "Kimball's four-step process starts with the business process and grain.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which tool is widely used as a distributed event streaming platform?",
+  "o": [
+   "Adobe Photoshop",
+   "MySQL Workbench",
+   "Apache Kafka",
+   "Microsoft Excel"
+  ],
+  "a": 2,
+  "e": "Kafka handles high-throughput real-time data streams.",
+  "m": "7.8"
+ },
+ {
+  "q": "Which data-quality dimension asks \"Is the data useful for the purpose at hand?\"",
+  "o": [
+   "Relevance",
+   "Uniqueness",
+   "Consistency",
+   "Accuracy"
+  ],
+  "a": 0,
+  "e": "Relevance concerns usefulness of data for the specific need.",
+  "m": "7.1"
+ },
+ {
+  "q": "Dividing citizens into urban and rural groups and randomly sampling from each is",
+  "o": [
+   "Cluster sampling",
+   "Systematic sampling",
+   "Stratified sampling",
+   "Snowball sampling"
+  ],
+  "a": 2,
+  "e": "Random sampling within defined strata is stratified sampling.",
+  "m": "7.3"
+ },
+ {
+  "q": "Which of the following is a classification algorithm?",
+  "o": [
+   "Apriori",
+   "Decision tree (ID3/C4.5)",
+   "FP-Growth",
+   "k-means"
+  ],
+  "a": 1,
+  "e": "Decision trees predict class labels.",
+  "m": "7.6"
+ },
+ {
+  "q": "DSS is designed mainly to support",
+  "o": [
+   "Hardware maintenance",
+   "Data entry",
+   "Semi-structured and unstructured decisions",
+   "Only fully structured, repetitive clerical and transaction tasks"
+  ],
+  "a": 2,
+  "e": "DSS helps managers with problems lacking a fixed solution procedure.",
+  "m": "7.7"
+ },
+ {
+  "q": "Find the mode of 3, 5, 5, 7, 7, 7, 9.",
+  "o": [
+   "9",
+   "7",
+   "5",
+   "3"
+  ],
+  "a": 1,
+  "e": "7 appears three times, more than any other value.",
+  "m": "7.3"
+ },
+ {
+  "q": "Confidence of rule A -> B is 0.5 and support of B is 0.25. Lift is",
+  "o": [
+   "2",
+   "0.5",
+   "0.125",
+   "0.75"
+  ],
+  "a": 0,
+  "e": "Lift = confidence / support(B) = 0.5/0.25 = 2.",
+  "m": "7.6"
+ },
+ {
+  "q": "Assigning loan applications to \"approve\" or \"reject\" using past labelled data is",
+  "o": [
+   "Association rule mining",
+   "Clustering",
+   "Roll-up",
+   "Classification"
+  ],
+  "a": 3,
+  "e": "Predicting a predefined category is classification.",
+  "m": "7.6"
+ },
+ {
+  "q": "The population variance of a dataset is 25. Its standard deviation is",
+  "o": [
+   "625",
+   "25",
+   "5",
+   "12.5"
+  ],
+  "a": 2,
+  "e": "SD is the square root of variance.",
+  "m": "7.3"
+ },
+ {
+  "q": "Millions of UPI transactions generated every minute mainly illustrate",
+  "o": [
+   "Value",
+   "Velocity",
+   "Veracity",
+   "Variability"
+  ],
+  "a": 1,
+  "e": "Velocity refers to the speed of data generation and processing.",
+  "m": "7.8"
+ },
+ {
+  "q": "Explaining findings along with uncertainty and limitations to stakeholders is part of",
+  "o": [
+   "Archival",
+   "Evaluation and communication",
+   "Data cleaning",
+   "Data ingestion and integration"
+  ],
+  "a": 1,
+  "e": "Communicating results includes uncertainty and limitations.",
+  "m": "7.2"
+ },
+ {
+  "q": "Data mining is best described as",
+  "o": [
+   "Physically extracting and recovering raw data from damaged hard disks",
+   "Deleting unused data",
+   "Typing data into a database",
+   "Discovering hidden patterns and relationships in large datasets"
+  ],
+  "a": 3,
+  "e": "Data mining extracts useful patterns from large data.",
+  "m": "7.6"
+ },
+ {
+  "q": "Which system sits at the operational base of the information-systems pyramid and feeds MIS?",
+  "o": [
+   "Expert system",
+   "Decision Support System",
+   "Transaction Processing System (TPS)",
+   "Executive Support System"
+  ],
+  "a": 2,
+  "e": "TPS records daily transactions that MIS summarises.",
+  "m": "7.7"
+ },
+ {
+  "q": "Which of the following is NOT an OLAP operation?",
+  "o": [
+   "Slice",
+   "Roll-up",
+   "Pivot",
+   "Normalise"
+  ],
+  "a": 3,
+  "e": "Normalisation is a relational design technique, not an OLAP operation.",
+  "m": "7.4"
+ },
+ {
+  "q": "\"Schema-on-write\" is characteristic of which data type storage?",
+  "o": [
+   "Structured data in relational databases",
+   "Raw image and video files stored in a data lake",
+   "Unstructured data in object storage",
+   "Audio archives"
+  ],
+  "a": 0,
+  "e": "Relational systems enforce schema when data is written, typical for structured data.",
+  "m": "7.1"
+ },
+ {
+  "q": "A real-time dashboard used by a control room to monitor current operations is an",
+  "o": [
+   "Data dictionary",
+   "Operational dashboard",
+   "Archival report",
+   "Strategic dashboard"
+  ],
+  "a": 1,
+  "e": "Operational dashboards display live, short-term data.",
+  "m": "7.7"
+ }
+]

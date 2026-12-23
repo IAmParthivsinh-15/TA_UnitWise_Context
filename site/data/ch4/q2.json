@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In ER diagrams, a double line connecting an entity set to a relationship indicates:",
+  "o": [
+   "Derived relationship",
+   "Partial participation",
+   "Total participation",
+   "One-to-one cardinality"
+  ],
+  "a": 2,
+  "e": "Double line = every entity participates (total participation).",
+  "m": "4.3"
+ },
+ {
+  "q": "Which clause is used to filter groups after aggregation?",
+  "o": [
+   "ORDER BY",
+   "HAVING",
+   "DISTINCT",
+   "WHERE"
+  ],
+  "a": 1,
+  "e": "HAVING operates on groups; WHERE on individual rows.",
+  "m": "4.5"
+ },
+ {
+  "q": "Which isolation level prevents dirty reads but still allows non-repeatable reads and phantoms?",
+  "o": [
+   "Repeatable Read",
+   "Read Uncommitted",
+   "Read Committed",
+   "Serializable"
+  ],
+  "a": 2,
+  "e": "Read Committed only shows committed data.",
+  "m": "4.7"
+ },
+ {
+  "q": "A cost-based optimiser chooses an execution plan mainly using:",
+  "o": [
+   "Alphabetical order of table names",
+   "Table and column statistics to estimate cardinality and cost",
+   "The order in which tables were created and listed in the FROM clause",
+   "Random selection"
+  ],
+  "a": 1,
+  "e": "Outdated statistics can lead to poor plans.",
+  "m": "4.9"
+ },
+ {
+  "q": "An FD X → Y is trivial when:",
+  "o": [
+   "Y is a subset of X",
+   "Y is a candidate key",
+   "X is a subset of Y",
+   "X and Y are disjoint"
+  ],
+  "a": 0,
+  "e": "e.g., AB → A is trivial.",
+  "m": "4.4"
+ },
+ {
+  "q": "A DBMS that extends the relational model with user-defined types, inheritance and complex objects (e.g., PostgreSQL) is called:",
+  "o": [
+   "Flat-file DBMS",
+   "Object-relational DBMS",
+   "Key-value store",
+   "Hierarchical DBMS"
+  ],
+  "a": 1,
+  "e": "ORDBMS adds object-oriented features to relational systems.",
+  "m": "4.2"
+ },
+ {
+  "q": "A transaction is best defined as:",
+  "o": [
+   "A logical unit of work that must be completed entirely or not at all",
+   "A table backup",
+   "A user login session",
+   "Any single SELECT statement executed by a user during a login session"
+  ],
+  "a": 0,
+  "e": "Transactions group operations into one atomic unit.",
+  "m": "4.7"
+ },
+ {
+  "q": "Which of the following is a DML command?",
+  "o": [
+   "UPDATE",
+   "TRUNCATE",
+   "ALTER",
+   "GRANT"
+  ],
+  "a": 0,
+  "e": "INSERT, UPDATE and DELETE are DML.",
+  "m": "4.5"
+ },
+ {
+  "q": "Output of SELECT ROUND(156.768, 1)?",
+  "o": [
+   "157",
+   "156.7",
+   "156.77",
+   "156.8"
+  ],
+  "a": 3,
+  "e": "Rounding to 1 decimal: .768 → .8.",
+  "m": "4.6"
+ },
+ {
+  "q": "Which trigger type is commonly used to make complex views updatable?",
+  "o": [
+   "BEFORE trigger on tables",
+   "INSTEAD OF trigger",
+   "Logon trigger",
+   "AFTER trigger on SELECT"
+  ],
+  "a": 1,
+  "e": "INSTEAD OF triggers replace the DML on a view with custom logic.",
+  "m": "4.7"
+ },
+ {
+  "q": "In Oracle, the equivalent of the standard EXCEPT operator is:",
+  "o": [
+   "MINUS",
+   "SUBTRACT",
+   "DIFFERENCE",
+   "NOT UNION"
+  ],
+  "a": 0,
+  "e": "Oracle uses MINUS (newer Oracle 21c also accepts EXCEPT).",
+  "m": "4.5"
+ },
+ {
+  "q": "The system crashes after debiting A but before crediting B. On restart the DBMS undoes the debit. This enforces:",
+  "o": [
+   "Availability",
+   "Isolation",
+   "Durability",
+   "Atomicity"
+  ],
+  "a": 3,
+  "e": "The undo of partial work preserves all-or-nothing.",
+  "m": "4.8"
+ },
+ {
+  "q": "R(A, B, C) with FDs A → B, B → C, C → A. How many candidate keys does R have?",
+  "o": [
+   "3",
+   "0",
+   "2",
+   "1"
+  ],
+  "a": 0,
+  "e": "Each of A, B and C alone determines all attributes, so A, B and C are all candidate keys.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which extension of CAP says that even without a partition, a system trades latency against consistency?",
+  "o": [
+   "BASE",
+   "PACELC",
+   "MVCC",
+   "2PC"
+  ],
+  "a": 1,
+  "e": "PACELC: if Partition, A or C; Else, Latency or Consistency.",
+  "m": "4.8"
+ },
+ {
+  "q": "Among AND, OR and NOT, the evaluation precedence from highest to lowest is:",
+  "o": [
+   "NOT, OR, AND",
+   "AND, OR, NOT",
+   "NOT, AND, OR",
+   "OR, AND, NOT"
+  ],
+  "a": 2,
+  "e": "NOT binds tightest, then AND, then OR.",
+  "m": "4.5"
+ },
+ {
+  "q": "Storing Emp(ID, Name) at one site and Emp(ID, Salary) at another site is:",
+  "o": [
+   "Indexing",
+   "Vertical fragmentation",
+   "Horizontal fragmentation",
+   "Mirroring"
+  ],
+  "a": 1,
+  "e": "Vertical fragmentation divides columns; the key is kept in each fragment for reconstruction.",
+  "m": "4.2"
+ },
+ {
+  "q": "The rule 'no component of a primary key may be NULL' is:",
+  "o": [
+   "User-defined integrity",
+   "Referential integrity",
+   "Domain integrity",
+   "Entity integrity"
+  ],
+  "a": 3,
+  "e": "Entity integrity ensures every row is identifiable.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which statement about data independence is correct?",
+  "o": [
+   "Physical data independence is harder to achieve than logical data independence",
+   "Both are equally easy to achieve",
+   "Logical data independence is harder to achieve than physical data independence",
+   "Neither can be achieved in an RDBMS"
+  ],
+  "a": 2,
+  "e": "Application programs depend heavily on logical structure, so logical independence is harder.",
+  "m": "4.1"
+ },
+ {
+  "q": "During recovery after a crash, re-applying changes of committed transactions from the log is called:",
+  "o": [
+   "Masking",
+   "Undo (roll back)",
+   "Redo (roll forward)",
+   "Truncate"
+  ],
+  "a": 2,
+  "e": "Redo ensures durability; undo removes uncommitted changes.",
+  "m": "4.9"
+ },
+ {
+  "q": "With FOREIGN KEY (dno) REFERENCES Dept(dno) ON DELETE CASCADE, deleting a department will:",
+  "o": [
+   "Do nothing to employees",
+   "Set every affected employee's dno to NULL automatically",
+   "Automatically delete the employees of that department",
+   "Reject the delete always"
+  ],
+  "a": 2,
+  "e": "CASCADE propagates the delete to referencing rows.",
+  "m": "4.4"
+ },
+ {
+  "q": "The attribute that distinguishes weak entities belonging to the same owner is called the:",
+  "o": [
+   "Alternate key",
+   "Foreign key of the owner entity",
+   "Super key",
+   "Partial key (discriminator)"
+  ],
+  "a": 3,
+  "e": "A weak entity's discriminator is underlined with a dashed line.",
+  "m": "4.3"
+ },
+ {
+  "q": "The clause WITH CHECK OPTION on a view ensures that:",
+  "o": [
+   "Only the DBA can query the view",
+   "The view becomes materialized",
+   "The view's stored result is refreshed automatically after each commit",
+   "Rows changed through the view must satisfy the view's WHERE condition"
+  ],
+  "a": 3,
+  "e": "It prevents changes that would make rows disappear from the view.",
+  "m": "4.6"
+ },
+ {
+  "q": "Fourth Normal Form (4NF) deals with eliminating:",
+  "o": [
+   "Repeating groups",
+   "Partial dependencies",
+   "Transitive dependencies",
+   "Multivalued dependencies"
+  ],
+  "a": 3,
+  "e": "4NF = BCNF + no non-trivial multivalued dependency.",
+  "m": "4.4"
+ },
+ {
+  "q": "The default isolation level of MySQL's InnoDB engine is:",
+  "o": [
+   "Read Uncommitted",
+   "Read Committed",
+   "Serializable",
+   "Repeatable Read"
+  ],
+  "a": 3,
+  "e": "Oracle, PostgreSQL and SQL Server default to Read Committed.",
+  "m": "4.7"
+ },
+ {
+  "q": "A database whose data is stored at multiple sites connected by a network but appears to users as a single database is a:",
+  "o": [
+   "Centralised database",
+   "Distributed database",
+   "Embedded database",
+   "Personal database"
+  ],
+  "a": 1,
+  "e": "Distributed databases spread data across sites with location transparency.",
+  "m": "4.1"
+ },
+ {
+  "q": "The overall design of a database, which changes rarely, is called the ____; the data stored at a particular moment is called the ____.",
+  "o": [
+   "View; snapshot",
+   "Instance; schema",
+   "Domain; tuple",
+   "Schema; instance"
+  ],
+  "a": 3,
+  "e": "Schema is the structure (intension); instance is the current content (extension).",
+  "m": "4.1"
+ },
+ {
+  "q": "Keeping identical copies of the same data at several sites mainly improves:",
+  "o": [
+   "Write performance without any cost",
+   "Availability and read performance",
+   "Normal form level",
+   "Referential integrity"
+  ],
+  "a": 1,
+  "e": "Replication increases availability and local reads but complicates updates.",
+  "m": "4.2"
+ },
+ {
+  "q": "The relationship between DEPARTMENT and EMPLOYEE where one department has many employees but each employee belongs to one department is:",
+  "o": [
+   "Many-to-one from department side",
+   "One-to-many (1:N)",
+   "One-to-one",
+   "Many-to-many"
+  ],
+  "a": 1,
+  "e": "One department relates to many employees.",
+  "m": "4.3"
+ },
+ {
+  "q": "Amazon RDS and Azure SQL Database are examples of:",
+  "o": [
+   "Flat-file systems",
+   "Hierarchical databases",
+   "Database-as-a-Service (cloud databases)",
+   "Embedded databases (in-process libraries)"
+  ],
+  "a": 2,
+  "e": "They are managed cloud database services where the provider handles infrastructure.",
+  "m": "4.1"
+ },
+ {
+  "q": "If ORDER BY is used without ASC or DESC, the default order is:",
+  "o": [
+   "Random",
+   "Ascending",
+   "Insertion order guaranteed",
+   "Descending"
+  ],
+  "a": 1,
+  "e": "ASC is the default.",
+  "m": "4.5"
+ },
+ {
+  "q": "Input ' OR '1'='1 entered into a login form is an attempt at:",
+  "o": [
+   "Cross-site request forgery",
+   "Denial of backup",
+   "Deadlock",
+   "SQL injection"
+  ],
+  "a": 3,
+  "e": "It alters the WHERE clause to always be true.",
+  "m": "4.9"
+ },
+ {
+  "q": "Which referential action sets the foreign key of child rows to NULL when the parent row is deleted?",
+  "o": [
+   "ON DELETE SET NULL",
+   "ON UPDATE CASCADE",
+   "ON DELETE CASCADE",
+   "ON DELETE RESTRICT"
+  ],
+  "a": 0,
+  "e": "SET NULL keeps child rows but removes their link.",
+  "m": "4.4"
+ },
+ {
+  "q": "A table STUDENT has 6 columns and 250 rows. Its cardinality is:",
+  "o": [
+   "256",
+   "250",
+   "6",
+   "1500"
+  ],
+  "a": 1,
+  "e": "Cardinality counts tuples (rows).",
+  "m": "4.2"
+ },
+ {
+  "q": "Which query is INVALID in standard SQL?",
+  "o": [
+   "SELECT dno FROM emp WHERE COUNT(*) &gt; 2 GROUP BY dno;",
+   "SELECT COUNT(*) FROM emp WHERE sal &gt; 1000;",
+   "SELECT dno, MAX(sal) FROM emp GROUP BY dno;",
+   "SELECT dno FROM emp GROUP BY dno HAVING COUNT(*) &gt; 2;"
+  ],
+  "a": 0,
+  "e": "Aggregate functions are not allowed in WHERE.",
+  "m": "4.5"
+ },
+ {
+  "q": "During a network partition, a system that rejects some requests rather than return possibly stale data is classified as:",
+  "o": [
+   "BASE",
+   "CA",
+   "AP",
+   "CP"
+  ],
+  "a": 3,
+  "e": "Choosing consistency over availability = CP.",
+  "m": "4.8"
+ },
+ {
+  "q": "An auto-increment ID column added only to identify rows, with no business meaning, is a:",
+  "o": [
+   "Partial key",
+   "Surrogate key",
+   "Foreign key",
+   "Natural key"
+  ],
+  "a": 1,
+  "e": "Surrogate keys are system-generated identifiers.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which window function assigns unique sequential numbers even for tied values?",
+  "o": [
+   "NTILE() always unique",
+   "DENSE_RANK()",
+   "ROW_NUMBER()",
+   "RANK()"
+  ],
+  "a": 2,
+  "e": "ROW_NUMBER never repeats within a partition.",
+  "m": "4.6"
+ },
+ {
+  "q": "Output of SELECT LENGTH(TRIM('  GSSSB  ')) in MySQL?",
+  "o": [
+   "5",
+   "9",
+   "7",
+   "2"
+  ],
+  "a": 0,
+  "e": "TRIM removes leading and trailing spaces, leaving 'GSSSB'.",
+  "m": "4.6"
+ },
+ {
+  "q": "Which statement best distinguishes a function from a procedure (typical vendor rules)?",
+  "o": [
+   "A function must return a value and can be used in a SELECT statement",
+   "A procedure can be used inside a WHERE clause",
+   "A function cannot accept parameters",
+   "A procedure must always return exactly one value and can be used in SELECT"
+  ],
+  "a": 0,
+  "e": "Functions return a value and appear in expressions; procedures are called.",
+  "m": "4.7"
+ },
+ {
+  "q": "In a row-level UPDATE trigger, the value of a column before the update is accessed using:",
+  "o": [
+   "NEW",
+   "OLD",
+   "PREV",
+   "BEFORE_VALUE"
+  ],
+  "a": 1,
+  "e": "OLD holds pre-change values; NEW holds post-change values (Oracle uses :OLD/:NEW).",
+  "m": "4.7"
+ },
+ {
+  "q": "The ACID property ensuring concurrent transactions do not see each other's intermediate results is:",
+  "o": [
+   "Consistency",
+   "Isolation",
+   "Durability",
+   "Atomicity"
+  ],
+  "a": 1,
+  "e": "Isolation is handled by concurrency control.",
+  "m": "4.8"
+ },
+ {
+  "q": "Full backup on Sunday, differential backups daily. The database fails on Thursday after the Wednesday backup. Restore requires:",
+  "o": [
+   "Sunday full + Wednesday differential",
+   "Sunday full only",
+   "Sunday full + Monday, Tuesday, Wednesday differentials",
+   "Only Wednesday differential"
+  ],
+  "a": 0,
+  "e": "Each differential contains all changes since the full backup.",
+  "m": "4.9"
+ },
+ {
+  "q": "A minimal super key (no proper subset is a super key) is called a:",
+  "o": [
+   "Candidate key",
+   "Composite attribute",
+   "Surrogate key",
+   "Foreign key"
+  ],
+  "a": 0,
+  "e": "Candidate keys are irreducible super keys.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which of the following is NOT a typical advantage of views?",
+  "o": [
+   "Restricting access to certain columns or rows of a table",
+   "Simplifying complex queries",
+   "They always make queries run faster by storing data",
+   "Providing logical data independence"
+  ],
+  "a": 2,
+  "e": "Regular views store no data; performance gain is not guaranteed (that is materialized views).",
+  "m": "4.6"
+ },
+ {
+  "q": "Output of SELECT FLOOR(-4.3), CEIL(-4.3)?",
+  "o": [
+   "-4, -5",
+   "-4, -4",
+   "-5, -5",
+   "-5, -4"
+  ],
+  "a": 3,
+  "e": "FLOOR goes down (-5), CEIL goes up (-4).",
+  "m": "4.6"
+ },
+ {
+  "q": "When users can query a distributed database without knowing where the data is physically stored, it is called:",
+  "o": [
+   "Location transparency",
+   "Data redundancy",
+   "Replication lag",
+   "Fragmentation anomaly"
+  ],
+  "a": 0,
+  "e": "Location transparency hides the physical site of data.",
+  "m": "4.2"
+ },
+ {
+  "q": "Raw, unprocessed facts such as 45, 'Surat', 12-03-2024 are called:",
+  "o": [
+   "Information",
+   "Knowledge",
+   "Data",
+   "Metadata"
+  ],
+  "a": 2,
+  "e": "Data is raw facts; information is data processed into meaningful form.",
+  "m": "4.1"
+ },
+ {
+  "q": "What is the logical processing order of these clauses?",
+  "o": [
+   "FROM → GROUP BY → WHERE → SELECT → HAVING → ORDER BY",
+   "SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY",
+   "FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY",
+   "WHERE → FROM → SELECT → GROUP BY → ORDER BY → HAVING"
+  ],
+  "a": 2,
+  "e": "Rows are filtered before grouping; groups are filtered before projection and sorting.",
+  "m": "4.5"
+ },
+ {
+  "q": "The correct sequence of query processing is:",
+  "o": [
+   "Optimisation → execution → parsing",
+   "Parsing → optimisation → execution",
+   "Execution → parsing → optimisation",
+   "Parsing → execution → optimisation"
+  ],
+  "a": 1,
+  "e": "The query is parsed/validated, a plan is chosen, then executed.",
+  "m": "4.9"
+ },
+ {
+  "q": "The business rule 'a customer's credit limit cannot exceed ₹5 lakh unless the manager approves' is best classified as:",
+  "o": [
+   "Entity integrity",
+   "Referential (foreign key) integrity",
+   "Physical integrity",
+   "User-defined (business) integrity"
+  ],
+  "a": 3,
+  "e": "Organisation-specific rules are enforced by CHECKs, triggers or app logic.",
+  "m": "4.3"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Charges for transferring data OUT of a cloud provider's network are commonly called:",
+  "o": [
+   "Egress fees",
+   "Ingress fees",
+   "Hypervisor fees",
+   "Tier fees"
+  ],
+  "a": 0,
+  "e": "Inbound data is often free; outbound is billed.",
+  "m": "8.6"
+ },
+ {
+  "q": "Storage virtualisation means:",
+  "o": [
+   "Encrypting RAM contents of each VM with separate keys",
+   "Storing VMs on removable USB drives attached to hosts",
+   "Converting all files into objects only for web access",
+   "Pooling physical storage into central logical storage"
+  ],
+  "a": 3,
+  "e": "Logical volumes are carved from the pool.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which of the following is NOT a core pillar of an SDDC?",
+  "o": [
+   "Software-defined storage",
+   "Server virtualisation",
+   "Manual cable patching for every change",
+   "Software-defined networking"
+  ],
+  "a": 2,
+  "e": "SDDC relies on automation, not manual changes.",
+  "m": "8.9"
+ },
+ {
+  "q": "In data-centre operations, AI-based anomaly detection is used to:",
+  "o": [
+   "Assign IP addresses automatically to new servers",
+   "Spot unusual metric patterns signalling faults",
+   "Format hard disks before they are put into service",
+   "Print daily capacity reports for the management team"
+  ],
+  "a": 1,
+  "e": "It reduces time to detect problems.",
+  "m": "8.9"
+ },
+ {
+  "q": "Which mechanism prevents split-brain by requiring a majority of votes before a node acts as primary?",
+  "o": [
+   "Deduplication",
+   "Quorum",
+   "Thin provisioning",
+   "Striping"
+  ],
+  "a": 1,
+  "e": "Only the partition with quorum continues to run.",
+  "m": "8.4"
+ },
+ {
+  "q": "In a Top-of-Rack (ToR) network design:",
+  "o": [
+   "Each rack has its own access switch",
+   "Switches are placed only at the end of each row of racks",
+   "All servers connect directly to the core router of the DC",
+   "No cabling is needed inside racks because links are wireless"
+  ],
+  "a": 0,
+  "e": "ToR shortens cable runs; End-of-Row places switches at row ends.",
+  "m": "8.1"
+ },
+ {
+  "q": "'Rapid elasticity' in cloud computing means:",
+  "o": [
+   "Prices change every hour depending on the provider's demand",
+   "Users can log in from any device using a single password",
+   "Data is stored on special elastic disks that stretch with load",
+   "Resources scale out and in quickly with demand"
+  ],
+  "a": 3,
+  "e": "Capacity appears unlimited to the consumer.",
+  "m": "8.6"
+ },
+ {
+  "q": "Which storage type is best suited for storing billions of images, videos and backup files at web scale?",
+  "o": [
+   "DAS",
+   "CPU cache",
+   "Block storage on a single disk",
+   "Object storage"
+  ],
+  "a": 3,
+  "e": "Object storage scales horizontally and keeps rich metadata.",
+  "m": "8.2"
+ },
+ {
+  "q": "NVMe-oF is mainly used to:",
+  "o": [
+   "Share Windows folders securely over the public internet",
+   "Extend low-latency NVMe access over a network fabric",
+   "Back up data from NVMe drives to magnetic tape libraries",
+   "Provide wireless Wi-Fi access to disks inside the server"
+  ],
+  "a": 1,
+  "e": "NVMe over Fabrics uses RDMA, FC or TCP transports.",
+  "m": "8.2"
+ },
+ {
+  "q": "In all cloud service models, who is responsible for physical security of the data centre?",
+  "o": [
+   "The end user",
+   "The cloud provider",
+   "The customer",
+   "The internet service provider"
+  ],
+  "a": 1,
+  "e": "Physical facilities are always under provider control.",
+  "m": "8.6"
+ },
+ {
+  "q": "A standard full-height server rack is commonly:",
+  "o": [
+   "100U",
+   "12U",
+   "42U",
+   "19U"
+  ],
+  "a": 2,
+  "e": "42U (about 2 m) is the most common full-height rack size.",
+  "m": "8.1"
+ },
+ {
+  "q": "The default TCP port for iSCSI is:",
+  "o": [
+   "8080",
+   "2049",
+   "3260",
+   "445"
+  ],
+  "a": 2,
+  "e": "2049 is NFS, 445 is SMB.",
+  "m": "8.2"
+ },
+ {
+  "q": "A Service Level Agreement (SLA) in cloud computing defines:",
+  "o": [
+   "The provider's committed uptime and support levels",
+   "The customer's internal password policy for its staff",
+   "The RAID level used by the provider for storage",
+   "The programming language used to build the application"
+  ],
+  "a": 0,
+  "e": "SLAs often include service credits for breaches.",
+  "m": "8.6"
+ },
+ {
+  "q": "Moving to cloud often shifts IT spending from:",
+  "o": [
+   "Software to hardware",
+   "Capital expenditure (CapEx) to operational expenditure (OpEx)",
+   "OpEx to CapEx",
+   "Salaries to taxes"
+  ],
+  "a": 1,
+  "e": "Pay-as-you-go replaces upfront hardware purchase.",
+  "m": "8.6"
+ },
+ {
+  "q": "How many simultaneous disk failures can RAID 6 survive?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 2,
+  "e": "Double parity allows two disks to fail.",
+  "m": "8.2"
+ },
+ {
+  "q": "A Software-Defined Data Centre (SDDC) is one in which:",
+  "o": [
+   "Compute, storage and network are software-controlled",
+   "All physical hardware is removed from the facility",
+   "Only software developers are allowed to work there",
+   "No virtualisation is used; every app gets bare metal"
+  ],
+  "a": 0,
+  "e": "Infrastructure is delivered as a service with automation.",
+  "m": "8.9"
+ },
+ {
+  "q": "A storage system delivers 10,000 IOPS with an 8 KB I/O size. Its approximate throughput is:",
+  "o": [
+   "About 800 MB/s",
+   "About 1.25 MB/s",
+   "About 8 MB/s",
+   "About 80 MB/s"
+  ],
+  "a": 3,
+  "e": "Throughput ≈ IOPS × I/O size = 80,000 KB/s.",
+  "m": "8.3"
+ },
+ {
+  "q": "Which hypervisor is integrated into the Linux kernel?",
+  "o": [
+   "VirtualBox",
+   "KVM",
+   "Hyper-V",
+   "VMware Fusion"
+  ],
+  "a": 1,
+  "e": "KVM turns Linux into a Type 1 hypervisor.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which RAID level combines mirroring and striping and needs at least four disks?",
+  "o": [
+   "RAID 5",
+   "RAID 10",
+   "RAID 1",
+   "RAID 0"
+  ],
+  "a": 1,
+  "e": "RAID 10 stripes across mirrored pairs.",
+  "m": "8.2"
+ },
+ {
+  "q": "Which PUE value is impossible for a real data centre?",
+  "o": [
+   "1.5",
+   "1.1",
+   "2.0",
+   "0.8"
+  ],
+  "a": 3,
+  "e": "Total energy can never be less than IT energy, so PUE ≥ 1.",
+  "m": "8.9"
+ },
+ {
+  "q": "Why is it said that 'RAID is not a backup'?",
+  "o": [
+   "RAID makes data unreadable unless a decryption key is used",
+   "RAID cannot survive even a single disk failure in any level",
+   "RAID only works with tape drives, not with hard disks",
+   "It does not protect against deletion or ransomware"
+  ],
+  "a": 3,
+  "e": "Changes, including accidental deletion, are written to all disks immediately.",
+  "m": "8.2"
+ },
+ {
+  "q": "AWS Lambda is an example of:",
+  "o": [
+   "Tape backup service",
+   "Bare-metal hosting",
+   "A physical firewall",
+   "Serverless (Function as a Service) computing"
+  ],
+  "a": 3,
+  "e": "Functions run on events without managing servers.",
+  "m": "8.8"
+ },
+ {
+  "q": "Under the shared-responsibility model in a government cloud, the user department remains responsible for:",
+  "o": [
+   "The physical security of the provider's data centre",
+   "Hypervisor patching",
+   "The power supply of the cloud facility",
+   "Its application security, users and data"
+  ],
+  "a": 3,
+  "e": "Cloud adoption does not transfer data accountability.",
+  "m": "8.7"
+ },
+ {
+  "q": "The e-Gov AppStore under the GI Cloud initiative was intended to:",
+  "o": [
+   "Store citizens' private photos on a government server",
+   "Host reusable apps for replication across departments",
+   "Replace the Google Play Store for all Indian smartphones",
+   "Sell mobile games developed by government departments"
+  ],
+  "a": 1,
+  "e": "Reusable apps avoid duplicated development.",
+  "m": "8.7"
+ },
+ {
+  "q": "Eight 1 TB disks are configured in RAID 10. What is the usable capacity?",
+  "o": [
+   "6 TB",
+   "8 TB",
+   "7 TB",
+   "4 TB"
+  ],
+  "a": 3,
+  "e": "RAID 10 mirrors every disk, so usable = half.",
+  "m": "8.2"
+ },
+ {
+  "q": "Microsoft Azure's identity and access service (formerly Azure Active Directory) is now called:",
+  "o": [
+   "Microsoft Entra ID",
+   "Azure Monitor",
+   "Azure Blob",
+   "Azure Arc"
+  ],
+  "a": 0,
+  "e": "Microsoft renamed Azure AD to Entra ID in 2023.",
+  "m": "8.8"
+ },
+ {
+  "q": "Which backup type does NOT clear the archive bit after copying a file?",
+  "o": [
+   "Incremental",
+   "Differential",
+   "Incremental-forever backup",
+   "Full"
+  ],
+  "a": 1,
+  "e": "Leaving the bit set is why each differential contains all changes since the full.",
+  "m": "8.3"
+ },
+ {
+  "q": "VDI (Virtual Desktop Infrastructure) is used to:",
+  "o": [
+   "Increase the RPM of disks in the storage array",
+   "Replace physical network switches with virtual ones",
+   "Host user desktops as VMs in the data centre",
+   "Store user files as objects in Amazon S3 buckets"
+  ],
+  "a": 2,
+  "e": "VDI centralises desktop management.",
+  "m": "8.5"
+ },
+ {
+  "q": "P2V conversion means:",
+  "o": [
+   "Moving a virtual machine back onto a physical tape library",
+   "Converting a physical server into a virtual machine",
+   "Converting a public cloud into a private cloud deployment",
+   "Changing the power supply of a server to a higher voltage"
+  ],
+  "a": 1,
+  "e": "P2V is common during consolidation projects.",
+  "m": "8.5"
+ },
+ {
+  "q": "Amazon S3 is a service for:",
+  "o": [
+   "Relational databases only",
+   "Virtual machines",
+   "Content writing",
+   "Object storage"
+  ],
+  "a": 3,
+  "e": "S3 = Simple Storage Service.",
+  "m": "8.8"
+ },
+ {
+  "q": "IOPS measures:",
+  "o": [
+   "The total usable disk capacity of the storage array in TB",
+   "Read/write operations completed per second",
+   "The megabytes of data transferred per second by the system",
+   "The time taken by the storage to complete one I/O request"
+  ],
+  "a": 1,
+  "e": "IOPS matters for small random I/O workloads.",
+  "m": "8.3"
+ },
+ {
+  "q": "HBM in AI accelerators stands for:",
+  "o": [
+   "Hard Backup Media",
+   "Hybrid Block Mirroring",
+   "Host Bus Manager",
+   "High Bandwidth Memory"
+  ],
+  "a": 3,
+  "e": "HBM is stacked DRAM near the GPU for very high bandwidth.",
+  "m": "8.9"
+ },
+ {
+  "q": "Grafana is primarily used for:",
+  "o": [
+   "Visualising metrics and logs in dashboards",
+   "Running virtual machines on bare-metal hosts",
+   "Storing objects in a distributed bucket store",
+   "Hypervisor management and VM live migration"
+  ],
+  "a": 0,
+  "e": "Grafana commonly queries Prometheus as a data source.",
+  "m": "8.9"
+ },
+ {
+  "q": "Under the CERT-In directions issued in April 2022, cyber incidents must be reported within:",
+  "o": [
+   "30 days",
+   "24 hours",
+   "72 hours",
+   "6 hours of noticing them"
+  ],
+  "a": 3,
+  "e": "The directions also require logs to be kept for 180 days in India.",
+  "m": "8.7"
+ },
+ {
+  "q": "The VMDK virtual disk format is associated with:",
+  "o": [
+   "Microsoft Hyper-V",
+   "KVM/QEMU",
+   "VMware",
+   "Docker"
+  ],
+  "a": 2,
+  "e": "Hyper-V uses VHD/VHDX; KVM commonly uses QCOW2.",
+  "m": "8.5"
+ },
+ {
+  "q": "Four 500 GB disks are in RAID 0. What is the usable capacity and fault tolerance?",
+  "o": [
+   "1.5 TB usable, one failure tolerated",
+   "2 TB usable, no disk failure tolerated",
+   "1 TB usable, one failure tolerated",
+   "500 GB usable, three failures tolerated"
+  ],
+  "a": 1,
+  "e": "RAID 0 adds all capacity but has zero redundancy.",
+  "m": "8.2"
+ },
+ {
+  "q": "In VMware vSphere, vCenter Server is used for:",
+  "o": [
+   "Storing objects in buckets, like Amazon S3",
+   "Running as a Type 2 hypervisor on a desktop",
+   "Antivirus scanning of guest VMs on each host",
+   "Central management of ESXi hosts and VMs"
+  ],
+  "a": 3,
+  "e": "vCenter enables clusters, vMotion, HA and DRS.",
+  "m": "8.8"
+ },
+ {
+  "q": "A retention policy defines:",
+  "o": [
+   "Which RAID level is used for each type of storage",
+   "How fast each disk in the storage array must rotate",
+   "Which users are allowed to log in to the file server",
+   "How long each type of data must be kept"
+  ],
+  "a": 3,
+  "e": "Retention is set by law, regulation and business needs.",
+  "m": "8.3"
+ },
+ {
+  "q": "A system has MTBF of 999 hours and MTTR of 1 hour. Its availability is:",
+  "o": [
+   "99%",
+   "99.9%",
+   "90%",
+   "99.99%"
+  ],
+  "a": 1,
+  "e": "Availability = 999 / (999 + 1) = 0.999.",
+  "m": "8.4"
+ },
+ {
+  "q": "A Tier I data centre is best described as having:",
+  "o": [
+   "2N power with compartmentalised, fault-tolerant cooling",
+   "Basic capacity, a single path, no redundant parts",
+   "Concurrent maintainability with multiple paths",
+   "Redundant capacity components on a single distribution path"
+  ],
+  "a": 1,
+  "e": "Tier I is the basic tier: one distribution path and no redundancy.",
+  "m": "8.1"
+ },
+ {
+  "q": "A full backup copies:",
+  "o": [
+   "Only the system registry and boot configuration files",
+   "All selected data, regardless of when it last changed",
+   "Only data changed since the last full backup was run",
+   "Only data changed since the last incremental backup"
+  ],
+  "a": 1,
+  "e": "Full backups are complete but take the longest.",
+  "m": "8.3"
+ },
+ {
+  "q": "'VM sprawl' refers to:",
+  "o": [
+   "A VM that has been allocated a large number of vCPUs",
+   "Moving VMs between hosts to balance the workload",
+   "Uncontrolled growth of unmanaged VMs",
+   "A cluster of hosts spread across many different sites"
+  ],
+  "a": 2,
+  "e": "Lifecycle governance prevents sprawl.",
+  "m": "8.5"
+ },
+ {
+  "q": "A storage snapshot is best described as:",
+  "o": [
+   "A RAID level that combines mirroring with parity striping",
+   "A point-in-time image, often copy-on-write",
+   "A type of firewall log that records storage access events",
+   "A complete independent offsite copy of the data on tape"
+  ],
+  "a": 1,
+  "e": "Snapshots are quick, but they share the source array's fate.",
+  "m": "8.3"
+ },
+ {
+  "q": "Which DR test is the most disruptive and risky?",
+  "o": [
+   "Parallel test",
+   "Tabletop exercise",
+   "Full interruption test",
+   "Checklist review"
+  ],
+  "a": 2,
+  "e": "Production is actually shut down and moved to the DR site.",
+  "m": "8.4"
+ },
+ {
+  "q": "Which of the following is NOT a benefit of server virtualisation?",
+  "o": [
+   "Faster provisioning",
+   "Better hardware utilisation",
+   "It removes all performance overhead",
+   "Server consolidation"
+  ],
+  "a": 2,
+  "e": "Hypervisors add some overhead.",
+  "m": "8.5"
+ },
+ {
+  "q": "VHDX is the virtual hard disk format used mainly by:",
+  "o": [
+   "VMware ESXi",
+   "Kubernetes",
+   "Microsoft Hyper-V",
+   "Oracle VirtualBox only"
+  ],
+  "a": 2,
+  "e": "VHDX succeeded VHD with larger size limits.",
+  "m": "8.5"
+ },
+ {
+  "q": "In OpenStack, Neutron provides:",
+  "o": [
+   "Networking services",
+   "Identity services",
+   "Image services",
+   "Web dashboard"
+  ],
+  "a": 0,
+  "e": "Neutron manages virtual networks, subnets and routers.",
+  "m": "8.8"
+ },
+ {
+  "q": "Servers with dual power supplies are connected to separate A and B feeds mainly to:",
+  "o": [
+   "Reduce the electricity bill of the rack by half",
+   "Remove a single power path as a failure point",
+   "Double the processing speed of the server's CPUs",
+   "Allow the server to run safely without any UPS"
+  ],
+  "a": 1,
+  "e": "If one feed fails, the other keeps the server running.",
+  "m": "8.1"
+ },
+ {
+  "q": "An availability of 99.9% allows approximately how much downtime per year?",
+  "o": [
+   "About 52.6 minutes",
+   "About 3.65 days",
+   "About 5.26 minutes",
+   "About 8.76 hours"
+  ],
+  "a": 3,
+  "e": "0.1% of 8,760 hours = 8.76 hours.",
+  "m": "8.4"
+ },
+ {
+  "q": "Why do Type 1 hypervisors usually perform better than Type 2?",
+  "o": [
+   "They use more RAM than Type 2 hypervisors on the same host",
+   "They run only one VM at a time, so nothing competes for CPU",
+   "They use software emulation for every instruction executed",
+   "No host OS sits between hypervisor and hardware"
+  ],
+  "a": 3,
+  "e": "Fewer layers mean less overhead.",
+  "m": "8.5"
+ }
+]

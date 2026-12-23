@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A Software Bill of Materials (SBOM) is:",
+  "o": [
+   "A list of firewall rules for an organisation's network",
+   "A file of malware signatures used by antivirus tools",
+   "An invoice listing the price of every software licence",
+   "A list of components and dependencies in a software product"
+  ],
+  "a": 3,
+  "e": "SBOMs help organisations find vulnerable components in their supply chain.",
+  "m": "13.4"
+ },
+ {
+  "q": "Differential privacy protects individuals mainly by:",
+  "o": [
+   "Keeping only paper records instead of digital databases",
+   "Adding calibrated noise so no one person's data is revealed",
+   "Encrypting every record twice using two separate keys",
+   "Deleting all datasets after a fixed retention period"
+  ],
+  "a": 1,
+  "e": "It allows aggregate analysis while bounding individual disclosure risk.",
+  "m": "13.4"
+ },
+ {
+  "q": "Federated learning is a privacy-enhancing technique in which:",
+  "o": [
+   "All raw data is first copied into one central cloud",
+   "Models train across sites without moving raw data centrally",
+   "Only a single trusted device is allowed to train it",
+   "Training data is published openly for anyone to use"
+  ],
+  "a": 1,
+  "e": "Only model updates, not raw data, are shared.",
+  "m": "13.4"
+ },
+ {
+  "q": "Homomorphic encryption allows:",
+  "o": [
+   "Lossless compression of large videos",
+   "Encryption that needs no key at all",
+   "Faster hashing of stored passwords",
+   "Computation directly on encrypted data"
+  ],
+  "a": 3,
+  "e": "Results stay encrypted until the key holder decrypts them.",
+  "m": "13.4"
+ },
+ {
+  "q": "Secure multiparty computation (SMPC) enables:",
+  "o": [
+   "Storing user passwords safely as plain text",
+   "One party to see every other party's private data",
+   "Faster routing of packets on internet backbones",
+   "Joint computation without revealing each party's inputs"
+  ],
+  "a": 3,
+  "e": "SMPC is used, for example, for joint analytics between banks.",
+  "m": "13.4"
+ },
+ {
+  "q": "Under CERT-In's 2022 directions (still in force in 2026), within how many hours must specified cyber incidents be reported?",
+  "o": [
+   "6 hours",
+   "72 hours",
+   "1 hour",
+   "24 hours"
+  ],
+  "a": 0,
+  "e": "Entities must report listed incidents to CERT-In within 6 hours of noticing them.",
+  "m": "13.4"
+ },
+ {
+  "q": "The national cybercrime helpline 1930 is operated under which body?",
+  "o": [
+   "Indian Computer Emergency Response Team, NIC",
+   "Telecom Regulatory Authority of India (TRAI), DoT",
+   "Reserve Bank of India's Payment Systems wing",
+   "Indian Cyber Crime Coordination Centre (I4C), MHA"
+  ],
+  "a": 3,
+  "e": "I4C runs the 1930 helpline and cybercrime.gov.in portal.",
+  "m": "13.4"
+ },
+ {
+  "q": "India's National Critical Information Infrastructure Protection Centre (NCIIPC) functions under:",
+  "o": [
+   "National Technical Research Organisation (NTRO)",
+   "National e-Governance Division (NeGD), MeitY",
+   "Centre for Development of Advanced Computing (C-DAC)",
+   "Telecom Regulatory Authority of India (TRAI)"
+  ],
+  "a": 0,
+  "e": "NCIIPC is the nodal agency for CII protection under Section 70A of the IT Act.",
+  "m": "13.4"
+ },
+ {
+  "q": "In which month and year were India's Digital Personal Data Protection Rules notified?",
+  "o": [
+   "January 2025",
+   "August 2023",
+   "May 2027",
+   "November 2025"
+  ],
+  "a": 3,
+  "e": "The DPDP Rules, 2025 were notified in mid-November 2025 (draft came in January 2025).",
+  "m": "13.4"
+ },
+ {
+  "q": "Under the DPDP Rules notified in November 2025, the rule on registration of Consent Managers came into force after:",
+  "o": [
+   "Three months (February 2026)",
+   "One year (November 2026)",
+   "Immediately on notification",
+   "Five years (November 2030)"
+  ],
+  "a": 1,
+  "e": "Rule 4 on Consent Managers was set to commence one year after notification.",
+  "m": "13.4"
+ },
+ {
+  "q": "Most operational duties under the DPDP Rules 2025 (notice, consent, security safeguards, breach intimation) apply from:",
+  "o": [
+   "November 2025, on the day of notification",
+   "January 2026, two months after notification",
+   "August 2030, five years after notification",
+   "May 2027, 18 months after notification"
+  ],
+  "a": 3,
+  "e": "A 18-month transition gives organisations time to comply.",
+  "m": "13.4"
+ },
+ {
+  "q": "Under India's DPDP Act 2023, a 'Data Fiduciary' is:",
+  "o": [
+   "The individual person to whom the personal data relates",
+   "The entity that decides the purpose and means of processing",
+   "The processor that only follows another entity's instructions",
+   "The tribunal that hears appeals against Board decisions"
+  ],
+  "a": 1,
+  "e": "The individual is the Data Principal; the Data Fiduciary determines why and how data is processed.",
+  "m": "13.4"
+ },
+ {
+  "q": "What is the maximum penalty that can be imposed under India's DPDP Act 2023?",
+  "o": [
+   "₹250 crore",
+   "₹25 lakh",
+   "₹5 crore",
+   "₹1,000 crore"
+  ],
+  "a": 0,
+  "e": "The Schedule caps penalties at ₹250 crore per instance, e.g. for failing to prevent a breach.",
+  "m": "13.4"
+ },
+ {
+  "q": "Under the IT Rules amendment notified in February 2026, the time to act on lawful takedown directions was cut to:",
+  "o": [
+   "3 hours (from 36 hours)",
+   "12 hours (from 48 hours)",
+   "1 hour (from 6 hours)",
+   "24 hours (from 72 hours)"
+  ],
+  "a": 0,
+  "e": "The 2026 amendment sharply reduced the takedown window to three hours.",
+  "m": "13.4"
+ },
+ {
+  "q": "The IT Rules amendment of 2026 on 'synthetically generated information' came into force on:",
+  "o": [
+   "10 February 2026",
+   "1 January 2026",
+   "20 February 2026",
+   "14 November 2025"
+  ],
+  "a": 2,
+  "e": "Notified on 10 February 2026 (G.S.R. 120(E)), it took effect on 20 February 2026, requiring prominent labels on AI content.",
+  "m": "13.4"
+ },
+ {
+  "q": "In a 5G Non-Standalone (NSA) deployment, the radio access uses 5G NR while the core network is:",
+  "o": [
+   "A Wi-Fi controller in each building",
+   "A satellite-based packet core network",
+   "The 4G Evolved Packet Core (EPC)",
+   "The 5G Core (5GC) with service APIs"
+  ],
+  "a": 2,
+  "e": "NSA anchors on 4G core; Standalone uses the 5G core.",
+  "m": "13.5"
+ },
+ {
+  "q": "Which 5G feature fully needs a Standalone (SA) 5G core?",
+  "o": [
+   "Using any 5G NR radio channel",
+   "Fallback voice calls over 2G",
+   "Sending basic SMS messages",
+   "End-to-end network slicing"
+  ],
+  "a": 3,
+  "e": "Slicing and service-based architecture depend on the 5G Core.",
+  "m": "13.5"
+ },
+ {
+  "q": "On which date were commercial 5G services launched in India?",
+  "o": [
+   "26 January 2023",
+   "15 August 2022",
+   "1 April 2023",
+   "1 October 2022"
+  ],
+  "a": 3,
+  "e": "PM launched 5G at India Mobile Congress on 1 October 2022.",
+  "m": "13.5"
+ },
+ {
+  "q": "Which 3GPP release (completed in 2024) is the first '5G-Advanced' release?",
+  "o": [
+   "Release 21",
+   "Release 17",
+   "Release 15",
+   "Release 18"
+  ],
+  "a": 3,
+  "e": "Rel-18 began the 5G-Advanced phase; Rel-15 was the first 5G release.",
+  "m": "13.5"
+ },
+ {
+  "q": "In June 2026, 3GPP approved the timeline of which release, expected to give the first normative 6G specifications?",
+  "o": [
+   "Release 21",
+   "Release 16",
+   "Release 19",
+   "Release 18"
+  ],
+  "a": 0,
+  "e": "Rel-21 is the first 6G standard release; Rel-20 only studies 6G.",
+  "m": "13.5"
+ },
+ {
+  "q": "What is the role of 3GPP Release 20 with respect to 6G?",
+  "o": [
+   "It carries 6G study items alongside 5G-Advanced",
+   "It is the release that first defined 4G LTE",
+   "It contains the final, frozen 6G specifications",
+   "It covers only Wi-Fi 8 radio specifications"
+  ],
+  "a": 0,
+  "e": "Normative 6G work starts in Rel-21 after Rel-20 studies.",
+  "m": "13.5"
+ },
+ {
+  "q": "What is the target ASN.1 freeze date for 3GPP Release 21 (first 6G release), as planned in 2026?",
+  "o": [
+   "June 2026",
+   "March 2027",
+   "December 2025",
+   "March 2029"
+  ],
+  "a": 3,
+  "e": "The ASN.1 freeze in March 2029 would complete the first 6G specs.",
+  "m": "13.5"
+ },
+ {
+  "q": "Which ITU-R Recommendation (2023) sets out the framework and objectives for IMT-2030 (6G)?",
+  "o": [
+   "ITU-T Y.3172",
+   "IEEE 802.11be",
+   "ITU-R M.2150",
+   "ITU-R M.2160"
+  ],
+  "a": 3,
+  "e": "M.2160 is the IMT-2030 framework; M.2150 holds IMT-2020 radio specifications.",
+  "m": "13.5"
+ },
+ {
+  "q": "ITU-R Recommendation M.2150, whose Revision 3 appeared in February 2026, contains:",
+  "o": [
+   "The framework and objectives of IMT-2030 (6G)",
+   "The IEEE 802.11be (Wi-Fi 7) specifications",
+   "Radio interface specifications of IMT-2020 (5G)",
+   "Rules for coordinating geostationary orbit slots"
+  ],
+  "a": 2,
+  "e": "5G standards keep being revised after launch; M.2150 is the IMT-2020 radio spec.",
+  "m": "13.5"
+ },
+ {
+  "q": "Which is a new usage scenario in ITU's IMT-2030 (6G) framework that was not in IMT-2020?",
+  "o": [
+   "Enhanced mobile broadband (eMBB)",
+   "Ultra-reliable low-latency (URLLC)",
+   "Integrated sensing and communication",
+   "Massive machine-type communication"
+  ],
+  "a": 2,
+  "e": "IMT-2030 adds integrated sensing & communication, AI & communication and ubiquitous connectivity.",
+  "m": "13.5"
+ },
+ {
+  "q": "Which of these is NOT one of the six IMT-2030 usage scenarios defined by ITU in 2023?",
+  "o": [
+   "Immersive communication",
+   "Hyper-reliable low-latency communication",
+   "AI and communication",
+   "Fixed-line DSL broadband"
+  ],
+  "a": 3,
+  "e": "DSL is a wired technology, not an IMT-2030 scenario.",
+  "m": "13.5"
+ },
+ {
+  "q": "TSDSI is:",
+  "o": [
+   "An Indian telecom equipment manufacturer",
+   "India's telecom standards body and a 3GPP partner",
+   "A state-owned satellite broadband operator",
+   "India's telecom spectrum regulator under DoT"
+  ],
+  "a": 1,
+  "e": "TSDSI contributes to 3GPP and transposes its specs as Indian standards.",
+  "m": "13.5"
+ },
+ {
+  "q": "What is the relationship between ITU and 3GPP in mobile generations?",
+  "o": [
+   "They are two different names for the same UN organisation",
+   "3GPP allocates radio spectrum while ITU writes all the specs",
+   "ITU drafts every 3GPP specification line by line in Geneva",
+   "ITU sets requirements; 3GPP writes specs submitted to ITU"
+  ],
+  "a": 3,
+  "e": "3GPP's 5G NR was submitted to and accepted by ITU as IMT-2020 technology.",
+  "m": "13.5"
+ },
+ {
+  "q": "India's 'Bharat 6G Vision' document was released in:",
+  "o": [
+   "February 2026",
+   "March 2023",
+   "July 2025",
+   "October 2022"
+  ],
+  "a": 1,
+  "e": "The Prime Minister unveiled the Bharat 6G Vision in March 2023.",
+  "m": "13.5"
+ },
+ {
+  "q": "Wi-Fi 7 is the trade name for which IEEE standard?",
+  "o": [
+   "IEEE 802.11ac",
+   "IEEE 802.11ax",
+   "IEEE 802.11be",
+   "IEEE 802.11bn"
+  ],
+  "a": 2,
+  "e": "802.11ax = Wi-Fi 6/6E, 802.11be = Wi-Fi 7, 802.11bn = Wi-Fi 8.",
+  "m": "13.5"
+ },
+ {
+  "q": "When was the IEEE 802.11be-2024 (Wi-Fi 7) standard formally published?",
+  "o": [
+   "March 2021",
+   "October 2026",
+   "January 2023",
+   "July 2025"
+  ],
+  "a": 3,
+  "e": "IEEE published 802.11be-2024 on 22 July 2025.",
+  "m": "13.5"
+ },
+ {
+  "q": "Which Wi-Fi 7 feature lets a device use several bands or channels at the same time?",
+  "o": [
+   "Basic Service Set colouring",
+   "Target Wake Time (TWT)",
+   "Single-user MIMO beaming",
+   "Multi-Link Operation (MLO)"
+  ],
+  "a": 3,
+  "e": "MLO aggregates or switches links across 2.4, 5 and 6 GHz for speed and reliability.",
+  "m": "13.5"
+ },
+ {
+  "q": "What is the maximum channel width supported by Wi-Fi 7 (IEEE 802.11be)?",
+  "o": [
+   "320 MHz",
+   "640 MHz",
+   "80 MHz",
+   "160 MHz"
+  ],
+  "a": 0,
+  "e": "Wi-Fi 7 doubles Wi-Fi 6's 160 MHz to 320 MHz in the 6 GHz band.",
+  "m": "13.5"
+ },
+ {
+  "q": "Which modulation scheme was introduced with Wi-Fi 7?",
+  "o": [
+   "256-QAM",
+   "4096-QAM",
+   "1024-QAM",
+   "64-QAM"
+  ],
+  "a": 1,
+  "e": "4096-QAM carries 12 bits per symbol, about 20% more than 1024-QAM.",
+  "m": "13.5"
+ },
+ {
+  "q": "Wi-Fi 8, still under development in 2026, corresponds to which IEEE project?",
+  "o": [
+   "IEEE 802.3bt (Power over Ethernet)",
+   "IEEE 802.11bn (Ultra High Reliability)",
+   "IEEE 802.11be (Extremely High Throughput)",
+   "IEEE 802.15.4 (Low-rate wireless PAN)"
+  ],
+  "a": 1,
+  "e": "802.11bn focuses on reliability and is expected around 2028.",
+  "m": "13.5"
+ },
+ {
+  "q": "India delicensed the lower 6 GHz band for Wi-Fi through a Gazette notification dated January 2026. Which frequency range is this?",
+  "o": [
+   "3300–3670 MHz",
+   "5925–6425 MHz",
+   "6425–7125 MHz",
+   "2400–2483.5 MHz"
+  ],
+  "a": 1,
+  "e": "The lower 500 MHz of the 6 GHz band was freed for licence-exempt use.",
+  "m": "13.5"
+ },
+ {
+  "q": "What kind of use did India's 2026 delicensing of the lower 6 GHz band permit?",
+  "o": [
+   "Low-power indoor and very-low-power Wi-Fi devices",
+   "High-power outdoor mobile towers of operators",
+   "Exclusive downlinks for satellite broadband",
+   "Licensed 5G use after a spectrum auction only"
+  ],
+  "a": 0,
+  "e": "The rules exempt low-power indoor and very-low-power devices from licensing.",
+  "m": "13.5"
+ },
+ {
+  "q": "Under India's 6 GHz decisions (2025–26), the upper part of the band (6425–7125 MHz) was:",
+  "o": [
+   "Given to TV broadcasters",
+   "Fully delicensed for Wi-Fi",
+   "Reserved for amateur radio",
+   "Kept for licensed use"
+  ],
+  "a": 3,
+  "e": "Telecom operators wanted it for mobile (IMT); only the lower part was delicensed.",
+  "m": "13.5"
+ },
+ {
+  "q": "Open RAN mainly aims to:",
+  "o": [
+   "Replace optical fibre backhaul links with cheaper copper telephone lines",
+   "Make every radio unit fully proprietary to one single equipment vendor",
+   "Split the RAN into parts with open multi-vendor interfaces",
+   "Remove the core network and connect radios directly to the internet"
+  ],
+  "a": 2,
+  "e": "Operators can mix radio units and software from different suppliers.",
+  "m": "13.5"
+ },
+ {
+  "q": "In Open RAN, the RAN Intelligent Controller (RIC) is used for:",
+  "o": [
+   "Switching circuit-based voice calls between different mobile operators",
+   "Billing and charging of mobile subscribers at the end of every month",
+   "Programmable, AI-driven optimisation of the radio network",
+   "Encrypting the SIM-card keys that are stored inside each mobile handset"
+  ],
+  "a": 2,
+  "e": "xApps and rApps on the RIC automate RAN functions.",
+  "m": "13.5"
+ },
+ {
+  "q": "Which is a commonly cited challenge of Open RAN?",
+  "o": [
+   "It needs no software or updates of any kind",
+   "It cannot carry any user data traffic at all",
+   "Multi-vendor integration and a wider attack surface",
+   "It works only with old 2G GSM radio networks"
+  ],
+  "a": 2,
+  "e": "More interfaces and vendors make integration and security harder.",
+  "m": "13.5"
+ },
+ {
+  "q": "'Direct-to-device' in non-terrestrial networks refers to:",
+  "o": [
+   "Optical fibre laid directly into each customer's home",
+   "Bluetooth links directly between two nearby devices",
+   "Phones linked to laptops directly by a USB-C cable",
+   "Satellites connecting directly to ordinary mobile phones"
+  ],
+  "a": 3,
+  "e": "D2D satellite links aim to cover areas without towers.",
+  "m": "13.5"
+ },
+ {
+  "q": "HAPS in telecom stands for:",
+  "o": [
+   "High-Altitude Platform Stations",
+   "Hybrid Access Point Systems",
+   "High-Accuracy Positioning Service",
+   "Home Area Protocol Suite"
+  ],
+  "a": 0,
+  "e": "HAPS are stratospheric platforms (balloons, aircraft) acting as base stations.",
+  "m": "13.5"
+ },
+ {
+  "q": "Massive MIMO with beamforming in 5G improves performance mainly by:",
+  "o": [
+   "Using many antennas to focus signals at users",
+   "Using one single antenna for every user",
+   "Removing antennas to reduce interference",
+   "Lowering carrier frequency to improve range"
+  ],
+  "a": 0,
+  "e": "Beamforming raises capacity and coverage by directing energy.",
+  "m": "13.5"
+ },
+ {
+  "q": "Most international internet traffic between continents is carried by:",
+  "o": [
+   "Long-haul microwave towers",
+   "Copper telephone trunk lines",
+   "Submarine fibre-optic cables",
+   "Geostationary satellites"
+  ],
+  "a": 2,
+  "e": "Subsea cables carry the vast majority of inter-continental data, so their resilience matters.",
+  "m": "13.5"
+ },
+ {
+  "q": "Power Usage Effectiveness (PUE) of a data centre is calculated as:",
+  "o": [
+   "Total water used ÷ IT equipment energy",
+   "IT equipment energy ÷ Total facility energy",
+   "Carbon emitted ÷ number of servers",
+   "Total facility energy ÷ IT equipment energy"
+  ],
+  "a": 3,
+  "e": "The ideal PUE is 1.0, meaning all power goes to IT equipment.",
+  "m": "13.6"
+ },
+ {
+  "q": "A data centre has a PUE of 1.5. This means:",
+  "o": [
+   "Its total installed IT capacity is about 1.5 MW",
+   "It uses 1.5 litres of water for every kWh used",
+   "Each 1 kWh of IT load needs 0.5 kWh extra overhead",
+   "The facility is 150% energy efficient overall"
+  ],
+  "a": 2,
+  "e": "Lower PUE is better; 1.5 means 50% overhead.",
+  "m": "13.6"
+ },
+ {
+  "q": "Water Usage Effectiveness (WUE) of a data centre is expressed in:",
+  "o": [
+   "Gallons of diesel per server",
+   "Watts consumed per IT rack",
+   "kWh of IT energy per litre",
+   "Litres per kWh of IT energy"
+  ],
+  "a": 3,
+  "e": "WUE measures annual site water use divided by IT energy.",
+  "m": "13.6"
+ },
+ {
+  "q": "Why are AI data centres increasingly adopting liquid cooling (2024–2026)?",
+  "o": [
+   "Liquid cooling systems need no electricity at all",
+   "Building codes now ban air conditioning in halls",
+   "GPU racks are too power-dense for efficient air cooling",
+   "The OSI reference model requires liquid cooling"
+  ],
+  "a": 2,
+  "e": "Modern AI racks draw tens of kW or more each.",
+  "m": "13.6"
+ },
+ {
+  "q": "A 'sovereign cloud' is best described as:",
+  "o": [
+   "A cloud platform owned personally by the head of state and run from the palace",
+   "A cloud service offered without any encryption so authorities can inspect all data",
+   "Cloud whose data, operations and legal control stay in a chosen jurisdiction",
+   "Any cloud data centre that merely happens to be physically located inside the country"
+  ],
+  "a": 2,
+  "e": "Sovereignty covers jurisdiction, access and control, not just local hosting.",
+  "m": "13.6"
+ }
+]

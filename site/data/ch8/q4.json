@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In paravirtualisation:",
+  "o": [
+   "The guest OS is modified to call the hypervisor",
+   "The guest OS is never modified in any way",
+   "No hypervisor is used; the guest runs on bare metal",
+   "Only containers can run, not full virtual machines"
+  ],
+  "a": 0,
+  "e": "Xen popularised paravirtualisation.",
+  "m": "8.5"
+ },
+ {
+  "q": "The availability figure commonly cited for a Tier IV data centre is:",
+  "o": [
+   "99.995%",
+   "99.741%",
+   "99.982%",
+   "99.671%"
+  ],
+  "a": 0,
+  "e": "Commonly quoted figures: Tier I 99.671%, II 99.741%, III 99.982%, IV 99.995%.",
+  "m": "8.1"
+ },
+ {
+  "q": "In a Fibre Channel SAN, a WWN is:",
+  "o": [
+   "A unique FC port/node identifier, like a MAC address",
+   "A type of RAID level used only in Fibre Channel arrays",
+   "A backup schedule that runs weekly across the SAN fabric",
+   "A file-sharing protocol that replaces NFS on SAN switches"
+  ],
+  "a": 0,
+  "e": "World Wide Names identify HBAs and storage ports.",
+  "m": "8.2"
+ },
+ {
+  "q": "What is the main purpose of hot-aisle or cold-aisle containment?",
+  "o": [
+   "Increase humidity inside racks to prevent static",
+   "Provide gas-based fire suppression for the data hall",
+   "Block unauthorised physical access to the server racks",
+   "Prevent mixing of hot exhaust air with cold supply air"
+  ],
+  "a": 3,
+  "e": "Containment improves cooling efficiency by separating airflows.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which of the following is a Type 2 hypervisor?",
+  "o": [
+   "Microsoft Hyper-V",
+   "Oracle VirtualBox",
+   "Xen",
+   "VMware ESXi"
+  ],
+  "a": 1,
+  "e": "VirtualBox runs as an application on Windows, macOS or Linux.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which of these is ALWAYS the customer's responsibility regardless of IaaS, PaaS or SaaS?",
+  "o": [
+   "Protecting its own data and managing user access",
+   "Replacing failed disks in the provider's storage arrays",
+   "Patching the hypervisor that runs the provider's hosts",
+   "Physical security of the provider's data-centre buildings"
+  ],
+  "a": 0,
+  "e": "Accountability for data cannot be outsourced.",
+  "m": "8.6"
+ },
+ {
+  "q": "Business Continuity Planning (BCP) focuses on:",
+  "o": [
+   "Writing application source code for business systems",
+   "Only restoring IT servers after a disaster has happened",
+   "Designing network IP addressing for new branch offices",
+   "Keeping critical business functions running"
+  ],
+  "a": 3,
+  "e": "BCP covers people, processes, facilities and technology.",
+  "m": "8.4"
+ },
+ {
+  "q": "Upgrading a VM from 4 vCPUs to 16 vCPUs is an example of:",
+  "o": [
+   "Vertical scaling",
+   "Cloud bursting",
+   "Horizontal scaling",
+   "Multi-tenancy"
+  ],
+  "a": 0,
+  "e": "The same instance gets more resources.",
+  "m": "8.6"
+ },
+ {
+  "q": "Which medium has the lowest cost per GB and is commonly used for long-term archival?",
+  "o": [
+   "NVMe SSD",
+   "DRAM",
+   "CPU cache",
+   "Magnetic tape"
+  ],
+  "a": 3,
+  "e": "Tape is cheap, durable and suited to archives and offline copies.",
+  "m": "8.2"
+ },
+ {
+  "q": "Restoring a database to 10:42 AM using last night's full backup plus transaction logs is called:",
+  "o": [
+   "Point-in-time recovery",
+   "Disk defragmentation",
+   "Bare-metal provisioning",
+   "Load balancing"
+  ],
+  "a": 0,
+  "e": "Logs are replayed up to the chosen moment.",
+  "m": "8.3"
+ },
+ {
+  "q": "A hot DR site is:",
+  "o": [
+   "Fully equipped with near-current data, ready quickly",
+   "A site with equipment installed but no data loaded",
+   "An empty room with only power and cooling provided",
+   "A site located in a hot climate zone for cheap land"
+  ],
+  "a": 0,
+  "e": "Hot sites give the lowest RTO and highest cost.",
+  "m": "8.4"
+ },
+ {
+  "q": "A limitation of asynchronous replication compared with synchronous replication is that:",
+  "o": [
+   "It always increases application latency much more",
+   "It requires both sites to be in the same building",
+   "It cannot work over long distances between sites",
+   "Some recent data may be lost if the primary fails"
+  ],
+  "a": 3,
+  "e": "Async acknowledges writes before the remote copy completes.",
+  "m": "8.4"
+ },
+ {
+  "q": "VESDA in a data centre is a:",
+  "o": [
+   "Very early aspirating smoke detector",
+   "Voltage regulator used with the UPS system",
+   "Virtual server deployment and imaging tool",
+   "Visitor entry management software package"
+  ],
+  "a": 0,
+  "e": "VESDA samples air continuously to detect smoke at a very early stage.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which server form factor packs thin modules into a shared chassis that provides power, cooling and networking?",
+  "o": [
+   "Rack server",
+   "Blade server",
+   "Tower server",
+   "Desktop workstation"
+  ],
+  "a": 1,
+  "e": "Blade servers maximise density by sharing chassis infrastructure.",
+  "m": "8.1"
+ },
+ {
+  "q": "The four NIST cloud deployment models are:",
+  "o": [
+   "IaaS, PaaS, SaaS and FaaS",
+   "Public, private, community and hybrid",
+   "Tier I, II, III and IV",
+   "Edge, fog, core and mist"
+  ],
+  "a": 1,
+  "e": "Service and deployment models are different classifications.",
+  "m": "8.6"
+ },
+ {
+  "q": "A known limitation of PUE as a metric is that it:",
+  "o": [
+   "Ignores how efficient the IT equipment itself is",
+   "Cannot be calculated for facilities larger than 1 MW",
+   "Measures water usage instead of energy usage",
+   "Only applies to laptops and desktop computers"
+  ],
+  "a": 0,
+  "e": "Idle servers can still produce a good PUE.",
+  "m": "8.9"
+ },
+ {
+  "q": "Amazon EBS provides:",
+  "o": [
+   "Object storage for websites",
+   "Block storage volumes for EC2 instances",
+   "A CDN",
+   "A managed email service"
+  ],
+  "a": 1,
+  "e": "EBS = Elastic Block Store.",
+  "m": "8.8"
+ },
+ {
+  "q": "ASHRAE's recommended server inlet temperature range for data centres is approximately:",
+  "o": [
+   "18–27 °C",
+   "30–40 °C",
+   "5–10 °C",
+   "0–15 °C"
+  ],
+  "a": 0,
+  "e": "ASHRAE TC 9.9 recommends 18–27 °C (64.4–80.6 °F) for most IT equipment.",
+  "m": "8.1"
+ },
+ {
+  "q": "Virtualisation is best defined as:",
+  "o": [
+   "Converting analog signals into digital signals for storage",
+   "Replacing distributed servers with a single central mainframe",
+   "Encrypting all data on physical disks using hardware keys",
+   "Abstracting physical resources into logical ones"
+  ],
+  "a": 3,
+  "e": "Compute, storage and network can all be virtualised.",
+  "m": "8.5"
+ },
+ {
+  "q": "CRAC in data-centre cooling stands for:",
+  "o": [
+   "Cold Room Air Circulator",
+   "Computer Room Air Conditioner",
+   "Central Rack Airflow Controller",
+   "Cooling Redundancy Assessment Check"
+  ],
+  "a": 1,
+  "e": "CRAC units use refrigerant/compressors; CRAH units use chilled water.",
+  "m": "8.1"
+ },
+ {
+  "q": "The primary benefit of edge computing for applications like autonomous vehicles is:",
+  "o": [
+   "Unlimited storage",
+   "Very low latency",
+   "No need for any security",
+   "Lower screen resolution"
+  ],
+  "a": 1,
+  "e": "Decisions must be made in milliseconds near the source.",
+  "m": "8.9"
+ },
+ {
+  "q": "VXLAN is an overlay technology that carries Layer 2 frames over:",
+  "o": [
+   "Serial RS-232 links",
+   "Layer 3 networks using UDP encapsulation",
+   "USB cables",
+   "Fibre Channel only"
+  ],
+  "a": 1,
+  "e": "VXLAN uses UDP port 4789.",
+  "m": "8.5"
+ },
+ {
+  "q": "High Availability (HA) primarily aims to:",
+  "o": [
+   "Minimise downtime via redundancy and failover",
+   "Reduce the number of users accessing the service",
+   "Guarantee that backups never contain any data loss",
+   "Replace disaster recovery planning completely"
+  ],
+  "a": 0,
+  "e": "HA keeps services up with brief interruptions at most.",
+  "m": "8.4"
+ },
+ {
+  "q": "MTTR stands for:",
+  "o": [
+   "Mean Time To Repair (or Recover)",
+   "Maximum Time To Replicate",
+   "Mean Tape Transfer Ratio",
+   "Minimum Transfer Throughput Rate"
+  ],
+  "a": 0,
+  "e": "Lower MTTR improves availability.",
+  "m": "8.4"
+ },
+ {
+  "q": "An OLTP banking database with many small random transactions depends most on:",
+  "o": [
+   "Large tape capacity",
+   "High sequential throughput only",
+   "High IOPS and low latency",
+   "Optical disc speed"
+  ],
+  "a": 2,
+  "e": "Small random I/O is limited by operations per second and response time.",
+  "m": "8.3"
+ },
+ {
+  "q": "Which software category monitors data-centre power, cooling, space and assets in one place?",
+  "o": [
+   "LMS (Learning Management System)",
+   "DCIM (Data Centre Infrastructure Management)",
+   "CRM (Customer Relationship Management)",
+   "ERP (Enterprise Resource Planning)"
+  ],
+  "a": 1,
+  "e": "DCIM tools give facility-level visibility and capacity planning.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which file-sharing protocol is native to Microsoft Windows networks?",
+  "o": [
+   "SMB",
+   "FCP",
+   "iSCSI",
+   "NFS"
+  ],
+  "a": 0,
+  "e": "SMB (formerly CIFS) is used for Windows shares.",
+  "m": "8.2"
+ },
+ {
+  "q": "The 'backup window' is:",
+  "o": [
+   "The graphical user interface window of the backup software",
+   "The total number of backup tapes held in the tape library",
+   "The time slot available for backup jobs to run",
+   "The maximum file size the backup software is allowed to copy"
+  ],
+  "a": 2,
+  "e": "Long backups that exceed the window affect production.",
+  "m": "8.3"
+ },
+ {
+  "q": "Two components, each with 99% availability, are connected in series (both must work). The overall availability is about:",
+  "o": [
+   "99.99%",
+   "99%",
+   "99.5%",
+   "98.01%"
+  ],
+  "a": 3,
+  "e": "Series availability = 0.99 × 0.99.",
+  "m": "8.4"
+ },
+ {
+  "q": "Software-Defined Networking (SDN) separates the:",
+  "o": [
+   "Guest OS from the host operating system",
+   "Control plane from the data plane",
+   "File system from the block storage layer",
+   "Power plane from the cooling plane"
+  ],
+  "a": 1,
+  "e": "A central controller programs network devices.",
+  "m": "8.9"
+ },
+ {
+  "q": "An organisation runs its database on-premises and its web front end on a public cloud, integrated together. This is:",
+  "o": [
+   "Community cloud",
+   "Hybrid cloud",
+   "Public cloud only",
+   "Multi-cloud only"
+  ],
+  "a": 1,
+  "e": "Hybrid integrates private/on-prem with public cloud.",
+  "m": "8.6"
+ },
+ {
+  "q": "Degaussing is NOT an effective sanitisation method for:",
+  "o": [
+   "Magnetic hard disks",
+   "Floppy disks",
+   "Solid-state drives (SSDs)",
+   "Magnetic tapes"
+  ],
+  "a": 2,
+  "e": "SSDs store data in flash cells, not magnetic domains.",
+  "m": "8.3"
+ },
+ {
+  "q": "The term AIOps refers to:",
+  "o": [
+   "A type of hypervisor designed for AI workloads",
+   "Operating AI-powered robots on factory floors",
+   "A RAID level optimised for storing AI training data",
+   "Applying AI/ML to IT operations data"
+  ],
+  "a": 3,
+  "e": "AIOps correlates events and automates responses.",
+  "m": "8.9"
+ },
+ {
+  "q": "'Resource pooling' means:",
+  "o": [
+   "Only storage is shared; compute is always dedicated",
+   "Each customer gets fully dedicated physical hardware",
+   "Users pool money together to buy shared servers",
+   "One provider pool serves many tenants"
+  ],
+  "a": 3,
+  "e": "Customers generally do not control exact physical location.",
+  "m": "8.6"
+ },
+ {
+  "q": "Which is an example of PaaS?",
+  "o": [
+   "Google App Engine",
+   "Amazon EC2",
+   "Dropbox",
+   "Microsoft 365"
+  ],
+  "a": 0,
+  "e": "Developers deploy code; Google runs the platform.",
+  "m": "8.6"
+ },
+ {
+  "q": "Direct-Attached Storage (DAS) is storage that is:",
+  "o": [
+   "Shared over a LAN as file shares using NFS or SMB",
+   "Connected directly to one server, no storage network",
+   "Hosted only in a public cloud and reached over the internet",
+   "Accessed through a dedicated Fibre Channel switched fabric"
+  ],
+  "a": 1,
+  "e": "DAS uses SATA/SAS/USB to one host.",
+  "m": "8.2"
+ },
+ {
+  "q": "LUN masking is configured on the storage array to:",
+  "o": [
+   "Hide the storage array from all administrators",
+   "Mirror two LUNs automatically for redundancy",
+   "Control which hosts can see a particular LUN",
+   "Convert block storage into file-level storage"
+  ],
+  "a": 2,
+  "e": "Masking complements switch zoning at the array level.",
+  "m": "8.2"
+ },
+ {
+  "q": "Which organisation is known for the Tier I–IV data-centre classification system?",
+  "o": [
+   "Uptime Institute",
+   "W3C",
+   "IEEE",
+   "ITU-T"
+  ],
+  "a": 0,
+  "e": "The Tier Standard is published and certified by the Uptime Institute.",
+  "m": "8.1"
+ },
+ {
+  "q": "A risk of thin provisioning is:",
+  "o": [
+   "VMs on thin-provisioned disks cannot boot at all",
+   "It always uses twice the disk space of thick disks",
+   "It requires all disks to be configured as RAID 0",
+   "The pool can run out if over-subscribed"
+  ],
+  "a": 3,
+  "e": "Capacity monitoring is essential.",
+  "m": "8.5"
+ },
+ {
+  "q": "Network-Attached Storage (NAS) provides access at the:",
+  "o": [
+   "Block level over Fibre Channel",
+   "Object level only via satellite",
+   "File level over a LAN",
+   "Bit level over USB"
+  ],
+  "a": 2,
+  "e": "NAS shares folders using NFS/SMB.",
+  "m": "8.2"
+ },
+ {
+  "q": "Which OpenStack component provides block storage?",
+  "o": [
+   "Cinder",
+   "Glance",
+   "Swift",
+   "Horizon"
+  ],
+  "a": 0,
+  "e": "Glance stores VM images; Horizon is the dashboard.",
+  "m": "8.8"
+ },
+ {
+  "q": "Storage latency refers to:",
+  "o": [
+   "The data transferred per second",
+   "Time to complete a single I/O",
+   "The number of disks in an array",
+   "The size of the nightly backup window"
+  ],
+  "a": 1,
+  "e": "Latency is measured in milliseconds or microseconds.",
+  "m": "8.3"
+ },
+ {
+  "q": "The 'noisy neighbour' problem in cloud refers to:",
+  "o": [
+   "Spam emails sent from neighbouring IP addresses",
+   "Another tenant hogging shared resources",
+   "Loud cooling fans in a neighbouring data hall",
+   "A misconfigured firewall on an adjacent network"
+  ],
+  "a": 1,
+  "e": "It arises from multi-tenancy.",
+  "m": "8.6"
+ },
+ {
+  "q": "In OpenStack, the object storage service is called:",
+  "o": [
+   "Nova",
+   "Swift",
+   "Horizon",
+   "Cinder"
+  ],
+  "a": 1,
+  "e": "Cinder is block storage.",
+  "m": "8.8"
+ },
+ {
+  "q": "OpenStack is best described as:",
+  "o": [
+   "A proprietary Microsoft cloud for Windows workloads",
+   "An open-source platform for building IaaS clouds",
+   "A hardware RAID controller for storage arrays",
+   "A programming language used to write cloud apps"
+  ],
+  "a": 1,
+  "e": "It manages pools of compute, storage and network.",
+  "m": "8.8"
+ },
+ {
+  "q": "Which Linux kernel features provide container isolation and resource control?",
+  "o": [
+   "Namespaces and cgroups",
+   "BIOS and UEFI",
+   "RAID and LVM",
+   "VLAN and VXLAN"
+  ],
+  "a": 0,
+  "e": "Namespaces isolate; cgroups limit resources.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which storage technology is the LEAST scalable for sharing across many servers?",
+  "o": [
+   "DAS",
+   "NAS",
+   "Object storage",
+   "SAN"
+  ],
+  "a": 0,
+  "e": "DAS is tied to one host.",
+  "m": "8.2"
+ },
+ {
+  "q": "A 'legal hold' on data means:",
+  "o": [
+   "Data is encrypted with a special legal key held by the court",
+   "Data is deleted immediately once the case is filed in court",
+   "Data is moved to a public website for transparency purposes",
+   "Deletion is suspended for litigation or investigation"
+  ],
+  "a": 3,
+  "e": "Legal hold overrides retention-based deletion.",
+  "m": "8.3"
+ },
+ {
+  "q": "Six 4 TB disks are configured in RAID 6. What is the usable capacity?",
+  "o": [
+   "16 TB",
+   "12 TB",
+   "20 TB",
+   "24 TB"
+  ],
+  "a": 0,
+  "e": "RAID 6 usable = (n−2) × size = 4 × 4 TB.",
+  "m": "8.2"
+ },
+ {
+  "q": "Data deduplication in backup systems:",
+  "o": [
+   "Makes two copies of every block for redundancy",
+   "Deletes all older backups once a new full is taken",
+   "Encrypts duplicate files using a separate key",
+   "Stores identical blocks only once"
+  ],
+  "a": 3,
+  "e": "Dedup ratios can be very high for repetitive data like VM images.",
+  "m": "8.3"
+ }
+]

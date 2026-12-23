@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Confidential computing using Trusted Execution Environments protects data:",
+  "o": [
+   "Only in transit across networks",
+   "Only at rest on storage disks",
+   "Only in offline paper backups",
+   "In use, while being processed"
+  ],
+  "a": 3,
+  "e": "Encryption at rest and in transit is common; TEEs close the 'in use' gap.",
+  "m": "13.6"
+ },
+ {
+  "q": "In public cloud, an 'availability zone' is:",
+  "o": [
+   "A country-wide legal zone for data residency",
+   "A single server rack inside one data hall",
+   "Isolated data centre(s) within a cloud region",
+   "A content-delivery edge cache close to users"
+  ],
+  "a": 2,
+  "e": "Regions contain multiple AZs to avoid single points of failure.",
+  "m": "13.6"
+ },
+ {
+  "q": "What is the difference between a semiconductor fab and an ATMP/OSAT unit?",
+  "o": [
+   "ATMP/OSAT designs the chip architecture before the fab builds it",
+   "A fab makes chips on wafers; ATMP/OSAT packages and tests them",
+   "There is no difference; both terms mean wafer fabrication",
+   "A fab only tests finished chips; ATMP/OSAT makes the wafers"
+  ],
+  "a": 1,
+  "e": "Fabrication is front-end; ATMP/OSAT is back-end.",
+  "m": "13.6"
+ },
+ {
+  "q": "Micron's semiconductor ATMP facility, inaugurated in February 2026 and in commercial production, is located at:",
+  "o": [
+   "Hosur, Tamil Nadu",
+   "Sanand, Gujarat",
+   "Jagiroad, Assam",
+   "Dholera, Gujarat"
+  ],
+  "a": 1,
+  "e": "Micron's Sanand unit was approved in June 2023 and opened in February 2026.",
+  "m": "13.6"
+ },
+ {
+  "q": "Which OSAT facility in Sanand began commercial production on 31 March 2026?",
+  "o": [
+   "Tata Electronics fab",
+   "Micron Technology",
+   "Kaynes Semicon",
+   "HCL–Foxconn venture"
+  ],
+  "a": 2,
+  "e": "Kaynes, approved in September 2024, started commercial production at Sanand on 31 March 2026.",
+  "m": "13.6"
+ },
+ {
+  "q": "Tata Electronics' semiconductor fab with Taiwan's PSMC, approved in 2024, is located at:",
+  "o": [
+   "Dholera, Gujarat",
+   "Bengaluru, Karnataka",
+   "Noida, Uttar Pradesh",
+   "Sanand, Gujarat"
+  ],
+  "a": 0,
+  "e": "Dholera hosts India's first commercial fab project.",
+  "m": "13.6"
+ },
+ {
+  "q": "What was the approved investment for the Tata–PSMC Dholera fab cleared by Cabinet in February 2024?",
+  "o": [
+   "About ₹91,000 crore",
+   "About ₹1,27,500 crore",
+   "About ₹7,600 crore",
+   "About ₹22,516 crore"
+  ],
+  "a": 0,
+  "e": "The fab was approved on 29 February 2024 at about ₹91,000 crore.",
+  "m": "13.6"
+ },
+ {
+  "q": "What outlay did the Union Cabinet approve for 'Semicon 2.0' on 15 July 2026?",
+  "o": [
+   "₹1,27,500 crore",
+   "₹10,371.92 crore",
+   "₹76,000 crore",
+   "₹6,003.65 crore"
+  ],
+  "a": 0,
+  "e": "Semicon 2.0 is the second phase of the India Semiconductor Mission.",
+  "m": "13.6"
+ },
+ {
+  "q": "The original Semicon India programme approved in December 2021 had an outlay of:",
+  "o": [
+   "₹76,000 crore",
+   "₹91,000 crore",
+   "₹1,27,500 crore",
+   "₹1,64,000 crore"
+  ],
+  "a": 0,
+  "e": "Phase 1 of the mission was funded with ₹76,000 crore.",
+  "m": "13.6"
+ },
+ {
+  "q": "After two more Gujarat units were approved in May 2026, how many manufacturing projects had been approved under the India Semiconductor Mission?",
+  "o": [
+   "25",
+   "12",
+   "4",
+   "50"
+  ],
+  "a": 1,
+  "e": "The total reached 12 projects with about ₹1.64 lakh crore cumulative investment.",
+  "m": "13.6"
+ },
+ {
+  "q": "At Semicon India 2025 (September 2025), the indigenous 32-bit processor presented among the first 'Made-in-India' chips was:",
+  "o": [
+   "Shakti, from Intel's Bengaluru design centre",
+   "Tejas, from DRDO's avionics laboratory",
+   "Vikram, from ISRO's Semiconductor Laboratory",
+   "PARAM, from C-DAC's supercomputing group"
+  ],
+  "a": 2,
+  "e": "ISRO SCL's Vikram 32-bit processor was showcased with other first chips.",
+  "m": "13.6"
+ },
+ {
+  "q": "As of 2026, what is the status of the Tata–PSMC fab at Dholera?",
+  "o": [
+   "Converted into a hyperscale AI data centre",
+   "Producing 3 nm chips at full commercial volume",
+   "Cancelled and the land returned to the state",
+   "Under construction; wafer production not yet started"
+  ],
+  "a": 3,
+  "e": "Packaging units at Sanand started first; Dholera's first silicon is still awaited.",
+  "m": "13.6"
+ },
+ {
+  "q": "Which project approved along with the Tata Dholera fab in February 2024 is an OSAT located in Sanand?",
+  "o": [
+   "Kaynes Semicon OSAT",
+   "Micron Technology ATMP",
+   "Tata's Assam OSAT unit",
+   "CG Power with Renesas"
+  ],
+  "a": 3,
+  "e": "CG Power–Renesas–Stars OSAT (Sanand) and Tata's Assam OSAT were approved on 29 Feb 2024; Kaynes came in September 2024.",
+  "m": "13.6"
+ },
+ {
+  "q": "RISC-V is:",
+  "o": [
+   "A liquid-cooling method for racks",
+   "A proprietary GPU brand for AI servers",
+   "An open, royalty-free instruction set",
+   "A 3GPP release for 6G radio access"
+  ],
+  "a": 2,
+  "e": "Anyone can design RISC-V processors without paying ISA licence fees.",
+  "m": "13.6"
+ },
+ {
+  "q": "'Chiplets' in semiconductor design refer to:",
+  "o": [
+   "Single very large monolithic dies",
+   "Tiny SIM cards used in IoT devices",
+   "Small dies combined in one package",
+   "Billing units used by cloud firms"
+  ],
+  "a": 2,
+  "e": "Chiplets improve yield and let different process nodes be mixed.",
+  "m": "13.6"
+ },
+ {
+  "q": "An NPU is a processor designed mainly for:",
+  "o": [
+   "Controlling office printers and scanners",
+   "Routing packets inside network switches",
+   "Accelerating neural-network workloads",
+   "Storing files inside data warehouses"
+  ],
+  "a": 2,
+  "e": "NPUs are common in phones and laptops for on-device AI.",
+  "m": "13.6"
+ },
+ {
+  "q": "Why are GPUs preferred over CPUs for training AI models?",
+  "o": [
+   "They are cheaper because they use no memory at all",
+   "They run operating systems better than any CPU can",
+   "They run thousands of parallel operations for matrix maths",
+   "They have fewer cores, so each core is extremely fast"
+  ],
+  "a": 2,
+  "e": "CPUs handle general sequential tasks; GPUs excel at parallel computation.",
+  "m": "13.6"
+ },
+ {
+  "q": "Edge computing is preferred over a distant cloud mainly when an application needs:",
+  "o": [
+   "No network connectivity of any kind at all",
+   "Unlimited archival storage at lowest cost",
+   "Very low latency and local data processing",
+   "Only monthly batch reports for managers"
+  ],
+  "a": 2,
+  "e": "Examples: industrial control, autonomous vehicles, video analytics.",
+  "m": "13.6"
+ },
+ {
+  "q": "'N+1 redundancy' in data-centre design means:",
+  "o": [
+   "One spare component beyond the number needed",
+   "No backup, just one component per function",
+   "Exactly the number of components needed",
+   "Double the needed capacity in every system"
+  ],
+  "a": 0,
+  "e": "N is the needed capacity; +1 is a spare.",
+  "m": "13.6"
+ },
+ {
+  "q": "Kubernetes is primarily used for:",
+  "o": [
+   "Running spreadsheets in a browser",
+   "Orchestrating and scaling containers",
+   "Encrypting e-mail between companies",
+   "Designing semiconductor chip layouts"
+  ],
+  "a": 1,
+  "e": "Kubernetes is the main cloud-native orchestration platform.",
+  "m": "13.6"
+ },
+ {
+  "q": "In serverless computing, the developer:",
+  "o": [
+   "Must patch and manage the operating system of each server",
+   "Buys, racks and maintains all physical servers personally",
+   "Writes functions while the provider runs and scales servers",
+   "Cannot use any cloud provider and must stay fully on-premise"
+  ],
+  "a": 2,
+  "e": "Servers still exist, but are abstracted away from the user.",
+  "m": "13.6"
+ },
+ {
+  "q": "How do containers differ from virtual machines?",
+  "o": [
+   "Containers share the host OS kernel, so they are lighter",
+   "Containers are physical servers rather than software",
+   "Containers each carry a full guest OS, so they are heavier",
+   "Virtual machines cannot run Linux as the guest system"
+  ],
+  "a": 0,
+  "e": "VMs virtualise hardware; containers virtualise at the OS level.",
+  "m": "13.6"
+ },
+ {
+  "q": "In disaster recovery, Recovery Point Objective (RPO) means:",
+  "o": [
+   "Maximum acceptable data loss, measured in time",
+   "Total number of backup copies kept off-site",
+   "Maximum acceptable time to restore the service",
+   "Total budgeted cost of a full recovery exercise"
+  ],
+  "a": 0,
+  "e": "RTO is time to restore; RPO is how much recent data you can afford to lose.",
+  "m": "13.6"
+ },
+ {
+  "q": "Which organisation operates the Unified Payments Interface (UPI)?",
+  "o": [
+   "Institute for Development of Banking Technology",
+   "National Payments Corporation of India",
+   "Reserve Bank Information Technology Ltd",
+   "State Bank of India Payments Division"
+  ],
+  "a": 1,
+  "e": "NPCI, an RBI–IBA initiative, built and runs UPI.",
+  "m": "13.7"
+ },
+ {
+  "q": "In which year was UPI launched in India?",
+  "o": [
+   "2014",
+   "2019",
+   "2016",
+   "2012"
+  ],
+  "a": 2,
+  "e": "UPI was launched on 11 April 2016.",
+  "m": "13.7"
+ },
+ {
+  "q": "In February 2024, UPI was formally launched in France at which landmark?",
+  "o": [
+   "Eiffel Tower",
+   "Louvre Museum",
+   "Palace of Versailles",
+   "Arc de Triomphe"
+  ],
+  "a": 0,
+  "e": "Tourists could pay by UPI for Eiffel Tower tickets from February 2024.",
+  "m": "13.7"
+ },
+ {
+  "q": "In February 2024, UPI services were launched in which two countries together?",
+  "o": [
+   "UAE and Oman",
+   "Singapore and Malaysia",
+   "Sri Lanka and Mauritius",
+   "Nepal and Bhutan"
+  ],
+  "a": 2,
+  "e": "PM Modi and leaders of both countries jointly launched UPI and RuPay services on 12 February 2024.",
+  "m": "13.7"
+ },
+ {
+  "q": "The term 'India Stack' refers to:",
+  "o": [
+   "A set of open digital public infrastructure layers and APIs",
+   "A single national database storing all personal records",
+   "One government mobile app that offers all citizen services",
+   "A private company that owns both UPI and the Aadhaar system"
+  ],
+  "a": 0,
+  "e": "India Stack is an ecosystem: identity, payments and data/consent layers.",
+  "m": "13.7"
+ },
+ {
+  "q": "Account Aggregators in India are licensed and regulated by:",
+  "o": [
+   "National Payments Corporation of India",
+   "Securities and Exchange Board of India",
+   "Ministry of Electronics and IT",
+   "Reserve Bank of India"
+  ],
+  "a": 3,
+  "e": "AAs are RBI-regulated NBFC-AAs under the 2016 Master Direction.",
+  "m": "13.7"
+ },
+ {
+  "q": "What does an Account Aggregator do?",
+  "o": [
+   "Moves financial data between institutions with user consent",
+   "Runs real-time UPI payments between two people's bank accounts",
+   "Stores customers' data so that it can sell credit reports to lenders",
+   "Issues loans directly to customers based on their financial data"
+  ],
+  "a": 0,
+  "e": "AAs are consent managers; they are 'data blind' and do not store data.",
+  "m": "13.7"
+ },
+ {
+  "q": "In the Account Aggregator framework, a bank that holds a customer's data and shares it is called a:",
+  "o": [
+   "Financial Information User (FIU)",
+   "Data Protection Officer (DPO)",
+   "Financial Information Provider (FIP)",
+   "Consent Artefact Manager (CAM)"
+  ],
+  "a": 2,
+  "e": "FIPs provide data; FIUs (e.g. lenders) receive it.",
+  "m": "13.7"
+ },
+ {
+  "q": "Which statement about ONDC is correct?",
+  "o": [
+   "It is an open network protocol, not a central marketplace",
+   "It is an RBI payment system that settles all online trade payments",
+   "It is a government-run e-commerce shop that sells goods directly",
+   "It is a single app that replaces all private e-commerce platforms"
+  ],
+  "a": 0,
+  "e": "ONDC, a DPIIT-backed Section-8 company, lets any buyer app transact with any seller app.",
+  "m": "13.7"
+ },
+ {
+  "q": "How does Entity Locker differ from DigiLocker?",
+  "o": [
+   "Entity Locker is private; DigiLocker is run by RBI",
+   "Entity Locker is for individuals; DigiLocker is for organisations",
+   "Entity Locker stores money; DigiLocker stores documents",
+   "Entity Locker is for organisations; DigiLocker is for individuals"
+  ],
+  "a": 3,
+  "e": "Entity Locker was announced in Budget 2023-24 for businesses and other entities.",
+  "m": "13.7"
+ },
+ {
+  "q": "API Setu is:",
+  "o": [
+   "India's government platform for publishing and using APIs",
+   "A bridge-building scheme of the road transport ministry",
+   "A UPI payments app built for small merchants and vendors",
+   "A cyber-security agency for protecting government networks"
+  ],
+  "a": 0,
+  "e": "API Setu enables interoperable data exchange between government systems.",
+  "m": "13.7"
+ },
+ {
+  "q": "Which statement correctly distinguishes eSign from a conventional digital signature in India?",
+  "o": [
+   "eSign is an online Aadhaar-based service; both are legally valid",
+   "eSign has no legal validity, unlike a conventional digital signature",
+   "A digital signature needs no certificate or Certifying Authority",
+   "eSign needs a hardware USB token to be plugged in for every signature"
+  ],
+  "a": 0,
+  "e": "eSign uses Aadhaar e-KYC; DSC uses a certificate on a token. Both are recognised under the IT Act.",
+  "m": "13.7"
+ },
+ {
+  "q": "Certifying Authorities that issue digital signature certificates in India are licensed by:",
+  "o": [
+   "National Payments Corporation of India (NPCI)",
+   "Telecom Regulatory Authority of India (TRAI)",
+   "Controller of Certifying Authorities (CCA)",
+   "Unique Identification Authority of India (UIDAI)"
+  ],
+  "a": 2,
+  "e": "CCA under MeitY runs India's PKI root.",
+  "m": "13.7"
+ },
+ {
+  "q": "Since December 2019, NEFT in India has been available:",
+  "o": [
+   "Only through bank branches",
+   "Only for amounts above ₹2 lakh",
+   "Only on bank working days",
+   "24×7, all days"
+  ],
+  "a": 3,
+  "e": "RBI made NEFT round-the-clock from 16 December 2019.",
+  "m": "13.7"
+ },
+ {
+  "q": "Which payment system is mainly meant for large-value real-time transfers?",
+  "o": [
+   "UPI Lite",
+   "AePS",
+   "RTGS",
+   "NEFT"
+  ],
+  "a": 2,
+  "e": "RTGS settles high-value transactions individually in real time.",
+  "m": "13.7"
+ },
+ {
+  "q": "UPI Lite is designed for:",
+  "o": [
+   "Large business payments above ₹10 lakh each",
+   "Cross-border remittances to foreign accounts",
+   "Small-value payments without a UPI PIN each time",
+   "Paying income tax and GST to the government"
+  ],
+  "a": 2,
+  "e": "UPI Lite is an on-device wallet for small payments.",
+  "m": "13.7"
+ },
+ {
+  "q": "The Financial Fraud Risk Indicator introduced by DoT in May 2025 classifies mobile numbers as:",
+  "o": [
+   "Green, Amber or Red tariff",
+   "Medium, High or Very High risk",
+   "Prepaid, Postpaid or Corporate",
+   "Urban, Semi-urban or Rural"
+  ],
+  "a": 1,
+  "e": "FRI helps banks and UPI apps act on risky numbers flagged via Sanchar Saathi data.",
+  "m": "13.7"
+ },
+ {
+  "q": "A 'mule account' in payment fraud is:",
+  "o": [
+   "A business account used only for paying staff salaries",
+   "An account reserved for farmers buying livestock",
+   "A dormant account closed by the bank for lack of KYC",
+   "A bank account used to receive and move stolen money"
+  ],
+  "a": 3,
+  "e": "Fraudsters rent or open mule accounts to launder proceeds.",
+  "m": "13.7"
+ },
+ {
+  "q": "In a SIM-swap fraud, the attacker:",
+  "o": [
+   "Swaps physical phones with the victim at a shop",
+   "Replaces the victim's Wi-Fi router remotely",
+   "Gets a duplicate SIM to receive the victim's OTPs",
+   "Sends spam SMS from a genuine bank's number"
+  ],
+  "a": 2,
+  "e": "Phishing-resistant authentication reduces reliance on SMS OTPs.",
+  "m": "13.7"
+ },
+ {
+  "q": "During India's G20 presidency in 2023, which DPI resource did India create for the world?",
+  "o": [
+   "International UPI Settlement and Clearing Bank",
+   "World Spectrum Auction Exchange Platform",
+   "Global Semiconductor Supply Chain Registry",
+   "Global Digital Public Infrastructure Repository"
+  ],
+  "a": 3,
+  "e": "The Global DPI Repository collects DPI experiences of G20 and other countries.",
+  "m": "13.7"
+ },
+ {
+  "q": "'Meri Pehchaan' is India's:",
+  "o": [
+   "National single sign-on for government portals",
+   "National digital currency issued by the RBI",
+   "National mobile app for booking railway tickets",
+   "National biometric attendance system for staff"
+  ],
+  "a": 0,
+  "e": "Meri Pehchaan lets citizens use one login across many services.",
+  "m": "13.7"
+ },
+ {
+  "q": "Which statement best distinguishes Aadhaar authentication from Aadhaar e-KYC?",
+  "o": [
+   "Authentication returns yes/no; e-KYC also shares demographic data and photo",
+   "Both of them share the person's bank balance with the requesting agency",
+   "e-KYC needs no consent at all, while authentication needs written consent",
+   "Authentication shares full KYC data and photo; e-KYC only gives a yes/no reply"
+  ],
+  "a": 0,
+  "e": "Authentication verifies identity; e-KYC additionally provides KYC details with consent.",
+  "m": "13.7"
+ },
+ {
+  "q": "The ITU, which marked its 160th anniversary in 2025, was founded in:",
+  "o": [
+   "1865",
+   "1919",
+   "1876",
+   "1945"
+  ],
+  "a": 0,
+  "e": "ITU was founded in Paris on 17 May 1865; it is now a UN specialised agency in Geneva.",
+  "m": "13.8"
+ },
+ {
+  "q": "Which ITU sector manages the global radio-frequency spectrum and satellite orbits?",
+  "o": [
+   "ITU-D",
+   "ITU-R",
+   "ITU-S",
+   "ITU-T"
+  ],
+  "a": 1,
+  "e": "ITU-R = Radiocommunication, ITU-T = standardisation, ITU-D = development.",
+  "m": "13.8"
+ },
+ {
+  "q": "The main focus of the ITU-D sector is:",
+  "o": [
+   "Managing internet domain names and IP addresses",
+   "Telecom development and bridging the digital divide",
+   "Allocating satellite orbit slots to member countries",
+   "Writing radio interface specifications for 5G and 6G"
+  ],
+  "a": 1,
+  "e": "ITU-D supports connectivity and capacity building in developing countries.",
+  "m": "13.8"
+ },
+ {
+  "q": "The ITU World Telecommunication Standardization Assembly (WTSA-24), held in October 2024, took place in:",
+  "o": [
+   "Dubai",
+   "New Delhi",
+   "Bucharest",
+   "Geneva"
+  ],
+  "a": 1,
+  "e": "WTSA-24 was the first WTSA hosted in India and the Asia-Pacific region.",
+  "m": "13.8"
+ },
+ {
+  "q": "Where was the ITU Plenipotentiary Conference (PP-26) held in November 2026?",
+  "o": [
+   "New Delhi, India",
+   "Bucharest, Romania",
+   "Doha, Qatar",
+   "Geneva, Switzerland"
+  ],
+  "a": 2,
+  "e": "PP-26 ran from 9 to 27 November 2026 in Doha.",
+  "m": "13.8"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Software licence compliance means:",
+  "o": [
+   "Using software strictly within the licence terms and quantity owned",
+   "Buying the cheapest licence available for each software title",
+   "Disabling all software updates to avoid licence changes",
+   "Using only open-source software on all government computers"
+  ],
+  "a": 0,
+  "e": "Compliance = usage matches licence terms and entitlements.",
+  "m": "5.1"
+ },
+ {
+  "q": "A standard manufacturer warranty is normally:",
+  "o": [
+   "Provided by the end user",
+   "Available only after 3 years",
+   "Included in the purchase price",
+   "Charged as a separate yearly fee"
+  ],
+  "a": 2,
+  "e": "The basic warranty comes bundled with the product price.",
+  "m": "5.4"
+ },
+ {
+  "q": "A CMDB is:",
+  "o": [
+   "A BIOS beep code that indicates a memory failure",
+   "A copyleft licence used by database software",
+   "A type of CMOS battery used on server motherboards",
+   "A Configuration Management Database of IT assets and relationships"
+  ],
+  "a": 3,
+  "e": "CMDB records configuration items and relationships.",
+  "m": "5.4"
+ },
+ {
+  "q": "The primary function of a TPM is to:",
+  "o": [
+   "Provide extra RAM to the operating system when memory is low",
+   "Store the BIOS boot order and the system date and time",
+   "Increase the CPU clock speed when heavy workloads are detected",
+   "Securely generate and store keys and record platform measurements"
+  ],
+  "a": 3,
+  "e": "TPM is a hardware security chip for keys and integrity measurements.",
+  "m": "5.5"
+ },
+ {
+  "q": "The term of copyright in a literary work (including software) by an individual author in India is:",
+  "o": [
+   "10 years, renewable for further terms",
+   "20 years from the date of creation",
+   "Lifetime of the author plus 60 years",
+   "50 years from the date of publication only"
+  ],
+  "a": 2,
+  "e": "For literary works, copyright lasts for the author's life plus 60 years.",
+  "m": "5.1"
+ },
+ {
+  "q": "MTTR stands for:",
+  "o": [
+   "Minimum Time To Respond",
+   "Mean Time To Repair",
+   "Mean Time To Restart BIOS",
+   "Maximum Transfer Time Rate"
+  ],
+  "a": 1,
+  "e": "MTTR measures average repair/restore time.",
+  "m": "5.4"
+ },
+ {
+  "q": "Pay-as-you-go cloud pricing means:",
+  "o": [
+   "Paying only for the hardware warranty of servers",
+   "Paying only for the resources actually consumed",
+   "Paying nothing ever, since cloud use is free",
+   "Paying a fixed lifetime fee at the start of use"
+  ],
+  "a": 1,
+  "e": "Consumption-based billing charges for actual usage.",
+  "m": "5.3"
+ },
+ {
+  "q": "An AMC contract specifies \"quarterly preventive maintenance visits\". How many preventive visits occur in a year?",
+  "o": [
+   "12",
+   "1",
+   "4",
+   "2"
+  ],
+  "a": 2,
+  "e": "Quarterly = every three months = 4 visits.",
+  "m": "5.4"
+ },
+ {
+  "q": "An SLA promises 99% annual uptime. Maximum allowed downtime per year is about:",
+  "o": [
+   "3.65 days",
+   "8.76 hours",
+   "36.5 days",
+   "52.6 minutes"
+  ],
+  "a": 0,
+  "e": "1% of 365 days = 3.65 days (87.6 hours).",
+  "m": "5.4"
+ },
+ {
+  "q": "SLA stands for:",
+  "o": [
+   "Secure Login Access",
+   "Software Lifecycle Audit",
+   "Service Level Agreement",
+   "System Licence Authority"
+  ],
+  "a": 2,
+  "e": "SLA = Service Level Agreement.",
+  "m": "5.4"
+ },
+ {
+  "q": "BIOS stands for:",
+  "o": [
+   "Basic Input/Output System",
+   "Boot Initial Operating Setup",
+   "Binary Integrated Operating System",
+   "Basic Integrated Output Software"
+  ],
+  "a": 0,
+  "e": "BIOS = Basic Input/Output System.",
+  "m": "5.5"
+ },
+ {
+  "q": "A service desk SLA states \"Priority 1 incident: response 15 minutes, resolution 4 hours\". A ticket was acknowledged in 10 minutes and fixed in 5 hours. Result:",
+  "o": [
+   "Response target breached, resolution target met",
+   "Response target met, resolution target breached",
+   "Both response and resolution targets breached",
+   "Both response and resolution targets met"
+  ],
+  "a": 1,
+  "e": "10 min is within 15 min; 5 h exceeds 4 h.",
+  "m": "5.4"
+ },
+ {
+  "q": "A registered trademark in India is valid for:",
+  "o": [
+   "5 years, renewable only once",
+   "Life of the owner plus 60 years",
+   "10 years, renewable indefinitely",
+   "20 years, and it is non-renewable"
+  ],
+  "a": 2,
+  "e": "Trademark registration lasts 10 years and can be renewed repeatedly.",
+  "m": "5.1"
+ },
+ {
+  "q": "When is an EULA normally presented to the user?",
+  "o": [
+   "Only after the software has been fully uninstalled",
+   "Only during a formal software licence audit",
+   "During installation or first use of the software",
+   "Only when the hardware warranty has expired"
+  ],
+  "a": 2,
+  "e": "EULAs are shown at installation/first launch and must be accepted to proceed.",
+  "m": "5.1"
+ },
+ {
+  "q": "The normal term of a patent in India is:",
+  "o": [
+   "10 years, renewable",
+   "5 years",
+   "60 years after the inventor's death",
+   "20 years from the date of filing"
+  ],
+  "a": 3,
+  "e": "Patents last 20 years from filing date.",
+  "m": "5.1"
+ },
+ {
+  "q": "Under Apache 2.0, if a licensee files a patent lawsuit claiming the software infringes its patent:",
+  "o": [
+   "Nothing happens, as Apache 2.0 has no patent-related terms at all",
+   "The licensee gains the copyright of the whole project",
+   "The patent licence granted to that licensee terminates",
+   "The software is automatically relicensed under GPL"
+  ],
+  "a": 2,
+  "e": "Apache 2.0 has a patent termination (retaliation) clause.",
+  "m": "5.2"
+ },
+ {
+  "q": "In UEFI systems, bootloaders are stored as .efi files in the:",
+  "o": [
+   "EFI System Partition (ESP)",
+   "CMOS memory on the board",
+   "MBR boot code area",
+   "Recovery partition only"
+  ],
+  "a": 0,
+  "e": "The ESP holds UEFI applications like bootmgfw.efi or grubx64.efi.",
+  "m": "5.5"
+ },
+ {
+  "q": "The battery commonly used on a PC motherboard to keep CMOS settings is:",
+  "o": [
+   "AA alkaline battery",
+   "CR2032 coin cell",
+   "9V battery",
+   "Lithium-ion laptop battery pack"
+  ],
+  "a": 1,
+  "e": "The CR2032 3V coin cell is standard.",
+  "m": "5.5"
+ },
+ {
+  "q": "A SaaS contract states \"500 GB storage per tenant and 10,000 API calls/day\". These are:",
+  "o": [
+   "Copyleft conditions",
+   "Usage limits",
+   "Warranty exclusions",
+   "Boot parameters"
+  ],
+  "a": 1,
+  "e": "Such caps define permitted usage scope.",
+  "m": "5.3"
+ },
+ {
+  "q": "POST stands for:",
+  "o": [
+   "Primary Operating System Test",
+   "Power-On Self-Test",
+   "Power Output Supply Test",
+   "Post-Operating Startup Task"
+  ],
+  "a": 1,
+  "e": "POST is the hardware self-check at power-on.",
+  "m": "5.5"
+ },
+ {
+  "q": "A government office has 100 PCs whose warranty expired last month. To ensure parts and repair are covered, the best option is:",
+  "o": [
+   "Extending the BIOS",
+   "A new EULA",
+   "Non-comprehensive AMC",
+   "Comprehensive AMC"
+  ],
+  "a": 3,
+  "e": "CAMC covers both repair work and parts.",
+  "m": "5.4"
+ },
+ {
+  "q": "Printer toner and ink cartridges are usually treated in warranty terms as:",
+  "o": [
+   "Part of the AMC only for laptops",
+   "Covered under the motherboard warranty",
+   "Consumables, excluded from warranty",
+   "Covered for life"
+  ],
+  "a": 2,
+  "e": "Consumables wear out with use and are excluded.",
+  "m": "5.4"
+ },
+ {
+  "q": "An auto-renewal clause in a SaaS contract means:",
+  "o": [
+   "The subscription renews at term end unless cancelled in time",
+   "The vendor must refund all unused months on request",
+   "The software updates itself automatically every night",
+   "The customer's data is deleted automatically at term end"
+  ],
+  "a": 0,
+  "e": "Auto-renewal continues the contract unless notice is given.",
+  "m": "5.3"
+ },
+ {
+  "q": "Who generally provides technical support for proprietary software?",
+  "o": [
+   "The open-source community volunteers only",
+   "No one, as support is forbidden by law",
+   "The end user's state government department",
+   "The vendor or its authorised partners"
+  ],
+  "a": 3,
+  "e": "Proprietary software support comes from the vendor/partners under contract.",
+  "m": "5.1"
+ },
+ {
+  "q": "SBOM stands for:",
+  "o": [
+   "Secure Binary Object Module",
+   "Software Backup Of Media",
+   "Software Bill of Materials",
+   "System Boot Order Manager"
+  ],
+  "a": 2,
+  "e": "SBOM = Software Bill of Materials.",
+  "m": "5.2"
+ },
+ {
+  "q": "A user reverse engineers a commercial program in violation of its EULA. This is primarily a breach of:",
+  "o": [
+   "Contract (licence terms)",
+   "Trademark law only",
+   "Public domain rules and customs",
+   "Patent law only"
+  ],
+  "a": 0,
+  "e": "Breaking EULA terms is a breach of the licence contract.",
+  "m": "5.1"
+ },
+ {
+  "q": "If a user violates the terms of an EULA, the usual consequence stated in the EULA is:",
+  "o": [
+   "The user becomes the copyright owner",
+   "The vendor must refund double the price",
+   "The licence may be terminated",
+   "The software becomes public domain"
+  ],
+  "a": 2,
+  "e": "Most EULAs include a termination clause for breach of terms.",
+  "m": "5.1"
+ },
+ {
+  "q": "Repairing a printer after it stops working is an example of:",
+  "o": [
+   "Predictive warranty service",
+   "Asset tagging and inventory",
+   "Corrective (breakdown) maintenance",
+   "Preventive (scheduled) maintenance"
+  ],
+  "a": 2,
+  "e": "Corrective maintenance fixes faults after they occur.",
+  "m": "5.4"
+ },
+ {
+  "q": "An asset register should record warranty and AMC expiry dates mainly so that:",
+  "o": [
+   "Renewals or AMCs can be arranged before coverage lapses",
+   "Software installed on the asset becomes open source",
+   "The BIOS can boot faster by checking the expiry date",
+   "Toner and ink cartridges in the printers last longer"
+  ],
+  "a": 0,
+  "e": "Tracking expiry prevents uncovered breakdowns.",
+  "m": "5.4"
+ },
+ {
+  "q": "Which FSF freedom requires access to the source code as a precondition?",
+  "o": [
+   "Freedom 2 - redistribute copies to others",
+   "None of the four freedoms require source code",
+   "Freedom 0 - run the program for any purpose",
+   "Freedom 1 - study and change the program"
+  ],
+  "a": 3,
+  "e": "Studying and changing (Freedom 1) needs source code.",
+  "m": "5.2"
+ },
+ {
+  "q": "A \"true-up\" in an enterprise agreement refers to:",
+  "o": [
+   "Fixing the system clock on all servers against a time source",
+   "Returning unused licences to the vendor for a monthly refund",
+   "Upgrading the hardware of all desktops to the latest model",
+   "Annual reconciliation where extra licences deployed are paid for"
+  ],
+  "a": 3,
+  "e": "True-up reconciles actual deployments with the licences purchased.",
+  "m": "5.3"
+ },
+ {
+  "q": "UEFI natively uses which partitioning scheme?",
+  "o": [
+   "FAT12 partition map",
+   "GPT (GUID Partition Table)",
+   "CHS (Cylinder-Head-Sector)",
+   "MBR (Master Boot Record) only"
+  ],
+  "a": 1,
+  "e": "GPT is part of the UEFI specification.",
+  "m": "5.5"
+ },
+ {
+  "q": "Third-party AMC vendors are often chosen over the OEM because they:",
+  "o": [
+   "May be cheaper and service multiple brands under one contract",
+   "Always provide original parts directly from every manufacturer",
+   "Own the copyright and patents of the hardware they service",
+   "Can legally extend the manufacturer's own warranty period"
+  ],
+  "a": 0,
+  "e": "Multi-brand service and lower cost are typical reasons.",
+  "m": "5.4"
+ },
+ {
+  "q": "SPDX has been standardised internationally as:",
+  "o": [
+   "ISO/IEC 19770-1:2017",
+   "ISO 9001:2015",
+   "ISO/IEC 27001:2022",
+   "ISO/IEC 5962:2021"
+  ],
+  "a": 3,
+  "e": "SPDX 2.2.1 became ISO/IEC 5962:2021.",
+  "m": "5.2"
+ },
+ {
+  "q": "An organisation installs a single-user licence of software on a terminal server where 30 users access it remotely. This most likely:",
+  "o": [
+   "Is always allowed because only one copy is installed on the server",
+   "Violates the licence unless it permits multi-user/remote access",
+   "Automatically converts the single-user licence into a site licence",
+   "Is covered under the hardware warranty of the terminal server"
+  ],
+  "a": 1,
+  "e": "Multi-user access normally requires appropriate licences per user/device.",
+  "m": "5.3"
+ },
+ {
+  "q": "Apache 2.0 Section 5 states that contributions submitted to the licensor are, by default:",
+  "o": [
+   "Placed in the public domain with no licence at all",
+   "Licensed under the GNU GPL version 3 by default",
+   "Proprietary to the contributor unless sold to the ASF",
+   "Under the Apache License terms, without additional terms"
+  ],
+  "a": 3,
+  "e": "Unless stated otherwise, contributions are submitted under Apache 2.0 terms.",
+  "m": "5.2"
+ },
+ {
+  "q": "The correct general sequence of the boot process is:",
+  "o": [
+   "Firmware/POST, OS kernel, bootloader, power on, boot device selection",
+   "Bootloader, power on, firmware/POST, boot device selection, OS kernel",
+   "Power on, firmware/POST, boot device selection, bootloader, OS kernel",
+   "OS kernel, firmware/POST, power on, boot device selection, bootloader"
+  ],
+  "a": 2,
+  "e": "Firmware runs first, then hands off to the bootloader, which loads the OS.",
+  "m": "5.5"
+ },
+ {
+  "q": "To improve availability, an organisation should aim to:",
+  "o": [
+   "Decrease both MTBF and MTTR",
+   "Decrease MTBF and increase MTTR",
+   "Increase both MTBF and MTTR",
+   "Increase MTBF and decrease MTTR"
+  ],
+  "a": 3,
+  "e": "Fewer failures and faster repairs raise availability.",
+  "m": "5.4"
+ },
+ {
+  "q": "An SLA promises 99.9% uptime per year. The maximum allowed downtime per year is approximately:",
+  "o": [
+   "5.26 minutes",
+   "52.6 minutes",
+   "3.65 days",
+   "8.76 hours"
+  ],
+  "a": 3,
+  "e": "0.1% of 8,760 hours = 8.76 hours.",
+  "m": "5.4"
+ },
+ {
+  "q": "A system has MTBF = 990 hours and MTTR = 10 hours. Its availability is:",
+  "o": [
+   "99%",
+   "90%",
+   "98%",
+   "99.9%"
+  ],
+  "a": 0,
+  "e": "Availability = 990/(990+10) = 0.99.",
+  "m": "5.4"
+ },
+ {
+  "q": "Database servers are commonly licensed:",
+  "o": [
+   "Per monitor connected",
+   "Per core or per processor",
+   "Per keyboard attached",
+   "Per printer installed"
+  ],
+  "a": 1,
+  "e": "Server software is often priced by CPU cores/sockets.",
+  "m": "5.3"
+ },
+ {
+  "q": "A concurrent (floating) licence limits:",
+  "o": [
+   "The number of users using the software at the same time",
+   "The number of years for which the software can be used",
+   "The total number of employees working in the organisation",
+   "The number of computers on which it may be installed"
+  ],
+  "a": 0,
+  "e": "Concurrent licences cap simultaneous use.",
+  "m": "5.3"
+ },
+ {
+  "q": "Which Indian law governs copyright, including software?",
+  "o": [
+   "Patents Act, 1970",
+   "Trade Marks Act, 1999",
+   "Information Technology Act, 2000",
+   "Copyright Act, 1957"
+  ],
+  "a": 3,
+  "e": "Copyright including computer programs is under the Copyright Act, 1957.",
+  "m": "5.1"
+ },
+ {
+  "q": "Software for which the author requests a voluntary payment but allows free use is called:",
+  "o": [
+   "Donationware",
+   "Crippleware",
+   "Trialware",
+   "OEM software"
+  ],
+  "a": 0,
+  "e": "Donationware is free with optional donations.",
+  "m": "5.1"
+ },
+ {
+  "q": "A licence considered accepted when the buyer tears open the plastic wrapping of a software box is called:",
+  "o": [
+   "Browsewrap licence",
+   "Clickwrap licence",
+   "Copyleft licence",
+   "Shrinkwrap licence"
+  ],
+  "a": 3,
+  "e": "Shrinkwrap terms are accepted by opening the packaged product.",
+  "m": "5.1"
+ },
+ {
+  "q": "A company keeps its search algorithm confidential and never publishes it. This protection is called:",
+  "o": [
+   "Public domain",
+   "Trade secret",
+   "Copyleft",
+   "Patent"
+  ],
+  "a": 1,
+  "e": "Confidential business information protected by secrecy is a trade secret.",
+  "m": "5.1"
+ },
+ {
+  "q": "In UEFI Secure Boot, the database containing revoked/forbidden signatures is called:",
+  "o": [
+   "KEK",
+   "PK",
+   "db",
+   "dbx"
+  ],
+  "a": 3,
+  "e": "dbx = forbidden signatures database; db = allowed.",
+  "m": "5.5"
+ },
+ {
+  "q": "The FSF's \"Freedom 0\" is the freedom to:",
+  "o": [
+   "Redistribute copies to neighbours",
+   "Study the source code in detail",
+   "Run the program for any purpose",
+   "Distribute modified versions to others"
+  ],
+  "a": 2,
+  "e": "Freedom 0 = run the program as you wish, for any purpose.",
+  "m": "5.2"
+ },
+ {
+  "q": "Microsoft 365 and Adobe Creative Cloud are examples of which licensing model?",
+  "o": [
+   "Perpetual licensing",
+   "Subscription licensing",
+   "Public domain release",
+   "Shareware distribution"
+  ],
+  "a": 1,
+  "e": "Both are sold as recurring subscriptions.",
+  "m": "5.1"
+ },
+ {
+  "q": "\"Licence compatibility\" refers to:",
+  "o": [
+   "Whether the software runs on both Windows and Linux systems",
+   "Whether two vendors accept the same payment method for licences",
+   "Whether code under different licences can be combined and distributed",
+   "Whether the hardware meets the software's minimum requirements"
+  ],
+  "a": 2,
+  "e": "Compatibility concerns legal combination of differently licensed code.",
+  "m": "5.2"
+ }
+]

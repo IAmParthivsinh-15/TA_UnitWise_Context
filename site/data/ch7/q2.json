@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which method is the most reliable way to establish causation?",
+  "o": [
+   "Calculating the mode",
+   "Drawing a pie chart",
+   "Observing a very high correlation in a large dataset",
+   "Randomised controlled experiment"
+  ],
+  "a": 3,
+  "e": "Randomisation controls confounders, allowing causal conclusions.",
+  "m": "7.3"
+ },
+ {
+  "q": "A fact table that records only the occurrence of events (e.g. student attendance) without numeric measures is a",
+  "o": [
+   "Staging table",
+   "Dimension table",
+   "Aggregate table",
+   "Factless fact table"
+  ],
+  "a": 3,
+  "e": "Factless facts capture events or coverage.",
+  "m": "7.5"
+ },
+ {
+  "q": "Which schema is the simplest and easiest for business users to understand?",
+  "o": [
+   "Star schema",
+   "Normalised 3NF schema",
+   "Snowflake schema",
+   "Fact constellation"
+  ],
+  "a": 0,
+  "e": "Star schema has a single level of dimensions around a fact.",
+  "m": "7.5"
+ },
+ {
+  "q": "In a data cube, numeric values such as sales amount are called",
+  "o": [
+   "Hierarchies",
+   "Attributes of time",
+   "Dimensions",
+   "Measures"
+  ],
+  "a": 3,
+  "e": "Measures are the numeric facts aggregated in the cube.",
+  "m": "7.4"
+ },
+ {
+  "q": "A schema with multiple fact tables sharing common dimension tables is called",
+  "o": [
+   "Fact constellation (galaxy) schema",
+   "Snowflake schema",
+   "Relational 3NF schema",
+   "Star schema"
+  ],
+  "a": 0,
+  "e": "Fact constellation has several facts sharing dimensions.",
+  "m": "7.5"
+ },
+ {
+  "q": "The cuboid holding the highest level of summarisation (grand total) is the",
+  "o": [
+   "Fact cuboid",
+   "Apex cuboid",
+   "Base cuboid",
+   "Dimension cuboid"
+  ],
+  "a": 1,
+  "e": "The apex (0-D) cuboid aggregates over all dimensions.",
+  "m": "7.4"
+ },
+ {
+  "q": "In the EMC (Dell) Data Analytics Lifecycle, which phase comes immediately after Discovery?",
+  "o": [
+   "Communicate Results",
+   "Data Preparation",
+   "Model Building",
+   "Operationalize"
+  ],
+  "a": 1,
+  "e": "The EMC phases are Discovery, Data Preparation, Model Planning, Model Building, Communicate Results, Operationalize.",
+  "m": "7.2"
+ },
+ {
+  "q": "Grouping villages with similar development indicators without predefined labels is",
+  "o": [
+   "Clustering",
+   "Classification",
+   "Slice",
+   "Regression"
+  ],
+  "a": 0,
+  "e": "Clustering forms groups from unlabelled data.",
+  "m": "7.6"
+ },
+ {
+  "q": "Ralph Kimball's approach to data warehousing is known as",
+  "o": [
+   "Network database approach",
+   "Bottom-up, using dimensional data marts",
+   "Schema-on-read lake approach",
+   "Top-down, normalised enterprise warehouse built first"
+  ],
+  "a": 1,
+  "e": "Kimball builds dimensional marts that form the warehouse via a bus architecture.",
+  "m": "7.4"
+ },
+ {
+  "q": "Data mining is one step of the larger process called",
+  "o": [
+   "Online Transaction Processing (OLTP)",
+   "Software Development Life Cycle (SDLC)",
+   "Data Definition Language",
+   "Knowledge Discovery in Databases (KDD)"
+  ],
+  "a": 3,
+  "e": "KDD includes selection, preprocessing, transformation, mining and interpretation.",
+  "m": "7.6"
+ },
+ {
+  "q": "A system-generated integer key used in a dimension table instead of the business key is a",
+  "o": [
+   "Composite measure",
+   "Candidate key",
+   "Surrogate key",
+   "Natural key"
+  ],
+  "a": 2,
+  "e": "Surrogate keys are independent of source business keys.",
+  "m": "7.5"
+ },
+ {
+  "q": "An employee moves from Surat to Vadodara. Only \"Vadodara\" is stored afterwards with no record of Surat. Which SCD type was used?",
+  "o": [
+   "Type 1",
+   "Type 6",
+   "Type 3",
+   "Type 2"
+  ],
+  "a": 0,
+  "e": "Overwriting without history is Type 1.",
+  "m": "7.5"
+ },
+ {
+  "q": "Collecting data through a public REST API of a government portal belongs to which lifecycle phase?",
+  "o": [
+   "Deployment",
+   "Data acquisition",
+   "Communication",
+   "Evaluation"
+  ],
+  "a": 1,
+  "e": "Obtaining data from sources such as APIs is data acquisition.",
+  "m": "7.2"
+ },
+ {
+  "q": "A metric such as \"number of app downloads\" that looks impressive but says little about service outcomes is a",
+  "o": [
+   "Vanity metric",
+   "Lagging KPI by definition",
+   "Leading indicator by definition",
+   "Conformed dimension"
+  ],
+  "a": 0,
+  "e": "Vanity metrics look good but do not inform decisions.",
+  "m": "7.7"
+ },
+ {
+  "q": "In data governance, the person accountable for a dataset who approves access is the",
+  "o": [
+   "Data owner",
+   "Data scientist",
+   "Data custodian",
+   "Data consumer"
+  ],
+  "a": 0,
+  "e": "The owner is accountable for the data and its use.",
+  "m": "7.8"
+ },
+ {
+  "q": "Processing traffic sensor data continuously as it arrives is",
+  "o": [
+   "Archival",
+   "Roll-up",
+   "Batch processing",
+   "Stream processing"
+  ],
+  "a": 3,
+  "e": "Stream processing works on data in motion in near real time.",
+  "m": "7.8"
+ },
+ {
+  "q": "In ELT, data transformation takes place",
+  "o": [
+   "On the source system before extraction",
+   "In a separate staging server before load",
+   "It never happens",
+   "Inside the target system after loading"
+  ],
+  "a": 3,
+  "e": "ELT loads raw data first and uses the target's compute to transform it.",
+  "m": "7.4"
+ },
+ {
+  "q": "ETL stands for",
+  "o": [
+   "Extract, Transfer, Link",
+   "Enter, Translate, Log",
+   "Evaluate, Test, Launch",
+   "Extract, Transform, Load"
+  ],
+  "a": 3,
+  "e": "ETL extracts, transforms then loads data into the target.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which schema has a single fact table connected directly to denormalised dimension tables?",
+  "o": [
+   "Star schema",
+   "Snowflake schema",
+   "Fact constellation",
+   "Network schema"
+  ],
+  "a": 0,
+  "e": "Star schema uses denormalised dimensions around one fact.",
+  "m": "7.5"
+ },
+ {
+  "q": "HOLAP combines",
+  "o": [
+   "Data lake and blockchain",
+   "ETL for detail data and ELT tools for loading aggregates",
+   "OLTP for detail data and OLAP transactions for updates",
+   "ROLAP for detail data and MOLAP for aggregates"
+  ],
+  "a": 3,
+  "e": "Hybrid OLAP keeps detail in relational and summaries in multidimensional storage.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which is the FIRST phase of CRISP-DM?",
+  "o": [
+   "Modeling",
+   "Data Understanding",
+   "Business Understanding",
+   "Evaluation"
+  ],
+  "a": 2,
+  "e": "CRISP-DM begins with understanding business objectives.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which of the following best differentiates MIS from DSS?",
+  "o": [
+   "MIS is only for top executives; DSS is only for data-entry clerks",
+   "There is no difference",
+   "MIS offers interactive what-if models; DSS gives only fixed periodic reports",
+   "MIS gives fixed periodic reports; DSS offers interactive analysis for semi-structured problems"
+  ],
+  "a": 3,
+  "e": "MIS is report-oriented while DSS is model-oriented and interactive.",
+  "m": "7.7"
+ },
+ {
+  "q": "NDSAP stands for",
+  "o": [
+   "National Database Storage and Archival Plan",
+   "New Data Standards and Analytics Programme",
+   "National Data Sharing and Accessibility Policy",
+   "National Digital Security and Accessibility Protocol"
+  ],
+  "a": 2,
+  "e": "NDSAP (2012) promotes sharing of non-sensitive government data.",
+  "m": "7.8"
+ },
+ {
+  "q": "In SCD Type 1, a changed attribute is handled by",
+  "o": [
+   "Never changing the value",
+   "Adding a new column to keep the previous value",
+   "Adding a new row with dates",
+   "Overwriting the old value, keeping no history"
+  ],
+  "a": 3,
+  "e": "Type 1 overwrites; history is lost.",
+  "m": "7.5"
+ },
+ {
+  "q": "A recruitment model trained on historically biased data that disadvantages a group is an example of",
+  "o": [
+   "Grain",
+   "Data drift",
+   "Lift",
+   "Algorithmic bias"
+  ],
+  "a": 3,
+  "e": "Biased training data leads to discriminatory outcomes.",
+  "m": "7.6"
+ },
+ {
+  "q": "In a typical star schema, which table usually has the largest number of rows?",
+  "o": [
+   "Region dimension",
+   "Date dimension",
+   "Product dimension",
+   "Fact table"
+  ],
+  "a": 3,
+  "e": "Facts record every event/transaction, so they grow very large.",
+  "m": "7.5"
+ },
+ {
+  "q": "Finding the input value needed to achieve a target output (e.g. tax rate needed to raise Rs 500 crore) is",
+  "o": [
+   "Goal-seeking analysis",
+   "Data cleaning",
+   "Sensitivity analysis",
+   "Roll-up"
+  ],
+  "a": 0,
+  "e": "Goal seeking works backward from a desired result.",
+  "m": "7.7"
+ },
+ {
+  "q": "Railway ticket reservation in IRCTC is an example of",
+  "o": [
+   "OLTP",
+   "Data lake",
+   "OLAP",
+   "Data mining"
+  ],
+  "a": 0,
+  "e": "Booking tickets involves many concurrent short transactions.",
+  "m": "7.4"
+ },
+ {
+  "q": "A Sales fact and a Shipping fact both using the same Date and Product dimensions form a",
+  "o": [
+   "Flat file",
+   "Snowflake schema",
+   "Star schema",
+   "Fact constellation schema"
+  ],
+  "a": 3,
+  "e": "Multiple facts sharing dimensions define a galaxy schema.",
+  "m": "7.5"
+ },
+ {
+  "q": "Analysing five years of revenue trends by zone and season is an example of",
+  "o": [
+   "Data ingestion",
+   "OLTP",
+   "OLAP",
+   "ETL extraction"
+  ],
+  "a": 2,
+  "e": "Multidimensional analysis of historical data is OLAP.",
+  "m": "7.4"
+ },
+ {
+  "q": "Which of the following is a BI tool?",
+  "o": [
+   "Apache HTTP Server",
+   "GCC compiler",
+   "Microsoft Power BI",
+   "Wireshark"
+  ],
+  "a": 2,
+  "e": "Power BI is a popular BI and dashboard tool.",
+  "m": "7.7"
+ },
+ {
+  "q": "Determining whether citizen tweets about a scheme are positive or negative is",
+  "o": [
+   "Regression",
+   "Clustering of numbers",
+   "Sentiment analysis",
+   "Roll-up"
+  ],
+  "a": 2,
+  "e": "Sentiment analysis, a text-mining task, classifies opinion polarity.",
+  "m": "7.6"
+ },
+ {
+  "q": "Which of the following is NOT a data mining technique?",
+  "o": [
+   "Association rule mining",
+   "Classification",
+   "Data entry",
+   "Clustering"
+  ],
+  "a": 2,
+  "e": "Data entry is manual input, not pattern discovery.",
+  "m": "7.6"
+ },
+ {
+  "q": "An email is often cited as semi-structured data because",
+  "o": [
+   "It contains only embedded images and attachments without text",
+   "It has no fields at all",
+   "It is always stored in fixed relational tables with typed columns",
+   "It has structured header fields like To, From, Date and a free-text body"
+  ],
+  "a": 3,
+  "e": "Email headers are tagged fields while the body is free text, giving partial structure.",
+  "m": "7.1"
+ },
+ {
+  "q": "In a perfectly symmetric normal distribution",
+  "o": [
+   "Mode > Mean > Median",
+   "Mean < Median < Mode",
+   "Mean > Median > Mode",
+   "Mean = Median = Mode"
+  ],
+  "a": 3,
+  "e": "Symmetry makes all three measures coincide.",
+  "m": "7.3"
+ },
+ {
+  "q": "Starting the y-axis of a bar chart at 95 instead of 0 to exaggerate small differences is an example of",
+  "o": [
+   "Schema-on-read",
+   "Good practice for clarity",
+   "Data lineage",
+   "Misleading visualisation (truncated axis)"
+  ],
+  "a": 3,
+  "e": "Truncated axes exaggerate differences in bar lengths.",
+  "m": "7.8"
+ },
+ {
+  "q": "Which of the following is NOT a warehouse schema model listed in the syllabus?",
+  "o": [
+   "Hierarchical tree schema",
+   "Fact constellation schema",
+   "Snowflake schema",
+   "Star schema"
+  ],
+  "a": 0,
+  "e": "The syllabus covers star, snowflake and fact constellation.",
+  "m": "7.5"
+ },
+ {
+  "q": "Who defined a data warehouse as \"subject-oriented, integrated, time-variant and non-volatile\"?",
+  "o": [
+   "Bill Inmon",
+   "E. F. Codd",
+   "Ralph Kimball",
+   "Doug Laney"
+  ],
+  "a": 0,
+  "e": "Bill Inmon, the father of data warehousing, gave this definition.",
+  "m": "7.4"
+ },
+ {
+  "q": "A table showing true positives, false positives, true negatives and false negatives is a",
+  "o": [
+   "Fact table",
+   "Confusion matrix",
+   "Data cube",
+   "Box plot"
+  ],
+  "a": 1,
+  "e": "The confusion matrix summarises classification results.",
+  "m": "7.6"
+ },
+ {
+  "q": "Out of 100 transactions, 10 contain both milk and bread. The support of {milk, bread} is",
+  "o": [
+   "1 percent",
+   "100 percent",
+   "50 percent",
+   "10 percent"
+  ],
+  "a": 3,
+  "e": "Support = 10/100 = 10 percent.",
+  "m": "7.6"
+ },
+ {
+  "q": "Rotating the cube so that products appear as rows and regions as columns is",
+  "o": [
+   "Roll-up",
+   "Pivot",
+   "Drill-down",
+   "Slice"
+  ],
+  "a": 1,
+  "e": "Pivot (rotate) changes the orientation of the view.",
+  "m": "7.4"
+ },
+ {
+  "q": "Replacing missing income values with the median income is an example of",
+  "o": [
+   "Normalisation",
+   "Aggregation",
+   "Deployment",
+   "Imputation"
+  ],
+  "a": 3,
+  "e": "Filling missing values with a statistic such as mean or median is imputation.",
+  "m": "7.2"
+ },
+ {
+  "q": "XML documents are generally classified as",
+  "o": [
+   "Unstructured data",
+   "Semi-structured data",
+   "Dimensional data",
+   "Structured data"
+  ],
+  "a": 1,
+  "e": "XML uses tags to organise data without a fixed relational schema.",
+  "m": "7.1"
+ },
+ {
+  "q": "Min-max scaling transforms values into which range?",
+  "o": [
+   "-1 to 0",
+   "0 to 1",
+   "1 to 100",
+   "-infinity to +infinity"
+  ],
+  "a": 1,
+  "e": "Min-max normalisation maps data linearly to the range 0 to 1.",
+  "m": "7.2"
+ },
+ {
+  "q": "Which V is NOT part of the standard 5 Vs but appears in extended lists?",
+  "o": [
+   "Variability",
+   "Veracity",
+   "Value",
+   "Volume"
+  ],
+  "a": 0,
+  "e": "Variability and Visualisation appear in 7V or 10V lists.",
+  "m": "7.8"
+ },
+ {
+  "q": "TF-IDF is a technique used in",
+  "o": [
+   "Text mining",
+   "Database normalisation",
+   "Network routing",
+   "Image compression"
+  ],
+  "a": 0,
+  "e": "TF-IDF weighs terms by frequency in a document and rarity across documents.",
+  "m": "7.6"
+ },
+ {
+  "q": "A data cube with 4 dimensions (no hierarchies) has how many cuboids?",
+  "o": [
+   "24",
+   "8",
+   "4",
+   "16"
+  ],
+  "a": 3,
+  "e": "2^4 = 16 cuboids.",
+  "m": "7.4"
+ },
+ {
+  "q": "Why are star schemas preferred for OLAP query performance?",
+  "o": [
+   "They enforce third normal form on all dimension and fact tables",
+   "They store dimension data as unstructured text for flexible search",
+   "They eliminate the fact table",
+   "Denormalised dimensions reduce the number of joins"
+  ],
+  "a": 3,
+  "e": "Fewer joins speed up aggregate queries.",
+  "m": "7.5"
+ },
+ {
+  "q": "Business definitions of KPIs stored in a glossary are an example of",
+  "o": [
+   "Technical metadata",
+   "Transactional data",
+   "Operational metadata",
+   "Business metadata"
+  ],
+  "a": 3,
+  "e": "Business metadata gives the business meaning and definitions of data elements.",
+  "m": "7.1"
+ },
+ {
+  "q": "A JSON file containing key-value pairs is best classified as",
+  "o": [
+   "Semi-structured data",
+   "Unstructured data",
+   "Binary data",
+   "Structured data"
+  ],
+  "a": 0,
+  "e": "JSON is self-describing with keys/tags but has no rigid tabular schema, so it is semi-structured.",
+  "m": "7.1"
+ }
+]

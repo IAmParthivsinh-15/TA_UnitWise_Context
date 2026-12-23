@@ -1,0 +1,602 @@
+[
+ {
+  "q": "MPI (Message Passing Interface) is mainly used for:",
+  "o": [
+   "Single-thread programs running on only one core",
+   "Designing interactive web pages for HPC portals",
+   "Training decision trees by hand without software",
+   "Distributed-memory programming across nodes"
+  ],
+  "a": 3,
+  "e": "MPI exchanges messages between processes on different nodes.",
+  "m": "12.7"
+ },
+ {
+  "q": "Why might an LLM give outdated answers about recent events?",
+  "o": [
+   "Its temperature parameter has been set to zero",
+   "It relies on positional encoding for word order",
+   "Its knowledge stops at a training data cutoff",
+   "It is built as an encoder-only Transformer model"
+  ],
+  "a": 2,
+  "e": "Without retrieval, an LLM only knows information up to its training cutoff.",
+  "m": "12.3"
+ },
+ {
+  "q": "Which activation function outputs zero for negative inputs and the input itself for positive inputs?",
+  "o": [
+   "Sigmoid",
+   "ReLU",
+   "Tanh",
+   "Softmax"
+  ],
+  "a": 1,
+  "e": "ReLU(x) = max(0, x).",
+  "m": "12.2"
+ },
+ {
+  "q": "A robot that adjusts motor power based on sensor feedback of its actual position uses:",
+  "o": [
+   "Closed-loop control",
+   "Open-loop control",
+   "No control",
+   "Manual control only"
+  ],
+  "a": 0,
+  "e": "Closed-loop control compares actual output with desired value and corrects error.",
+  "m": "12.10"
+ },
+ {
+  "q": "Which Responsible AI principle requires that a clear person or body is answerable for an AI system's outcomes?",
+  "o": [
+   "Latency",
+   "Scalability",
+   "Accountability",
+   "Tokenisation efficiency"
+  ],
+  "a": 2,
+  "e": "Accountability assigns responsibility for AI decisions and harms.",
+  "m": "12.4"
+ },
+ {
+  "q": "Which is a strong blockchain use case?",
+  "o": [
+   "A single shop's private inventory kept in one spreadsheet",
+   "Storing large video files directly inside on-chain blocks",
+   "A personal to-do list app used by only one individual",
+   "Tracing a product across multiple suppliers who do not fully trust each other"
+  ],
+  "a": 3,
+  "e": "Blockchain fits multi-party, low-trust record sharing.",
+  "m": "12.5"
+ },
+ {
+  "q": "Supercomputer performance is commonly measured in:",
+  "o": [
+   "FLOPS (floating-point operations per second)",
+   "MIPS of a single core only",
+   "RPM",
+   "Bits per pixel"
+  ],
+  "a": 0,
+  "e": "FLOPS measures floating-point computational speed.",
+  "m": "12.7"
+ },
+ {
+  "q": "A simple reflex agent acts on:",
+  "o": [
+   "A long-term plan combined with a utility function",
+   "All past percepts that it has stored in memory",
+   "Only the current percept, via condition-action rules",
+   "Feedback signals provided only by human trainers"
+  ],
+  "a": 2,
+  "e": "Simple reflex agents ignore history and respond to current input.",
+  "m": "12.4"
+ },
+ {
+  "q": "Which technique helps reduce overfitting?",
+  "o": [
+   "Removing the test set",
+   "Training for many more epochs on the same small data",
+   "Adding more parameters without more data",
+   "Regularisation such as dropout or L2 penalty"
+  ],
+  "a": 3,
+  "e": "Regularisation constrains model complexity to improve generalisation.",
+  "m": "12.2"
+ },
+ {
+  "q": "Quantum error correction typically requires:",
+  "o": [
+   "One logical qubit to encode many separate physical qubits",
+   "Many physical qubits to encode one reliable logical qubit",
+   "No extra qubits beyond those used for the computation",
+   "Only classical parity bits added to each measurement"
+  ],
+  "a": 1,
+  "e": "Error correction overhead is large, which limits current scale.",
+  "m": "12.8"
+ },
+ {
+  "q": "Lowering the 'temperature' parameter during LLM inference generally makes output:",
+  "o": [
+   "More focused and deterministic",
+   "More random and creative",
+   "Longer in length",
+   "Translated into another language"
+  ],
+  "a": 0,
+  "e": "Low temperature favours the most likely tokens; high temperature increases randomness.",
+  "m": "12.3"
+ },
+ {
+  "q": "When is a traditional centralised database usually a better choice than blockchain?",
+  "o": [
+   "When many mutually distrustful parties share records",
+   "When tamper-evidence across organisations is required",
+   "When a single trusted organisation controls and updates the data",
+   "When no central authority exists and parties must co-operate"
+  ],
+  "a": 2,
+  "e": "Blockchain adds overhead that is unnecessary when one trusted party owns the data.",
+  "m": "12.5"
+ },
+ {
+  "q": "The main purpose of a Merkle tree in a block is to:",
+  "o": [
+   "Store the user passwords of every wallet holder in a secure tree",
+   "Speed up mining by lowering the difficulty for each new block",
+   "Summarise all transactions in one root hash for inclusion proofs",
+   "Replace digital signatures so that private keys are not needed"
+  ],
+  "a": 2,
+  "e": "Merkle proofs let light clients verify a transaction is included without downloading the whole block.",
+  "m": "12.5"
+ },
+ {
+  "q": "In differential privacy, a smaller epsilon (ε) value means:",
+  "o": [
+   "Weaker privacy and typically higher accuracy",
+   "No effect on privacy",
+   "Stronger privacy but typically lower accuracy",
+   "Faster encryption"
+  ],
+  "a": 2,
+  "e": "ε is the privacy budget; less budget means more noise.",
+  "m": "12.10"
+ },
+ {
+  "q": "Which is a realistic near-term application area for quantum technologies?",
+  "o": [
+   "Replacing all office PCs with quantum desktop machines",
+   "Simulating molecules and materials; precision sensing",
+   "Running spreadsheet macros faster on quantum hardware",
+   "Browsing websites more quickly using qubit processors"
+  ],
+  "a": 1,
+  "e": "Quantum simulation and sensing (atomic clocks, magnetometers) are leading use cases.",
+  "m": "12.8"
+ },
+ {
+  "q": "The DAO hack of 2016 highlighted which smart contract limitation?",
+  "o": [
+   "Smart contracts cannot hold or transfer any digital value",
+   "Bugs in deployed code are hard to fix and can be exploited",
+   "Proof of Stake consensus is fundamentally insecure by design",
+   "Merkle trees leak user passwords to all network participants"
+  ],
+  "a": 1,
+  "e": "A re-entrancy bug in The DAO contract was exploited, leading to an Ethereum hard fork.",
+  "m": "12.5"
+ },
+ {
+  "q": "Which wireless technology uses a mesh topology over IEEE 802.15.4 and is popular for home automation?",
+  "o": [
+   "LoRaWAN",
+   "Wi-Fi 6",
+   "Zigbee",
+   "NB-IoT"
+  ],
+  "a": 2,
+  "e": "Zigbee builds low-power mesh networks on IEEE 802.15.4.",
+  "m": "12.6"
+ },
+ {
+  "q": "In federated learning, what is sent from devices to the central server?",
+  "o": [
+   "Model updates (weights/gradients), not raw data",
+   "Complete raw personal data from each device",
+   "User passwords and login credentials",
+   "Entire device storage images for backup"
+  ],
+  "a": 0,
+  "e": "Data stays local; only learned updates are shared and aggregated.",
+  "m": "12.10"
+ },
+ {
+  "q": "Who is credited with coining the term 'Internet of Things' in 1999?",
+  "o": [
+   "Tim Berners-Lee",
+   "Vint Cerf",
+   "Mark Weiser",
+   "Kevin Ashton"
+  ],
+  "a": 3,
+  "e": "Kevin Ashton used the term in 1999 while working on RFID at Procter & Gamble/MIT.",
+  "m": "12.6"
+ },
+ {
+  "q": "Bluetooth Low Energy (BLE) is most suitable for:",
+  "o": [
+   "Short-range, low-power devices such as fitness bands",
+   "City-wide smart meter networks spread over many kilometres",
+   "High-definition CCTV video backhaul to a control room",
+   "Satellite communication for ships far out at sea"
+  ],
+  "a": 0,
+  "e": "BLE is designed for short-range, battery-powered wearables and beacons.",
+  "m": "12.6"
+ },
+ {
+  "q": "Intel SGX and ARM TrustZone are examples of:",
+  "o": [
+   "Differential privacy libraries",
+   "Trusted Execution Environments",
+   "IoT messaging protocols",
+   "Quantum gates"
+  ],
+  "a": 1,
+  "e": "TEEs are hardware-isolated enclaves protecting code and data in use.",
+  "m": "12.10"
+ },
+ {
+  "q": "Under NQM (approved 2023), India aims to develop intermediate-scale quantum computers with how many physical qubits within 8 years?",
+  "o": [
+   "5–10",
+   "50–1,000",
+   "10,000–1,00,000",
+   "Exactly 1 million"
+  ],
+  "a": 1,
+  "e": "The mission targets 50–1000 physical qubits on various platforms.",
+  "m": "12.8"
+ },
+ {
+  "q": "A dataset has 98% negative and 2% positive cases. A model predicting 'negative' for everything gets 98% accuracy. This shows:",
+  "o": [
+   "The model is excellent and ready for deployment",
+   "Recall for the positive class is a perfect 100%",
+   "Accuracy can be misleading on imbalanced data",
+   "Precision and accuracy will always be equal here"
+  ],
+  "a": 2,
+  "e": "Such a model has 0% recall for positives; use precision, recall, F1 on imbalanced data.",
+  "m": "12.2"
+ },
+ {
+  "q": "The 'retirement' stage of the AI lifecycle means:",
+  "o": [
+   "Re-training the model every hour on freshly collected data",
+   "Publishing the model's source code and weights for public use",
+   "Moving the model permanently to a faster GPU server cluster",
+   "Formally withdrawing an obsolete or unsafe model and archiving its records"
+  ],
+  "a": 3,
+  "e": "Retirement decommissions models responsibly when they are no longer fit for use.",
+  "m": "12.1"
+ },
+ {
+  "q": "A soil-moisture probe in a smart farm is an example of a:",
+  "o": [
+   "Actuator",
+   "Router",
+   "Hypervisor",
+   "Sensor"
+  ],
+  "a": 3,
+  "e": "It measures a physical condition and produces a signal.",
+  "m": "12.6"
+ },
+ {
+  "q": "An AI system that flags unusual credit-card transactions in real time is an example of AI applied to:",
+  "o": [
+   "Fraud detection in finance",
+   "Machine translation",
+   "Robotic welding in factories",
+   "Weather simulation"
+  ],
+  "a": 0,
+  "e": "Anomaly detection on transaction patterns is used for financial fraud detection.",
+  "m": "12.1"
+ },
+ {
+  "q": "OpenMP is mainly used for programming:",
+  "o": [
+   "Distributed-memory clusters via message passing",
+   "Quantum circuits",
+   "Shared-memory parallel systems",
+   "Blockchain smart contracts"
+  ],
+  "a": 2,
+  "e": "OpenMP parallelises across cores sharing the same memory.",
+  "m": "12.7"
+ },
+ {
+  "q": "The geodetic datum used by GPS is:",
+  "o": [
+   "UTF-8",
+   "ISO 9001",
+   "WGS84",
+   "IPv6"
+  ],
+  "a": 2,
+  "e": "GPS coordinates are referenced to the World Geodetic System 1984.",
+  "m": "12.9"
+ },
+ {
+  "q": "Classifying an email as 'spam' or 'not spam' is an example of:",
+  "o": [
+   "Regression",
+   "Clustering",
+   "Binary classification",
+   "Reinforcement learning"
+  ],
+  "a": 2,
+  "e": "Assigning one of two discrete categories is binary classification.",
+  "m": "12.2"
+ },
+ {
+  "q": "Secure boot in an IoT device ensures that:",
+  "o": [
+   "Only verified, signed firmware runs at start-up",
+   "The device boots faster by skipping all checks",
+   "The battery never drains while the device is idle",
+   "All sensor data is sent over MQTT after start-up"
+  ],
+  "a": 0,
+  "e": "Secure boot blocks tampered or unsigned firmware.",
+  "m": "12.6"
+ },
+ {
+  "q": "Decentralised Identifiers (DIDs) are associated with which identity model?",
+  "o": [
+   "Centralised password database",
+   "Shared admin account",
+   "Self-sovereign identity",
+   "Anonymous public Wi-Fi"
+  ],
+  "a": 2,
+  "e": "DIDs let individuals control identifiers without a central registry.",
+  "m": "12.10"
+ },
+ {
+  "q": "To stay safe against Grover's algorithm, symmetric encryption is generally strengthened by:",
+  "o": [
+   "Doubling key length, e.g. using AES-256",
+   "Switching to MD5",
+   "Removing encryption",
+   "Using shorter keys"
+  ],
+  "a": 0,
+  "e": "Grover effectively halves symmetric key strength.",
+  "m": "12.8"
+ },
+ {
+  "q": "Positional encoding is needed in Transformers because:",
+  "o": [
+   "Transformers cannot otherwise process numbers or digits",
+   "Self-attention alone has no built-in sense of word order",
+   "It shrinks the model's vocabulary to fewer distinct tokens",
+   "It encrypts each token so that user prompts remain private"
+  ],
+  "a": 1,
+  "e": "Positional information tells the model where each token sits in the sequence.",
+  "m": "12.3"
+ },
+ {
+  "q": "PBFT consensus, used in permissioned networks, can tolerate how many faulty nodes out of 3f+1?",
+  "o": [
+   "2f",
+   "f",
+   "3f",
+   "f+1"
+  ],
+  "a": 1,
+  "e": "PBFT tolerates up to f Byzantine nodes among 3f+1 total.",
+  "m": "12.5"
+ },
+ {
+  "q": "The TOP500 list ranks supercomputers based on the:",
+  "o": [
+   "SPECint benchmark",
+   "Geekbench",
+   "3DMark",
+   "LINPACK benchmark"
+  ],
+  "a": 3,
+  "e": "TOP500 uses High-Performance LINPACK results.",
+  "m": "12.7"
+ },
+ {
+  "q": "In cancer screening, missing a real cancer case is very costly. Which metric should be prioritised?",
+  "o": [
+   "Precision",
+   "Recall",
+   "Accuracy only",
+   "Training speed"
+  ],
+  "a": 1,
+  "e": "Recall = TP/(TP+FN) measures how many actual positives are caught.",
+  "m": "12.2"
+ },
+ {
+  "q": "Immutability of public blockchains can conflict with data-protection laws because:",
+  "o": [
+   "Blockchains automatically delete all data after one year",
+   "Personal data written on-chain cannot easily be erased",
+   "Blockchains cannot store any text, only numeric values",
+   "Hashes can be reversed to reveal the original personal data"
+  ],
+  "a": 1,
+  "e": "Right to erasure is hard to honour on an immutable ledger.",
+  "m": "12.5"
+ },
+ {
+  "q": "Compared with a CPU, a GPU has:",
+  "o": [
+   "A few very complex cores tuned only for sequential, serial tasks",
+   "Thousands of simpler cores optimised for massively parallel work",
+   "No memory of its own, relying entirely on the CPU's main memory",
+   "Only analogue circuits that cannot perform any digital calculations"
+  ],
+  "a": 1,
+  "e": "GPUs excel at data-parallel workloads like AI training.",
+  "m": "12.7"
+ },
+ {
+  "q": "A model that accepts a photo and a text question together and answers in speech is called:",
+  "o": [
+   "Unimodal",
+   "Multimodal",
+   "Symbolic AI system",
+   "Reactive"
+  ],
+  "a": 1,
+  "e": "Multimodal AI handles multiple data types such as image, text and audio.",
+  "m": "12.3"
+ },
+ {
+  "q": "In the basic three-layer IoT architecture, sensors belong to the:",
+  "o": [
+   "Network layer",
+   "Application layer",
+   "Perception layer",
+   "Business layer"
+  ],
+  "a": 2,
+  "e": "The perception (device) layer senses the physical environment.",
+  "m": "12.6"
+ },
+ {
+  "q": "When a qubit in superposition is measured, it:",
+  "o": [
+   "Remains in superposition forever, even after reading",
+   "Gives both 0 and 1 simultaneously as the final output",
+   "Becomes a classical byte holding eight separate bits",
+   "Collapses to either 0 or 1 with certain probabilities"
+  ],
+  "a": 3,
+  "e": "Measurement yields a single classical outcome probabilistically.",
+  "m": "12.8"
+ },
+ {
+  "q": "Multi-factor authentication combines factors from which categories?",
+  "o": [
+   "Something you buy, something you sell, something you rent",
+   "Your name, address and phone only",
+   "Username, email and nickname",
+   "Something you know, something you have, something you are"
+  ],
+  "a": 3,
+  "e": "MFA uses knowledge, possession and inherence factors.",
+  "m": "12.10"
+ },
+ {
+  "q": "Which pair is correctly matched?",
+  "o": [
+   "Vector – satellite photos; Raster – property boundaries",
+   "Vector – audio; Raster – text",
+   "Vector – elevation DEM; Raster – road network",
+   "Vector – precise boundaries; Raster – continuous imagery"
+  ],
+  "a": 3,
+  "e": "Vectors suit discrete features; rasters suit continuous data and imagery.",
+  "m": "12.9"
+ },
+ {
+  "q": "Gradient boosting (e.g. XGBoost) builds its ensemble by:",
+  "o": [
+   "Adding trees sequentially, each fixing earlier errors",
+   "Training all trees independently in parallel on bootstrap samples",
+   "Clustering the data first and fitting one tree per resulting cluster",
+   "Replacing the trees with a single large linear regression model"
+  ],
+  "a": 0,
+  "e": "Boosting is sequential error correction; bagging (random forest) is parallel.",
+  "m": "12.2"
+ },
+ {
+  "q": "Agent2Agent (A2A) protocol was announced in 2025 by:",
+  "o": [
+   "Microsoft",
+   "Google",
+   "ISRO",
+   "IEEE"
+  ],
+  "a": 1,
+  "e": "Google announced A2A for communication between AI agents in April 2025.",
+  "m": "12.4"
+ },
+ {
+  "q": "GPT-style models used for open-ended text generation are typically:",
+  "o": [
+   "Encoder-only Transformers",
+   "Convolutional networks",
+   "Decision trees",
+   "Decoder-only Transformers"
+  ],
+  "a": 3,
+  "e": "GPT models generate text autoregressively using a decoder-only stack.",
+  "m": "12.3"
+ },
+ {
+  "q": "An AI agent is best described as a system that:",
+  "o": [
+   "Only stores structured data in a relational database",
+   "Perceives inputs, maintains state and selects actions to pursue goals",
+   "Displays static web pages without any user interaction",
+   "Encrypts all network traffic between client and server"
+  ],
+  "a": 1,
+  "e": "Agents sense, decide and act toward goals.",
+  "m": "12.4"
+ },
+ {
+  "q": "A blockchain jointly governed by a group of banks, where only approved members validate, is a:",
+  "o": [
+   "Public blockchain",
+   "Consortium blockchain",
+   "Fully private single-owner blockchain",
+   "Permissionless blockchain"
+  ],
+  "a": 1,
+  "e": "Consortium chains are permissioned and shared among multiple organisations.",
+  "m": "12.5"
+ },
+ {
+  "q": "A city water department uses a digital twin of its pipe network to test 'what if a main pipe bursts?'. This use is:",
+  "o": [
+   "Cryptocurrency mining",
+   "Image compression",
+   "Scenario simulation and planning",
+   "Email filtering"
+  ],
+  "a": 2,
+  "e": "Twins allow safe what-if analysis before acting in the real world.",
+  "m": "12.9"
+ },
+ {
+  "q": "The default unencrypted port for MQTT is:",
+  "o": [
+   "1883",
+   "5683",
+   "8080",
+   "443"
+  ],
+  "a": 0,
+  "e": "MQTT uses 1883; 8883 for MQTT over TLS; 5683 is CoAP.",
+  "m": "12.6"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "With a full backup on Sunday and incremental backups Monday to Friday, the server fails on Thursday after Wednesday's backup. Which sets are needed to restore?",
+  "o": [
+   "Sunday full + only the Wednesday incremental backup",
+   "Sunday full only, because incrementals are not needed",
+   "Sunday full + Monday, Tuesday and Wednesday incrementals",
+   "Monday, Tuesday and Wednesday incrementals without the full"
+  ],
+  "a": 2,
+  "e": "Every incremental since the last full must be applied in order.",
+  "m": "8.3"
+ },
+ {
+  "q": "A data centre has a PUE of 2.0. Its DCiE is:",
+  "o": [
+   "200%",
+   "50%",
+   "20%",
+   "100%"
+  ],
+  "a": 1,
+  "e": "DCiE = 1/PUE × 100.",
+  "m": "8.9"
+ },
+ {
+  "q": "Spot (or preemptible) instances are best suited for:",
+  "o": [
+   "Domain controllers that must never be stopped",
+   "Critical production databases that must stay online",
+   "Real-time payment systems with strict uptime SLAs",
+   "Batch jobs that can tolerate interruption"
+  ],
+  "a": 3,
+  "e": "They are cheap but can be reclaimed at short notice.",
+  "m": "8.8"
+ },
+ {
+  "q": "The defining characteristic of a Tier III data centre is that it is:",
+  "o": [
+   "Operated without any generator",
+   "Fault tolerant against any failure",
+   "Concurrently maintainable",
+   "Built with a single non-redundant path"
+  ],
+  "a": 2,
+  "e": "Tier III allows any component to be taken offline for planned maintenance without shutting down IT equipment.",
+  "m": "8.1"
+ },
+ {
+  "q": "Under the RBI directive of April 2018, payment-system data must be:",
+  "o": [
+   "Deleted after 24 hours",
+   "Stored only in systems located in India",
+   "Stored only in the USA",
+   "Published on a public website"
+  ],
+  "a": 1,
+  "e": "RBI mandated payment data localisation.",
+  "m": "8.7"
+ },
+ {
+  "q": "Another name for a hypervisor is:",
+  "o": [
+   "Volume Management Module",
+   "Virtual Mail Manager",
+   "Virtual Machine Monitor (VMM)",
+   "Virtual Memory Mapper"
+  ],
+  "a": 2,
+  "e": "The hypervisor creates and runs VMs.",
+  "m": "8.5"
+ },
+ {
+  "q": "'Split-brain' in a cluster occurs when:",
+  "o": [
+   "Each isolated node believes it is the primary",
+   "One node in the cluster has two separate CPU sockets",
+   "The cluster is split across two racks deliberately for HA",
+   "Backups of the cluster are split into two separate files"
+  ],
+  "a": 0,
+  "e": "Quorum and fencing are used to prevent split-brain.",
+  "m": "8.4"
+ },
+ {
+  "q": "Using AI to predict failing disks or UPS batteries before they fail is called:",
+  "o": [
+   "Thin provisioning",
+   "Data deduplication",
+   "Predictive maintenance",
+   "Reactive maintenance"
+  ],
+  "a": 2,
+  "e": "ML models spot early warning patterns.",
+  "m": "8.9"
+ },
+ {
+  "q": "Which backup type gives the fastest restore?",
+  "o": [
+   "Differential",
+   "A chain of daily incrementals",
+   "Full",
+   "Incremental"
+  ],
+  "a": 2,
+  "e": "Only one backup set must be restored.",
+  "m": "8.3"
+ },
+ {
+  "q": "TIA-942 is a standard primarily concerned with:",
+  "o": [
+   "Wireless LAN encryption and authentication methods",
+   "Telecommunications infrastructure of data centres",
+   "Cloud billing models and pricing structures",
+   "Email transfer protocols between mail servers"
+  ],
+  "a": 1,
+  "e": "ANSI/TIA-942 covers data-centre telecom infrastructure, cabling, and site design, using ratings 1–4.",
+  "m": "8.1"
+ },
+ {
+  "q": "RAID 1 uses:",
+  "o": [
+   "Mirroring",
+   "Striping only",
+   "Double parity",
+   "Byte-level dedicated parity"
+  ],
+  "a": 0,
+  "e": "Each disk holds an identical copy.",
+  "m": "8.2"
+ },
+ {
+  "q": "Adding more servers to share load is called:",
+  "o": [
+   "Vertical scaling (scale up)",
+   "Load shedding",
+   "Horizontal scaling (scale out)",
+   "Diagonal scaling"
+  ],
+  "a": 2,
+  "e": "Scale up means a bigger single machine.",
+  "m": "8.6"
+ },
+ {
+  "q": "Compared with containers, VMs generally offer:",
+  "o": [
+   "Stronger isolation, higher overhead",
+   "Faster start-up, typically in milliseconds",
+   "Weaker isolation and lower resource overhead",
+   "No need for an operating system of their own"
+  ],
+  "a": 0,
+  "e": "Each VM runs its own kernel.",
+  "m": "8.5"
+ },
+ {
+  "q": "Data integrity after a restore is commonly validated using:",
+  "o": [
+   "Changing the file names",
+   "Pinging the server",
+   "Checksums or hash values",
+   "Rebooting the router"
+  ],
+  "a": 2,
+  "e": "Matching hashes show the data is unchanged.",
+  "m": "8.3"
+ },
+ {
+  "q": "Why are clean-agent gases such as FM-200 or Novec 1230 preferred for data-centre fire suppression?",
+  "o": [
+   "They remove the need for any fire detection system in the room",
+   "They are cheaper than water sprinklers in every installation",
+   "They continuously cool the servers during normal operation",
+   "They put out fire without water damage or residue"
+  ],
+  "a": 3,
+  "e": "Clean agents suppress fire and leave equipment undamaged.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which of the following is a Type 1 hypervisor?",
+  "o": [
+   "Parallels Desktop",
+   "Oracle VirtualBox",
+   "VMware Workstation",
+   "VMware ESXi"
+  ],
+  "a": 3,
+  "e": "ESXi installs directly on server hardware.",
+  "m": "8.5"
+ },
+ {
+  "q": "Memory ballooning is a technique by which:",
+  "o": [
+   "Guest memory is compressed and written onto backup tape",
+   "RAM chips in the host are physically expanded on demand",
+   "The VM's virtual disk grows automatically when RAM is full",
+   "A guest driver frees unused guest RAM for the host"
+  ],
+  "a": 3,
+  "e": "The balloon 'inflates' inside the guest to free host memory.",
+  "m": "8.5"
+ },
+ {
+  "q": "Statement check: 'The current Uptime Institute Tier Standard guarantees each tier a fixed uptime percentage.' This statement is:",
+  "o": [
+   "True for Tier IV only; other tiers have no percentage",
+   "False – tiers are defined by topology, not uptime %",
+   "True – the percentages are contractual uptime guarantees",
+   "True only for government-owned data centres in India"
+  ],
+  "a": 1,
+  "e": "The widely circulated percentages are indicative; the standard focuses on concurrent maintainability and fault tolerance.",
+  "m": "8.1"
+ },
+ {
+  "q": "How does fault tolerance differ from high availability?",
+  "o": [
+   "FT continues with no interruption; HA may have a brief failover outage",
+   "They are identical terms",
+   "HA uses no redundancy at all",
+   "Fault tolerance always costs less than HA"
+  ],
+  "a": 0,
+  "e": "FT uses fully duplicated, lock-step components.",
+  "m": "8.4"
+ },
+ {
+  "q": "A 'sovereign cloud' is best described as a cloud where:",
+  "o": [
+   "No encryption of data is allowed under any condition",
+   "Data and control stay under national jurisdiction",
+   "Only the head of government can access the data",
+   "Data is spread across every country for resilience"
+  ],
+  "a": 1,
+  "e": "Sovereign clouds address jurisdiction and control concerns.",
+  "m": "8.7"
+ },
+ {
+  "q": "A '2N' power design means:",
+  "o": [
+   "Two generators shared by all racks with no UPS at all",
+   "A full duplicate system for every required component",
+   "One extra UPS module added to the existing system",
+   "Half the required capacity on each of two power feeds"
+  ],
+  "a": 1,
+  "e": "2N doubles the full system so either side can carry the whole load.",
+  "m": "8.1"
+ },
+ {
+  "q": "Hyper-V is a hypervisor developed by:",
+  "o": [
+   "VMware",
+   "Oracle",
+   "Microsoft",
+   "Citrix"
+  ],
+  "a": 2,
+  "e": "Hyper-V is a Type 1 hypervisor included with Windows Server.",
+  "m": "8.5"
+ },
+ {
+  "q": "The smallest deployable unit in Kubernetes is a:",
+  "o": [
+   "Pod",
+   "Namespace",
+   "Cluster",
+   "Node"
+  ],
+  "a": 0,
+  "e": "A pod holds one or more tightly coupled containers.",
+  "m": "8.9"
+ },
+ {
+  "q": "A 'VM escape' attack refers to:",
+  "o": [
+   "Code breaking out of a VM to reach the hypervisor",
+   "Deleting old snapshots to free datastore space",
+   "A VM shutting down automatically at night",
+   "Migrating a VM from on-premises to the cloud"
+  ],
+  "a": 0,
+  "e": "It is a serious virtualisation security risk.",
+  "m": "8.5"
+ },
+ {
+  "q": "An organisation uses AWS for compute and Azure for analytics, with no private cloud. This is best described as:",
+  "o": [
+   "Private cloud",
+   "Hybrid cloud",
+   "Multi-cloud",
+   "Community cloud"
+  ],
+  "a": 2,
+  "e": "Multi-cloud = more than one provider; hybrid requires a private/on-prem component.",
+  "m": "8.6"
+ },
+ {
+  "q": "An organisation requires an RPO of 15 minutes. Which approach can meet it?",
+  "o": [
+   "Replicating or shipping logs every 15 minutes or less",
+   "One full tape backup taken every night at 11 PM",
+   "Weekly differential backups stored at an offsite vault",
+   "Monthly archive of all databases to optical disc"
+  ],
+  "a": 0,
+  "e": "Data protection frequency must be at least as frequent as the RPO.",
+  "m": "8.4"
+ },
+ {
+  "q": "Kubernetes is a platform for:",
+  "o": [
+   "Orchestrating and managing containers at scale",
+   "Running Type 2 hypervisors on desktop PCs only",
+   "Writing and sharing word-processing documents",
+   "Designing printed circuit boards for servers"
+  ],
+  "a": 0,
+  "e": "It schedules, scales and heals containerised apps.",
+  "m": "8.9"
+ },
+ {
+  "q": "A cluster heartbeat is used to:",
+  "o": [
+   "Measure the CPU temperature",
+   "Count user logins",
+   "Encrypt replication traffic",
+   "Detect whether peer nodes are alive"
+  ],
+  "a": 3,
+  "e": "Missed heartbeats trigger failover.",
+  "m": "8.4"
+ },
+ {
+  "q": "In OpenStack, Keystone provides:",
+  "o": [
+   "Object storage",
+   "Identity and authentication",
+   "Block storage",
+   "Compute scheduling"
+  ],
+  "a": 1,
+  "e": "Keystone issues tokens and manages service catalogs.",
+  "m": "8.8"
+ },
+ {
+  "q": "Google BigQuery is a:",
+  "o": [
+   "Serverless data warehouse for large-scale analytics",
+   "Email and calendar service for Google Workspace users",
+   "Block storage service attached to Compute Engine VMs",
+   "Virtual machine service for running Linux servers"
+  ],
+  "a": 0,
+  "e": "It runs SQL over very large datasets.",
+  "m": "8.8"
+ },
+ {
+  "q": "A warm DR site typically has:",
+  "o": [
+   "No power, cooling or network connectivity of any kind",
+   "Fully synchronised live data and running applications",
+   "Only paper records and printed copies of the DR plan",
+   "Some hardware installed; data may be hours old"
+  ],
+  "a": 3,
+  "e": "Warm sites sit between hot and cold.",
+  "m": "8.4"
+ },
+ {
+  "q": "Approximately how much annual downtime is commonly associated with a Tier III data centre (99.982%)?",
+  "o": [
+   "About 26 minutes",
+   "About 28.8 hours",
+   "About 1.6 hours",
+   "About 22 hours"
+  ],
+  "a": 2,
+  "e": "0.018% of 8,760 hours is roughly 1.6 hours.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which assurance measure verifies that a cloud provider meets government security requirements?",
+  "o": [
+   "Third-party audit and certification/empanelment",
+   "Advertising campaigns",
+   "Larger marketing budget",
+   "Lower pricing"
+  ],
+  "a": 0,
+  "e": "Audits (e.g., STQC, ISO 27001) provide independent assurance.",
+  "m": "8.7"
+ },
+ {
+  "q": "The CERT-In directions of April 2022 require service providers to retain ICT system logs for:",
+  "o": [
+   "180 days",
+   "7 days",
+   "30 days",
+   "10 years"
+  ],
+  "a": 0,
+  "e": "Logs must be maintained within Indian jurisdiction.",
+  "m": "8.7"
+ },
+ {
+  "q": "Which is the correct order of the data lifecycle?",
+  "o": [
+   "Destroy → Archive → Create → Use",
+   "Use → Destroy → Create → Archive",
+   "Archive → Create → Destroy → Use",
+   "Create → Use/Store → Retain → Archive → Destroy"
+  ],
+  "a": 3,
+  "e": "Data moves from active use to retention, archival and secure disposal.",
+  "m": "8.3"
+ },
+ {
+  "q": "Which is a common CHALLENGE of cloud adoption?",
+  "o": [
+   "Unlimited free storage for all customers",
+   "No need for any security controls at all",
+   "Data-location and sovereignty compliance",
+   "Hardware refresh every year by the customer"
+  ],
+  "a": 2,
+  "e": "Regulated data may need to stay in specific jurisdictions.",
+  "m": "8.6"
+ },
+ {
+  "q": "To a server, a LUN presented from a SAN appears as:",
+  "o": [
+   "A network shared folder",
+   "An email mailbox",
+   "A local block device (disk)",
+   "A web URL"
+  ],
+  "a": 2,
+  "e": "SAN volumes are formatted by the host's own file system.",
+  "m": "8.2"
+ },
+ {
+  "q": "A vCPU in a virtual machine is:",
+  "o": [
+   "A GPU used only for rendering graphics inside the guest OS",
+   "A virtual processor scheduled on physical cores",
+   "A physical CPU removed from the server and assigned to a VM",
+   "A cache memory module dedicated to the virtual machine"
+  ],
+  "a": 1,
+  "e": "Hypervisors schedule vCPUs on physical cores.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which feature best describes a Government Community Cloud?",
+  "o": [
+   "Dedicated government cloud with tailored compliance",
+   "Infrastructure shared openly with any private business",
+   "Free unlimited cloud storage provided to all citizens",
+   "Cloud with no security controls to keep costs as low as possible"
+  ],
+  "a": 0,
+  "e": "GCC isolates government workloads from general public tenants.",
+  "m": "8.7"
+ },
+ {
+  "q": "Memory overcommitment means:",
+  "o": [
+   "Using local disks instead of RAM for every VM",
+   "Allocating more memory to VMs than physically exists",
+   "Disabling unused RAM modules in the physical host",
+   "Giving each VM less memory than it needs, permanently"
+  ],
+  "a": 1,
+  "e": "It relies on VMs not using all allocated memory at once.",
+  "m": "8.5"
+ },
+ {
+  "q": "A Government Community Cloud (GCC) is, in NIST terms, a:",
+  "o": [
+   "Community cloud",
+   "Public cloud",
+   "Edge cloud",
+   "Personal cloud"
+  ],
+  "a": 0,
+  "e": "It is shared by government entities with common requirements.",
+  "m": "8.7"
+ },
+ {
+  "q": "A data centre consumes 1,500 kW in total while its IT equipment uses 1,000 kW. Its PUE is:",
+  "o": [
+   "2.5",
+   "500",
+   "1.5",
+   "0.67"
+  ],
+  "a": 2,
+  "e": "PUE = 1500 / 1000.",
+  "m": "8.9"
+ },
+ {
+  "q": "Water Usage Effectiveness (WUE) is expressed in:",
+  "o": [
+   "Litres per server",
+   "Litres per kilowatt-hour of IT energy",
+   "Cubic metres per rack",
+   "Kilowatts per litre"
+  ],
+  "a": 1,
+  "e": "WUE = annual site water use ÷ IT equipment energy.",
+  "m": "8.9"
+ },
+ {
+  "q": "Continuous Data Protection (CDP) is characterised by:",
+  "o": [
+   "Capturing every write for any-point recovery",
+   "Backing up only on weekends when users are not working",
+   "Taking one full backup per year and storing it offsite",
+   "Storing every backup only on optical discs in a vault"
+  ],
+  "a": 0,
+  "e": "CDP gives near-zero RPO.",
+  "m": "8.3"
+ },
+ {
+  "q": "A golden image or VM template is used to:",
+  "o": [
+   "Encrypt network traffic",
+   "Mirror two disks",
+   "Store user passwords",
+   "Deploy new, standardised VMs quickly"
+  ],
+  "a": 3,
+  "e": "Templates ensure consistent builds.",
+  "m": "8.5"
+ },
+ {
+  "q": "Which action would NOT improve a data centre's PUE?",
+  "o": [
+   "Implementing hot-aisle or cold-aisle containment",
+   "Adding inefficient lighting left on 24x7",
+   "Replacing old UPS units with high-efficiency ones",
+   "Using outside-air free cooling where climate allows"
+  ],
+  "a": 1,
+  "e": "Extra non-IT load increases total facility energy.",
+  "m": "8.9"
+ },
+ {
+  "q": "A Single Point of Failure (SPOF) is:",
+  "o": [
+   "A component whose failure alone stops the entire service",
+   "A backup generator kept on standby",
+   "A redundant pair of network switches",
+   "The point where fibre enters the building with two diverse routes"
+  ],
+  "a": 0,
+  "e": "Redundancy is designed to eliminate SPOFs.",
+  "m": "8.1"
+ },
+ {
+  "q": "Which device automatically switches the data-centre load from utility power to the generator?",
+  "o": [
+   "Network patch panel",
+   "Automatic Transfer Switch (ATS)",
+   "Power Distribution Unit (PDU)",
+   "Static voltage stabiliser"
+  ],
+  "a": 1,
+  "e": "The ATS senses utility failure and transfers the load to generator supply.",
+  "m": "8.1"
+ },
+ {
+  "q": "Moving data from fast expensive storage to slower cheaper tiers as it is accessed less is called:",
+  "o": [
+   "RAID striping across disks",
+   "Packet switching in the network",
+   "Storage tiering (ILM)",
+   "Load balancing between servers"
+  ],
+  "a": 2,
+  "e": "Hot, warm and cold tiers optimise cost.",
+  "m": "8.3"
+ },
+ {
+  "q": "A cloud shared by several organisations with common concerns, such as government departments, is a:",
+  "o": [
+   "Community cloud",
+   "Private cloud",
+   "Public cloud",
+   "Personal cloud"
+  ],
+  "a": 0,
+  "e": "Government Community Cloud is an example.",
+  "m": "8.6"
+ }
+]

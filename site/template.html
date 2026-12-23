@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#1d2433;--mut:#5b6678;--pri:#2457c5;--ok:#1b8a4b;--okbg:#e6f6ec;--bad:#c62828;--badbg:#fdecec;--line:#e1e6ee}
+@media(prefers-color-scheme:dark){:root{--bg:#10141c;--card:#181e29;--ink:#e8ecf3;--mut:#9aa6ba;--pri:#6b9bff;--ok:#4cc789;--okbg:#14301f;--bad:#ff7b7b;--badbg:#3a1a1a;--line:#2a3345}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--pri);color:#fff;padding:14px 16px;position:sticky;top:0;z-index:5}
+header h1{font-size:1.05rem;margin:0}header a{color:#fff;font-size:.85rem;opacity:.9}
+.tabs{display:flex;gap:6px;margin-top:8px}.tabs button{flex:1;padding:9px;border:0;border-radius:8px;background:rgba(255,255,255,.2);color:#fff;font-size:.95rem;font-weight:600}
+.tabs button.on{background:#fff;color:var(--pri)}
+main{max-width:860px;margin:0 auto;padding:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.mod h2{font-size:1.1rem;margin:0 0 6px;color:var(--pri)}.mod h3{font-size:1rem;margin:14px 0 4px}
+.mod ul{padding-left:20px;margin:6px 0}.mod li{margin:3px 0}
+.mod table{border-collapse:collapse;width:100%;font-size:.88rem;display:block;overflow-x:auto}
+.mod th,.mod td{border:1px solid var(--line);padding:6px 8px;text-align:left}.mod th{background:var(--bg)}
+.mod .key{background:var(--okbg);border-left:4px solid var(--ok);padding:8px 10px;border-radius:6px;margin:8px 0}
+.mod code,.mod pre{background:var(--bg);border-radius:4px;font-size:.88em}.mod pre{padding:8px;overflow-x:auto}
+details>summary{cursor:pointer;font-weight:600;padding:4px 0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.bar select,.bar button{padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.9rem}
+.btn{background:var(--pri)!important;color:#fff!important;border:0!important;font-weight:600}
+.q{padding:12px}.q .qt{font-weight:600;margin-bottom:8px}.q .n{color:var(--mut);font-size:.8rem;margin-bottom:2px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px;border:1.5px solid var(--line);border-radius:10px;margin:6px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.opt .dot{flex:none;width:22px;height:22px;border:2px solid var(--mut);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:700}
+.opt.sel{border-color:var(--pri);background:rgba(36,87,197,.08)}.opt.sel .dot{background:var(--pri);border-color:var(--pri);color:#fff}
+.opt.sel .dot::after{content:"✓"}
+.done .opt{cursor:default}.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .dot{background:var(--ok);border-color:var(--ok);color:#fff}.opt.right .dot::after{content:"✓"}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .dot{background:var(--bad);border-color:var(--bad);color:#fff}.opt.wrong .dot::after{content:"✗"}
+.exp{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--bg);font-size:.9rem}
+.res{text-align:center}.res .big{font-size:2.2rem;font-weight:800;color:var(--pri)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;gap:8px;justify-content:center;border-top:1px solid var(--line)}
+.sticky button{padding:12px 22px;font-size:1rem;border-radius:10px;border:0}.pg{color:var(--mut);font-size:.85rem}
+.hide{display:none}
+#fm{flex:1 1 100%;max-width:100%;min-width:0}
+.q pre{background:var(--bg);padding:8px;border-radius:6px;overflow-x:auto;font-size:.85rem;white-space:pre}
+.qt,.opt span:last-child,.exp{overflow-wrap:anywhere;min-width:0}
+body{overflow-x:clip}
+#quiz{padding-bottom:80px}
+</style></head><body>
+<header><a href="index.html">← All chapters</a><h1>__TITLE__</h1>
+<div class="tabs"><button id="tN" class="on">📘 Notes</button><button id="tQ">📝 Quiz</button></div></header>
+<main>
+<section id="notes"></section>
+<section id="quiz" class="hide">
+<div class="card"><div class="bar"><select id="fm"></select><select id="fs"><option value="20">20 / page</option><option value="50">50 / page</option><option value="9999">All</option></select>
+<button id="rs">Reset</button><span class="pg" id="cnt"></span></div></div>
+<div id="res"></div><div id="list"></div>
+<div class="bar" style="justify-content:center"><button id="pv">‹ Prev</button><span class="pg" id="pn"></span><button id="nx">Next ›</button></div>
+<div class="sticky"><span class="pg" id="ans" style="align-self:center"></span><button class="btn" id="sub">Submit & see score</button></div>
+</section></main>
+<script>
+const D=__DATA__;const KEY="gsssb_"+D.id;
+const $=s=>document.querySelector(s);
+$("#notes").innerHTML=D.modules.map(m=>`<div class="card mod"><details ${D.modules.length<4?"open":""}><summary><b>${m.id} — ${m.title}</b></summary>${m.html}</details></div>`).join("");
+const Q=D.questions;let st=JSON.parse(localStorage.getItem(KEY)||"null")||{a:{},done:false};
+let page=0,mod="all";
+const save=()=>localStorage.setItem(KEY,JSON.stringify(st));
+$("#fm").innerHTML='<option value="all">All modules</option>'+D.modules.map(m=>`<option value="${m.id}">${m.id} ${m.title}</option>`).join("");
+function show(t){$("#notes").classList.toggle("hide",t!="N");$("#quiz").classList.toggle("hide",t!="Q");$("#tN").classList.toggle("on",t=="N");$("#tQ").classList.toggle("on",t=="Q");scrollTo(0,0)}
+$("#tN").onclick=()=>show("N");$("#tQ").onclick=()=>show("Q");
+function render(){
+ const sz=+$("#fs").value;const idx=Q.map((_,i)=>i).filter(i=>mod=="all"||Q[i].m==mod);
+ const pages=Math.max(1,Math.ceil(idx.length/sz));page=Math.min(page,pages-1);
+ $("#list").className=st.done?"done":"";
+ $("#list").innerHTML=idx.slice(page*sz,page*sz+sz).map(i=>{const q=Q[i];const a=st.a[i];
+  return `<div class="card q"><div class="n">Q${i+1} · ${q.m}</div><div class="qt">${q.q}</div>`+q.o.map((o,k)=>{
+   let c="opt";if(st.done){if(k==q.a)c+=" right";else if(k===a)c+=" wrong"}else if(k===a)c+=" sel";
+   return `<div class="${c}" data-i="${i}" data-k="${k}"><span class="dot"></span><span>${o}</span></div>`}).join("")+
+   (st.done?`<div class="exp">${a===undefined?"⚠ Not attempted. ":""}<b>Answer: ${"ABCD"[q.a]}.</b> ${q.e}</div>`:"")+`</div>`}).join("");
+ $("#pn").textContent=`Page ${page+1}/${pages}`;$("#pv").disabled=page==0;$("#nx").disabled=page>=pages-1;
+ $("#cnt").textContent=`${idx.length} questions`;
+ $("#ans").textContent=st.done?"":`Answered ${Object.keys(st.a).length}/${Q.length}`;
+ $("#sub").textContent=st.done?"Retake test":"Submit & see score";
+ if(st.done){let r=0,w=0;Q.forEach((q,i)=>{if(st.a[i]===undefined);else if(st.a[i]==q.a)r++;else w++});
+  const u=Q.length-r-w;$("#res").innerHTML=`<div class="card res"><div>Your score</div><div class="big">${r} / ${Q.length}</div><div>${(100*r/Q.length).toFixed(1)}% · ✓ ${r} correct · ✗ ${w} wrong · ${u} skipped</div></div>`}else $("#res").innerHTML="";
+}
+$("#list").addEventListener("click",e=>{const o=e.target.closest(".opt");if(!o||st.done)return;const i=+o.dataset.i,k=+o.dataset.k;
+ if(st.a[i]===k)delete st.a[i];else st.a[i]=k;save();render()});
+$("#fm").onchange=e=>{mod=e.target.value;page=0;render()};$("#fs").onchange=()=>{page=0;render()};
+$("#pv").onclick=()=>{page--;render();scrollTo(0,0)};$("#nx").onclick=()=>{page++;render();scrollTo(0,0)};
+$("#sub").onclick=()=>{if(st.done){st={a:{},done:false}}else{const n=Q.length-Object.keys(st.a).length;if(n&&!confirm(n+" question(s) unanswered. Submit anyway?"))return;st.done=true}save();render();scrollTo(0,0)};
+$("#rs").onclick=()=>{if(confirm("Clear all answers?")){st={a:{},done:false};save();render()}};
+render();
+</script></body></html>

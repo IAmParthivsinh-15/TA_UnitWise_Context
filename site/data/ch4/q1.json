@@ -1,0 +1,602 @@
+[
+ {
+  "q": "A backup taken while the database remains online and available to users is called a:",
+  "o": [
+   "Cold backup",
+   "Frozen backup",
+   "Offline backup",
+   "Hot backup"
+  ],
+  "a": 3,
+  "e": "Cold backups require the database to be shut down.",
+  "m": "4.9"
+ },
+ {
+  "q": "Showing a card number as XXXX-XXXX-XXXX-4321 to support staff is an example of:",
+  "o": [
+   "Data masking",
+   "Replication",
+   "Hashing passwords",
+   "Sharding"
+  ],
+  "a": 0,
+  "e": "Masking hides sensitive values while keeping format.",
+  "m": "4.9"
+ },
+ {
+  "q": "Which join type is NOT directly supported in MySQL and must be emulated with LEFT JOIN UNION RIGHT JOIN?",
+  "o": [
+   "FULL OUTER JOIN",
+   "CROSS JOIN",
+   "INNER JOIN",
+   "LEFT JOIN"
+  ],
+  "a": 0,
+  "e": "MySQL does not implement FULL OUTER JOIN.",
+  "m": "4.6"
+ },
+ {
+  "q": "Two transactions read balance 1000; T1 writes 1100 and T2 writes 900; T1's update is overwritten. This is:",
+  "o": [
+   "Lost update",
+   "Deadlock",
+   "Phantom read",
+   "Dirty read"
+  ],
+  "a": 0,
+  "e": "One update overwrites another without seeing it.",
+  "m": "4.7"
+ },
+ {
+  "q": "Which construct provides IF-THEN-ELSE logic inside a SQL query?",
+  "o": [
+   "CASE WHEN ... THEN ... ELSE ... END",
+   "DECIDE ... END",
+   "SWITCH ... CASE",
+   "IF ... ENDIF in SELECT list (ANSI)"
+  ],
+  "a": 0,
+  "e": "CASE is the standard conditional expression.",
+  "m": "4.6"
+ },
+ {
+  "q": "A set of one or more attributes that uniquely identifies a tuple is a:",
+  "o": [
+   "Non-prime attribute",
+   "Partial key",
+   "Super key",
+   "Foreign key"
+  ],
+  "a": 2,
+  "e": "Any uniquely identifying attribute set is a super key.",
+  "m": "4.4"
+ },
+ {
+  "q": "CHECK (salary &gt; 0) on table EMP enforces:",
+  "o": [
+   "Uniqueness of salary",
+   "Domain/value integrity on the salary column",
+   "Entity integrity",
+   "Referential integrity between EMP and DEPT tables"
+  ],
+  "a": 1,
+  "e": "CHECK restricts allowed values.",
+  "m": "4.4"
+ },
+ {
+  "q": "A subquery that returns exactly one value (one row, one column) is a:",
+  "o": [
+   "Derived view",
+   "Cartesian subquery",
+   "Scalar subquery",
+   "Correlated multi-row subquery"
+  ],
+  "a": 2,
+  "e": "Scalar subqueries can be used wherever a single value is expected.",
+  "m": "4.5"
+ },
+ {
+  "q": "R(A, B, C, D) with FDs AB → C and C → D. The candidate key of R is:",
+  "o": [
+   "ABD",
+   "AB",
+   "C",
+   "A"
+  ],
+  "a": 1,
+  "e": "(AB)+ = ABCD; neither A nor B alone determines all, and A, B are not on any right side.",
+  "m": "4.4"
+ },
+ {
+  "q": "Apache Cassandra and HBase are examples of:",
+  "o": [
+   "Wide-column (column-family) stores",
+   "Graph databases",
+   "Document stores",
+   "Hierarchical (tree-structured) databases"
+  ],
+  "a": 0,
+  "e": "Both organise data by row key and column families.",
+  "m": "4.2"
+ },
+ {
+  "q": "Sequence: INSERT row1; SAVEPOINT s1; INSERT row2; ROLLBACK TO s1; COMMIT; What is saved permanently?",
+  "o": [
+   "row1 and row2",
+   "Only row2",
+   "Only row1",
+   "Nothing"
+  ],
+  "a": 2,
+  "e": "ROLLBACK TO s1 undoes work after s1 (row2); COMMIT saves row1.",
+  "m": "4.5"
+ },
+ {
+  "q": "Which backup copies only data changed since the LAST BACKUP of any type?",
+  "o": [
+   "Incremental backup",
+   "Differential backup",
+   "Logical export of whole DB",
+   "Full backup"
+  ],
+  "a": 0,
+  "e": "Incremental backups are small but restore needs the whole chain.",
+  "m": "4.9"
+ },
+ {
+  "q": "After the final statement executes but before COMMIT completes, a transaction is in which state?",
+  "o": [
+   "Terminated",
+   "Failed",
+   "Aborted",
+   "Partially committed"
+  ],
+  "a": 3,
+  "e": "Active → partially committed → committed.",
+  "m": "4.7"
+ },
+ {
+  "q": "Which is NOT a disadvantage of traditional file processing systems compared with a DBMS?",
+  "o": [
+   "Difficulty in accessing data",
+   "Data redundancy",
+   "Lower initial cost and simpler setup",
+   "Poor control over concurrent access by multiple users"
+  ],
+  "a": 2,
+  "e": "Lower cost is actually an advantage of file systems; the others are drawbacks.",
+  "m": "4.1"
+ },
+ {
+  "q": "A join that uses only the equality operator (=) in its condition is called a/an:",
+  "o": [
+   "Theta join with &lt;",
+   "Cross join",
+   "Equi-join",
+   "Anti-join"
+  ],
+  "a": 2,
+  "e": "Equi-join is a theta join using =.",
+  "m": "4.6"
+ },
+ {
+  "q": "Write-Ahead Logging (WAL) requires that:",
+  "o": [
+   "Logs are deleted after each commit",
+   "Only SELECT statements are logged",
+   "Log records reach stable storage before the changed data pages are written",
+   "Changed data pages reach stable storage before their log records are written"
+  ],
+  "a": 2,
+  "e": "WAL guarantees recoverability.",
+  "m": "4.8"
+ },
+ {
+  "q": "The rule that a foreign key value must either match an existing primary key value in the referenced table or be NULL is:",
+  "o": [
+   "Entity integrity",
+   "Domain integrity",
+   "Referential integrity",
+   "Key integrity of super keys"
+  ],
+  "a": 2,
+  "e": "Referential integrity keeps links between tables valid.",
+  "m": "4.3"
+ },
+ {
+  "q": "The international standard for SQL is:",
+  "o": [
+   "IEEE 802.3",
+   "ISO/IEC 9075",
+   "ISO/IEC 27001",
+   "ISO 9001"
+  ],
+  "a": 1,
+  "e": "ISO/IEC 9075 defines the SQL language family.",
+  "m": "4.5"
+ },
+ {
+  "q": "Which constraint ensures that a column cannot have duplicate values but may (in most DBMSs) contain NULL?",
+  "o": [
+   "DEFAULT",
+   "UNIQUE",
+   "PRIMARY KEY",
+   "NOT NULL"
+  ],
+  "a": 1,
+  "e": "UNIQUE forbids duplicates; NULLs are generally allowed (SQL Server permits only one).",
+  "m": "4.4"
+ },
+ {
+  "q": "Which design level specifies data types, indexes, partitions and storage parameters for a specific DBMS?",
+  "o": [
+   "Physical design",
+   "Requirement analysis",
+   "Logical design",
+   "Conceptual design"
+  ],
+  "a": 0,
+  "e": "Physical design is DBMS-specific implementation detail.",
+  "m": "4.3"
+ },
+ {
+  "q": "The most accurate interpretation of the CAP theorem is:",
+  "o": [
+   "Partition tolerance can always be dropped",
+   "During a network partition, a system must choose consistency or availability",
+   "A distributed system can never provide more than two of the three properties at any time",
+   "Availability and consistency are the same thing"
+  ],
+  "a": 1,
+  "e": "The trade-off is forced only during a partition.",
+  "m": "4.8"
+ },
+ {
+  "q": "A PRIMARY KEY constraint is effectively equivalent to:",
+  "o": [
+   "UNIQUE + NOT NULL",
+   "NOT NULL only",
+   "UNIQUE only",
+   "CHECK + DEFAULT"
+  ],
+  "a": 0,
+  "e": "Primary key values must be unique and non-null.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which lock pair is compatible (both can be held on the same item simultaneously)?",
+  "o": [
+   "Exclusive - Shared",
+   "Exclusive - Exclusive",
+   "Shared - Shared",
+   "Shared - Exclusive"
+  ],
+  "a": 2,
+  "e": "Multiple readers can share; writers need exclusivity.",
+  "m": "4.7"
+ },
+ {
+  "q": "Which pair correctly matches a file-system problem with the DBMS feature that solves it?",
+  "o": [
+   "Inconsistency - removing constraints",
+   "Lack of security - denormalisation",
+   "Concurrent update anomalies - concurrency control",
+   "Data redundancy - full table scans on every query"
+  ],
+  "a": 2,
+  "e": "Concurrency control (locking/transactions) prevents anomalies from simultaneous updates.",
+  "m": "4.1"
+ },
+ {
+  "q": "Output of SELECT ROUND(156.768, -1)?",
+  "o": [
+   "157",
+   "150",
+   "156.8",
+   "160"
+  ],
+  "a": 3,
+  "e": "Negative precision rounds to tens: 156.768 → 160.",
+  "m": "4.6"
+ },
+ {
+  "q": "A bank clerk who uses a pre-built form to deposit money, without writing any query, is a:",
+  "o": [
+   "Sophisticated user",
+   "Database designer",
+   "Naive (parametric) end user",
+   "DBA"
+  ],
+  "a": 2,
+  "e": "Naive users interact through ready-made application interfaces.",
+  "m": "4.1"
+ },
+ {
+  "q": "Table EMP has 10 rows; column 'bonus' is NULL in 3 rows. SELECT COUNT(*), COUNT(bonus) FROM emp returns:",
+  "o": [
+   "7, 7",
+   "10, 10",
+   "7, 10",
+   "10, 7"
+  ],
+  "a": 3,
+  "e": "COUNT(*) counts all rows; COUNT(col) ignores NULLs.",
+  "m": "4.5"
+ },
+ {
+  "q": "IBM's IMS is an example of which data model?",
+  "o": [
+   "Network",
+   "Relational",
+   "Hierarchical",
+   "Document"
+  ],
+  "a": 2,
+  "e": "IMS (Information Management System) is the classic hierarchical DBMS.",
+  "m": "4.2"
+ },
+ {
+  "q": "SELECT DISTINCT city FROM customer; will:",
+  "o": [
+   "Return each city only once",
+   "Return only cities that appear once",
+   "Delete duplicate city rows from the table",
+   "Sort the table permanently"
+  ],
+  "a": 0,
+  "e": "DISTINCT removes duplicates from the result only.",
+  "m": "4.5"
+ },
+ {
+  "q": "InfluxDB and TimescaleDB are designed mainly for:",
+  "o": [
+   "Document management",
+   "Social graph traversals",
+   "Time-stamped data such as sensor readings and metrics",
+   "Hierarchical bill of materials and organisation charts only"
+  ],
+  "a": 2,
+  "e": "They are time-series databases optimised for timestamped data.",
+  "m": "4.2"
+ },
+ {
+  "q": "Which statement is FALSE?",
+  "o": [
+   "Replication improves availability",
+   "Consistency in ACID and consistency in CAP refer to different guarantees in practice",
+   "NoSQL systems often follow BASE",
+   "Partition tolerance can be ignored in any multi-datacentre distributed database"
+  ],
+  "a": 3,
+  "e": "Network partitions are unavoidable in real distributed systems.",
+  "m": "4.8"
+ },
+ {
+  "q": "T1 reads a row, T2 updates and commits that row, T1 reads the same row again and gets a different value. This is:",
+  "o": [
+   "Non-repeatable read",
+   "Dirty read",
+   "Lost update",
+   "Phantom read"
+  ],
+  "a": 0,
+  "e": "The same row returns different values within one transaction.",
+  "m": "4.7"
+ },
+ {
+  "q": "A relation in 1NF whose every candidate key consists of a single attribute is automatically in:",
+  "o": [
+   "2NF",
+   "3NF",
+   "BCNF",
+   "4NF"
+  ],
+  "a": 0,
+  "e": "Partial dependency is impossible without a composite candidate key.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which group contains ONLY DDL commands?",
+  "o": [
+   "CREATE, ALTER, DROP, TRUNCATE",
+   "COMMIT, ROLLBACK, SAVEPOINT",
+   "INSERT, UPDATE, DELETE",
+   "GRANT, REVOKE"
+  ],
+  "a": 0,
+  "e": "DDL defines or changes database structure.",
+  "m": "4.5"
+ },
+ {
+  "q": "Recording who accessed or modified which data and when is called:",
+  "o": [
+   "Database auditing",
+   "Indexing",
+   "Partitioning",
+   "Normalisation"
+  ],
+  "a": 0,
+  "e": "Audit trails support accountability and compliance.",
+  "m": "4.9"
+ },
+ {
+  "q": "A multivalued attribute 'Skills' of EMPLOYEE is mapped to the relational model as:",
+  "o": [
+   "It is ignored",
+   "Several fixed columns Skill1, Skill2, Skill3 in EMPLOYEE table",
+   "A single comma-separated column",
+   "A separate table with EmpID and Skill as the composite key"
+  ],
+  "a": 3,
+  "e": "Separate table keeps 1NF and allows any number of values.",
+  "m": "4.3"
+ },
+ {
+  "q": "A stored procedure parameter that passes a value in and also returns a modified value to the caller is:",
+  "o": [
+   "RETURN",
+   "OUT",
+   "IN",
+   "INOUT"
+  ],
+  "a": 3,
+  "e": "INOUT works both ways.",
+  "m": "4.7"
+ },
+ {
+  "q": "In asynchronous replication, the main risk is:",
+  "o": [
+   "Recent commits may be lost on primary failure; replicas may serve stale reads",
+   "Replicas cannot be read",
+   "Writes become impossible",
+   "The primary must wait for every replica to acknowledge before each commit completes"
+  ],
+  "a": 0,
+  "e": "The primary does not wait for replicas, so replication lag exists.",
+  "m": "4.8"
+ },
+ {
+  "q": "sal &gt; ALL (SELECT sal FROM emp WHERE dno = 10) means sal is greater than:",
+  "o": [
+   "The average salary of department 10",
+   "The minimum salary of department 10",
+   "Any one random salary of department 10",
+   "The maximum salary of department 10"
+  ],
+  "a": 3,
+  "e": "&gt; ALL means greater than every value, i.e., the maximum.",
+  "m": "4.5"
+ },
+ {
+  "q": "A product catalogue in which different products have different sets of attributes (size, voltage, author...) fits most naturally into a:",
+  "o": [
+   "Strict fixed-column table without NULLs",
+   "Document database",
+   "Time-series database",
+   "Hierarchical database"
+  ],
+  "a": 1,
+  "e": "Document stores allow each document to have its own structure.",
+  "m": "4.2"
+ },
+ {
+  "q": "Being unable to record a new course until at least one student enrols in it is a/an:",
+  "o": [
+   "Deletion anomaly",
+   "Update anomaly",
+   "Phantom read",
+   "Insertion anomaly"
+  ],
+  "a": 3,
+  "e": "Insertion anomalies arise when facts cannot be stored independently.",
+  "m": "4.4"
+ },
+ {
+  "q": "A view is generally NOT updatable if it contains:",
+  "o": [
+   "A simple WHERE condition",
+   "GROUP BY with aggregate functions",
+   "A subset of columns including NOT NULL columns",
+   "A single base table with its primary key"
+  ],
+  "a": 1,
+  "e": "Aggregated rows cannot be mapped back to a single base row.",
+  "m": "4.6"
+ },
+ {
+  "q": "Which level of the three-schema architecture describes how data is physically stored (files, indexes, blocks)?",
+  "o": [
+   "View level",
+   "External level",
+   "Internal level",
+   "Conceptual level"
+  ],
+  "a": 2,
+  "e": "The internal (physical) level describes storage structures.",
+  "m": "4.1"
+ },
+ {
+  "q": "In the junction table ENROL(StudentID, CourseID, Grade), the most suitable primary key is:",
+  "o": [
+   "StudentID alone",
+   "Grade",
+   "(StudentID, CourseID)",
+   "CourseID alone"
+  ],
+  "a": 2,
+  "e": "The composite of both foreign keys identifies each enrolment.",
+  "m": "4.3"
+ },
+ {
+  "q": "The three-schema architecture was proposed by:",
+  "o": [
+   "W3C",
+   "IETF",
+   "IEEE 802 committee",
+   "ANSI/SPARC"
+  ],
+  "a": 3,
+  "e": "The ANSI/SPARC architecture (1975) defines external, conceptual and internal levels.",
+  "m": "4.1"
+ },
+ {
+  "q": "A(k): 1, NULL and B(k): 1, NULL. How many rows does A INNER JOIN B ON A.k = B.k return?",
+  "o": [
+   "2",
+   "4",
+   "0",
+   "1"
+  ],
+  "a": 3,
+  "e": "NULL = NULL is UNKNOWN, so only the 1-1 pair matches.",
+  "m": "4.6"
+ },
+ {
+  "q": "In MySQL, a stored procedure named update_sal is executed with:",
+  "o": [
+   "EXECUTE FUNCTION update_sal;",
+   "CALL update_sal();",
+   "RUN update_sal;",
+   "SELECT update_sal FROM dual;"
+  ],
+  "a": 1,
+  "e": "MySQL/PostgreSQL use CALL; SQL Server uses EXEC.",
+  "m": "4.7"
+ },
+ {
+  "q": "Treating a relationship set (e.g., WORKS_ON between Employee and Project) as an abstract entity so it can participate in another relationship is called:",
+  "o": [
+   "Decomposition",
+   "Aggregation",
+   "Specialisation",
+   "Generalisation"
+  ],
+  "a": 1,
+  "e": "Aggregation is an EER feature for relationships among relationships.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which person is associated with the network (CODASYL) data model and the Integrated Data Store (IDS)?",
+  "o": [
+   "Peter Chen",
+   "Charles Bachman",
+   "E. F. Codd",
+   "Larry Ellison"
+  ],
+  "a": 1,
+  "e": "Charles Bachman developed IDS and influenced the CODASYL network model.",
+  "m": "4.2"
+ },
+ {
+  "q": "Verifying a user's identity with a password or certificate before allowing access to the database is:",
+  "o": [
+   "Auditing",
+   "Authorisation",
+   "Authentication",
+   "Masking"
+  ],
+  "a": 2,
+  "e": "Authentication = who you are; authorisation = what you can do.",
+  "m": "4.9"
+ }
+]

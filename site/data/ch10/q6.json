@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Pension calculation and disbursement for retired government employees through an online system is classified as:",
+  "o": [
+   "C2G",
+   "G2B",
+   "G2E",
+   "B2C"
+  ],
+  "a": 2,
+  "e": "Pension for its own (former) employees is a government-to-employee service.",
+  "m": "10.2"
+ },
+ {
+  "q": "The Digital India programme was launched on:",
+  "o": [
+   "15 August 2014",
+   "1 July 2015",
+   "26 January 2016",
+   "2 October 2015"
+  ],
+  "a": 1,
+  "e": "Digital India was launched on 1 July 2015.",
+  "m": "10.7"
+ },
+ {
+  "q": "Managing changes and projects (build and implementation) in COBIT 2019 falls under:",
+  "o": [
+   "BAI",
+   "MEA",
+   "EDM",
+   "DSS"
+  ],
+  "a": 0,
+  "e": "Build, Acquire and Implement covers projects, requirements and change.",
+  "m": "10.5"
+ },
+ {
+  "q": "In the UPI transaction flow, the central switch that routes transactions between banks is operated by:",
+  "o": [
+   "NPCI",
+   "UIDAI",
+   "Payee's employer",
+   "The payer's mobile operator"
+  ],
+  "a": 0,
+  "e": "The NPCI UPI switch routes requests between PSP and issuer banks.",
+  "m": "10.7"
+ },
+ {
+  "q": "To identify the e-Governance model in a question, the MOST reliable method is to:",
+  "o": [
+   "Identify who provides and who receives the service",
+   "Check whether the service is offered on a mobile app",
+   "Check whether any online payment is involved in it",
+   "See whether Aadhaar authentication is used in the flow"
+  ],
+  "a": 0,
+  "e": "The model depends on the participants and the direction of the interaction, not on the channel.",
+  "m": "10.2"
+ },
+ {
+  "q": "ITIL 4, released in 2019, describes how many management practices?",
+  "o": [
+   "26",
+   "40",
+   "34",
+   "5"
+  ],
+  "a": 2,
+  "e": "ITIL 4 includes 34 practices within its Service Value System.",
+  "m": "10.5"
+ },
+ {
+  "q": "The IndEA reference model that deals with how systems connect and exchange information is the:",
+  "o": [
+   "Integration Reference Model",
+   "Architecture Governance Reference Model",
+   "Business Reference Model",
+   "Performance Reference Model"
+  ],
+  "a": 0,
+  "e": "The Integration model covers interoperability and data exchange.",
+  "m": "10.9"
+ },
+ {
+  "q": "k-anonymity ensures that each record in a released dataset:",
+  "o": [
+   "Matches at least k−1 others on quasi-identifiers",
+   "Is approved by k officers before publication",
+   "Is retained for exactly k years before deletion",
+   "Is encrypted separately with k different keys"
+  ],
+  "a": 0,
+  "e": "k-anonymity generalises data so that individuals blend into groups of at least k.",
+  "m": "10.8"
+ },
+ {
+  "q": "The Accessible India Campaign (Sugamya Bharat Abhiyan) was launched on:",
+  "o": [
+   "1 July 2015",
+   "2 October 2014",
+   "3 December 2015",
+   "15 August 2016"
+  ],
+  "a": 2,
+  "e": "It was launched on International Day of Persons with Disabilities, 3 December 2015.",
+  "m": "10.8"
+ },
+ {
+  "q": "The number of applications pending beyond their prescribed time limit is called:",
+  "o": [
+   "First-contact resolution",
+   "Backlog / pendency beyond SLA",
+   "Disposal rate",
+   "Uptime"
+  ],
+  "a": 1,
+  "e": "Backlog shows unresolved cases that have crossed their SLA.",
+  "m": "10.4"
+ },
+ {
+  "q": "CPGRAMS was launched in:",
+  "o": [
+   "2001",
+   "2019",
+   "2013",
+   "2007"
+  ],
+  "a": 3,
+  "e": "CPGRAMS was launched in 2007.",
+  "m": "10.4"
+ },
+ {
+  "q": "The international standard for corporate governance of IT is:",
+  "o": [
+   "ISO/IEC 27001",
+   "ISO/IEC 20000",
+   "ISO 9001",
+   "ISO/IEC 38500"
+  ],
+  "a": 3,
+  "e": "ISO/IEC 38500 gives principles for directors on governing IT.",
+  "m": "10.5"
+ },
+ {
+  "q": "The Rights of Persons with Disabilities Act, 2016 recognises how many types of disabilities?",
+  "o": [
+   "14",
+   "21",
+   "7",
+   "25"
+  ],
+  "a": 1,
+  "e": "The RPwD Act, 2016 lists 21 specified disabilities.",
+  "m": "10.8"
+ },
+ {
+  "q": "Which term describes providing ICT-enabled services with the aim of 'Minimum Government, Maximum Governance'?",
+  "o": [
+   "Paper-based administration",
+   "Bureaucratic centralisation",
+   "Citizen-centric e-Governance",
+   "Manual governance"
+  ],
+  "a": 2,
+  "e": "The slogan reflects efficient, citizen-focused service through technology and simpler processes.",
+  "m": "10.1"
+ },
+ {
+  "q": "Issuing a caste certificate to a citizen through an online portal is an example of:",
+  "o": [
+   "G2E",
+   "G2G",
+   "G2B",
+   "G2C"
+  ],
+  "a": 3,
+  "e": "Government delivering a service to a citizen is G2C.",
+  "m": "10.2"
+ },
+ {
+  "q": "Allowing a citizen to apply and pay a fee fully online corresponds to which maturity stage?",
+  "o": [
+   "Presence",
+   "Transaction",
+   "Catalogue",
+   "Emerging"
+  ],
+  "a": 1,
+  "e": "Complete online two-way exchange including payment is the transaction stage.",
+  "m": "10.1"
+ },
+ {
+  "q": "Which benefit of e-Governance is most directly achieved by reducing face-to-face contact between officials and applicants?",
+  "o": [
+   "Increase in paperwork and file movement",
+   "Reduced scope for corruption and discretion",
+   "Higher transaction costs for the applicant",
+   "More physical visits to government offices"
+  ],
+  "a": 1,
+  "e": "Less face-to-face discretion reduces chances of rent-seeking and corruption.",
+  "m": "10.1"
+ },
+ {
+  "q": "ServicePlus was developed by:",
+  "o": [
+   "NIC",
+   "UIDAI",
+   "ISRO",
+   "NPCI"
+  ],
+  "a": 0,
+  "e": "ServicePlus is an NIC product.",
+  "m": "10.9"
+ },
+ {
+  "q": "Aadhaar got statutory backing under the:",
+  "o": [
+   "Aadhaar Act, 2016",
+   "Citizenship Act, 1955",
+   "Information Technology Act, 2000",
+   "DPDP Act, 2023"
+  ],
+  "a": 0,
+  "e": "The Aadhaar Act, 2016 gives UIDAI statutory status.",
+  "m": "10.7"
+ },
+ {
+  "q": "Sandes, NIC's secure instant messaging platform for government, was earlier known as:",
+  "o": [
+   "e-Taal",
+   "GIMS",
+   "NICNET",
+   "GSWAN"
+  ],
+  "a": 1,
+  "e": "Sandes is the renamed Government Instant Messaging System (GIMS) developed by NIC. It is integrated with NIC e-mail, DigiLocker and e-Office.",
+  "m": "10.3"
+ },
+ {
+  "q": "A government website that only displays office addresses and downloadable PDF forms is at which stage of Gartner's model?",
+  "o": [
+   "Transaction",
+   "Presence",
+   "Interaction",
+   "Transformation"
+  ],
+  "a": 1,
+  "e": "Only publishing static information is the Presence (first) phase.",
+  "m": "10.1"
+ },
+ {
+  "q": "Which integration method is best suited for real-time verification of a document while a citizen fills an online form?",
+  "o": [
+   "Manual e-mail exchange",
+   "Synchronous API call",
+   "Monthly batch file transfer by CD",
+   "Printed report sent by post"
+  ],
+  "a": 1,
+  "e": "A real-time API returns the verification result immediately.",
+  "m": "10.3"
+ },
+ {
+  "q": "Under good Open API practice, changing an API without breaking existing users is handled through:",
+  "o": [
+   "Changing the endpoint secretly",
+   "Versioning",
+   "Deleting the old API immediately",
+   "Hiding documentation"
+  ],
+  "a": 1,
+  "e": "Versioning lets old consumers continue while new versions roll out.",
+  "m": "10.9"
+ },
+ {
+  "q": "EDI stands for:",
+  "o": [
+   "Encrypted Data Interface",
+   "Enterprise Data Infrastructure",
+   "Electronic Data Interchange",
+   "Electronic Document Integration"
+  ],
+  "a": 2,
+  "e": "EDI = Electronic Data Interchange.",
+  "m": "10.3"
+ },
+ {
+  "q": "Which is the international EDI standard developed under the United Nations?",
+  "o": [
+   "UN/EDIFACT",
+   "HL7",
+   "ANSI X12",
+   "ISO 9001"
+  ],
+  "a": 0,
+  "e": "UN/EDIFACT is the UN standard. ANSI X12 is mainly used in the USA.",
+  "m": "10.3"
+ },
+ {
+  "q": "The main goal of incident management is to:",
+  "o": [
+   "Restore normal service quickly",
+   "Approve or reject all proposed changes",
+   "Purchase new hardware for the data centre",
+   "Find and remove the permanent root cause"
+  ],
+  "a": 0,
+  "e": "Incident management focuses on quick restoration. Root cause belongs to problem management.",
+  "m": "10.5"
+ },
+ {
+  "q": "The main purpose of MDDS in e-Governance is to:",
+  "o": [
+   "Provide internet connectivity to government offices",
+   "Issue digital signature certificates to officers",
+   "Store backups of departmental databases offsite",
+   "Standardise data elements for semantic interoperability"
+  ],
+  "a": 3,
+  "e": "MDDS standardises data elements so that departments can exchange data meaningfully.",
+  "m": "10.9"
+ },
+ {
+  "q": "IndEA stands for:",
+  "o": [
+   "Integrated National Data Exchange Architecture",
+   "India Enterprise Architecture",
+   "Indian Electronic Administration",
+   "Indian e-Application"
+  ],
+  "a": 1,
+  "e": "IndEA = India Enterprise Architecture.",
+  "m": "10.9"
+ },
+ {
+  "q": "Publishing the status of every application online so that citizens can see where their file is pending mainly promotes:",
+  "o": [
+   "Consensus orientation",
+   "Transparency",
+   "Rule of law",
+   "Equity"
+  ],
+  "a": 1,
+  "e": "Making process information visible to the public is transparency.",
+  "m": "10.1"
+ },
+ {
+  "q": "GeM is administered under which ministry?",
+  "o": [
+   "Ministry of Commerce and Industry",
+   "Ministry of Home Affairs",
+   "Ministry of Finance",
+   "Ministry of Electronics and IT"
+  ],
+  "a": 0,
+  "e": "GeM SPV functions under the Ministry of Commerce and Industry.",
+  "m": "10.2"
+ },
+ {
+  "q": "Publishing a government notification only as a scanned image PDF is poor practice mainly because:",
+  "o": [
+   "It is not accessible or machine-readable",
+   "It is always printed in Hindi",
+   "It looks too colourful on screen",
+   "It loads too fast on mobiles"
+  ],
+  "a": 0,
+  "e": "Scanned images are not accessible or searchable.",
+  "m": "10.8"
+ },
+ {
+  "q": "A satellite image used as a GIS layer is an example of:",
+  "o": [
+   "Tabular text only",
+   "Vector line data",
+   "Vector point data",
+   "Raster data"
+  ],
+  "a": 3,
+  "e": "Satellite imagery is a grid of pixels, so it is raster data.",
+  "m": "10.6"
+ },
+ {
+  "q": "Under NDSAP, data that a department declares non-shareable is placed in the:",
+  "o": [
+   "Open access list",
+   "Negative list",
+   "Registered access list",
+   "Public catalogue"
+  ],
+  "a": 1,
+  "e": "Negative-list data is not shared.",
+  "m": "10.8"
+ },
+ {
+  "q": "Which of the following is NOT a pillar of Digital India?",
+  "o": [
+   "IT for Jobs",
+   "Information for All",
+   "Smart Cities",
+   "Broadband Highways"
+  ],
+  "a": 2,
+  "e": "Smart Cities is a separate MoHUA mission, not a Digital India pillar.",
+  "m": "10.7"
+ },
+ {
+  "q": "The defining feature of EDI is:",
+  "o": [
+   "Sending scanned copies of invoices to trading partners by e-mail",
+   "Fax transmission of invoices and shipping bills between offices",
+   "Manual data entry of paper purchase orders into a shared portal",
+   "Structured computer-to-computer exchange of business documents"
+  ],
+  "a": 3,
+  "e": "EDI removes human re-keying by using standard machine-readable formats.",
+  "m": "10.3"
+ },
+ {
+  "q": "COBIT 2019 lists how many principles for a governance FRAMEWORK?",
+  "o": [
+   "5",
+   "7",
+   "3",
+   "6"
+  ],
+  "a": 2,
+  "e": "Framework principles: based on a conceptual model; open and flexible; aligned to major standards.",
+  "m": "10.5"
+ },
+ {
+  "q": "e-NAM, the online trading platform for agricultural commodities, was launched on:",
+  "o": [
+   "2 October 2019",
+   "1 July 2015",
+   "26 January 2018",
+   "14 April 2016"
+  ],
+  "a": 3,
+  "e": "e-NAM was launched on 14 April 2016 and is implemented by SFAC.",
+  "m": "10.6"
+ },
+ {
+  "q": "Combining 'PIN code + date of birth + gender' from a released dataset with a voter list to identify individuals is an example of:",
+  "o": [
+   "Re-identification using quasi-identifiers",
+   "Data minimisation by the publisher",
+   "Throttling of the data portal",
+   "Semantic interoperability of datasets"
+  ],
+  "a": 0,
+  "e": "Quasi-identifiers can single out people when linked with other data.",
+  "m": "10.8"
+ },
+ {
+  "q": "The four principles of WCAG are summarised as:",
+  "o": [
+   "CIA – Confidentiality, Integrity, Availability",
+   "CRUD – Create, Read, Update, Delete",
+   "POUR – Perceivable, Operable, Understandable, Robust",
+   "SMART – Simple, Moral, Accountable, Responsive, Transparent"
+  ],
+  "a": 2,
+  "e": "WCAG is organised around POUR.",
+  "m": "10.8"
+ },
+ {
+  "q": "Which pair is correctly matched?",
+  "o": [
+   "GeM – G2E",
+   "e-HRMS – G2B",
+   "DigiLocker – B2C",
+   "PFMS – G2G"
+  ],
+  "a": 3,
+  "e": "PFMS tracks fund flow between government levels and agencies. The others are mismatched.",
+  "m": "10.2"
+ },
+ {
+  "q": "Which international recognition did Gujarat's SWAGAT receive in 2010?",
+  "o": [
+   "Nobel Peace Prize",
+   "UNESCO World Heritage tag",
+   "United Nations Public Service Award",
+   "World Bank Doing Business Award"
+  ],
+  "a": 2,
+  "e": "SWAGAT won the UN Public Service Award in 2010 for improving transparency, accountability and responsiveness.",
+  "m": "10.4"
+ },
+ {
+  "q": "Which statement about Aadhaar is correct?",
+  "o": [
+   "It records the holder's caste and religion",
+   "It is legal proof of Indian citizenship",
+   "It proves identity but not citizenship",
+   "Only citizens above 18 can obtain it"
+  ],
+  "a": 2,
+  "e": "Aadhaar is issued to residents and does not prove citizenship.",
+  "m": "10.7"
+ },
+ {
+  "q": "OAuth 2.0 is mainly used in APIs for:",
+  "o": [
+   "Rendering web pages in a browser",
+   "Token-based delegated authorisation",
+   "Taking scheduled database backups",
+   "Compressing API response data"
+  ],
+  "a": 1,
+  "e": "OAuth 2.0 issues access tokens that let clients access resources on behalf of a user or system.",
+  "m": "10.3"
+ },
+ {
+  "q": "API Setu is a platform of:",
+  "o": [
+   "UIDAI for Aadhaar enrolment only",
+   "Reserve Bank of India for payments",
+   "MeitY for open government APIs",
+   "ISRO for sharing satellite imagery"
+  ],
+  "a": 2,
+  "e": "API Setu, from MeitY, is India's open API platform for government data and services.",
+  "m": "10.3"
+ },
+ {
+  "q": "Which statement about UPI interoperability is correct?",
+  "o": [
+   "UPI works only between accounts held in the same bank branch",
+   "UPI requires both payer and payee to use the same mobile app",
+   "UPI works only with credit cards issued by public sector banks",
+   "A payer on any UPI app can pay into any UPI-enabled bank account"
+  ],
+  "a": 3,
+  "e": "UPI is fully interoperable across banks and apps.",
+  "m": "10.7"
+ },
+ {
+  "q": "Aadhaar number consists of:",
+  "o": [
+   "16 digits",
+   "10 digits",
+   "12 digits",
+   "14 digits"
+  ],
+  "a": 2,
+  "e": "Aadhaar is a 12-digit random number. The Virtual ID is 16 digits.",
+  "m": "10.7"
+ },
+ {
+  "q": "BHIM, the UPI-based app of NPCI, was launched in:",
+  "o": [
+   "August 2020",
+   "March 2018",
+   "July 2015",
+   "December 2016"
+  ],
+  "a": 3,
+  "e": "BHIM (Bharat Interface for Money) was launched on 30 December 2016.",
+  "m": "10.7"
+ },
+ {
+  "q": "A citizen paying property tax online to the municipal corporation is best described as:",
+  "o": [
+   "G2B",
+   "C2G",
+   "B2C",
+   "G2E"
+  ],
+  "a": 1,
+  "e": "Citizen-to-government transactions such as paying tax are C2G. Many texts group them under G2C.",
+  "m": "10.2"
+ },
+ {
+  "q": "How many reference models does IndEA define?",
+  "o": [
+   "8",
+   "12",
+   "5",
+   "4"
+  ],
+  "a": 0,
+  "e": "IndEA has eight reference models.",
+  "m": "10.9"
+ },
+ {
+  "q": "If a citizen is not satisfied with the resolution of a CPGRAMS grievance, the citizen can:",
+  "o": [
+   "File an appeal through the system",
+   "Only lodge a complaint with police",
+   "Do nothing further as it is closed",
+   "Only file a fresh case in a court"
+  ],
+  "a": 0,
+  "e": "CPGRAMS provides an appeal mechanism to an appellate authority.",
+  "m": "10.4"
+ }
+]

@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Gujarat's IT/ITeS Policy currently referred to in the syllabus covers the period:",
+  "o": [
+   "2014–19",
+   "2016–21",
+   "2022–27",
+   "2025–30"
+  ],
+  "a": 2,
+  "e": "The Gujarat IT/ITeS Policy covers 2022–2027.",
+  "m": "10.5"
+ },
+ {
+  "q": "Which is the correct order in a typical e-service delivery lifecycle?",
+  "o": [
+   "Discover → Apply → Verify → Pay → Approve → Deliver",
+   "Discover → Pay → Deliver → Apply → Approve",
+   "Approve → Apply → Verify → Discover → Deliver",
+   "Apply → Discover → Pay → Verify → Deliver → Approve"
+  ],
+  "a": 0,
+  "e": "The citizen discovers the service, applies, is verified, pays, is approved and then receives delivery, followed by tracking, grievance and feedback.",
+  "m": "10.1"
+ },
+ {
+  "q": "Automatically forwarding an application to a higher officer when the service timeline is breached is called:",
+  "o": [
+   "Authentication",
+   "Reconciliation",
+   "Escalation",
+   "Throttling"
+  ],
+  "a": 2,
+  "e": "Escalation moves overdue cases up the hierarchy.",
+  "m": "10.4"
+ },
+ {
+  "q": "Which approach BEST ensures inclusive service delivery?",
+  "o": [
+   "English-only, high-bandwidth web pages",
+   "Closing all physical counters once a portal is launched",
+   "Online services plus assisted and human-supported channels",
+   "Mandatory smartphone app for every service"
+  ],
+  "a": 2,
+  "e": "Inclusive design keeps assisted channels, low-bandwidth and multilingual options.",
+  "m": "10.8"
+ },
+ {
+  "q": "If two departments use different codes for the same district, the standard that best solves this problem is:",
+  "o": [
+   "A faster internet leased line",
+   "A redesigned department logo",
+   "A larger storage hard disk",
+   "Common location codes (LGD) with MDDS"
+  ],
+  "a": 3,
+  "e": "Shared code lists give semantic consistency.",
+  "m": "10.9"
+ },
+ {
+  "q": "The scheme that uses Aadhaar to route Direct Benefit Transfer payments to beneficiaries' bank accounts is:",
+  "o": [
+   "NETC",
+   "APBS",
+   "RTGS",
+   "SWIFT"
+  ],
+  "a": 1,
+  "e": "APBS, operated by NPCI, maps Aadhaar to bank accounts for DBT credits.",
+  "m": "10.7"
+ },
+ {
+  "q": "The nodal ministry for the Digital India programme is:",
+  "o": [
+   "Ministry of Finance",
+   "Ministry of Communications",
+   "MeitY",
+   "NITI Aayog"
+  ],
+  "a": 2,
+  "e": "MeitY coordinates Digital India.",
+  "m": "10.7"
+ },
+ {
+  "q": "Which HTTP status code is returned when a client has exceeded the allowed rate of requests?",
+  "o": [
+   "500",
+   "301",
+   "404",
+   "429"
+  ],
+  "a": 3,
+  "e": "429 means Too Many Requests.",
+  "m": "10.3"
+ },
+ {
+  "q": "e-Kranti, described as NeGP 2.0, was approved in 2015 with how many Mission Mode Projects?",
+  "o": [
+   "44",
+   "31",
+   "100",
+   "27"
+  ],
+  "a": 0,
+  "e": "e-Kranti expanded the MMPs to 44.",
+  "m": "10.7"
+ },
+ {
+  "q": "The Ayushman Bharat Digital Mission (ABDM) was launched nationally in:",
+  "o": [
+   "March 2023",
+   "August 2016",
+   "January 2018",
+   "September 2021"
+  ],
+  "a": 3,
+  "e": "ABDM was launched nationally on 27 September 2021 (after a pilot as NDHM in 2020).",
+  "m": "10.6"
+ },
+ {
+  "q": "Which platform is MeitY's implementation of open API publishing and discovery for government?",
+  "o": [
+   "BHIM",
+   "Bhuvan",
+   "API Setu",
+   "e-NAM"
+  ],
+  "a": 2,
+  "e": "API Setu hosts and catalogues government APIs.",
+  "m": "10.9"
+ },
+ {
+  "q": "In an integrated income certificate service, pulling the applicant's ration card details from the civil supplies database through an API is an example of:",
+  "o": [
+   "Throttling of the ration card API",
+   "Manual collection of photocopies",
+   "Data verification via interoperability",
+   "Anonymisation of ration card data"
+  ],
+  "a": 2,
+  "e": "Automated data pull replaces paper documents through interoperability.",
+  "m": "10.9"
+ },
+ {
+  "q": "A government department fetching a citizen's land record from the revenue department's database to process the citizen's application is primarily which interaction?",
+  "o": [
+   "G2G",
+   "G2C",
+   "C2C",
+   "B2C"
+  ],
+  "a": 0,
+  "e": "The data exchange itself happens between two government departments.",
+  "m": "10.2"
+ },
+ {
+  "q": "The SVAMITVA scheme is implemented by:",
+  "o": [
+   "Ministry of Housing and Urban Affairs",
+   "Ministry of Panchayati Raj",
+   "Ministry of External Affairs",
+   "Ministry of Commerce"
+  ],
+  "a": 1,
+  "e": "SVAMITVA was launched on 24 April 2020 by the Ministry of Panchayati Raj.",
+  "m": "10.6"
+ },
+ {
+  "q": "Common Service Centres (CSCs) are operated at the village level by:",
+  "o": [
+   "Village Level Entrepreneurs",
+   "Branch managers of banks",
+   "Members of Parliament",
+   "District Collectors"
+  ],
+  "a": 0,
+  "e": "CSCs are run by local entrepreneurs called VLEs.",
+  "m": "10.4"
+ },
+ {
+  "q": "e-NAM is implemented by:",
+  "o": [
+   "ICAR",
+   "NABARD",
+   "Food Corporation of India",
+   "SFAC"
+  ],
+  "a": 3,
+  "e": "SFAC is the lead agency for e-NAM under the Ministry of Agriculture and Farmers Welfare.",
+  "m": "10.6"
+ },
+ {
+  "q": "Use of common code lists, such as standard codes for villages and districts, mainly supports:",
+  "o": [
+   "Semantic interoperability",
+   "Physical interoperability",
+   "Hardware compatibility",
+   "Legal interoperability"
+  ],
+  "a": 0,
+  "e": "Shared code sets and metadata give data a common meaning.",
+  "m": "10.3"
+ },
+ {
+  "q": "In GIS, roads and rivers are typically represented as:",
+  "o": [
+   "Polygons only",
+   "Lines (vector data)",
+   "Raster cells only",
+   "Pixels only"
+  ],
+  "a": 1,
+  "e": "Linear features are vector lines. Areas are polygons and point features are points.",
+  "m": "10.6"
+ },
+ {
+  "q": "Which model typically has the largest number of end users in a country?",
+  "o": [
+   "B2G",
+   "G2G",
+   "G2E",
+   "G2C"
+  ],
+  "a": 3,
+  "e": "Citizens form the largest user group, so G2C services have the most users.",
+  "m": "10.2"
+ },
+ {
+  "q": "Government e-Marketplace (GeM) was launched in:",
+  "o": [
+   "2014",
+   "2016",
+   "2012",
+   "2019"
+  ],
+  "a": 1,
+  "e": "GeM was launched on 9 August 2016 by the Ministry of Commerce and Industry.",
+  "m": "10.2"
+ },
+ {
+  "q": "Which property is NOT provided by a digital signature?",
+  "o": [
+   "Non-repudiation by the signer later",
+   "Authenticity of the signer's identity",
+   "Confidentiality of the content",
+   "Integrity of the signed document"
+  ],
+  "a": 2,
+  "e": "A digital signature does not encrypt the document itself, so it does not give confidentiality.",
+  "m": "10.7"
+ },
+ {
+  "q": "AePS transactions are usually carried out at:",
+  "o": [
+   "Toll plazas on highways",
+   "Counters of stock exchanges",
+   "Passport Seva Kendras",
+   "Micro-ATMs of Business Correspondents"
+  ],
+  "a": 3,
+  "e": "Business Correspondents use micro-ATM devices for AePS.",
+  "m": "10.7"
+ },
+ {
+  "q": "A scanned image of a handwritten signature pasted in a PDF is:",
+  "o": [
+   "A public key certificate",
+   "Not a digital signature",
+   "Legally equivalent to eSign",
+   "A Class 3 digital signature"
+  ],
+  "a": 1,
+  "e": "Digital signatures are cryptographic. An image can be copied easily.",
+  "m": "10.7"
+ },
+ {
+  "q": "Under the DPDP Act, 2023, the entity that determines the purpose and means of processing personal data is the:",
+  "o": [
+   "Data Processor",
+   "Data Fiduciary",
+   "Data Protection Officer only",
+   "Data Principal"
+  ],
+  "a": 1,
+  "e": "The Data Fiduciary decides why and how data is processed.",
+  "m": "10.8"
+ },
+ {
+  "q": "In a layered digital government architecture, an authoritative master database of all villages with unique codes is part of the:",
+  "o": [
+   "Payment layer",
+   "Registry layer",
+   "Channel/access layer",
+   "Presentation layer"
+  ],
+  "a": 1,
+  "e": "Registries hold authoritative reference data reused by many applications.",
+  "m": "10.3"
+ },
+ {
+  "q": "In the e-Office system, a note sheet is approved digitally by a Joint Secretary after a Section Officer forwards it. This is an internal efficiency service of the type:",
+  "o": [
+   "G2G",
+   "B2C",
+   "G2B",
+   "G2C"
+  ],
+  "a": 0,
+  "e": "e-Office is an internal government workflow tool and is classed as G2G.",
+  "m": "10.2"
+ },
+ {
+  "q": "COBIT 2019 rates process capability on a scale of:",
+  "o": [
+   "1 to 3",
+   "A to F",
+   "1 to 10",
+   "0 to 5"
+  ],
+  "a": 3,
+  "e": "COBIT 2019 uses a CMMI-based capability scale from 0 to 5.",
+  "m": "10.5"
+ },
+ {
+  "q": "Which good-governance principle requires that a public authority be answerable to those affected by its decisions?",
+  "o": [
+   "Accountability",
+   "Participation",
+   "Consensus orientation",
+   "Effectiveness"
+  ],
+  "a": 0,
+  "e": "Accountability means being answerable for decisions and actions.",
+  "m": "10.1"
+ },
+ {
+  "q": "The principle of 'responsiveness' in good governance means:",
+  "o": [
+   "Laws and rules are enforced impartially by all officials",
+   "Stakeholders are served within a reasonable time",
+   "Information is freely available to all those affected",
+   "Different interests are mediated to reach a broad agreement"
+  ],
+  "a": 1,
+  "e": "Responsiveness is about timely service to stakeholders.",
+  "m": "10.1"
+ },
+ {
+  "q": "Which statement about EDI versus e-mail with PDF attachment is correct?",
+  "o": [
+   "EDI data is machine-processable; a PDF usually needs a human to read or re-key it",
+   "Both are equally machine-processable since both travel over the internet",
+   "EDI always requires paper printouts at the receiving end before processing",
+   "E-mail with a PDF is more structured than EDI and needs no re-keying"
+  ],
+  "a": 0,
+  "e": "EDI is structured for machine processing. PDF/e-mail is meant for humans.",
+  "m": "10.3"
+ },
+ {
+  "q": "Sandes, a government instant messaging platform, was developed by:",
+  "o": [
+   "ISRO",
+   "C-DAC Pune only",
+   "NIC",
+   "NPCI"
+  ],
+  "a": 2,
+  "e": "Sandes (formerly GIMS) is NIC's secure instant messaging system for government.",
+  "m": "10.3"
+ },
+ {
+  "q": "A 'masked Aadhaar' shows:",
+  "o": [
+   "Only the first 4 digits of the number",
+   "Only the last 4 digits of the number",
+   "The full number but no photograph",
+   "Only the holder's biometric data"
+  ],
+  "a": 1,
+  "e": "Masked Aadhaar hides the first 8 digits.",
+  "m": "10.7"
+ },
+ {
+  "q": "In COBIT 2019, 'Monitor, Evaluate and Assess' (MEA) is a:",
+  "o": [
+   "Management domain",
+   "Capability level",
+   "Governance domain",
+   "Design factor"
+  ],
+  "a": 0,
+  "e": "MEA is a management domain. Do not confuse it with the governance domain EDM.",
+  "m": "10.5"
+ },
+ {
+  "q": "Providing alternative text for images on a government website mainly helps:",
+  "o": [
+   "Speeding up the web server",
+   "Increasing image file sizes",
+   "Preventing website hacking",
+   "Visually impaired screen-reader users"
+  ],
+  "a": 3,
+  "e": "Alt text lets assistive technology describe images.",
+  "m": "10.8"
+ },
+ {
+  "q": "Which of the following is NOT a citizen-centric design practice?",
+  "o": [
+   "Proactive delivery of entitlements",
+   "Asking for the same documents at every office visit",
+   "Multilingual forms",
+   "Self-attestation instead of gazetted attestation"
+  ],
+  "a": 1,
+  "e": "Repeated document demands increase the citizen's burden.",
+  "m": "10.6"
+ },
+ {
+  "q": "Which step closes the loop of the service-delivery lifecycle and feeds service improvement?",
+  "o": [
+   "Discovery",
+   "Verification",
+   "Feedback",
+   "Payment"
+  ],
+  "a": 2,
+  "e": "Feedback (along with grievance) gives information that is used to improve the service.",
+  "m": "10.1"
+ },
+ {
+  "q": "The ICT hub of a smart city that integrates traffic, surveillance, utilities and emergency response is called:",
+  "o": [
+   "Integrated Command and Control Centre",
+   "State Data Centre of the Smart City",
+   "Common Service Centre of the ward office",
+   "Network Operations Centre of the ISP"
+  ],
+  "a": 0,
+  "e": "ICCCs are the nerve centres of smart cities.",
+  "m": "10.6"
+ },
+ {
+  "q": "The Aadhaar Virtual ID (VID) is a:",
+  "o": [
+   "Photograph of the holder's iris and fingerprints",
+   "Permanent 12-digit number printed on the PAN card",
+   "Bank account number linked to the Aadhaar number",
+   "Revocable 16-digit number usable instead of Aadhaar"
+  ],
+  "a": 3,
+  "e": "A VID protects privacy and can be regenerated.",
+  "m": "10.7"
+ },
+ {
+  "q": "Under the DPDP Act, 2023, the individual to whom personal data relates is called the:",
+  "o": [
+   "Data Fiduciary",
+   "Data Processor",
+   "Data Principal",
+   "Consent Manager"
+  ],
+  "a": 2,
+  "e": "Data Principal = the person whose data it is.",
+  "m": "10.8"
+ },
+ {
+  "q": "DIKSHA is a digital platform for:",
+  "o": [
+   "Farmer advisory services",
+   "Employment exchange services",
+   "School education content",
+   "Digitised land records"
+  ],
+  "a": 2,
+  "e": "DIKSHA (NCERT, 2017) provides school education e-content and was branded 'One Nation, One Digital Platform'.",
+  "m": "10.6"
+ },
+ {
+  "q": "In Gujarat, citizen service centres at taluka and district offices that accept applications for certificates and other services are called:",
+  "o": [
+   "Krishi Vigyan Kendra",
+   "Jan Seva Kendra",
+   "Navodaya Kendra",
+   "Anganwadi Kendra"
+  ],
+  "a": 1,
+  "e": "Jan Seva Kendras are Gujarat's assisted service centres.",
+  "m": "10.4"
+ },
+ {
+  "q": "After a citizen files a grievance online, the system immediately generates a unique registration number. This step is called:",
+  "o": [
+   "Appeal",
+   "Closure",
+   "Acknowledgement",
+   "Escalation"
+  ],
+  "a": 2,
+  "e": "Acknowledgement with a unique ID lets the citizen track the grievance.",
+  "m": "10.4"
+ },
+ {
+  "q": "The Soil Health Card scheme was launched in 2015 at:",
+  "o": [
+   "Pusa, New Delhi",
+   "Suratgarh, Rajasthan",
+   "Ludhiana, Punjab",
+   "Anand, Gujarat"
+  ],
+  "a": 1,
+  "e": "The scheme was launched on 19 February 2015 at Suratgarh.",
+  "m": "10.6"
+ },
+ {
+  "q": "In COBIT 2019, the factors that influence the design of an enterprise's governance system (e.g. enterprise strategy, risk profile) are called:",
+  "o": [
+   "Focus areas",
+   "Design factors",
+   "Capability levels",
+   "Enablers"
+  ],
+  "a": 1,
+  "e": "COBIT 2019 introduced 11 design factors for tailoring.",
+  "m": "10.5"
+ },
+ {
+  "q": "Under which country's G20 Presidency (2023) was the Global Digital Public Infrastructure Repository announced?",
+  "o": [
+   "India",
+   "Japan",
+   "Brazil",
+   "Indonesia"
+  ],
+  "a": 0,
+  "e": "India's 2023 G20 Presidency put DPI at the centre and announced the Global DPI Repository.",
+  "m": "10.6"
+ },
+ {
+  "q": "India's Open Government Data Platform is available at:",
+  "o": [
+   "data.gov.in",
+   "india.gov.org",
+   "gov.data.in",
+   "opendata.nic.org"
+  ],
+  "a": 0,
+  "e": "The OGD Platform India is at data.gov.in.",
+  "m": "10.8"
+ },
+ {
+  "q": "FASTag works on which technology?",
+  "o": [
+   "Infrared remote",
+   "QR code scanning by staff",
+   "Bluetooth",
+   "Passive RFID"
+  ],
+  "a": 3,
+  "e": "FASTag is a passive RFID sticker read at toll plazas.",
+  "m": "10.7"
+ },
+ {
+  "q": "'Are we doing the right things?' is primarily a question of:",
+  "o": [
+   "Coding",
+   "Governance",
+   "Management",
+   "Operations"
+  ],
+  "a": 1,
+  "e": "Governance decides direction and priorities. Management asks 'are we doing things right?'.",
+  "m": "10.5"
+ },
+ {
+  "q": "A third-party network service that routes and stores EDI messages between trading partners is called a:",
+  "o": [
+   "Virtual LAN",
+   "Content Delivery Network",
+   "Value Added Network (VAN)",
+   "Personal Area Network"
+  ],
+  "a": 2,
+  "e": "A VAN acts like a mailbox and post office for EDI transactions.",
+  "m": "10.3"
+ },
+ {
+  "q": "CMDB in IT service management stands for:",
+  "o": [
+   "Change Management Decision Board",
+   "Customer Master Data Base",
+   "Central Monitoring Data Bank",
+   "Configuration Management Database"
+  ],
+  "a": 3,
+  "e": "CMDB stores configuration items and their relationships.",
+  "m": "10.5"
+ }
+]

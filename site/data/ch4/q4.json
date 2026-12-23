@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which query returns the second highest salary?",
+  "o": [
+   "SELECT sal FROM emp WHERE sal = MAX(sal) - 1;",
+   "SELECT MIN(sal) FROM emp WHERE sal &gt; (SELECT MAX(sal) FROM emp);",
+   "SELECT MAX(sal) - 1 FROM emp;",
+   "SELECT MAX(sal) FROM emp WHERE sal &lt; (SELECT MAX(sal) FROM emp);"
+  ],
+  "a": 3,
+  "e": "Max of salaries below the overall maximum gives the second highest.",
+  "m": "4.5"
+ },
+ {
+  "q": "Restricting the 'Age' column to integers between 18 and 60 is an example of:",
+  "o": [
+   "Entity integrity",
+   "Referential integrity",
+   "Domain integrity",
+   "Transitive integrity"
+  ],
+  "a": 2,
+  "e": "Domain integrity restricts the allowed values of an attribute.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which is NOT a benefit of stored procedures?",
+  "o": [
+   "Security by granting EXECUTE instead of table access",
+   "Reduced network traffic",
+   "They guarantee that every query uses an index",
+   "Code reuse"
+  ],
+  "a": 2,
+  "e": "Procedures do not guarantee index usage.",
+  "m": "4.7"
+ },
+ {
+  "q": "Query A returns {1, 2, 2, 3} and query B returns {2, 3, 4}. How many rows does A UNION ALL B return?",
+  "o": [
+   "4",
+   "7",
+   "5",
+   "3"
+  ],
+  "a": 1,
+  "e": "UNION ALL keeps every row: 4 + 3 = 7.",
+  "m": "4.5"
+ },
+ {
+  "q": "A LEFT OUTER JOIN between A and B returns:",
+  "o": [
+   "Only rows present in both",
+   "All rows of B, with matching A columns or NULL when no match",
+   "Only unmatched rows of B",
+   "All rows of A, with matching B columns or NULL when no match"
+  ],
+  "a": 3,
+  "e": "Left join preserves every left-table row.",
+  "m": "4.6"
+ },
+ {
+  "q": "Which level describes the entire database for the community of users, including entities, relationships and constraints, while hiding storage details?",
+  "o": [
+   "Physical level",
+   "Internal level",
+   "External level",
+   "Conceptual level"
+  ],
+  "a": 3,
+  "e": "The conceptual (logical) level describes the whole database structure independent of storage.",
+  "m": "4.1"
+ },
+ {
+  "q": "A relationship among Supplier, Part and Project simultaneously has degree:",
+  "o": [
+   "3 (ternary)",
+   "1 (unary)",
+   "2 (binary)",
+   "4 (quaternary)"
+  ],
+  "a": 0,
+  "e": "Three participating entity sets make it ternary.",
+  "m": "4.3"
+ },
+ {
+  "q": "A view in SQL is best described as:",
+  "o": [
+   "A backup file",
+   "An index on a table",
+   "A virtual table defined by a stored query",
+   "A physical copy of a table stored separately on disk"
+  ],
+  "a": 2,
+  "e": "A regular view stores only its definition, not data.",
+  "m": "4.6"
+ },
+ {
+  "q": "How many tables are minimally required to map two strong entities with an M:N relationship (no multivalued attributes)?",
+  "o": [
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "a": 1,
+  "e": "One table per entity plus one junction table.",
+  "m": "4.3"
+ },
+ {
+  "q": "Which of the following is NOT a valid reason for normalisation?",
+  "o": [
+   "To increase data redundancy for faster joins",
+   "To avoid update anomalies",
+   "To reduce redundancy of stored data across tables",
+   "To improve data integrity"
+  ],
+  "a": 0,
+  "e": "Normalisation reduces, not increases, redundancy.",
+  "m": "4.4"
+ },
+ {
+  "q": "The CAP theorem was originally proposed (as a conjecture) by:",
+  "o": [
+   "E. F. Codd",
+   "Jim Gray",
+   "Eric Brewer",
+   "Peter Chen"
+  ],
+  "a": 2,
+  "e": "Brewer stated it in 2000; Gilbert and Lynch proved it in 2002.",
+  "m": "4.8"
+ },
+ {
+  "q": "Converting an ER diagram into tables with primary and foreign keys is done in:",
+  "o": [
+   "Physical design",
+   "Requirement collection",
+   "Logical design",
+   "Conceptual design"
+  ],
+  "a": 2,
+  "e": "Logical design maps the conceptual model to a data model like relational tables.",
+  "m": "4.3"
+ },
+ {
+  "q": "BASE stands for:",
+  "o": [
+   "Balanced Availability, Strong consistency, Elasticity",
+   "Binary Atomic Serial Execution",
+   "Basic ACID Storage Engine",
+   "Basically Available, Soft state, Eventual consistency"
+  ],
+  "a": 3,
+  "e": "BASE describes many NoSQL systems' approach.",
+  "m": "4.8"
+ },
+ {
+  "q": "Which statement about decomposition is correct?",
+  "o": [
+   "3NF can always be lossless and dependency-preserving; BCNF may lose dependencies",
+   "3NF decomposition is never lossless",
+   "Lossless join is impossible beyond 2NF",
+   "BCNF can always be lossless and dependency-preserving; 3NF may lose dependencies"
+  ],
+  "a": 0,
+  "e": "BCNF guarantees lossless join but not always dependency preservation.",
+  "m": "4.4"
+ },
+ {
+  "q": "An entity set that does not have sufficient attributes to form a primary key on its own is a:",
+  "o": [
+   "Derived entity",
+   "Strong entity set",
+   "Associative entity",
+   "Weak entity set"
+  ],
+  "a": 3,
+  "e": "A weak entity depends on an owner (identifying) entity for identification.",
+  "m": "4.3"
+ },
+ {
+  "q": "A NATURAL JOIN joins two tables on:",
+  "o": [
+   "All columns that have the same name in both tables",
+   "Only the primary key column of the first table listed",
+   "No condition (Cartesian product)",
+   "The first column of each table"
+  ],
+  "a": 0,
+  "e": "Natural join is an equi-join on common-named columns with duplicates removed.",
+  "m": "4.6"
+ },
+ {
+  "q": "The set of permissible values for an attribute is called its:",
+  "o": [
+   "Tuple",
+   "Degree",
+   "Domain",
+   "Key"
+  ],
+  "a": 2,
+  "e": "A domain is the set of atomic values an attribute may take.",
+  "m": "4.2"
+ },
+ {
+  "q": "Which index structure is the default in most RDBMSs and supports both equality and range queries efficiently?",
+  "o": [
+   "Hash index",
+   "B+ tree",
+   "Bitmap only",
+   "Linked list"
+  ],
+  "a": 1,
+  "e": "B+ trees keep keys sorted with linked leaves.",
+  "m": "4.9"
+ },
+ {
+  "q": "A distributed database in which all sites use the same DBMS software is called:",
+  "o": [
+   "Homogeneous distributed database",
+   "Embedded database",
+   "Federated flat file",
+   "Heterogeneous distributed database"
+  ],
+  "a": 0,
+  "e": "Homogeneous = same DBMS everywhere; heterogeneous = different DBMS products.",
+  "m": "4.2"
+ },
+ {
+  "q": "Which of the following is the correct expansion of the letters in CAP theorem?",
+  "o": [
+   "Consistency, Atomicity, Performance",
+   "Capacity, Availability, Partitioning",
+   "Concurrency, Atomicity, Persistence",
+   "Consistency, Availability, Partition tolerance"
+  ],
+  "a": 3,
+  "e": "CAP was proposed by Eric Brewer.",
+  "m": "4.8"
+ },
+ {
+  "q": "Which backup copies only data changed since the LAST FULL backup?",
+  "o": [
+   "Full backup",
+   "Cold backup",
+   "Incremental backup",
+   "Differential backup"
+  ],
+  "a": 3,
+  "e": "Differential grows until the next full backup.",
+  "m": "4.9"
+ },
+ {
+  "q": "Column v has values 5, 5, 10, NULL. SELECT COUNT(DISTINCT v) returns:",
+  "o": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "a": 2,
+  "e": "Distinct non-null values are 5 and 10.",
+  "m": "4.5"
+ },
+ {
+  "q": "An application opens a new DB connection for every request and the server hits its max-connection limit. The standard fix is:",
+  "o": [
+   "Using TRUNCATE",
+   "Connection pooling",
+   "Removing all indexes",
+   "Denormalising every table"
+  ],
+  "a": 1,
+  "e": "Pools reuse a limited set of open connections.",
+  "m": "4.9"
+ },
+ {
+  "q": "Which DBMS component decides how data pages are cached between disk and main memory?",
+  "o": [
+   "Query parser",
+   "Authorization manager",
+   "DDL compiler",
+   "Buffer manager"
+  ],
+  "a": 3,
+  "e": "The buffer manager fetches pages from disk into memory and manages the cache.",
+  "m": "4.1"
+ },
+ {
+  "q": "Which of these is a correct statement about a 'database system'?",
+  "o": [
+   "Only the set of flat files stored on the disk",
+   "Only the physical storage hardware and disks",
+   "Database + DBMS software + applications + users",
+   "Only the DBMS software package, excluding stored data"
+  ],
+  "a": 2,
+  "e": "Database system = database + DBMS + applications (+ users).",
+  "m": "4.1"
+ },
+ {
+  "q": "In X → Y, the attribute set X is called the:",
+  "o": [
+   "Domain",
+   "Discriminator",
+   "Dependent",
+   "Determinant"
+  ],
+  "a": 3,
+  "e": "X determines Y; X is the determinant.",
+  "m": "4.4"
+ },
+ {
+  "q": "Given R(A, B, C, D, E) and FDs A → B, B → C, D → E, what is the closure A+?",
+  "o": [
+   "{A, B}",
+   "{A, B, C, D, E}",
+   "{A, B, C}",
+   "{A, D, E}"
+  ],
+  "a": 2,
+  "e": "A→B, then B→C; D is not reachable from A.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which command adds a new column 'email' to table STUDENT?",
+  "o": [
+   "ALTER TABLE student ADD email VARCHAR(50);",
+   "UPDATE student ADD email VARCHAR(50);",
+   "INSERT INTO student COLUMN email;",
+   "MODIFY student SET email;"
+  ],
+  "a": 0,
+  "e": "ALTER TABLE ... ADD changes structure.",
+  "m": "4.5"
+ },
+ {
+  "q": "Under ANSI definitions, the Repeatable Read isolation level still permits:",
+  "o": [
+   "Lost committed data after crash",
+   "Dirty reads",
+   "Non-repeatable reads",
+   "Phantom reads"
+  ],
+  "a": 3,
+  "e": "Repeatable Read locks read rows but not ranges.",
+  "m": "4.7"
+ },
+ {
+  "q": "In a DBMS, metadata is stored in the:",
+  "o": [
+   "Buffer pool",
+   "Data dictionary (system catalog)",
+   "Transaction log",
+   "Query optimiser"
+  ],
+  "a": 1,
+  "e": "The data dictionary/system catalog holds definitions of all database objects.",
+  "m": "4.1"
+ },
+ {
+  "q": "Synchronous replication, compared with asynchronous, provides:",
+  "o": [
+   "Lower write latency and weaker durability across all nodes",
+   "No replication at all",
+   "Automatic sharding",
+   "Stronger durability across nodes but higher write latency"
+  ],
+  "a": 3,
+  "e": "The primary waits for replica acknowledgment.",
+  "m": "4.8"
+ },
+ {
+  "q": "In a window function, PARTITION BY:",
+  "o": [
+   "Divides rows into groups for calculation while still returning every row",
+   "Physically partitions the table on disk",
+   "Collapses rows into a single output row per group, exactly like GROUP BY",
+   "Sorts the final output only"
+  ],
+  "a": 0,
+  "e": "Window functions keep detail rows, unlike GROUP BY.",
+  "m": "4.6"
+ },
+ {
+  "q": "Which statement about indexes is FALSE?",
+  "o": [
+   "Indexes take additional storage",
+   "Indexes speed up searches",
+   "Too many indexes can slow down writes",
+   "Indexes make INSERT, UPDATE and DELETE faster"
+  ],
+  "a": 3,
+  "e": "Each write must also maintain the indexes, so writes become slower.",
+  "m": "4.9"
+ },
+ {
+  "q": "Which database type is best suited to find 'friends of friends' in a social network?",
+  "o": [
+   "Key-value store",
+   "Flat file",
+   "Graph database such as Neo4j",
+   "Hierarchical database"
+  ],
+  "a": 2,
+  "e": "Graph DBs store relationships as first-class edges, making traversals efficient.",
+  "m": "4.2"
+ },
+ {
+  "q": "In SQL, the expression NULL = NULL evaluates to:",
+  "o": [
+   "TRUE",
+   "FALSE",
+   "UNKNOWN",
+   "0"
+  ],
+  "a": 2,
+  "e": "SQL uses three-valued logic; any comparison with NULL is UNKNOWN.",
+  "m": "4.5"
+ },
+ {
+  "q": "Output of SELECT COALESCE(NULL, NULL, 'Gandhinagar', 'Surat')?",
+  "o": [
+   "Error",
+   "Surat",
+   "Gandhinagar",
+   "NULL"
+  ],
+  "a": 2,
+  "e": "COALESCE returns the first non-NULL argument.",
+  "m": "4.6"
+ },
+ {
+  "q": "The most effective defence against SQL injection is:",
+  "o": [
+   "Parameterised queries (prepared statements)",
+   "Using SELECT * everywhere",
+   "Escaping only the single quotes typed in login fields",
+   "Turning off indexes"
+  ],
+  "a": 0,
+  "e": "Parameters keep data separate from SQL code.",
+  "m": "4.9"
+ },
+ {
+  "q": "Which statement gives user 'ravi' the right to read table EMP and pass that right to others?",
+  "o": [
+   "GRANT SELECT ON emp TO ravi WITH GRANT OPTION;",
+   "ALLOW READ emp TO ravi PASSABLE;",
+   "GRANT SELECT ON emp TO ravi;",
+   "REVOKE SELECT ON emp FROM ravi CASCADE;"
+  ],
+  "a": 0,
+  "e": "WITH GRANT OPTION lets the grantee grant the privilege further.",
+  "m": "4.5"
+ },
+ {
+  "q": "Which of the following is NOT one of the four Coffman conditions for deadlock?",
+  "o": [
+   "Mutual exclusion",
+   "Circular wait",
+   "Preemption allowed",
+   "Hold and wait"
+  ],
+  "a": 2,
+  "e": "The condition is NO preemption; allowing preemption breaks deadlock.",
+  "m": "4.7"
+ },
+ {
+  "q": "A(id): 1, 2, 3 and B(id): 2, 3, 4. How many rows does A LEFT JOIN B ON A.id = B.id return?",
+  "o": [
+   "3",
+   "5",
+   "2",
+   "4"
+  ],
+  "a": 0,
+  "e": "All three A rows are kept; id 1 gets NULLs.",
+  "m": "4.6"
+ },
+ {
+  "q": "Which isolation level prevents dirty reads, non-repeatable reads and phantom reads?",
+  "o": [
+   "Read Uncommitted",
+   "Read Committed",
+   "Serializable",
+   "Repeatable Read"
+  ],
+  "a": 2,
+  "e": "Serializable is the strictest ANSI level.",
+  "m": "4.7"
+ },
+ {
+  "q": "The term 'schema-on-read' (structure interpreted when data is read) is most associated with:",
+  "o": [
+   "Strict relational tables with fixed schema",
+   "NoSQL/document and data-lake systems",
+   "CODASYL network databases",
+   "Hierarchical IMS"
+  ],
+  "a": 1,
+  "e": "Flexible-schema systems apply structure at read time instead of enforcing it on write.",
+  "m": "4.2"
+ },
+ {
+  "q": "R(A, B, C, D) with FDs A → B, B → C, C → D. What is the candidate key?",
+  "o": [
+   "B",
+   "CD",
+   "AB",
+   "A"
+  ],
+  "a": 3,
+  "e": "A+ = ABCD and A is not derived by anything else, so A is the only candidate key.",
+  "m": "4.4"
+ },
+ {
+  "q": "The ability to change the conceptual schema without changing external schemas or application programs is:",
+  "o": [
+   "Logical data independence",
+   "Physical data independence",
+   "Data abstraction leakage",
+   "Data redundancy"
+  ],
+  "a": 0,
+  "e": "Logical data independence protects views/apps from conceptual-schema changes.",
+  "m": "4.1"
+ },
+ {
+  "q": "A relation is in 2NF if it is in 1NF and:",
+  "o": [
+   "It has no multivalued dependencies",
+   "No non-prime attribute is partially dependent on any candidate key",
+   "Every determinant is a super key",
+   "No non-prime attribute is transitively dependent on any candidate key"
+  ],
+  "a": 1,
+  "e": "2NF removes partial dependencies.",
+  "m": "4.4"
+ },
+ {
+  "q": "Which set operator combines results AND removes duplicate rows?",
+  "o": [
+   "UNION ALL",
+   "INNER JOIN",
+   "CROSS JOIN",
+   "UNION"
+  ],
+  "a": 3,
+  "e": "UNION eliminates duplicates; UNION ALL keeps them.",
+  "m": "4.5"
+ },
+ {
+  "q": "Which is the BEST match for a shopping-cart/session store needing very fast lookups by session ID?",
+  "o": [
+   "Key-value store",
+   "Object-oriented DB only",
+   "Hierarchical database",
+   "Graph database"
+  ],
+  "a": 0,
+  "e": "Session data is accessed by a single key, ideal for key-value stores such as Redis.",
+  "m": "4.2"
+ },
+ {
+  "q": "Recording every salary change into an audit table automatically is a typical use of a:",
+  "o": [
+   "Index",
+   "View",
+   "Cursor-free SELECT",
+   "Trigger"
+  ],
+  "a": 3,
+  "e": "AFTER UPDATE triggers are commonly used for auditing.",
+  "m": "4.7"
+ },
+ {
+  "q": "Which DBMS component is primarily responsible for Isolation?",
+  "o": [
+   "Concurrency control manager",
+   "Recovery manager",
+   "Query parser",
+   "DDL compiler"
+  ],
+  "a": 0,
+  "e": "Locks/MVCC provided by the concurrency control manager ensure isolation.",
+  "m": "4.8"
+ },
+ {
+  "q": "Which constraint supplies a value when INSERT does not specify one for the column?",
+  "o": [
+   "DEFAULT",
+   "UNIQUE",
+   "CHECK",
+   "FOREIGN KEY"
+  ],
+  "a": 0,
+  "e": "DEFAULT assigns a preset value when none is given.",
+  "m": "4.4"
+ }
+]

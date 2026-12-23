@@ -1,0 +1,602 @@
+[
+ {
+  "q": "In UPI, a Virtual Payment Address (VPA) such as name@bank is used to:",
+  "o": [
+   "Pay without sharing account number and IFSC",
+   "Encrypt the UPI PIN during transfer",
+   "Replace the need for a mobile phone",
+   "Store the user's Aadhaar biometrics"
+  ],
+  "a": 0,
+  "e": "A VPA/UPI ID hides the account details.",
+  "m": "10.7"
+ },
+ {
+  "q": "UPI was launched in:",
+  "o": [
+   "2014",
+   "2016",
+   "2010",
+   "2019"
+  ],
+  "a": 1,
+  "e": "NPCI launched UPI in 2016 (pilot in April).",
+  "m": "10.7"
+ },
+ {
+  "q": "The SVAMITVA scheme uses which technology to map rural inhabited land and issue property cards?",
+  "o": [
+   "Blockchain only",
+   "Drone survey",
+   "Punch cards",
+   "Satellite phones"
+  ],
+  "a": 1,
+  "e": "SVAMITVA uses drones to survey village abadi land.",
+  "m": "10.6"
+ },
+ {
+  "q": "How many characteristics of good governance are listed by UNESCAP?",
+  "o": [
+   "5",
+   "6",
+   "10",
+   "8"
+  ],
+  "a": 3,
+  "e": "UNESCAP lists 8 characteristics: participation, rule of law, transparency, responsiveness, consensus orientation, equity and inclusiveness, effectiveness and efficiency, and accountability.",
+  "m": "10.1"
+ },
+ {
+  "q": "Which of the following is NOT an IndEA reference model?",
+  "o": [
+   "Security Reference Model",
+   "Integration Reference Model",
+   "Performance Reference Model",
+   "Marketing Reference Model"
+  ],
+  "a": 3,
+  "e": "IndEA models: Performance, Business, Application, Data, Technology, Integration, Security and Architecture Governance.",
+  "m": "10.9"
+ },
+ {
+  "q": "Which of the following is NOT a typical function of an API gateway?",
+  "o": [
+   "Routing requests to the right back-end service",
+   "Rate limiting / throttling",
+   "Designing the database schema of back-end systems",
+   "Authentication of API callers"
+  ],
+  "a": 2,
+  "e": "Gateways handle security, routing, throttling and logging. They do not design back-end databases.",
+  "m": "10.3"
+ },
+ {
+  "q": "APAAR ID is popularly known as:",
+  "o": [
+   "One Nation One Tax ID",
+   "One Nation One Ration Card",
+   "One Nation One Health Card",
+   "One Nation One Student ID"
+  ],
+  "a": 3,
+  "e": "APAAR (Automated Permanent Academic Account Registry) is the 'One Nation One Student ID'.",
+  "m": "10.6"
+ },
+ {
+  "q": "In the SWAGAT programme, the Chief Minister interacts with applicants and officials mainly through:",
+  "o": [
+   "Video conferencing",
+   "Newspaper advertisements",
+   "Radio broadcast",
+   "Postal letters only"
+  ],
+  "a": 0,
+  "e": "SWAGAT uses video conferencing to connect the CM with district and taluka officials and applicants.",
+  "m": "10.4"
+ },
+ {
+  "q": "Aadhaar is issued by:",
+  "o": [
+   "Registrar General of India",
+   "Ministry of External Affairs",
+   "UIDAI",
+   "Election Commission of India"
+  ],
+  "a": 2,
+  "e": "UIDAI issues Aadhaar.",
+  "m": "10.7"
+ },
+ {
+  "q": "A department reports 100% closure of grievances but receives many repeat complaints from the same people. The BEST additional metric to track is:",
+  "o": [
+   "Re-opened cases and citizen satisfaction",
+   "Website hit count of the grievance portal",
+   "Electricity consumption of the grievance cell",
+   "Number of computers purchased for the cell"
+  ],
+  "a": 0,
+  "e": "Closure count alone can hide poor resolution. Satisfaction and re-opening rates show real quality.",
+  "m": "10.4"
+ },
+ {
+  "q": "Two systems can successfully exchange XML files, but one interprets the field 'DOB' as MM-DD-YYYY and the other as DD-MM-YYYY. This is a failure of:",
+  "o": [
+   "Physical connectivity",
+   "Legal interoperability",
+   "Technical interoperability",
+   "Semantic interoperability"
+  ],
+  "a": 3,
+  "e": "The data is exchanged, but its meaning differs. That is a semantic problem.",
+  "m": "10.3"
+ },
+ {
+  "q": "The UN/ASPA (2001) e-Government stages model has how many stages?",
+  "o": [
+   "Four",
+   "Three",
+   "Five",
+   "Seven"
+  ],
+  "a": 2,
+  "e": "UN/ASPA: Emerging, Enhanced, Interactive, Transactional and Seamless (networked) – five stages.",
+  "m": "10.1"
+ },
+ {
+  "q": "The main objective of the Open API Policy is to:",
+  "o": [
+   "Replace all government websites and portals with paper forms",
+   "Ban the use of APIs between government departments for security",
+   "Allow only one empanelled vendor to build all government APIs",
+   "Expose government data and services through open, documented APIs"
+  ],
+  "a": 3,
+  "e": "The policy promotes interoperability and reuse through open APIs.",
+  "m": "10.9"
+ },
+ {
+  "q": "A Citizen's Charter is:",
+  "o": [
+   "An annual income tax return form for salaried staff",
+   "An internal HR manual for staff of the office",
+   "A published promise of service standards",
+   "A citizen's photo identity card issued by the state"
+  ],
+  "a": 2,
+  "e": "Citizen's Charters commit the organisation to service standards in public.",
+  "m": "10.4"
+ },
+ {
+  "q": "The OGD Platform was set up under which policy?",
+  "o": [
+   "National Cyber Security Policy, 2013",
+   "NDSAP, 2012",
+   "National Telecom Policy, 1999",
+   "National Policy on Electronics, 2019"
+  ],
+  "a": 1,
+  "e": "NDSAP 2012 is the basis of data.gov.in.",
+  "m": "10.8"
+ },
+ {
+  "q": "Which central government policy notified in 2014 covers the use of cloud services by government (GI Cloud)?",
+  "o": [
+   "Bhuvan",
+   "SWAGAT",
+   "MeghRaj",
+   "Sevottam"
+  ],
+  "a": 2,
+  "e": "GI Cloud 'MeghRaj' was launched in 2014.",
+  "m": "10.5"
+ },
+ {
+  "q": "CPGRAMS is administered by:",
+  "o": [
+   "Reserve Bank of India",
+   "DARPG",
+   "Election Commission of India",
+   "Ministry of Home Affairs"
+  ],
+  "a": 1,
+  "e": "DARPG runs CPGRAMS, with technical support from NIC.",
+  "m": "10.4"
+ },
+ {
+  "q": "The three layers of India Stack are commonly described as:",
+  "o": [
+   "Hardware, Software and Network",
+   "Centre, State and District",
+   "Input, Process and Output",
+   "Identity, Payments and Data"
+  ],
+  "a": 3,
+  "e": "India Stack layers: identity (Aadhaar), payments (UPI) and data (DigiLocker, Account Aggregator).",
+  "m": "10.6"
+ },
+ {
+  "q": "Which statement about B2C is correct in the e-Governance context?",
+  "o": [
+   "It is the main G2C channel for delivering government certificates",
+   "It refers to businesses paying taxes and filing returns online",
+   "It refers to government buying goods and services from businesses",
+   "It is a business-to-consumer model in which government is not a party"
+  ],
+  "a": 3,
+  "e": "B2C is business-to-consumer commerce and is distinct from government interaction models.",
+  "m": "10.2"
+ },
+ {
+  "q": "TOGAF, a widely used enterprise architecture framework, uses which method to develop architectures?",
+  "o": [
+   "ADM",
+   "Six Sigma DMAIC",
+   "PDCA only",
+   "Waterfall Testing Cycle"
+  ],
+  "a": 0,
+  "e": "TOGAF's core is the ADM cycle.",
+  "m": "10.9"
+ },
+ {
+  "q": "Which statement is correct?",
+  "o": [
+   "Anonymised data always keeps direct identifiers such as name and phone number",
+   "Anonymisation and pseudonymisation are identical terms for the same technique",
+   "Pseudonymised data can never be linked back to a person once tokens are used",
+   "Pseudonymised data can still be personal data, since a key can re-identify it"
+  ],
+  "a": 3,
+  "e": "Only properly anonymised data falls outside personal data.",
+  "m": "10.8"
+ },
+ {
+  "q": "SWAGAT was started in Gujarat in:",
+  "o": [
+   "1998",
+   "2003",
+   "2014",
+   "2008"
+  ],
+  "a": 1,
+  "e": "SWAGAT was launched in April 2003.",
+  "m": "10.4"
+ },
+ {
+  "q": "eGramSwaraj is used mainly for:",
+  "o": [
+   "Railway ticket booking for villagers",
+   "Passport applications in rural areas",
+   "Stock market trading by farmers",
+   "Panchayat planning and accounting"
+  ],
+  "a": 3,
+  "e": "eGramSwaraj simplifies work-based accounting and planning for Panchayati Raj institutions.",
+  "m": "10.6"
+ },
+ {
+  "q": "In the income certificate case study, pushing the eSigned certificate into the citizen's DigiLocker is part of which stage?",
+  "o": [
+   "Payment",
+   "Application",
+   "Delivery",
+   "Identity"
+  ],
+  "a": 2,
+  "e": "The final output is delivered digitally to DigiLocker.",
+  "m": "10.9"
+ },
+ {
+  "q": "In DigiLocker, an organisation such as CBSE that pushes digital marksheets into users' accounts is called a(n):",
+  "o": [
+   "Requester",
+   "Resident",
+   "Aggregator",
+   "Issuer"
+  ],
+  "a": 3,
+  "e": "Issuers provide documents. Requesters (such as universities or banks) verify them with the user's consent.",
+  "m": "10.7"
+ },
+ {
+  "q": "Which of the following is a G2C service?",
+  "o": [
+   "e-Office file approval",
+   "Payroll of government teachers",
+   "Online customs clearance for an exporter",
+   "Online application for a ration card"
+  ],
+  "a": 3,
+  "e": "Ration cards are issued by government to citizens.",
+  "m": "10.2"
+ },
+ {
+  "q": "Guidelines for Indian Government Websites (GIGW) align accessibility requirements with:",
+  "o": [
+   "WCAG",
+   "ISO 9001",
+   "ITIL",
+   "COBIT"
+  ],
+  "a": 0,
+  "e": "GIGW 3.0 aligns with WCAG 2.1 Level AA.",
+  "m": "10.8"
+ },
+ {
+  "q": "Which statement about digital delivery of certificates is correct?",
+  "o": [
+   "Digital delivery prevents any verification",
+   "Certificates can only be delivered in person",
+   "A scanned certificate with a photo of the signature is legally equal to a digitally signed one",
+   "Digitally signed certificates can be verified online and pushed to DigiLocker"
+  ],
+  "a": 3,
+  "e": "Digital signatures allow online verification, and DigiLocker allows issuer push.",
+  "m": "10.4"
+ },
+ {
+  "q": "The National e-Governance Plan (NeGP) was approved in 2006 with how many Mission Mode Projects initially?",
+  "o": [
+   "27",
+   "9",
+   "50",
+   "44"
+  ],
+  "a": 0,
+  "e": "NeGP began with 27 MMPs (later increased to 31).",
+  "m": "10.7"
+ },
+ {
+  "q": "The main advantage of ServicePlus being 'metadata-based' is that:",
+  "o": [
+   "It cannot be changed once deployed",
+   "It works only in offline mode",
+   "New services are configured, not coded",
+   "It does not need any server at all"
+  ],
+  "a": 2,
+  "e": "Configuration through metadata speeds up rollout of new services.",
+  "m": "10.9"
+ },
+ {
+  "q": "SPARROW, the online system for writing Annual Performance Appraisal Reports of officers, is an example of:",
+  "o": [
+   "G2B",
+   "G2E",
+   "B2C",
+   "G2C"
+  ],
+  "a": 1,
+  "e": "Appraisal of government employees is a G2E service.",
+  "m": "10.2"
+ },
+ {
+  "q": "Which of the following is a G2B service?",
+  "o": [
+   "Old age pension to a senior citizen",
+   "Online customs clearance through ICEGATE",
+   "Leave sanction of a clerk",
+   "Departmental inter-office memo"
+  ],
+  "a": 1,
+  "e": "ICEGATE provides EDI-based customs services to importers and exporters.",
+  "m": "10.2"
+ },
+ {
+  "q": "The IndEA Performance Reference Model mainly helps to:",
+  "o": [
+   "Define outcomes and KPIs of services",
+   "Choose server hardware",
+   "Encrypt user passwords",
+   "Design the database schema"
+  ],
+  "a": 0,
+  "e": "The Performance model links architecture to measurable outcomes.",
+  "m": "10.9"
+ },
+ {
+  "q": "Government Process Re-engineering (GPR) should ideally be done:",
+  "o": [
+   "Instead of training employees",
+   "Before digitising a process",
+   "Only for G2E services",
+   "Only after a system has failed"
+  ],
+  "a": 1,
+  "e": "Re-engineer first so that inefficient steps are not carried into the digital system.",
+  "m": "10.1"
+ },
+ {
+  "q": "Nightly transfer of a large CSV file of transactions from one system to another via SFTP is an example of:",
+  "o": [
+   "Publish-subscribe streaming",
+   "Screen scraping",
+   "Batch file exchange",
+   "Real-time API integration"
+  ],
+  "a": 2,
+  "e": "Scheduled bulk file transfer is batch integration.",
+  "m": "10.3"
+ },
+ {
+  "q": "How many domains are there in the COBIT 2019 core model?",
+  "o": [
+   "4",
+   "5",
+   "7",
+   "3"
+  ],
+  "a": 1,
+  "e": "EDM, APO, BAI, DSS and MEA – five domains.",
+  "m": "10.5"
+ },
+ {
+  "q": "The IndEA vision of government working as a single enterprise from the citizen's point of view is called:",
+  "o": [
+   "Many Governments",
+   "Paperless Office",
+   "One Government",
+   "Digital Silo"
+  ],
+  "a": 2,
+  "e": "IndEA promotes a 'One Government' experience.",
+  "m": "10.9"
+ },
+ {
+  "q": "The 'Seamless' or 'Networked' stage in the UN/ASPA model means:",
+  "o": [
+   "Downloadable forms for offline filing",
+   "Full integration of services across agencies",
+   "Basic e-mail contact with officials",
+   "Only static information placed online"
+  ],
+  "a": 1,
+  "e": "The final stage offers integrated, cross-agency services.",
+  "m": "10.1"
+ },
+ {
+  "q": "An agreement between an IT service provider and an external vendor that supports a service is a(n):",
+  "o": [
+   "Citizen's Charter",
+   "Operational Level Agreement",
+   "Underpinning Contract",
+   "Service catalogue"
+  ],
+  "a": 2,
+  "e": "Underpinning Contracts are with third-party suppliers.",
+  "m": "10.5"
+ },
+ {
+  "q": "The Digital Personal Data Protection Act was enacted in:",
+  "o": [
+   "2021",
+   "2019",
+   "2023",
+   "2000"
+  ],
+  "a": 2,
+  "e": "The DPDP Act received Presidential assent in August 2023.",
+  "m": "10.8"
+ },
+ {
+  "q": "A bank that fetches a customer's documents from DigiLocker with consent for KYC acts as a:",
+  "o": [
+   "Certifying Authority",
+   "Issuer",
+   "Registrar",
+   "Requester"
+  ],
+  "a": 3,
+  "e": "Requesters consume documents from DigiLocker.",
+  "m": "10.7"
+ },
+ {
+  "q": "ServicePlus supports multiple states and departments on a common platform. This property is called:",
+  "o": [
+   "Overclocking",
+   "Single-threading",
+   "Air-gapping",
+   "Multi-tenancy"
+  ],
+  "a": 3,
+  "e": "Multi-tenant platforms serve several organisations from one instance.",
+  "m": "10.9"
+ },
+ {
+  "q": "The Smart Cities Mission was launched on:",
+  "o": [
+   "2 October 2014",
+   "1 July 2015",
+   "15 August 2014",
+   "25 June 2015"
+  ],
+  "a": 3,
+  "e": "The Smart Cities Mission was launched on 25 June 2015.",
+  "m": "10.6"
+ },
+ {
+  "q": "A government decision that all new applications must be hosted on empanelled cloud and must follow CERT-In guidelines is an example of IT policy affecting:",
+  "o": [
+   "Only marketing",
+   "Only HR recruitment",
+   "Only office furniture",
+   "Infrastructure and security"
+  ],
+  "a": 3,
+  "e": "Policies shape hosting, procurement and security practices.",
+  "m": "10.5"
+ },
+ {
+  "q": "The international standard specifically for IT Service Management is:",
+  "o": [
+   "ISO/IEC 20000",
+   "ISO/IEC 38500",
+   "ISO 14001",
+   "ISO/IEC 27001"
+  ],
+  "a": 0,
+  "e": "ISO/IEC 20000 specifies requirements for an ITSM system.",
+  "m": "10.5"
+ },
+ {
+  "q": "Which of the following is NOT one of the five focus areas of IT governance defined by ITGI?",
+  "o": [
+   "Strategic alignment",
+   "Value delivery",
+   "Software coding standards",
+   "Risk management"
+  ],
+  "a": 2,
+  "e": "The five areas: strategic alignment, value delivery, risk management, resource management and performance measurement.",
+  "m": "10.5"
+ },
+ {
+  "q": "Under PM-KISAN, eligible farmer families receive:",
+  "o": [
+   "Rs 6,000 a year in three instalments by DBT",
+   "Free fertiliser and seeds worth Rs 6,000 a year",
+   "Rs 12,000 per year paid in one annual instalment",
+   "Rs 2,000 every month credited to Jan Dhan accounts"
+  ],
+  "a": 0,
+  "e": "PM-KISAN pays Rs 6,000 a year in three equal instalments of Rs 2,000 through DBT.",
+  "m": "10.6"
+ },
+ {
+  "q": "Udyam Registration for MSMEs started on:",
+  "o": [
+   "1 July 2020",
+   "15 August 2018",
+   "26 January 2021",
+   "1 April 2016"
+  ],
+  "a": 0,
+  "e": "The paperless Udyam Registration replaced Udyog Aadhaar from 1 July 2020.",
+  "m": "10.2"
+ },
+ {
+  "q": "ANSI X12 is an EDI standard predominantly used in:",
+  "o": [
+   "India only",
+   "European Union only",
+   "Japan only",
+   "North America (USA)"
+  ],
+  "a": 3,
+  "e": "ANSI X12 was developed by ANSI's Accredited Standards Committee X12 in the USA.",
+  "m": "10.3"
+ },
+ {
+  "q": "Which format is most suitable for publishing open data for reuse?",
+  "o": [
+   "Scanned image of a printed statistical table",
+   "Photograph of the office notice board",
+   "Handwritten register uploaded as a photograph",
+   "Machine-readable formats like CSV or JSON"
+  ],
+  "a": 3,
+  "e": "Open data should be machine-readable for easy reuse.",
+  "m": "10.8"
+ }
+]

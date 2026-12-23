@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Smart contracts are:",
+  "o": [
+   "Paper contracts that are scanned and uploaded to a website",
+   "Legal agreements signed in court and stored in a registry",
+   "Email-based approvals that are forwarded between parties",
+   "Self-executing programs stored on a blockchain that run when conditions are met"
+  ],
+  "a": 3,
+  "e": "Smart contracts execute deterministically on all nodes.",
+  "m": "12.5"
+ },
+ {
+  "q": "Concept drift refers to:",
+  "o": [
+   "Change over time in the input–target relationship",
+   "A gradual increase in GPU temperature during long training",
+   "A trained model being moved from one server to another",
+   "Switching the implementation language from Python to Java"
+  ],
+  "a": 0,
+  "e": "When the input-output relationship changes, models need retraining.",
+  "m": "12.2"
+ },
+ {
+  "q": "The 5G usage scenario designed to connect around a million IoT devices per square kilometre is:",
+  "o": [
+   "mMTC",
+   "eMBB",
+   "URLLC",
+   "VoLTE"
+  ],
+  "a": 0,
+  "e": "massive Machine Type Communications supports dense IoT deployments.",
+  "m": "12.10"
+ },
+ {
+  "q": "Which is the correct typical sequence of LLM model adaptation?",
+  "o": [
+   "Pre-training → supervised fine-tuning → preference alignment",
+   "Preference alignment → pre-training → supervised fine-tuning",
+   "Supervised fine-tuning → deployment → large-scale pre-training",
+   "Preference alignment → tokenisation → supervised pre-training"
+  ],
+  "a": 0,
+  "e": "Base models are pre-trained, then fine-tuned on instructions, then aligned with preferences.",
+  "m": "12.3"
+ },
+ {
+  "q": "Generative Adversarial Networks (GANs) consist of:",
+  "o": [
+   "An encoder and a vector database working in sequence",
+   "A generator and a discriminator that compete",
+   "A miner and a validator agreeing on each new block",
+   "A sensor and an actuator connected in a feedback loop"
+  ],
+  "a": 1,
+  "e": "GANs (Goodfellow, 2014) train a generator against a discriminator.",
+  "m": "12.3"
+ },
+ {
+  "q": "Which statement about quantum computers is correct?",
+  "o": [
+   "They are faster than classical computers at every kind of task",
+   "They will replace all laptops and office desktops within a few years",
+   "They do not make any errors because qubits are perfectly stable",
+   "They give speed-ups only for specific problems, not for every task"
+  ],
+  "a": 3,
+  "e": "Quantum advantage is problem-specific.",
+  "m": "12.8"
+ },
+ {
+  "q": "Which is a classic reinforcement learning algorithm?",
+  "o": [
+   "k-means",
+   "Q-learning",
+   "Principal Component Analysis",
+   "Apriori"
+  ],
+  "a": 1,
+  "e": "Q-learning learns action values; k-means and PCA are unsupervised, Apriori is association mining.",
+  "m": "12.2"
+ },
+ {
+  "q": "QGIS is:",
+  "o": [
+   "A quantum computer",
+   "A blockchain wallet",
+   "An open-source desktop GIS software",
+   "An IoT protocol"
+  ],
+  "a": 2,
+  "e": "QGIS is free and open-source GIS software.",
+  "m": "12.9"
+ },
+ {
+  "q": "Bitcoin uses which digital signature algorithm?",
+  "o": [
+   "RSA-512",
+   "DES",
+   "ECDSA",
+   "Diffie-Hellman"
+  ],
+  "a": 2,
+  "e": "Bitcoin uses the Elliptic Curve Digital Signature Algorithm (secp256k1).",
+  "m": "12.5"
+ },
+ {
+  "q": "In GIS, roads, rivers and district boundaries are best represented using:",
+  "o": [
+   "Raster data only",
+   "Vector data (lines and polygons)",
+   "Audio files",
+   "Tabular data without coordinates"
+  ],
+  "a": 1,
+  "e": "Discrete features are represented as points, lines and polygons.",
+  "m": "12.9"
+ },
+ {
+  "q": "The NQM Thematic Hub for Quantum Communication is led by:",
+  "o": [
+   "IIT Madras (with C-DOT)",
+   "IISc Bengaluru (with ISRO)",
+   "IIT Bombay",
+   "IIT Delhi"
+  ],
+  "a": 0,
+  "e": "IIT Madras hosts the quantum communication T-Hub in consortium with C-DOT.",
+  "m": "12.8"
+ },
+ {
+  "q": "CoAP (Constrained Application Protocol) differs from HTTP mainly because it:",
+  "o": [
+   "Runs over TCP and uses heavy text-based headers",
+   "Requires a publish/subscribe broker for every message",
+   "Is designed mainly for high-definition video streaming",
+   "Runs over UDP and is designed for constrained devices"
+  ],
+  "a": 3,
+  "e": "CoAP is a lightweight RESTful protocol over UDP (port 5683).",
+  "m": "12.6"
+ },
+ {
+  "q": "An embedding in an LLM is:",
+  "o": [
+   "A hidden watermark inserted inside generated images to prove origin",
+   "A numeric vector capturing meaning, where similar meanings lie close together",
+   "A compressed ZIP archive of the model's complete training data",
+   "An HTML tag used to embed the chatbot inside a government web page"
+  ],
+  "a": 1,
+  "e": "Embeddings map text to vectors in semantic space.",
+  "m": "12.3"
+ },
+ {
+  "q": "Which is NOT a typical limitation of present-day AI systems?",
+  "o": [
+   "Guaranteed correctness on all unseen inputs",
+   "Dependence on the quality and coverage of training data",
+   "Possibility of producing biased or unfair outputs",
+   "Difficulty in explaining how specific decisions were made"
+  ],
+  "a": 0,
+  "e": "AI systems never guarantee correctness; errors, bias and opacity are known limitations.",
+  "m": "12.1"
+ },
+ {
+  "q": "In QKD, eavesdropping can be detected because:",
+  "o": [
+   "Eavesdroppers are legally required to announce themselves",
+   "Measuring quantum states disturbs them and adds errors",
+   "Keys are stored on a public blockchain for easy auditing",
+   "Intercepted signals become louder and easy to notice"
+  ],
+  "a": 1,
+  "e": "Any interception introduces detectable errors.",
+  "m": "12.8"
+ },
+ {
+  "q": "The Turing Test, proposed in 1950, is designed to evaluate whether a machine can:",
+  "o": [
+   "Exhibit conversational behaviour indistinguishable from a human",
+   "Solve complex mathematical equations faster than any human expert",
+   "Learn new tasks without needing any training data",
+   "Recognise images and faces with 100% accuracy"
+  ],
+  "a": 0,
+  "e": "Turing's 'imitation game' judges if a human evaluator can tell machine from human in conversation.",
+  "m": "12.1"
+ },
+ {
+  "q": "The first fully homomorphic encryption scheme was demonstrated in 2009 by:",
+  "o": [
+   "Whitfield Diffie",
+   "Craig Gentry",
+   "Ron Rivest",
+   "Andrew Yao"
+  ],
+  "a": 1,
+  "e": "Gentry's 2009 thesis showed FHE was possible.",
+  "m": "12.10"
+ },
+ {
+  "q": "AIRAWAT, India's AI supercomputer that entered the TOP500 list in 2023, is installed at:",
+  "o": [
+   "IIT Kanpur",
+   "C-DAC Pune",
+   "ISRO Sriharikota",
+   "IIT Guwahati"
+  ],
+  "a": 1,
+  "e": "AIRAWAT at C-DAC Pune ranked 75th in the June 2023 TOP500.",
+  "m": "12.7"
+ },
+ {
+  "q": "A pilot training in a fully simulated cockpit using a headset that blocks the real world is using:",
+  "o": [
+   "Augmented Reality",
+   "GIS",
+   "Virtual Reality",
+   "Edge computing"
+  ],
+  "a": 2,
+  "e": "Complete immersion in a synthetic environment is VR.",
+  "m": "12.9"
+ },
+ {
+  "q": "Which model type is commonly used for translation and summarisation using both encoder and decoder stacks?",
+  "o": [
+   "BERT",
+   "ResNet",
+   "T5",
+   "k-means"
+  ],
+  "a": 2,
+  "e": "T5 is an encoder-decoder (sequence-to-sequence) Transformer.",
+  "m": "12.3"
+ },
+ {
+  "q": "In which year was the Dartmouth Conference, regarded as the birth of AI as a field, held?",
+  "o": [
+   "1950",
+   "1965",
+   "1943",
+   "1956"
+  ],
+  "a": 3,
+  "e": "The Dartmouth Summer Research Project on AI was held in 1956.",
+  "m": "12.1"
+ },
+ {
+  "q": "Post-Quantum Cryptography (PQC) refers to:",
+  "o": [
+   "Cryptography that can be performed only by large quantum computers",
+   "Sending encryption keys as single photons over optical fibre links",
+   "Encryption applied after a quantum computer has already broken RSA",
+   "Classical algorithms designed to resist quantum attacks on ordinary computers"
+  ],
+  "a": 3,
+  "e": "PQC is mathematical, not quantum-physical like QKD.",
+  "m": "12.8"
+ },
+ {
+  "q": "'Arka' and 'Arunika' (2024) are HPC systems dedicated mainly to:",
+  "o": [
+   "Cryptocurrency mining for a government digital currency",
+   "Weather and climate research under the Ministry of Earth Sciences",
+   "Aadhaar authentication requests across the country",
+   "Railway ticket booking and passenger reservation systems"
+  ],
+  "a": 1,
+  "e": "Arka is at IITM Pune and Arunika at NCMRWF Noida.",
+  "m": "12.7"
+ },
+ {
+  "q": "Backpropagation in neural networks is used to:",
+  "o": [
+   "Compute gradients of the loss with respect to weights, layer by layer backwards",
+   "Randomly initialise all the weights before training begins",
+   "Split the full dataset into training, validation and test sets",
+   "Convert raw text into tokens before feeding it to the network"
+  ],
+  "a": 0,
+  "e": "Backprop computes gradients; gradient descent then updates weights.",
+  "m": "12.2"
+ },
+ {
+  "q": "The 'reality–virtuality continuum' describing the spectrum from real to fully virtual environments was proposed by:",
+  "o": [
+   "Alan Turing",
+   "Michael Grieves",
+   "Paul Milgram",
+   "Kevin Ashton"
+  ],
+  "a": 2,
+  "e": "Milgram and Kishino (1994) described the continuum including mixed reality.",
+  "m": "12.9"
+ },
+ {
+  "q": "The approved outlay of India's National Quantum Mission (2023-24 to 2030-31) is about:",
+  "o": [
+   "₹6,003.65 crore",
+   "₹4,500 crore",
+   "₹10,371.92 crore",
+   "₹1,000 crore"
+  ],
+  "a": 0,
+  "e": "NQM has a total cost of ₹6,003.65 crore.",
+  "m": "12.8"
+ },
+ {
+  "q": "'Trinetra' developed by C-DAC is an indigenous:",
+  "o": [
+   "Satellite",
+   "Programming language",
+   "Quantum computer",
+   "High-speed HPC interconnect network"
+  ],
+  "a": 3,
+  "e": "Trinetra is C-DAC's indigenous interconnect for PARAM systems.",
+  "m": "12.7"
+ },
+ {
+  "q": "Feature importance in XAI indicates:",
+  "o": [
+   "The market price of collecting each feature from vendors",
+   "The number of hidden layers present in a neural network",
+   "The storage size that each feature occupies on disk",
+   "How much each input feature contributes to the model's predictions"
+  ],
+  "a": 3,
+  "e": "Feature importance ranks inputs by influence on predictions.",
+  "m": "12.4"
+ },
+ {
+  "q": "Pokémon GO, which shows virtual creatures on a phone's camera view of the real world, is an example of:",
+  "o": [
+   "Virtual Reality",
+   "Blockchain",
+   "Augmented Reality",
+   "Quantum computing"
+  ],
+  "a": 2,
+  "e": "It overlays digital characters on the real-world camera feed.",
+  "m": "12.9"
+ },
+ {
+  "q": "In 'GPT', the letter 'T' stands for:",
+  "o": [
+   "Tokeniser",
+   "Training",
+   "Transformer",
+   "Turing-complete"
+  ],
+  "a": 2,
+  "e": "GPT = Generative Pre-trained Transformer.",
+  "m": "12.3"
+ },
+ {
+  "q": "Bitcoin uses which hash function in its Proof of Work?",
+  "o": [
+   "MD5",
+   "SHA-256",
+   "SHA-1",
+   "CRC-32 checksum"
+  ],
+  "a": 1,
+  "e": "Bitcoin mining uses double SHA-256.",
+  "m": "12.5"
+ },
+ {
+  "q": "PARAM Siddhi-AI, ranked in the TOP500 in 2020, is located at:",
+  "o": [
+   "C-DAC Pune",
+   "IIT Roorkee",
+   "IIT Madras",
+   "NCMRWF Noida"
+  ],
+  "a": 0,
+  "e": "PARAM Siddhi-AI was built at C-DAC Pune for AI and HPC workloads.",
+  "m": "12.7"
+ },
+ {
+  "q": "The first block of a blockchain is called the:",
+  "o": [
+   "Origin block",
+   "Merkle root block",
+   "Root node",
+   "Genesis block"
+  ],
+  "a": 3,
+  "e": "The genesis block has no previous block hash to reference.",
+  "m": "12.5"
+ },
+ {
+  "q": "Aadhaar, India's digital identity, is issued by:",
+  "o": [
+   "NPCI",
+   "CERT-In",
+   "NIC",
+   "UIDAI"
+  ],
+  "a": 3,
+  "e": "The Unique Identification Authority of India issues the 12-digit Aadhaar number.",
+  "m": "12.10"
+ },
+ {
+  "q": "A prompt that provides two or three worked input–output examples before the actual task is called:",
+  "o": [
+   "Zero-shot prompting",
+   "Fine-tuning",
+   "Tokenisation",
+   "Few-shot prompting"
+  ],
+  "a": 3,
+  "e": "Few-shot prompting shows examples in the prompt without changing model weights.",
+  "m": "12.3"
+ },
+ {
+  "q": "Which is a responsible-use practice for government staff using public GenAI tools?",
+  "o": [
+   "Paste citizen Aadhaar details into the tool to get faster, accurate answers",
+   "Avoid entering confidential or personal data and verify outputs before use",
+   "Publish AI-generated text as an official order without any human review",
+   "Hide all use of AI tools from supervisors to avoid unnecessary questions"
+  ],
+  "a": 1,
+  "e": "Privacy, verification, disclosure and human oversight are core responsible-use practices.",
+  "m": "12.3"
+ },
+ {
+  "q": "Precision is defined as:",
+  "o": [
+   "TP / (TP + FN)",
+   "TP / (TP + FP)",
+   "(TP + TN) / Total",
+   "TN / (TN + FP)"
+  ],
+  "a": 1,
+  "e": "Precision = proportion of predicted positives that are truly positive.",
+  "m": "12.2"
+ },
+ {
+  "q": "Which component of an agent stores information from earlier steps or past sessions?",
+  "o": [
+   "Activation function",
+   "Tokeniser",
+   "Memory",
+   "Interconnect"
+  ],
+  "a": 2,
+  "e": "Agent memory includes short-term context and long-term stores.",
+  "m": "12.4"
+ },
+ {
+  "q": "In a multi-agent 'orchestrator-worker' design, the orchestrator:",
+  "o": [
+   "Physically repairs robots that break down on the factory floor",
+   "Generates random numbers that are used for message encryption",
+   "Acts only as a passive database storing each worker's outputs",
+   "Assigns sub-tasks to specialist agents and merges results"
+  ],
+  "a": 3,
+  "e": "The orchestrator coordinates specialist worker agents.",
+  "m": "12.4"
+ },
+ {
+  "q": "The biggest drawback of Proof of Work compared with Proof of Stake is:",
+  "o": [
+   "Very high energy consumption",
+   "Inability to use hashing",
+   "No security at all",
+   "Requirement for central approval"
+  ],
+  "a": 0,
+  "e": "PoW consumes large amounts of electricity for mining.",
+  "m": "12.5"
+ },
+ {
+  "q": "Why is monitoring required after an AI model is deployed?",
+  "o": [
+   "Because models automatically delete their weights after deployment",
+   "Because monitoring is the only way to enlarge the training dataset",
+   "Because deployment always introduces new syntax errors in the code",
+   "Because real-world data can drift and degrade performance"
+  ],
+  "a": 3,
+  "e": "Post-deployment monitoring catches drift, errors and bias so the model can be updated.",
+  "m": "12.1"
+ },
+ {
+  "q": "BISAG-N, which provides geo-informatics services to government, is located in:",
+  "o": [
+   "Gandhinagar, Gujarat",
+   "Pune, Maharashtra",
+   "Hyderabad, Telangana",
+   "Kolkata, West Bengal"
+  ],
+  "a": 0,
+  "e": "Bhaskaracharya National Institute for Space Applications and Geo-informatics is in Gandhinagar.",
+  "m": "12.9"
+ },
+ {
+  "q": "Which MQTT Quality of Service level guarantees a message is delivered exactly once?",
+  "o": [
+   "QoS 0",
+   "QoS 2",
+   "QoS 1",
+   "QoS 3"
+  ],
+  "a": 1,
+  "e": "QoS 0 = at most once, QoS 1 = at least once, QoS 2 = exactly once.",
+  "m": "12.6"
+ },
+ {
+  "q": "The main role of an IoT gateway is to:",
+  "o": [
+   "Manufacture new sensors and calibrate them before installation in the field",
+   "Replace the cloud entirely, so no data ever leaves the local IoT network",
+   "Connect local devices to the cloud, translating protocols",
+   "Store blockchain blocks for devices that perform cryptocurrency mining"
+  ],
+  "a": 2,
+  "e": "Gateways bridge device protocols (e.g. Zigbee/BLE) to IP networks.",
+  "m": "12.6"
+ },
+ {
+  "q": "Which evaluation dimension checks whether an LLM answer is supported by the provided source documents?",
+  "o": [
+   "Latency",
+   "Tokenisation",
+   "Throughput",
+   "Grounding (faithfulness)"
+  ],
+  "a": 3,
+  "e": "Grounding measures whether output is backed by the given context/sources.",
+  "m": "12.3"
+ },
+ {
+  "q": "If an attacker changes a transaction in an old block, what happens?",
+  "o": [
+   "That block's hash changes, breaking links to later blocks",
+   "Nothing happens, because each block is stored independently",
+   "Only that block's timestamp is updated to the current time",
+   "The network automatically accepts the change as a valid update"
+  ],
+  "a": 0,
+  "e": "Hash chaining makes tampering evident unless all later blocks are recomputed.",
+  "m": "12.5"
+ },
+ {
+  "q": "PARAM Shivay, the first supercomputer assembled in India under NSM (2019), is installed at:",
+  "o": [
+   "IISc Bengaluru",
+   "IIT Kharagpur, West Bengal",
+   "IIT (BHU) Varanasi",
+   "C-DAC Pune"
+  ],
+  "a": 2,
+  "e": "PARAM Shivay was commissioned at IIT-BHU in 2019.",
+  "m": "12.7"
+ },
+ {
+  "q": "The quantum equivalent of the classical NOT gate is the:",
+  "o": [
+   "Hadamard gate",
+   "CNOT gate",
+   "Toffoli gate only",
+   "Pauli-X gate"
+  ],
+  "a": 3,
+  "e": "Pauli-X flips |0⟩ and |1⟩.",
+  "m": "12.8"
+ },
+ {
+  "q": "Degrees of Freedom (DoF) of a robot refers to:",
+  "o": [
+   "Its maximum travel speed in metres per second",
+   "The number of independent movements or joints it can control",
+   "Its battery life between two charging cycles",
+   "The number of sensors fitted to its body only"
+  ],
+  "a": 1,
+  "e": "A typical industrial arm has 6 DoF.",
+  "m": "12.10"
+ },
+ {
+  "q": "RLHF in LLM development stands for:",
+  "o": [
+   "Recurrent Learning for High Frequency",
+   "Rule-based Logic for Human Factors",
+   "Reinforced Language with Hierarchical Features",
+   "Reinforcement Learning from Human Feedback"
+  ],
+  "a": 3,
+  "e": "RLHF aligns model outputs with human preferences.",
+  "m": "12.3"
+ }
+]

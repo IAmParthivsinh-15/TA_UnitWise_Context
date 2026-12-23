@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which correctly orders the steps after typing a new HTTPS URL?",
+  "o": [
+   "HTTP request &rarr; DNS lookup &rarr; TLS handshake &rarr; TCP handshake",
+   "TCP handshake &rarr; DNS lookup &rarr; HTTP request &rarr; TLS handshake",
+   "TLS handshake &rarr; DNS lookup &rarr; TCP handshake &rarr; HTTP request",
+   "DNS lookup &rarr; TCP handshake &rarr; TLS handshake &rarr; HTTP request"
+  ],
+  "a": 3,
+  "e": "The IP is needed first, then the TCP connection, then TLS, then HTTP.",
+  "m": "3.1"
+ },
+ {
+  "q": "Maintaining logs of who accessed which record and when serves which identity function?",
+  "o": [
+   "Authentication",
+   "Identification",
+   "Accounting / audit",
+   "Encryption"
+  ],
+  "a": 2,
+  "e": "Audit trails support accountability and investigation.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which is a typical ADVANTAGE of a monolithic architecture?",
+  "o": [
+   "Simpler development, testing and deployment for small teams",
+   "Different programming languages for each module by default in one app",
+   "Independent scaling and deployment of each feature by separate teams",
+   "No single point of deployment, since every module is released separately"
+  ],
+  "a": 0,
+  "e": "Monoliths are simpler until they grow large.",
+  "m": "3.7"
+ },
+ {
+  "q": "A reverse proxy receives an invalid response from the upstream application server. Which status code fits?",
+  "o": [
+   "500 Internal Server Error",
+   "501 Not Implemented",
+   "502 Bad Gateway",
+   "503 Service Unavailable"
+  ],
+  "a": 2,
+  "e": "502 means the gateway/proxy got an invalid response from upstream; 504 is for an upstream timeout.",
+  "m": "3.1"
+ },
+ {
+  "q": "HTTP is described as 'stateless'. What does this mean?",
+  "o": [
+   "The server cannot store any data in a database between two separate user requests",
+   "Connections can never be reused, so every request must open a new TCP connection",
+   "Responses cannot contain cookies, so login is impossible without the URL",
+   "Each request is independent; the server keeps no memory of previous requests by default"
+  ],
+  "a": 3,
+  "e": "Statelessness means state must be carried by cookies, sessions or tokens.",
+  "m": "3.1"
+ },
+ {
+  "q": "Throttling at an API gateway means:",
+  "o": [
+   "Compressing images and other large responses before they are sent",
+   "Limiting the number of requests a client can make in a period",
+   "Rewriting HTML pages into lighter versions for slow mobile networks",
+   "Translating every JSON request body into XML for older back-ends"
+  ],
+  "a": 1,
+  "e": "Throttling protects back-end services from overload and abuse.",
+  "m": "3.4"
+ },
+ {
+  "q": "Node.js is best described as:",
+  "o": [
+   "A Java framework for building enterprise applications with dependency injection",
+   "A JavaScript runtime built on the V8 engine using non-blocking, event-driven I/O",
+   "A relational database engine that stores JSON documents in tables",
+   "A CSS preprocessor that compiles stylesheets for the browser runtime"
+  ],
+  "a": 1,
+  "e": "Node.js runs JavaScript on the server with an event loop.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which is the official language for native iOS development today?",
+  "o": [
+   "Dart",
+   "Kotlin",
+   "Swift",
+   "C#"
+  ],
+  "a": 2,
+  "e": "Swift (and older Objective-C) for iOS; Kotlin/Java for Android.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which tool defines and runs a multi-container application (e.g., web + DB) from a single YAML file on one host?",
+  "o": [
+   "Docker Compose",
+   "Kubernetes Ingress only",
+   "npm",
+   "Dockerfile"
+  ],
+  "a": 0,
+  "e": "docker compose up starts all services in the file.",
+  "m": "3.7"
+ },
+ {
+  "q": "Information architecture is mainly concerned with:",
+  "o": [
+   "Organising, structuring and labelling content so users can find it",
+   "Choosing server hardware and network capacity for the website",
+   "Writing SQL indexes so that database searches become faster",
+   "Selecting brand colours, fonts and logos for the visual style"
+  ],
+  "a": 0,
+  "e": "IA covers hierarchy, navigation and findability.",
+  "m": "3.6"
+ },
+ {
+  "q": "A JWT has how many dot-separated parts in its compact (JWS) form?",
+  "o": [
+   "One encrypted string with no dots",
+   "Two: key and value",
+   "Three: header, payload, signature",
+   "Four: header, body, key, footer"
+  ],
+  "a": 2,
+  "e": "header.payload.signature, each Base64URL-encoded.",
+  "m": "3.5"
+ },
+ {
+  "q": "Data fetched from an API that may change on the server and need refreshing is called:",
+  "o": [
+   "UI state",
+   "Local component style",
+   "Server state",
+   "Build state"
+  ],
+  "a": 2,
+  "e": "Server state can become stale and needs caching and revalidation.",
+  "m": "3.2"
+ },
+ {
+  "q": "Why is the alt attribute on &lt;img&gt; important?",
+  "o": [
+   "It gives a text alternative for screen readers and when the image fails to load",
+   "It is required only for SEO in XML sitemaps and has no effect on users",
+   "It sets the image's width and height automatically for responsive layouts",
+   "It makes the image download faster by giving the browser a compressed preview"
+  ],
+  "a": 0,
+  "e": "alt text is a core accessibility requirement.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which core React Native component is optimised for rendering long scrolling lists?",
+  "o": [
+   "ScrollView of 10,000 items",
+   "ImageBackground",
+   "Text",
+   "FlatList"
+  ],
+  "a": 3,
+  "e": "FlatList virtualises items, rendering only those near the screen.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which scope must be requested to make an OAuth request an OpenID Connect request?",
+  "o": [
+   "login",
+   "profile_admin",
+   "identity",
+   "openid"
+  ],
+  "a": 3,
+  "e": "Without openid, it is plain OAuth 2.0.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which CSS property is inherited by child elements by default?",
+  "o": [
+   "border",
+   "padding",
+   "color",
+   "margin"
+  ],
+  "a": 2,
+  "e": "Text-related properties such as color and font inherit; box properties do not.",
+  "m": "3.2"
+ },
+ {
+  "q": "What does typeof null return in JavaScript?",
+  "o": [
+   "\"object\"",
+   "\"null\"",
+   "\"number\"",
+   "\"undefined\""
+  ],
+  "a": 0,
+  "e": "This is a long-standing quirk kept for backward compatibility.",
+  "m": "3.2"
+ },
+ {
+  "q": "Why do service workers require HTTPS (except on localhost)?",
+  "o": [
+   "HTTP cannot transfer JSON or JavaScript files, so workers would fail to download",
+   "Because they can intercept and modify all network traffic, so a tampered script would be dangerous",
+   "Service workers need port 21, which browsers only open for secure HTTPS connections",
+   "HTTPS makes JavaScript compile faster, which is needed for background scripts to run"
+  ],
+  "a": 1,
+  "e": "HTTPS prevents man-in-the-middle injection of malicious workers.",
+  "m": "3.9"
+ },
+ {
+  "q": "The 'stale-while-revalidate' strategy:",
+  "o": [
+   "Always waits for the network response before responding, and never uses the cache at all",
+   "Deletes stale content from the cache without replacing it, so the next request goes to the network",
+   "Serves only network responses and stores them in the cache for use when the device is offline",
+   "Serves the cached response immediately and updates the cache from the network in the background"
+  ],
+  "a": 3,
+  "e": "It balances speed and freshness.",
+  "m": "3.9"
+ },
+ {
+  "q": "A newly installed service worker waits while old tabs use the previous version. Which call makes it activate immediately?",
+  "o": [
+   "self.skipWaiting()",
+   "cache.clear()",
+   "location.reload()",
+   "worker.stop()"
+  ],
+  "a": 0,
+  "e": "clients.claim() then lets it control already-open pages.",
+  "m": "3.9"
+ },
+ {
+  "q": "Which statement best describes the difference between UI and UX?",
+  "o": [
+   "UX is only about colours, fonts and icons, while UI covers user research and journeys",
+   "UI is the visual and interactive interface; UX is the user's overall experience across the whole journey",
+   "UI and UX are the same discipline; both only cover the visual look of screens and buttons",
+   "UI covers the full business strategy, while UX is limited to designing individual buttons"
+  ],
+  "a": 1,
+  "e": "UX is broader and includes usability, flow and satisfaction.",
+  "m": "3.6"
+ },
+ {
+  "q": "What does grid-template-columns: repeat(3, 1fr) create?",
+  "o": [
+   "Three equal-width columns sharing the free space",
+   "Three rows, each exactly 1px high, stacked one below the other",
+   "Three fixed columns, each exactly 1 rem wide, left-aligned",
+   "One column repeated three times vertically down the page"
+  ],
+  "a": 0,
+  "e": "fr is a fraction of the remaining free space.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which HTTP response header helps reduce XSS impact by restricting the sources from which scripts can load?",
+  "o": [
+   "Content-Security-Policy",
+   "Accept-Encoding",
+   "Cache-Control",
+   "Strict-Transport-Security"
+  ],
+  "a": 0,
+  "e": "CSP lets the site allow-list trusted script sources.",
+  "m": "3.5"
+ },
+ {
+  "q": "Approximately how much data can a single cookie hold?",
+  "o": [
+   "About 64 KB",
+   "Unlimited",
+   "About 4 KB",
+   "About 4 MB"
+  ],
+  "a": 2,
+  "e": "Browsers limit each cookie to about 4096 bytes.",
+  "m": "3.1"
+ },
+ {
+  "q": "A server accepts a JWT whose header says \"alg\":\"none\" with no signature. What is the main risk?",
+  "o": [
+   "The token becomes too large to fit inside an HTTP header",
+   "The token expires immediately after it is first issued",
+   "Attackers can forge tokens with any claims",
+   "The token cannot be Base64 decoded by the receiving server"
+  ],
+  "a": 2,
+  "e": "Servers must enforce an allow-list of expected algorithms.",
+  "m": "3.5"
+ },
+ {
+  "q": "Why must input validation be done on the server even if the front-end already validates?",
+  "o": [
+   "Browsers do not support any form of input validation in HTML or JavaScript",
+   "Validation is needed on the server only for SEO and search engine indexing",
+   "Client-side checks can be bypassed by calling the API directly",
+   "Servers are faster at rendering HTML, so validation must also happen there"
+  ],
+  "a": 2,
+  "e": "Attackers can send requests with curl/Postman, skipping the UI.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which three technical elements are the core requirements of a PWA?",
+  "o": [
+   "A native SDK, an app store account and Java",
+   "Flutter, Dart and Skia",
+   "HTTPS, a web app manifest and a service worker",
+   "WebSockets, cookies and jQuery"
+  ],
+  "a": 2,
+  "e": "These enable secure, installable, offline-capable web apps.",
+  "m": "3.9"
+ },
+ {
+  "q": "In React, data passed from a parent to a child component, which the child must not modify, is called:",
+  "o": [
+   "Refs",
+   "State",
+   "Props",
+   "Context reducer"
+  ],
+  "a": 2,
+  "e": "Props are read-only inputs; state is owned and changed by the component itself.",
+  "m": "3.2"
+ },
+ {
+  "q": "RFC 9457 (which replaced RFC 7807) defines a standard JSON format for:",
+  "o": [
+   "Signed JSON Web Tokens used for API access",
+   "Web app manifests used by Progressive Web Apps",
+   "API error responses (Problem Details)",
+   "OAuth 2.0 scopes and consent screen settings"
+  ],
+  "a": 2,
+  "e": "Problem Details include type, title, status, detail and instance.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which Dockerfile instruction executes commands during the image BUILD, such as installing packages?",
+  "o": [
+   "ENTRYPOINT",
+   "RUN",
+   "CMD",
+   "EXPOSE"
+  ],
+  "a": 1,
+  "e": "Each RUN creates a new image layer.",
+  "m": "3.7"
+ },
+ {
+  "q": "How does Flutter render its UI?",
+  "o": [
+   "It uses only the HTML canvas element through a mobile browser on the device",
+   "It converts each widget into the matching native OEM control on each platform",
+   "It draws every pixel itself with its own rendering engine (Skia/Impeller)",
+   "It runs the whole app inside a WebView using HTML, CSS and JavaScript"
+  ],
+  "a": 2,
+  "e": "This gives identical UI across platforms.",
+  "m": "3.8"
+ },
+ {
+  "q": "REST was defined by Roy Fielding in:",
+  "o": [
+   "The HTML5 specification",
+   "A Microsoft white paper on SOAP",
+   "His doctoral dissertation (2000)",
+   "An IETF RFC in 1995"
+  ],
+  "a": 2,
+  "e": "Fielding described REST in his 2000 PhD dissertation.",
+  "m": "3.4"
+ },
+ {
+  "q": "An app asks only for permission to read a user's calendar, not modify it. This limit is expressed by the:",
+  "o": [
+   "Scope",
+   "Salt",
+   "Nonce",
+   "Audience"
+  ],
+  "a": 0,
+  "e": "Scopes restrict what an access token is allowed to do.",
+  "m": "3.5"
+ },
+ {
+  "q": "Two URLs have the same origin only if they share the same:",
+  "o": [
+   "Scheme and path",
+   "Path and query",
+   "Host only",
+   "Scheme, host and port"
+  ],
+  "a": 3,
+  "e": "Origin = scheme + host + port; for example http and https versions are different origins.",
+  "m": "3.1"
+ },
+ {
+  "q": "In Express.js, what must a middleware call to pass control to the next middleware?",
+  "o": [
+   "next()",
+   "return()",
+   "resolve()",
+   "pass()"
+  ],
+  "a": 0,
+  "e": "Without next() (or sending a response) the request hangs.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which is a genuine DISADVANTAGE of GraphQL compared with REST?",
+  "o": [
+   "It does not support any schema, so clients cannot know the available types",
+   "HTTP caching is harder because most queries use a single POST endpoint",
+   "It cannot return JSON and must send every response as XML documents",
+   "It requires a separate endpoint and URL for every single field in the schema"
+  ],
+  "a": 1,
+  "e": "REST GET responses map naturally onto HTTP/CDN caching.",
+  "m": "3.4"
+ },
+ {
+  "q": "Retries should be combined with exponential backoff and jitter in order to:",
+  "o": [
+   "Avoid overwhelming a struggling service with synchronised retry storms",
+   "Skip timeouts entirely so that slow responses are always waited for",
+   "Make every individual request faster by sending it several times at once",
+   "Encrypt each retried request so that it cannot be read by an attacker"
+  ],
+  "a": 0,
+  "e": "Jitter spreads retries randomly over time.",
+  "m": "3.7"
+ },
+ {
+  "q": "After POST /students creates a student, which header should point to the new resource?",
+  "o": [
+   "Referer",
+   "Host",
+   "Authorization",
+   "Location"
+  ],
+  "a": 3,
+  "e": "201 Created with Location: /students/43 is the convention.",
+  "m": "3.4"
+ },
+ {
+  "q": "The extra delay when a serverless function runs after being idle, because a new instance must be initialised, is called:",
+  "o": [
+   "Cold start",
+   "Hot reload",
+   "Backpressure",
+   "Warm cache"
+  ],
+  "a": 0,
+  "e": "Provisioned concurrency or keeping functions warm reduces it.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which practice MOST helps keyboard-only users?",
+  "o": [
+   "Using colour alone, such as red borders, to show which fields have errors",
+   "Ensuring all controls are reachable with Tab and have a visible focus indicator",
+   "Using only mouse hover menus so that the screen layout stays clean",
+   "Removing the focus outlines from links and buttons for a neater design"
+  ],
+  "a": 1,
+  "e": "Operable is a core WCAG principle.",
+  "m": "3.6"
+ },
+ {
+  "q": "A JavaScript Promise can be in which three states?",
+  "o": [
+   "started, running, stopped",
+   "waiting, done, cancelled",
+   "open, closed, error",
+   "pending, fulfilled, rejected"
+  ],
+  "a": 3,
+  "e": "A Promise settles once, either fulfilled or rejected.",
+  "m": "3.2"
+ },
+ {
+  "q": "gRPC uses which binary serialisation format by default?",
+  "o": [
+   "XML",
+   "Protocol Buffers",
+   "CSV",
+   "YAML"
+  ],
+  "a": 1,
+  "e": "gRPC uses Protobuf over HTTP/2.",
+  "m": "3.4"
+ },
+ {
+  "q": "A payment gateway calls your server's URL to report that a payment succeeded. This is a:",
+  "o": [
+   "CDN purge",
+   "Webhook",
+   "Long polling request",
+   "Cron job"
+  ],
+  "a": 1,
+  "e": "A webhook is an HTTP callback pushed when an event occurs.",
+  "m": "3.3"
+ },
+ {
+  "q": "What is the purpose of a TTL (time-to-live) on cached data?",
+  "o": [
+   "Encrypt the cached data so that other processes cannot read it in memory",
+   "Prevent every cache miss by preloading all database rows at application start",
+   "Increase the cache size automatically whenever the memory limit is reached",
+   "Limit how long data may stay in cache, which bounds staleness"
+  ],
+  "a": 3,
+  "e": "After the TTL expires, the entry is refreshed from the source.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which Android Activity callback is called when the app is no longer visible to the user?",
+  "o": [
+   "onStop()",
+   "onStart()",
+   "onCreate()",
+   "onResume()"
+  ],
+  "a": 0,
+  "e": "onPause = partially obscured/losing focus; onStop = no longer visible.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which status code is commonly used when request syntax is valid but fails business validation (e.g., age = -5)?",
+  "o": [
+   "422 Unprocessable Content",
+   "301 Moved Permanently",
+   "503 Service Unavailable",
+   "200 OK"
+  ],
+  "a": 0,
+  "e": "Many APIs use 422 (or 400) for semantic validation errors.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which is NOT one of NIST's five essential characteristics of cloud computing?",
+  "o": [
+   "On-demand self-service",
+   "Measured service",
+   "Rapid elasticity",
+   "Mandatory open-source software"
+  ],
+  "a": 3,
+  "e": "The five are: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which mechanism provides mutual authentication and encryption between microservices?",
+  "o": [
+   "FTP",
+   "mTLS (mutual TLS)",
+   "Cookies with SameSite=None",
+   "Basic HTML forms"
+  ],
+  "a": 1,
+  "e": "In mTLS both client and server present certificates.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which artefact is interactive and lets users click through a flow before development?",
+  "o": [
+   "Wireframe sketch on paper only",
+   "Prototype",
+   "Style guide PDF",
+   "Static mockup"
+  ],
+  "a": 1,
+  "e": "Prototypes (low or high fidelity) allow testing flows early.",
+  "m": "3.6"
+ },
+ {
+  "q": "Providing an 'Undo' option after deleting an email supports which principle?",
+  "o": [
+   "Consistency with platform conventions only",
+   "Hick's Law",
+   "User control and freedom",
+   "Error recovery is not needed"
+  ],
+  "a": 2,
+  "e": "Users need clearly marked 'emergency exits'.",
+  "m": "3.6"
+ }
+]

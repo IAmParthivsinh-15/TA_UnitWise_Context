@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The term 'software engineering' was popularised at which event?",
+  "o": [
+   "ACM Turing Award ceremony, 1972",
+   "NATO Software Engineering Conference, 1968",
+   "IEEE Computer Society Annual Meeting, 1975",
+   "Agile Manifesto meeting, 2001"
+  ],
+  "a": 1,
+  "e": "The 1968 NATO conference at Garmisch, Germany, popularised the term in response to the software crisis.",
+  "m": "2.1"
+ },
+ {
+  "q": "Ease with which software can be transferred from one environment (OS/hardware) to another is called:",
+  "o": [
+   "Maintainability",
+   "Compatibility",
+   "Portability",
+   "Reliability"
+  ],
+  "a": 2,
+  "e": "Portability covers adaptability, installability and replaceability across environments.",
+  "m": "2.1"
+ },
+ {
+  "q": "Which practice is most associated with causing the software crisis?",
+  "o": [
+   "Use of formal, reviewed SRS documents before design starts",
+   "Use of structured design and modular decomposition",
+   "Ad hoc 'code-and-fix' development without a defined process",
+   "Use of version control for all project artefacts and documents"
+  ],
+  "a": 2,
+  "e": "Unplanned code-and-fix development fails as size, teams and risk grow.",
+  "m": "2.1"
+ },
+ {
+  "q": "Why does the failure-rate curve of software show spikes over time?",
+  "o": [
+   "Physical components of the program age and wear out",
+   "Dust and temperature gradually corrupt the stored code",
+   "Each change/maintenance may introduce new defects",
+   "Compilers degrade over time and generate worse code"
+  ],
+  "a": 2,
+  "e": "Pressman's 'actual curve' rises with each change because modifications introduce side-effects.",
+  "m": "2.1"
+ },
+ {
+  "q": "A major drawback of the Waterfall model is:",
+  "o": [
+   "Working software is available only late in the lifecycle",
+   "Testing starts before requirements are written down",
+   "It has too many iterations and repeated reviews of each phase",
+   "No documentation at all is produced in any phase"
+  ],
+  "a": 0,
+  "e": "In Waterfall, the customer sees a working product only near the end.",
+  "m": "2.2"
+ },
+ {
+  "q": "Which model delivers the system in parts, where each part adds new functionality to the previous one?",
+  "o": [
+   "Incremental model",
+   "Waterfall model",
+   "Big-bang model",
+   "V-model"
+  ],
+  "a": 0,
+  "e": "Incremental delivery provides staged capability.",
+  "m": "2.2"
+ },
+ {
+  "q": "Who proposed the Spiral model?",
+  "o": [
+   "Ivar Jacobson",
+   "James Martin",
+   "Barry Boehm",
+   "Winston Royce"
+  ],
+  "a": 2,
+  "e": "Boehm proposed the spiral model (1986 paper, IEEE Computer 1988).",
+  "m": "2.2"
+ },
+ {
+  "q": "Which model is best suited for a safety-critical medical device with fixed requirements and strict regulatory audit?",
+  "o": [
+   "Big-bang",
+   "Exploratory prototyping",
+   "Code-and-fix",
+   "V-model"
+  ],
+  "a": 3,
+  "e": "V-model's documented, traceable verification suits regulated domains.",
+  "m": "2.2"
+ },
+ {
+  "q": "Match: Operational feasibility checks whether:",
+  "o": [
+   "The project's financial benefits exceed its development costs",
+   "The schedule is achievable within the agreed deadline",
+   "The required hardware and technology are available to build it",
+   "The system will be used and fit the organisation's operations"
+  ],
+  "a": 3,
+  "e": "Operational feasibility concerns acceptance and fit with business processes.",
+  "m": "2.2"
+ },
+ {
+  "q": "'The portal shall support 5,000 concurrent users with response time under 3 seconds' is a:",
+  "o": [
+   "Functional requirement describing a service",
+   "User story epic for the product backlog",
+   "Non-functional (performance) requirement",
+   "Interface requirement for an external system"
+  ],
+  "a": 2,
+  "e": "Performance limits describe how well the system works.",
+  "m": "2.3"
+ },
+ {
+  "q": "JAD (Joint Application Development) is a form of:",
+  "o": [
+   "Facilitated requirements workshop",
+   "Peer code review session",
+   "Project scheduling method",
+   "Black-box testing technique"
+  ],
+  "a": 0,
+  "e": "JAD brings users and developers together in structured workshops.",
+  "m": "2.3"
+ },
+ {
+  "q": "'Users will have stable internet connectivity' recorded in the SRS without verification is an:",
+  "o": [
+   "Constraint",
+   "Functional requirement",
+   "Assumption",
+   "Business rule"
+  ],
+  "a": 2,
+  "e": "Assumptions are believed true but unverified and must be tracked.",
+  "m": "2.3"
+ },
+ {
+  "q": "The requirement 'The system should be user-friendly and fast' violates which SRS quality?",
+  "o": [
+   "Verifiable / unambiguous",
+   "Modifiable",
+   "Traceable",
+   "Ranked"
+  ],
+  "a": 0,
+  "e": "Vague terms cannot be tested or interpreted uniquely.",
+  "m": "2.3"
+ },
+ {
+  "q": "Acceptance criteria are valuable because they:",
+  "o": [
+   "Specify the programming language to be used for coding",
+   "Make a requirement testable by defining when it is satisfied",
+   "Fix the overall project budget and payment schedule",
+   "Replace the need for any further testing of the feature"
+  ],
+  "a": 1,
+  "e": "Acceptance criteria give clear pass/fail conditions.",
+  "m": "2.3"
+ },
+ {
+  "q": "Which decision belongs to detailed (low-level) design rather than architecture?",
+  "o": [
+   "Deciding the number of tiers in the overall system",
+   "Choosing between a microservices and a monolithic system",
+   "Selecting event-driven communication between services",
+   "Choosing the sorting algorithm inside a class method"
+  ],
+  "a": 3,
+  "e": "Algorithm choice inside a component is detailed design.",
+  "m": "2.4"
+ },
+ {
+  "q": "A key disadvantage of microservices compared with a monolith is:",
+  "o": [
+   "Inability to scale individual components independently",
+   "Increased operational complexity and network latency",
+   "Tight coupling of all modules within one codebase",
+   "Single point of deployment for the whole application"
+  ],
+  "a": 1,
+  "e": "Distributed systems add complexity in deployment, monitoring and consistency.",
+  "m": "2.4"
+ },
+ {
+  "q": "Which type of cohesion is considered the BEST?",
+  "o": [
+   "Coincidental",
+   "Logical",
+   "Functional",
+   "Temporal"
+  ],
+  "a": 2,
+  "e": "Functional cohesion: all elements contribute to a single well-defined task.",
+  "m": "2.4"
+ },
+ {
+  "q": "A module containing initialisation tasks that all run at program start-up shows:",
+  "o": [
+   "Coincidental cohesion",
+   "Temporal cohesion",
+   "Sequential cohesion",
+   "Functional cohesion"
+  ],
+  "a": 1,
+  "e": "Elements are grouped because they run at the same time.",
+  "m": "2.4"
+ },
+ {
+  "q": "Adapter, Decorator and Facade are examples of which pattern family?",
+  "o": [
+   "Behavioural",
+   "Structural",
+   "Concurrency",
+   "Creational"
+  ],
+  "a": 1,
+  "e": "Structural patterns compose classes and objects.",
+  "m": "2.4"
+ },
+ {
+  "q": "Pressman's 4 P's of software project management are:",
+  "o": [
+   "Plan, Program, Price, Profit",
+   "People, Price, Place, Promotion",
+   "Process, Policy, Platform, Performance",
+   "People, Product, Process, Project"
+  ],
+  "a": 3,
+  "e": "Pressman identifies people, product, process and project.",
+  "m": "2.5"
+ },
+ {
+  "q": "Which is NOT one of the five function types counted in Function Point Analysis?",
+  "o": [
+   "External inputs",
+   "External inquiries",
+   "Internal logical files",
+   "Lines of code"
+  ],
+  "a": 3,
+  "e": "FPA counts EI, EO, EQ, ILF and EIF; it is independent of LOC.",
+  "m": "2.5"
+ },
+ {
+  "q": "Estimating a new e-tender portal's effort by comparing it with a similar completed portal is:",
+  "o": [
+   "Estimation by analogy",
+   "Function point analysis",
+   "Monte Carlo testing",
+   "Critical path method"
+  ],
+  "a": 0,
+  "e": "Analogy uses data from similar past projects.",
+  "m": "2.5"
+ },
+ {
+  "q": "Paths in a network are A-B-D = 12 days and A-C-D = 9 days. What is the slack on activity C?",
+  "o": [
+   "9 days",
+   "3 days",
+   "0 days",
+   "12 days"
+  ],
+  "a": 1,
+  "e": "Critical path = 12; C's path is 9, so C can slip by 3 days.",
+  "m": "2.5"
+ },
+ {
+  "q": "Uncontrolled growth in project scope without adjusting time and cost is called:",
+  "o": [
+   "Gold standard",
+   "Fast tracking",
+   "Crashing",
+   "Scope creep"
+  ],
+  "a": 3,
+  "e": "Scope creep is a common cause of overruns.",
+  "m": "2.5"
+ },
+ {
+  "q": "'Are we building the right product?' refers to:",
+  "o": [
+   "Verification",
+   "Inspection",
+   "Configuration audit",
+   "Validation"
+  ],
+  "a": 3,
+  "e": "Validation checks fitness for the user's actual needs.",
+  "m": "2.6"
+ },
+ {
+  "q": "In bottom-up integration testing, which is needed to call the module under test?",
+  "o": [
+   "Driver",
+   "Stub",
+   "Oracle",
+   "Harness-free run"
+  ],
+  "a": 0,
+  "e": "Drivers simulate the higher-level calling module.",
+  "m": "2.6"
+ },
+ {
+  "q": "A quick, broad check of a new build's critical functions to decide whether it is stable enough for detailed testing is:",
+  "o": [
+   "Mutation testing",
+   "Smoke testing",
+   "Soak testing",
+   "Sanity testing"
+  ],
+  "a": 1,
+  "e": "Smoke tests are build verification tests.",
+  "m": "2.6"
+ },
+ {
+  "q": "Black-box testing is based on:",
+  "o": [
+   "Compiler output and generated object code only",
+   "Memory dumps taken while the program is running",
+   "Internal code paths, branches and loop structures of the program",
+   "Specifications and external behaviour, without knowledge of internal code"
+  ],
+  "a": 3,
+  "e": "Black-box tests are derived from requirements.",
+  "m": "2.6"
+ },
+ {
+  "q": "Why is boundary value analysis effective?",
+  "o": [
+   "Defects tend to cluster at the edges of input ranges",
+   "It tests every possible input value in the domain",
+   "It needs no test cases to be written in advance",
+   "It completely replaces the need for regression testing"
+  ],
+  "a": 0,
+  "e": "Off-by-one and comparison errors occur at boundaries.",
+  "m": "2.6"
+ },
+ {
+  "q": "A Requirements Traceability Matrix (RTM) in testing is used to:",
+  "o": [
+   "Schedule releases",
+   "Ensure every requirement is covered by at least one test case",
+   "Track developer salaries and overtime against each module",
+   "Encrypt test data"
+  ],
+  "a": 1,
+  "e": "RTM maps requirements to test cases for coverage.",
+  "m": "2.6"
+ },
+ {
+  "q": "A system has MTBF = 950 hours and MTTR = 50 hours. Its availability is:",
+  "o": [
+   "95%",
+   "99.5%",
+   "5%",
+   "90%"
+  ],
+  "a": 0,
+  "e": "Availability = MTBF/(MTBF+MTTR) = 950/1000 = 0.95.",
+  "m": "2.6"
+ },
+ {
+  "q": "Which is a distributed version control system?",
+  "o": [
+   "Subversion (SVN)",
+   "Microsoft Visual SourceSafe",
+   "Git",
+   "CVS"
+  ],
+  "a": 2,
+  "e": "In Git every clone contains the full repository history.",
+  "m": "2.7"
+ },
+ {
+  "q": "Nexus, JFrog Artifactory and container registries are examples of:",
+  "o": [
+   "Bug trackers",
+   "UML tools",
+   "Artefact repositories",
+   "IDEs"
+  ],
+  "a": 2,
+  "e": "They store versioned build outputs for deployment.",
+  "m": "2.7"
+ },
+ {
+  "q": "Restructuring code and updating documentation to make future failures less likely is:",
+  "o": [
+   "Corrective maintenance",
+   "Adaptive maintenance",
+   "Preventive maintenance",
+   "Perfective maintenance"
+  ],
+  "a": 2,
+  "e": "Preventive maintenance reduces future risk and deterioration.",
+  "m": "2.7"
+ },
+ {
+  "q": "Why must impact analysis be done before approving a change?",
+  "o": [
+   "To avoid writing any new tests for the change once it is approved by the board",
+   "To identify all affected modules, data, tests and documents and estimate effort",
+   "To skip regression testing",
+   "To decide the new version number before any work is estimated"
+  ],
+  "a": 1,
+  "e": "Changes can have ripple effects requiring scoped regression testing.",
+  "m": "2.7"
+ },
+ {
+  "q": "Which diagram is NOT an interaction diagram?",
+  "o": [
+   "Deployment diagram",
+   "Sequence diagram",
+   "Timing diagram",
+   "Communication diagram"
+  ],
+  "a": 0,
+  "e": "Deployment is a structural diagram.",
+  "m": "2.8"
+ },
+ {
+  "q": "The three compartments of a UML class box are:",
+  "o": [
+   "Header, footer, body",
+   "Name, actors, use cases",
+   "Name, attributes, operations",
+   "Inputs, process, outputs"
+  ],
+  "a": 2,
+  "e": "Attributes and operations compartments may be suppressed.",
+  "m": "2.8"
+ },
+ {
+  "q": "A Department and its Professors: professors can exist without the department. This is:",
+  "o": [
+   "Realisation",
+   "Generalisation",
+   "Composition (filled diamond)",
+   "Aggregation (hollow diamond)"
+  ],
+  "a": 3,
+  "e": "Aggregation is a weak 'has-a' relationship.",
+  "m": "2.8"
+ },
+ {
+  "q": "An asynchronous message in a sequence diagram is drawn as:",
+  "o": [
+   "Solid line with a filled arrowhead",
+   "Solid line with an open arrowhead",
+   "Dashed line with a filled arrowhead",
+   "Double line"
+  ],
+  "a": 1,
+  "e": "The sender does not wait for a response.",
+  "m": "2.8"
+ },
+ {
+  "q": "Which is one of the four values of the Agile Manifesto?",
+  "o": [
+   "Following a plan over responding to change",
+   "Contract negotiation over customer collaboration",
+   "Working software over comprehensive documentation",
+   "Processes and tools over individuals and interactions"
+  ],
+  "a": 2,
+  "e": "Agile values the left side (working software) more than the right.",
+  "m": "2.9"
+ },
+ {
+  "q": "Per the Scrum Guide 2020, the three Scrum Team accountabilities are:",
+  "o": [
+   "Product Owner, Project Manager, Developers",
+   "Scrum Master, Architect, QA",
+   "Product Owner, Scrum Master, Developers",
+   "Project Manager, Team Lead, Tester"
+  ],
+  "a": 2,
+  "e": "The 2020 guide replaced 'Development Team' with 'Developers'.",
+  "m": "2.9"
+ },
+ {
+  "q": "The time-box of the Daily Scrum is:",
+  "o": [
+   "30 minutes",
+   "15 minutes",
+   "5 minutes",
+   "1 hour"
+  ],
+  "a": 1,
+  "e": "Held at the same time and place each working day.",
+  "m": "2.9"
+ },
+ {
+  "q": "The commitment associated with the Product Backlog is the:",
+  "o": [
+   "Definition of Done",
+   "Product Goal",
+   "Burndown chart",
+   "Sprint Goal"
+  ],
+  "a": 1,
+  "e": "The Product Goal is the long-term objective for the Scrum Team.",
+  "m": "2.9"
+ },
+ {
+  "q": "A chart showing remaining work decreasing over the Sprint, versus one showing completed work and total scope, are respectively:",
+  "o": [
+   "Burndown and burnup charts",
+   "Burnup and burndown charts",
+   "Gantt and PERT charts",
+   "Pareto and fishbone charts"
+  ],
+  "a": 0,
+  "e": "Burnup charts also reveal scope changes.",
+  "m": "2.9"
+ },
+ {
+  "q": "'git pull' is equivalent to:",
+  "o": [
+   "git fetch followed by git merge (or rebase)",
+   "git clone followed by git init",
+   "git add followed by git commit",
+   "git push followed by git fetch (or merge) on origin"
+  ],
+  "a": 0,
+  "e": "Pull downloads and integrates remote changes.",
+  "m": "2.10"
+ },
+ {
+  "q": "To undo a commit that has already been pushed to a shared branch, the SAFEST option is:",
+  "o": [
+   "git reset --hard to the previous commit and then force push",
+   "git rebase -i on main and force push",
+   "Deleting the .git folder",
+   "git revert, which creates a new commit undoing the changes"
+  ],
+  "a": 3,
+  "e": "Revert does not rewrite shared history.",
+  "m": "2.10"
+ },
+ {
+  "q": "Which statement about Git and GitHub is correct?",
+  "o": [
+   "GitHub is required to use Git",
+   "Git and GitHub are the same software; GitHub is simply the newer name of the Git command-line tool",
+   "Git is owned by GitHub",
+   "Git is a version control tool; GitHub is a hosting and collaboration platform for Git repositories"
+  ],
+  "a": 3,
+  "e": "Git works fully offline; GitHub, GitLab and Bitbucket host repositories.",
+  "m": "2.10"
+ },
+ {
+  "q": "In Infrastructure as Code, 'configuration drift' refers to:",
+  "o": [
+   "Slow network speed",
+   "Code changing language",
+   "Real infrastructure diverging from the state defined in code",
+   "Moving servers physically between two data centres"
+  ],
+  "a": 2,
+  "e": "IaC tools detect and correct drift by reapplying the desired state.",
+  "m": "2.10"
+ },
+ {
+  "q": "A user denies having approved a transaction and the system has no audit evidence. This is which STRIDE threat?",
+  "o": [
+   "Spoofing",
+   "Repudiation",
+   "Tampering",
+   "Elevation of privilege"
+  ],
+  "a": 1,
+  "e": "Audit logs and digital signatures provide non-repudiation.",
+  "m": "2.11"
+ },
+ {
+  "q": "Which security testing technique analyses source code without executing it?",
+  "o": [
+   "SAST",
+   "Load testing",
+   "DAST",
+   "Penetration testing"
+  ],
+  "a": 0,
+  "e": "Static Application Security Testing is white-box and can run early in CI.",
+  "m": "2.11"
+ }
+]

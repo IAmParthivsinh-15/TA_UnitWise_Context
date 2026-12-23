@@ -1,0 +1,602 @@
+[
+ {
+  "q": "What is the maximum execution time of a single AWS Lambda invocation (as of 2026)?",
+  "o": [
+   "5 seconds",
+   "1 hour",
+   "15 minutes",
+   "24 hours"
+  ],
+  "a": 2,
+  "e": "Long jobs need step functions, containers or batch services.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which research method involves watching users perform tasks in their real environment?",
+  "o": [
+   "A/B testing",
+   "Heuristic evaluation by experts only",
+   "Card sorting",
+   "Contextual inquiry / observation"
+  ],
+  "a": 3,
+  "e": "Observation reveals actual behaviour, not just what users say.",
+  "m": "3.6"
+ },
+ {
+  "q": "Which statement correctly distinguishes the Internet from the World Wide Web?",
+  "o": [
+   "The Web is the global network of cables and routers; the Internet is only the collection of web pages",
+   "The Internet is a global network of networks; the Web is a service of linked resources running on it",
+   "The Internet works only through web browsers, while the Web also carries email and FTP",
+   "Both terms describe exactly the same thing, the network of linked HTML pages on servers"
+  ],
+  "a": 1,
+  "e": "The Web (HTTP/HTML/URL) is one of many services, such as email and FTP, that run on the Internet.",
+  "m": "3.1"
+ },
+ {
+  "q": "Where should a mobile app store an OAuth refresh token?",
+  "o": [
+   "In the app's public Downloads folder so it survives reinstalls",
+   "In plain SharedPreferences or AsyncStorage for fast access",
+   "Hard-coded in the source code so it is available at app start",
+   "In iOS Keychain / Android Keystore-backed secure storage"
+  ],
+  "a": 3,
+  "e": "Secure storage encrypts data with hardware-backed keys.",
+  "m": "3.8"
+ },
+ {
+  "q": "The key architectural difference between containers and virtual machines is that containers:",
+  "o": [
+   "Cannot run on Linux hosts and work only on Windows Server with Hyper-V",
+   "Require dedicated physical servers, while VMs can share one host machine",
+   "Share the host OS kernel, while VMs each run a full guest OS on a hypervisor",
+   "Each run a full guest OS on a hypervisor, while VMs share the host OS kernel"
+  ],
+  "a": 2,
+  "e": "Sharing the kernel makes containers lighter and faster to start.",
+  "m": "3.7"
+ },
+ {
+  "q": "A function returned from another function still accesses the outer function's variables. This is called a:",
+  "o": [
+   "Callback hell",
+   "Prototype",
+   "Hoisting",
+   "Closure"
+  ],
+  "a": 3,
+  "e": "Closures capture their lexical environment.",
+  "m": "3.2"
+ },
+ {
+  "q": "In Flutter, which widget arranges children horizontally?",
+  "o": [
+   "ListView",
+   "Stack",
+   "Row",
+   "Column"
+  ],
+  "a": 2,
+  "e": "Column is vertical; Stack overlaps children.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which HTTP method is both safe and idempotent and is used to read a resource?",
+  "o": [
+   "GET",
+   "CONNECT",
+   "POST",
+   "PATCH"
+  ],
+  "a": 0,
+  "e": "GET should not change server state, so it is safe and idempotent.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which guideline applies specifically to Indian government websites' design and accessibility?",
+  "o": [
+   "GDPR (General Data Protection Regulation of the EU)",
+   "PCI DSS (Payment Card Industry Data Security Standard)",
+   "HIPAA (US Health Insurance Portability Act)",
+   "GIGW (Guidelines for Indian Government Websites)"
+  ],
+  "a": 3,
+  "e": "GIGW aligns with WCAG and is mandatory for government sites.",
+  "m": "3.6"
+ },
+ {
+  "q": "A circuit breaker in the OPEN state:",
+  "o": [
+   "Sends all calls normally to the service and only records the failures",
+   "Fails calls immediately without calling the failing service",
+   "Sends exactly half the calls to the service permanently until restarted",
+   "Deletes the failing service from the cluster and redeploys a new copy"
+  ],
+  "a": 1,
+  "e": "After a wait, it goes half-open to test recovery.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which is a genuine drawback of microservices compared with a monolith?",
+  "o": [
+   "They cannot use REST, so every service must communicate through a shared database",
+   "They cannot be scaled horizontally because each service runs on only one server",
+   "Distributed-system complexity: network failures, latency, and data consistency",
+   "They require one shared code repository and one release for all teams at once"
+  ],
+  "a": 2,
+  "e": "Microservices trade simplicity for flexibility.",
+  "m": "3.7"
+ },
+ {
+  "q": "An element with position:absolute is positioned relative to:",
+  "o": [
+   "Always the browser viewport, regardless of its ancestors",
+   "Its next sibling element in the normal document flow",
+   "Its own normal position in the flow, like position: relative",
+   "Its nearest positioned (non-static) ancestor"
+  ],
+  "a": 3,
+  "e": "If no ancestor is positioned, it uses the initial containing block.",
+  "m": "3.2"
+ },
+ {
+  "q": "A hybrid app built with Cordova or Ionic mainly renders its UI using:",
+  "o": [
+   "Flutter's Skia rendering engine drawing every pixel",
+   "A WebView embedded inside a native shell",
+   "Native widgets compiled ahead-of-time from Swift code",
+   "Direct GPU assembly code written for each device"
+  ],
+  "a": 1,
+  "e": "Hybrid apps reuse web technologies (HTML/CSS/JS).",
+  "m": "3.8"
+ },
+ {
+  "q": "In the URL https://site.gov.in/a/b?x=1#sec2, which part is NOT sent to the server?",
+  "o": [
+   "site.gov.in (host)",
+   "/a/b (path)",
+   "#sec2 (fragment)",
+   "?x=1 (query string)"
+  ],
+  "a": 2,
+  "e": "The fragment is processed only by the browser.",
+  "m": "3.1"
+ },
+ {
+  "q": "In a server-side session approach, what does the browser normally store?",
+  "o": [
+   "The full user profile and password",
+   "Only a session ID in a cookie",
+   "The database connection string",
+   "The server's private key"
+  ],
+  "a": 1,
+  "e": "Session data stays on the server; the cookie only identifies the session.",
+  "m": "3.1"
+ },
+ {
+  "q": "Tree testing evaluates:",
+  "o": [
+   "Whether users can find items in a navigation hierarchy without visual design",
+   "Server CPU and memory usage while many users load the navigation menu",
+   "CSS specificity conflicts between the menu styles and the page styles",
+   "Database tree indexes that are used to store the site's category hierarchy"
+  ],
+  "a": 0,
+  "e": "It tests findability of the IA alone.",
+  "m": "3.6"
+ },
+ {
+  "q": "Hermes is:",
+  "o": [
+   "A CSS framework for styling React Native components",
+   "A JavaScript engine optimised for React Native",
+   "An iOS keychain wrapper for storing tokens securely",
+   "A Flutter state-management library similar to Provider"
+  ],
+  "a": 1,
+  "e": "Hermes improves startup time and memory use.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which HTTP response header is a validator that allows a browser to make a conditional request and receive 304?",
+  "o": [
+   "Server",
+   "Allow",
+   "Content-Length",
+   "ETag"
+  ],
+  "a": 3,
+  "e": "The browser sends If-None-Match with the ETag value.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which OAuth 2.0 flow is currently recommended for mobile apps and single-page apps?",
+  "o": [
+   "Plain HTTP basic auth",
+   "Authorization Code with PKCE",
+   "Implicit grant",
+   "Resource Owner Password Credentials"
+  ],
+  "a": 1,
+  "e": "PKCE protects public clients from code interception; implicit is deprecated.",
+  "m": "3.5"
+ },
+ {
+  "q": "Users keep seeing an old version of a PWA after deployment. A likely cause is:",
+  "o": [
+   "Old service worker caches were not versioned or cleaned up",
+   "HTTPS is enabled, which forces the browser to keep old files in cache",
+   "The page uses semantic HTML, which prevents the new version from loading",
+   "The manifest has too many icons, so the browser keeps the old version"
+  ],
+  "a": 0,
+  "e": "Version cache names and delete old caches during activate.",
+  "m": "3.9"
+ },
+ {
+  "q": "Which REST constraint is OPTIONAL?",
+  "o": [
+   "Uniform interface",
+   "Client-server",
+   "Statelessness",
+   "Code on demand"
+  ],
+  "a": 3,
+  "e": "Code on demand (sending executable code to the client) is the only optional constraint.",
+  "m": "3.4"
+ },
+ {
+  "q": "What is the main purpose of a salt in password hashing?",
+  "o": [
+   "To make the stored hash shorter so it fits into a small database column",
+   "To allow the original password to be decrypted later for account recovery",
+   "To make identical passwords produce different hashes and defeat precomputed rainbow tables",
+   "To encrypt the network connection between the browser and the login server"
+  ],
+  "a": 2,
+  "e": "Each user gets a unique random salt stored with the hash.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which Python framework automatically generates OpenAPI (Swagger) documentation from type hints?",
+  "o": [
+   "Django",
+   "FastAPI",
+   "Flask",
+   "Laravel"
+  ],
+  "a": 1,
+  "e": "FastAPI uses Pydantic type hints to produce OpenAPI docs.",
+  "m": "3.3"
+ },
+ {
+  "q": "Data written inside a container's writable layer is lost when the container is removed. To persist data you use a:",
+  "o": [
+   "Layer cache",
+   "Volume",
+   "Healthcheck",
+   "Tag"
+  ],
+  "a": 1,
+  "e": "Volumes live outside the container lifecycle.",
+  "m": "3.7"
+ },
+ {
+  "q": "The OpenAPI Specification is used to:",
+  "o": [
+   "Replace HTTP with a new binary protocol designed for microservices",
+   "Encrypt API traffic between the client and server using certificates",
+   "Describe REST APIs in a machine-readable YAML/JSON format",
+   "Host APIs on the cloud with automatic scaling and load balancing"
+  ],
+  "a": 2,
+  "e": "It powers documentation, code generation and testing.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which framework is developed by Google and uses TypeScript as its primary language?",
+  "o": [
+   "Vue",
+   "Angular",
+   "Svelte",
+   "React"
+  ],
+  "a": 1,
+  "e": "Angular is a full framework from Google; React is from Meta.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which test checks that an API provider and its consumer agree on request and response structure?",
+  "o": [
+   "UI snapshot testing",
+   "Penetration testing only",
+   "Load testing",
+   "Contract testing"
+  ],
+  "a": 3,
+  "e": "Tools such as Pact verify the consumer-provider contract.",
+  "m": "3.4"
+ },
+ {
+  "q": "SAML 2.0 exchanges identity assertions in which format?",
+  "o": [
+   "YAML",
+   "Protocol Buffers",
+   "JSON",
+   "XML"
+  ],
+  "a": 3,
+  "e": "SAML uses signed XML assertions; OIDC uses JSON/JWT.",
+  "m": "3.5"
+ },
+ {
+  "q": "Babel is mainly used to:",
+  "o": [
+   "Manage relational database migrations and schema versions for web apps",
+   "Host and run Node.js applications on production servers and containers",
+   "Bundle images and icons into a single sprite sheet for faster page loads",
+   "Transpile modern JavaScript into code compatible with older browsers"
+  ],
+  "a": 3,
+  "e": "Babel converts ES2015+ / JSX syntax into older JavaScript.",
+  "m": "3.2"
+ },
+ {
+  "q": "How does GraphQL typically handle API evolution instead of URL versioning?",
+  "o": [
+   "By creating /graphql/v1, /graphql/v2 endpoints for every small change",
+   "By disabling introspection so that clients cannot see the old fields",
+   "By adding new fields and marking old ones @deprecated in the schema",
+   "By changing the HTTP method from POST to PUT for each new version"
+  ],
+  "a": 2,
+  "e": "GraphQL favours continuous schema evolution.",
+  "m": "3.4"
+ },
+ {
+  "q": "Entering a username into a login form, before any proof is given, is an example of:",
+  "o": [
+   "Identification",
+   "Authentication",
+   "Authorisation",
+   "Accounting"
+  ],
+  "a": 0,
+  "e": "Identification is claiming an identity; authentication proves it.",
+  "m": "3.5"
+ },
+ {
+  "q": "Why does middleware order matter?",
+  "o": [
+   "The last registered middleware always runs first, so auth should be added last",
+   "Order affects only how CSS and static files are loaded, not request handling",
+   "Express sorts all middleware alphabetically by function name before running it",
+   "Middleware runs in registration order, so authentication must run before protected routes"
+  ],
+  "a": 3,
+  "e": "A logger or auth check placed after a route will not protect it.",
+  "m": "3.3"
+ },
+ {
+  "q": "Where should a web app store a JWT to minimise theft through XSS?",
+  "o": [
+   "In localStorage",
+   "In a global JavaScript variable shown in the page",
+   "In an HttpOnly, Secure cookie",
+   "In the URL query string"
+  ],
+  "a": 2,
+  "e": "HttpOnly cookies are not readable by scripts (add CSRF protection).",
+  "m": "3.5"
+ },
+ {
+  "q": "Which pattern manages a business transaction across microservices using local transactions and compensating actions?",
+  "o": [
+   "Observer",
+   "Two-tier cache",
+   "Singleton",
+   "Saga"
+  ],
+  "a": 3,
+  "e": "Sagas avoid distributed locks; failures trigger compensating steps.",
+  "m": "3.7"
+ },
+ {
+  "q": "JavaScript in the browser runs on a single main thread and handles asynchronous callbacks using the:",
+  "o": [
+   "Event loop",
+   "Garbage collector",
+   "Render tree",
+   "Service registry"
+  ],
+  "a": 0,
+  "e": "The event loop takes queued tasks when the call stack is empty.",
+  "m": "3.1"
+ },
+ {
+  "q": "Changing /api/orders/1001 to /api/orders/1002 shows another citizen's order. This vulnerability is:",
+  "o": [
+   "Weak TLS cipher",
+   "Cross-site scripting",
+   "Clickjacking",
+   "Broken access control (IDOR)"
+  ],
+  "a": 3,
+  "e": "Every object access must be checked against the user's permissions on the server.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which JWT claim states when the token expires?",
+  "o": [
+   "nbf",
+   "iat",
+   "exp",
+   "jti"
+  ],
+  "a": 2,
+  "e": "exp = expiration time; iat = issued at; nbf = not before; jti = token ID.",
+  "m": "3.5"
+ },
+ {
+  "q": "Google App Engine and Azure App Service, where you deploy code without managing servers' OS, are examples of:",
+  "o": [
+   "DaaS",
+   "PaaS",
+   "IaaS",
+   "SaaS"
+  ],
+  "a": 1,
+  "e": "PaaS manages OS and runtime; you manage app and data.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which form encoding type is needed to upload files?",
+  "o": [
+   "multipart/form-data",
+   "application/x-www-form-urlencoded",
+   "text/plain",
+   "application/json"
+  ],
+  "a": 0,
+  "e": "File uploads require multipart/form-data.",
+  "m": "3.2"
+ },
+ {
+  "q": "By default, addEventListener registers a handler for which event phase?",
+  "o": [
+   "Both phases at once",
+   "Bubbling phase",
+   "Capturing phase",
+   "Target phase only"
+  ],
+  "a": 1,
+  "e": "Pass true or {capture:true} as the third argument for the capturing phase.",
+  "m": "3.2"
+ },
+ {
+  "q": "How is a service worker registered from a page?",
+  "o": [
+   "document.addWorker('/sw.js')",
+   "localStorage.setItem('sw', '/sw.js')",
+   "navigator.serviceWorker.register('/sw.js')",
+   "window.install('/sw.js')"
+  ],
+  "a": 2,
+  "e": "Registration starts the install lifecycle.",
+  "m": "3.9"
+ },
+ {
+  "q": "Which of these is NOT a message broker or queue?",
+  "o": [
+   "Apache Kafka",
+   "Nginx",
+   "Amazon SQS",
+   "RabbitMQ"
+  ],
+  "a": 1,
+  "e": "Nginx is a web server/reverse proxy, not a message broker.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which organisation originally developed GraphQL?",
+  "o": [
+   "Google",
+   "Twitter",
+   "Netflix",
+   "Facebook (Meta)"
+  ],
+  "a": 3,
+  "e": "Developed internally around 2012, open-sourced in 2015.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which law states that the time to acquire a target depends on its distance and size?",
+  "o": [
+   "Conway's Law",
+   "Fitts's Law",
+   "Moore's Law",
+   "Hick's Law"
+  ],
+  "a": 1,
+  "e": "Bigger, closer buttons are faster to tap.",
+  "m": "3.6"
+ },
+ {
+  "q": "In mobile-first CSS, media queries usually use:",
+  "o": [
+   "Only print media types",
+   "max-width breakpoints to add styles for smaller screens",
+   "Fixed pixel widths with no queries",
+   "min-width breakpoints to add styles for larger screens"
+  ],
+  "a": 3,
+  "e": "Base styles target small screens; min-width queries enhance for bigger screens.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which cookie attribute ensures the cookie is sent only over HTTPS?",
+  "o": [
+   "Max-Age",
+   "HttpOnly",
+   "Path",
+   "Secure"
+  ],
+  "a": 3,
+  "e": "Secure cookies are never sent over plain HTTP.",
+  "m": "3.1"
+ },
+ {
+  "q": "In the controller-service-repository pattern, which layer should contain the database queries?",
+  "o": [
+   "Router",
+   "Controller",
+   "View",
+   "Repository"
+  ],
+  "a": 3,
+  "e": "The repository (DAO) hides data-access details from business logic.",
+  "m": "3.3"
+ },
+ {
+  "q": "Which manifest member defines the page opened when the installed PWA is launched?",
+  "o": [
+   "entry",
+   "launch_page",
+   "start_url",
+   "scope_url"
+  ],
+  "a": 2,
+  "e": "start_url is the launch page; scope limits navigation.",
+  "m": "3.9"
+ },
+ {
+  "q": "Comparing two live versions of a page to see which gives higher conversion is called:",
+  "o": [
+   "Card sorting",
+   "Persona mapping",
+   "A/B testing",
+   "Tree testing"
+  ],
+  "a": 2,
+  "e": "A/B testing is quantitative and uses real traffic.",
+  "m": "3.6"
+ },
+ {
+  "q": "Asynchronous messaging between services provides which main benefit over synchronous calls?",
+  "o": [
+   "Guaranteed lower storage cost because messages are never written to disk",
+   "No need for any network connection between the services that communicate",
+   "Loose coupling: the sender does not wait and the receiver may be temporarily down",
+   "Automatic UI rendering in the browser whenever a new message is received"
+  ],
+  "a": 2,
+  "e": "Queues buffer messages and allow retries.",
+  "m": "3.4"
+ }
+]

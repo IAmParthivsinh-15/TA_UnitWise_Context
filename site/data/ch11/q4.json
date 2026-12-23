@@ -1,0 +1,602 @@
+[
+ {
+  "q": "ULPIN (Bhu-Aadhaar) is a:",
+  "o": [
+   "14-digit unique ID for land parcels",
+   "10-digit PAN",
+   "12-digit unique personal ID for residents",
+   "16-digit virtual ID for Aadhaar"
+  ],
+  "a": 0,
+  "e": "ULPIN gives each land parcel a 14-digit alphanumeric ID.",
+  "m": "11.6"
+ },
+ {
+  "q": "In which year was the Open API Policy issued by the Government of India?",
+  "o": [
+   "2023",
+   "2006",
+   "2015",
+   "2020"
+  ],
+  "a": 2,
+  "e": "The Open API Policy was issued in 2015.",
+  "m": "11.2"
+ },
+ {
+  "q": "NIC stands for:",
+  "o": [
+   "National Information Council",
+   "Network Infrastructure Centre",
+   "National Internet Corporation",
+   "National Informatics Centre"
+  ],
+  "a": 3,
+  "e": "NIC = National Informatics Centre.",
+  "m": "11.5"
+ },
+ {
+  "q": "The Gujarat IT/ITeS Policy 2022-27 targets increasing annual IT exports from about Rs 3,000 crore to:",
+  "o": [
+   "Rs 50,000 crore",
+   "Rs 1 lakh crore",
+   "Rs 10,000 crore",
+   "Rs 25,000 crore"
+  ],
+  "a": 3,
+  "e": "Exports target: Rs 3,000 crore to over Rs 25,000 crore.",
+  "m": "11.4"
+ },
+ {
+  "q": "The Gujarat IT/ITeS Policy 2022-27 was announced by Chief Minister:",
+  "o": [
+   "Bhupendra Patel",
+   "Vijay Rupani",
+   "Anandiben Patel",
+   "Narendra Modi"
+  ],
+  "a": 0,
+  "e": "CM Bhupendra Patel unveiled the policy in 2022.",
+  "m": "11.4"
+ },
+ {
+  "q": "Which body is most associated with the PARAM series of supercomputers?",
+  "o": [
+   "C-DAC",
+   "GIL",
+   "NIC",
+   "UIDAI"
+  ],
+  "a": 0,
+  "e": "C-DAC builds PARAM supercomputers.",
+  "m": "11.5"
+ },
+ {
+  "q": "'IT for Jobs' and 'Electronics Manufacturing' are:",
+  "o": [
+   "Gujarat IT policy incentives",
+   "Pillars of Digital India",
+   "Pillars of IndiaAI Mission",
+   "MMPs under NeGP"
+  ],
+  "a": 1,
+  "e": "Both are among Digital India's nine pillars.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which pairing of organisation and type is correct?",
+  "o": [
+   "STPI – regulator of banks",
+   "MeitY – state company",
+   "CERT-In – incident response body",
+   "GIL – central ministry"
+  ],
+  "a": 2,
+  "e": "CERT-In is the national incident response agency.",
+  "m": "11.5"
+ },
+ {
+  "q": "eGram Vishwagram project is run by which Gujarat department?",
+  "o": [
+   "Agriculture Department",
+   "Panchayat Department",
+   "Revenue Department",
+   "Finance Department"
+  ],
+  "a": 1,
+  "e": "eGram Vishwagram is an initiative under the Panchayat Department through the eGram Vishwagram Society.",
+  "m": "11.3"
+ },
+ {
+  "q": "Under Gujarat IT/ITeS Policy 2022-27, CAPEX support cap for mega projects is:",
+  "o": [
+   "Rs 200 crore",
+   "Rs 20 crore",
+   "Rs 50 crore",
+   "Rs 500 crore"
+  ],
+  "a": 0,
+  "e": "Mega projects get 25% capex capped at Rs 200 crore.",
+  "m": "11.4"
+ },
+ {
+  "q": "e-District is classified under NeGP as a:",
+  "o": [
+   "Central MMP",
+   "Support component",
+   "Integrated MMP",
+   "State MMP"
+  ],
+  "a": 3,
+  "e": "e-District is a State MMP delivering district-level certificates and services.",
+  "m": "11.1"
+ },
+ {
+  "q": "The main use of iKhedut is:",
+  "o": [
+   "Online applications for farmer schemes/subsidies",
+   "Paying electricity bills of agricultural water pumps",
+   "Registering births and deaths in villages",
+   "Viewing 7/12 and 8-A records of farmland"
+  ],
+  "a": 0,
+  "e": "Farmers apply online for agriculture-related schemes.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which organisation is associated with Section 70B of the IT Act?",
+  "o": [
+   "CERT-In",
+   "STPI",
+   "NIC",
+   "C-DAC"
+  ],
+  "a": 0,
+  "e": "Section 70B deals with CERT-In.",
+  "m": "11.5"
+ },
+ {
+  "q": "The National Quantum Mission targets intermediate-scale quantum computers with:",
+  "o": [
+   "1 million qubits by 2025",
+   "50 to 1,000 physical qubits in eight years",
+   "1 to 5 qubits in one year",
+   "No qubit target"
+  ],
+  "a": 1,
+  "e": "NQM aims for 50-1000 physical qubits in 8 years.",
+  "m": "11.4"
+ },
+ {
+  "q": "Which of the following is a 'mission' rather than a 'portal'?",
+  "o": [
+   "iKhedut",
+   "AnyROR",
+   "IndiaAI Mission",
+   "Digital Gujarat"
+  ],
+  "a": 2,
+  "e": "IndiaAI is a time-bound national mission with budget; the others are portals.",
+  "m": "11.4"
+ },
+ {
+  "q": "GFGNL works under which Gujarat department?",
+  "o": [
+   "Panchayat Department",
+   "Revenue Department",
+   "Department of Science & Technology",
+   "Ports & Transport Department"
+  ],
+  "a": 2,
+  "e": "GFGNL was set up under DST, Gujarat.",
+  "m": "11.3"
+ },
+ {
+  "q": "C-DAC stands for:",
+  "o": [
+   "Centre for Digital Access and Connectivity India",
+   "Central Data Analysis Centre",
+   "Computer Design and Automation Council",
+   "Centre for Development of Advanced Computing"
+  ],
+  "a": 3,
+  "e": "C-DAC = Centre for Development of Advanced Computing.",
+  "m": "11.5"
+ },
+ {
+  "q": "Under the Gujarat IT/ITeS policy, EPF reimbursement for male employees is:",
+  "o": [
+   "75%",
+   "50%",
+   "60%",
+   "100%"
+  ],
+  "a": 0,
+  "e": "Men: 75% employer EPF reimbursement.",
+  "m": "11.4"
+ },
+ {
+  "q": "The Department of Science and Technology (DST) of India was established on:",
+  "o": [
+   "26 January 1950",
+   "1 July 1976",
+   "5 June 1991",
+   "3 May 1971"
+  ],
+  "a": 3,
+  "e": "DST was established on 3 May 1971.",
+  "m": "11.5"
+ },
+ {
+  "q": "For DigiLocker, the 'similar initiative to distinguish' field would best mention:",
+  "o": [
+   "eSign, which signs documents rather than storing them",
+   "SWAGAT, which handles grievances",
+   "PARAM, which is a supercomputer series",
+   "BharatNet, which lays optical fibre networks to villages"
+  ],
+  "a": 0,
+  "e": "DigiLocker stores documents; eSign signs them.",
+  "m": "11.7"
+ },
+ {
+  "q": "Jan Seva Kendras in Gujarat are located mainly at:",
+  "o": [
+   "Every private bank branch",
+   "Railway stations",
+   "District Collectorate and Taluka Mamlatdar offices",
+   "Only Gandhinagar Sachivalaya"
+  ],
+  "a": 2,
+  "e": "JSKs are one-stop counters at district and taluka offices.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which statement best defines a Mission Mode Project?",
+  "o": [
+   "A one-time computer and hardware purchase by a department",
+   "Any website launched by a ministry without fixed service levels",
+   "A private sector IT outsourcing contract with no public service goal",
+   "A project with set scope, timelines and measurable service levels"
+  ],
+  "a": 3,
+  "e": "MMPs are e-Governance projects with clear outcomes and service levels.",
+  "m": "11.1"
+ },
+ {
+  "q": "The term 'India Stack' / DPI refers to:",
+  "o": [
+   "A list of top IT companies",
+   "Layers of digital public infrastructure such as identity, payments and data exchange",
+   "A supercomputer",
+   "A stock market index"
+  ],
+  "a": 1,
+  "e": "DPI comprises identity (Aadhaar), payments (UPI) and data layers.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which of the following is a role of GIL?",
+  "o": [
+   "Cyber incident response for the whole country",
+   "Running UPI",
+   "State IT procurement and e-Governance implementation support",
+   "Issuing passports"
+  ],
+  "a": 2,
+  "e": "GIL handles IT procurement and implementation for the state.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which pair is correct for assisted service delivery?",
+  "o": [
+   "VLE – CSC; VCE – eGram (Gujarat)",
+   "VLE – GSDC; VCE – GSWAN",
+   "VLE – UIDAI; VCE – NPCI",
+   "VLE – eGram; VCE – CSC"
+  ],
+  "a": 0,
+  "e": "VLEs run CSCs; VCEs run Gujarat's eGram centres.",
+  "m": "11.6"
+ },
+ {
+  "q": "Most Gujarat government portals have web addresses ending in:",
+  "o": [
+   ".gov.us",
+   ".gujarat.gov.in",
+   ".gj.org",
+   ".gujarat.com"
+  ],
+  "a": 1,
+  "e": "e.g. anyror.gujarat.gov.in, ikhedut.gujarat.gov.in.",
+  "m": "11.7"
+ },
+ {
+  "q": "The central DST is part of:",
+  "o": [
+   "MeitY",
+   "Ministry of Communications",
+   "Ministry of Science and Technology",
+   "Ministry of Education"
+  ],
+  "a": 2,
+  "e": "DST is a department under the Ministry of Science and Technology.",
+  "m": "11.5"
+ },
+ {
+  "q": "As per CERT-In directions of 28 April 2022, cyber incidents must be reported within:",
+  "o": [
+   "6 hours",
+   "72 hours",
+   "7 days",
+   "24 hours"
+  ],
+  "a": 0,
+  "e": "The 2022 directions require reporting within 6 hours of noticing an incident.",
+  "m": "11.5"
+ },
+ {
+  "q": "In Gujarat, which department handles IT and e-Governance at the state level?",
+  "o": [
+   "Revenue Department",
+   "Panchayat Department",
+   "Department of Science & Technology (DST), Gujarat",
+   "Home Department"
+  ],
+  "a": 2,
+  "e": "DST, Gujarat is the state department for IT; GIL works under it.",
+  "m": "11.1"
+ },
+ {
+  "q": "How many pillars does the Digital India programme have?",
+  "o": [
+   "Nine",
+   "Seven",
+   "Twelve",
+   "Five"
+  ],
+  "a": 0,
+  "e": "Digital India rests on nine pillars of growth areas.",
+  "m": "11.2"
+ },
+ {
+  "q": "Which is the main objective of eGram Vishwagram?",
+  "o": [
+   "Viewing land records",
+   "Treasury management",
+   "Semiconductor manufacturing",
+   "Computerised, connected Gram Panchayats delivering services in the village"
+  ],
+  "a": 3,
+  "e": "eGram connects panchayats and delivers services locally.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which statement about AnyROR is correct?",
+  "o": [
+   "It is a farmer subsidy portal for agriculture schemes",
+   "It issues Aadhaar numbers to landowners in Gujarat",
+   "It legally completes property sale registration and stamp duty payment",
+   "It shows land records; mutation needs the revenue process"
+  ],
+  "a": 3,
+  "e": "AnyROR is for viewing records, not completing transactions.",
+  "m": "11.3"
+ },
+ {
+  "q": "The National Supercomputing Mission is jointly steered by:",
+  "o": [
+   "Home Ministry and MeitY",
+   "DoT and DPIIT",
+   "MeitY and DST",
+   "RBI and NPCI"
+  ],
+  "a": 2,
+  "e": "NSM is a joint MeitY-DST mission.",
+  "m": "11.5"
+ },
+ {
+  "q": "Which of the following bodies is a ministry?",
+  "o": [
+   "NIC",
+   "NeGD",
+   "C-DAC",
+   "MeitY"
+  ],
+  "a": 3,
+  "e": "MeitY is a ministry; the others are institutions or divisions.",
+  "m": "11.5"
+ },
+ {
+  "q": "Common Services Centres (CSCs) in NeGP serve as:",
+  "o": [
+   "Cyber incident response teams for each district",
+   "Statewide network backbones linking all offices",
+   "Back-end data centres hosting state applications",
+   "Front-end ICT-enabled service delivery points"
+  ],
+  "a": 3,
+  "e": "CSCs are the front-end delivery outlets of NeGP.",
+  "m": "11.1"
+ },
+ {
+  "q": "Under Gujarat IT/ITeS Policy 2022-27, CAPEX support for normal (Category I) projects is:",
+  "o": [
+   "25% of eligible CAPEX, up to Rs 200 crore",
+   "50% of eligible CAPEX, up to Rs 100 crore",
+   "10% of eligible CAPEX, up to Rs 5 crore",
+   "25% of eligible CAPEX, up to Rs 50 crore"
+  ],
+  "a": 3,
+  "e": "Category I gets 25% capex support capped at Rs 50 crore.",
+  "m": "11.4"
+ },
+ {
+  "q": "Under the Gujarat Semiconductor Policy, additional state capital assistance equals:",
+  "o": [
+   "40% of the capital assistance approved by the Centre under ISM",
+   "100% of project cost",
+   "10% of land cost only",
+   "25% of turnover"
+  ],
+  "a": 0,
+  "e": "State gives 40% of the central capex assistance.",
+  "m": "11.4"
+ },
+ {
+  "q": "Which agency manages DigiLocker?",
+  "o": [
+   "STPI",
+   "NIC under Home Ministry",
+   "NeGD under MeitY",
+   "NPCI"
+  ],
+  "a": 2,
+  "e": "DigiLocker is a flagship Digital India platform managed by NeGD.",
+  "m": "11.2"
+ },
+ {
+  "q": "GIL is a company owned by which Gujarat department?",
+  "o": [
+   "Revenue Department",
+   "Finance Department",
+   "Panchayat Department",
+   "Department of Science & Technology"
+  ],
+  "a": 3,
+  "e": "GIL is owned by DST, Government of Gujarat.",
+  "m": "11.5"
+ },
+ {
+  "q": "MeghRaj is the name of the Government of India's:",
+  "o": [
+   "Cloud computing initiative (GI Cloud)",
+   "Cyber security response team",
+   "Supercomputer series built by C-DAC, Pune",
+   "Rural broadband network project"
+  ],
+  "a": 0,
+  "e": "MeghRaj is the GI Cloud initiative.",
+  "m": "11.2"
+ },
+ {
+  "q": "Job creation target of the Gujarat IT/ITeS Policy 2022-27 is:",
+  "o": [
+   "50 lakh jobs",
+   "10 lakh jobs",
+   "More than 1 lakh new IT/ITeS jobs",
+   "10,000 jobs"
+  ],
+  "a": 2,
+  "e": "The policy targets over one lakh new jobs.",
+  "m": "11.4"
+ },
+ {
+  "q": "The Employment Generation Incentive cap per female employee under the Gujarat IT/ITeS Policy 2022-27 is:",
+  "o": [
+   "Rs 1,00,000",
+   "Rs 50,000",
+   "Rs 60,000",
+   "Rs 25,000"
+  ],
+  "a": 2,
+  "e": "EGI caps: Rs 50,000 per male and Rs 60,000 per female employee.",
+  "m": "11.4"
+ },
+ {
+  "q": "e-Kranti is placed under which pillar structure?",
+  "o": [
+   "It is one of the nine pillars of Digital India",
+   "It is a pillar of the National IT Policy 2012",
+   "It is a component of the Aadhaar Act",
+   "It replaced Digital India in 2015"
+  ],
+  "a": 0,
+  "e": "e-Kranti (electronic delivery of services) is one of Digital India's nine pillars.",
+  "m": "11.1"
+ },
+ {
+  "q": "Which pair of e-Kranti principles relates to technology delivery choices?",
+  "o": [
+   "Mainframe first and Offline by default",
+   "Print first and Kiosk only",
+   "Paper by default and Desktop first",
+   "Cloud by default and Mobile first"
+  ],
+  "a": 3,
+  "e": "e-Kranti principles include 'Cloud by default' and 'Mobile first'.",
+  "m": "11.1"
+ },
+ {
+  "q": "How many digits does an Aadhaar number have?",
+  "o": [
+   "14",
+   "16",
+   "12",
+   "10"
+  ],
+  "a": 2,
+  "e": "Aadhaar is a 12-digit unique identity number.",
+  "m": "11.2"
+ },
+ {
+  "q": "C-DAC was set up in 1988 at:",
+  "o": [
+   "Hyderabad",
+   "New Delhi",
+   "Pune",
+   "Bengaluru"
+  ],
+  "a": 2,
+  "e": "C-DAC was established in Pune in 1988.",
+  "m": "11.5"
+ },
+ {
+  "q": "The Digital Gujarat common services portal was conceptualised by ____ and developed by ____.",
+  "o": [
+   "STPI; NeGD",
+   "GIL; NIC",
+   "UIDAI; C-DAC",
+   "NIC; GIL"
+  ],
+  "a": 1,
+  "e": "GIL conceptualised it and NIC developed it in consultation with DST, Gujarat.",
+  "m": "11.3"
+ },
+ {
+  "q": "SWAGAT stands for:",
+  "o": [
+   "State Welfare Application for Gujarat Administrative Tasks",
+   "State Wide Attention on Grievances by Application of Technology",
+   "Smart Web Application for Government Administration and Transparency",
+   "State Wide Access to Government Applications and Tools"
+  ],
+  "a": 1,
+  "e": "SWAGAT = State Wide Attention on Grievances by Application of Technology.",
+  "m": "11.3"
+ },
+ {
+  "q": "Which of these Gujarat initiatives is the oldest?",
+  "o": [
+   "RoW single window under Telecom Infrastructure Policy 2022",
+   "GSWAN 2.0",
+   "SWAGAT",
+   "Digital Gujarat"
+  ],
+  "a": 2,
+  "e": "SWAGAT 2003; GSWAN 2.0 2016-17; Digital Gujarat 2016; Telecom policy 2022.",
+  "m": "11.3"
+ },
+ {
+  "q": "CERT-In stands for:",
+  "o": [
+   "Central Electronic Response Team of India",
+   "Indian Computer Emergency Response Team",
+   "Certified Emergency Response for Internet",
+   "Computer Encryption Regulation Team India"
+  ],
+  "a": 1,
+  "e": "CERT-In = Indian Computer Emergency Response Team.",
+  "m": "11.5"
+ }
+]

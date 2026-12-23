@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The Model Context Protocol (MCP), open-sourced in November 2024, was introduced by:",
+  "o": [
+   "Microsoft",
+   "Anthropic",
+   "Google",
+   "Meta"
+  ],
+  "a": 1,
+  "e": "Anthropic released MCP as an open standard for connecting AI apps to tools and data.",
+  "m": "13.3"
+ },
+ {
+  "q": "The Agent2Agent (A2A) protocol announced in April 2025 was introduced by:",
+  "o": [
+   "OpenAI",
+   "IBM",
+   "Anthropic",
+   "Google"
+  ],
+  "a": 3,
+  "e": "Google announced A2A and later moved it to the Linux Foundation (June 2025).",
+  "m": "13.3"
+ },
+ {
+  "q": "What is the primary purpose of the Model Context Protocol (MCP)?",
+  "o": [
+   "Letting AI agents negotiate tasks only with other AI agents over the web",
+   "Compressing model weights so that large models can run on mobile phones",
+   "Connecting AI applications to external tools and data sources",
+   "Training large language models faster on very large GPU clusters"
+  ],
+  "a": 2,
+  "e": "MCP standardises the agent-to-tool/data connection; A2A handles agent-to-agent communication.",
+  "m": "13.3"
+ },
+ {
+  "q": "What problem does the A2A protocol (2025) mainly address?",
+  "o": [
+   "Communication and task hand-off between independent AI agents",
+   "Linking one model to a single SQL database through a vendor-specific driver",
+   "Scheduling GPU jobs across clusters inside large hyperscale AI data centres",
+   "Generating images and short videos from text prompts more quickly and cheaply"
+  ],
+  "a": 0,
+  "e": "A2A lets agents built by different vendors discover each other and collaborate.",
+  "m": "13.3"
+ },
+ {
+  "q": "In December 2025, Anthropic donated MCP to which newly formed body?",
+  "o": [
+   "ISO/IEC JTC 1 subcommittee SC 42 on artificial intelligence",
+   "The OpenAI Foundation's new open-model programme",
+   "ITU-T Study Group 13 on future networks and AI",
+   "Agentic AI Foundation under the Linux Foundation"
+  ],
+  "a": 3,
+  "e": "The Agentic AI Foundation was announced by the Linux Foundation on 9 December 2025.",
+  "m": "13.3"
+ },
+ {
+  "q": "Which company co-founded the Agentic AI Foundation with Anthropic and OpenAI in December 2025, contributing its 'goose' agent framework?",
+  "o": [
+   "Intel",
+   "Block",
+   "Oracle",
+   "Nvidia"
+  ],
+  "a": 1,
+  "e": "Founding projects were MCP (Anthropic), goose (Block) and AGENTS.md (OpenAI).",
+  "m": "13.3"
+ },
+ {
+  "q": "As of 2026, what is the formal status of MCP and A2A?",
+  "o": [
+   "Open protocol specifications hosted under the Linux Foundation, not ISO/ITU standards",
+   "IEEE 802 family standards for wireless agent communication approved by IEEE-SA",
+   "Formal ITU-T Recommendations approved by ITU member states at WTSA-24 in New Delhi",
+   "ISO/IEC international standards published under JTC 1/SC 42 on artificial intelligence"
+  ],
+  "a": 0,
+  "e": "Both are community specifications; they are not formal de jure standards.",
+  "m": "13.3"
+ },
+ {
+  "q": "RAG, widely used in AI systems, stands for:",
+  "o": [
+   "Random Access Generation",
+   "Reinforced Adaptive Gradients",
+   "Retrieval-Augmented Generation",
+   "Recursive Algorithm Graphing"
+  ],
+  "a": 2,
+  "e": "RAG retrieves relevant documents and feeds them to the model when it answers.",
+  "m": "13.3"
+ },
+ {
+  "q": "What is the key difference between RAG and fine-tuning?",
+  "o": [
+   "There is no real difference; both are simply two names for the same model-training technique",
+   "RAG retrains the whole model every day, while fine-tuning only adds documents at query time",
+   "Fine-tuning needs no training data at all, while RAG must retrain the full model from scratch",
+   "RAG adds knowledge at query time without changing model weights; fine-tuning changes the weights"
+  ],
+  "a": 3,
+  "e": "Fine-tuning updates parameters; RAG supplies external context at inference time.",
+  "m": "13.3"
+ },
+ {
+  "q": "A department wants a chatbot that answers from circulars updated every week and shows citations. The best approach is:",
+  "o": [
+   "Quantising the model to make it run faster",
+   "Retrieval-Augmented Generation over the circulars",
+   "Removing all circulars from the system first",
+   "Training a new model from scratch every week"
+  ],
+  "a": 1,
+  "e": "RAG keeps answers fresh and traceable without retraining.",
+  "m": "13.3"
+ },
+ {
+  "q": "In AI systems, embeddings are:",
+  "o": [
+   "Numeric vectors that represent the meaning of text or other data",
+   "Encrypted passwords stored for each user inside a login database",
+   "Compressed video files embedded inside web pages for faster streaming",
+   "Hardware chips embedded inside GPU boards to speed up matrix maths"
+  ],
+  "a": 0,
+  "e": "Similar meanings produce nearby vectors, enabling semantic search.",
+  "m": "13.3"
+ },
+ {
+  "q": "What is the role of a vector database in a RAG pipeline?",
+  "o": [
+   "Encrypting all network traffic between users and servers",
+   "Running the language model itself and generating answers",
+   "Storing embeddings and finding the most similar ones quickly",
+   "Training the model's weights during the fine-tuning stage"
+  ],
+  "a": 2,
+  "e": "Vector databases perform similarity search over embeddings.",
+  "m": "13.3"
+ },
+ {
+  "q": "'Hybrid search' in retrieval systems combines:",
+  "o": [
+   "Cloud storage with on-premise tape backup systems",
+   "Keyword (lexical) search with vector (semantic) search",
+   "Two GPUs working in parallel on the same query",
+   "Audio search with video search in one media app"
+  ],
+  "a": 1,
+  "e": "Hybrid search catches exact terms and meaning-based matches together.",
+  "m": "13.3"
+ },
+ {
+  "q": "In RAG, 'reranking' refers to:",
+  "o": [
+   "Retraining only the top layers of the model after each user query is answered",
+   "Ranking AI companies by their annual revenue and total number of active users",
+   "Sorting the GPUs in a cluster by speed before assigning them new inference jobs",
+   "Re-ordering retrieved passages by relevance before giving them to the model"
+  ],
+  "a": 3,
+  "e": "A reranker scores candidate chunks to improve the final context.",
+  "m": "13.3"
+ },
+ {
+  "q": "An AI 'hallucination' is:",
+  "o": [
+   "A virus hidden inside model weights",
+   "A visual effect in image generation",
+   "A fluent but false or unsupported output",
+   "A hardware fault from overheating"
+  ],
+  "a": 2,
+  "e": "Grounding with RAG and human review help reduce hallucinations.",
+  "m": "13.3"
+ },
+ {
+  "q": "Prompt injection is best described as:",
+  "o": [
+   "Adding more GPUs into a running cluster so that prompts get answered faster",
+   "An optimisation technique that speeds up SQL queries inside a relational database",
+   "A method of fine-tuning a model by injecting new training examples into its weights",
+   "Malicious instructions hidden in input or content that hijack an AI system's behaviour"
+  ],
+  "a": 3,
+  "e": "Prompt injection is a leading security risk for LLM applications and agents.",
+  "m": "13.3"
+ },
+ {
+  "q": "Which is an example of indirect prompt injection?",
+  "o": [
+   "A GPU running out of memory while the model is answering a user request",
+   "A model returning an empty answer because of a temporary network timeout",
+   "Hidden instructions on a web page that an AI agent reads while browsing",
+   "A user typing a very long question directly into the chatbot's input box"
+  ],
+  "a": 2,
+  "e": "Indirect injection comes through third-party content the agent processes, not the user.",
+  "m": "13.3"
+ },
+ {
+  "q": "Quantisation of an AI model means:",
+  "o": [
+   "Adding more neural-network layers to increase the model's total parameter count",
+   "Reducing the numerical precision of weights to make the model smaller and faster",
+   "Converting the model so that it runs only on quantum computers instead of GPUs",
+   "Splitting the model across data centres in different countries for legal safety"
+  ],
+  "a": 1,
+  "e": "For example, 16-bit weights can be reduced to 8-bit or 4-bit with small accuracy loss.",
+  "m": "13.3"
+ },
+ {
+  "q": "An 'open-weight' AI model is one where:",
+  "o": [
+   "The model is completely free of any licence terms or usage conditions whatsoever",
+   "The trained weights are downloadable, though training data and code may not be released",
+   "All training data and training code must be released publicly under an open licence",
+   "The model can only be used through the vendor's paid API and never run on local hardware"
+  ],
+  "a": 1,
+  "e": "Open weights is not the same as fully open-source, reproducible AI.",
+  "m": "13.3"
+ },
+ {
+  "q": "A multimodal AI model is one that:",
+  "o": [
+   "Can process more than one type of data, such as text, images and audio",
+   "Runs only when several GPUs are connected together in one server",
+   "Is jointly owned by several companies under a shared licence",
+   "Can write code in many different programming languages at once"
+  ],
+  "a": 0,
+  "e": "Multimodal models combine text, image, audio and video understanding or generation.",
+  "m": "13.3"
+ },
+ {
+  "q": "What best defines 'agentic AI'?",
+  "o": [
+   "AI hardware sold through agents and distributors",
+   "A chatbot that answers but can never use any tools",
+   "AI that only classifies images into fixed categories",
+   "AI that plans and takes multi-step actions using tools towards a goal"
+  ],
+  "a": 3,
+  "e": "Agents loop through plan–act–observe steps with tools, memory and retrieval.",
+  "m": "13.3"
+ },
+ {
+  "q": "In an AI agent, 'memory' is used to:",
+  "o": [
+   "Store the model's full training data permanently",
+   "Encrypt the user's passwords before each session",
+   "Retain relevant context and past results across steps or sessions",
+   "Increase the GPU clock speed during long tasks"
+  ],
+  "a": 2,
+  "e": "Short- and long-term memory let agents continue tasks coherently.",
+  "m": "13.3"
+ },
+ {
+  "q": "A key advantage of small language models (SLMs) is that they:",
+  "o": [
+   "Need no training data because they are rule-based",
+   "Always beat the largest models on every benchmark task",
+   "Can run on phones or edge devices with lower cost and latency",
+   "Cannot be fine-tuned, so they are safer to deploy"
+  ],
+  "a": 2,
+  "e": "SLMs trade some capability for efficiency and on-device privacy.",
+  "m": "13.3"
+ },
+ {
+  "q": "'Reasoning' AI models that became prominent in 2024–2025 mainly differ because they:",
+  "o": [
+   "They cannot handle mathematics, so they are limited to language-only tasks",
+   "Spend extra computation at answer time working through intermediate steps",
+   "They can only answer yes-or-no questions and refuse open-ended prompts",
+   "They contain no neural network and rely only on hand-written logical rules"
+  ],
+  "a": 1,
+  "e": "Inference-time reasoning improves performance on complex tasks at higher compute cost.",
+  "m": "13.3"
+ },
+ {
+  "q": "Automation bias refers to:",
+  "o": [
+   "Bias in training data that discriminates against robots",
+   "A hardware fault that makes industrial robots drift",
+   "An AI model's preference for generating automated tests",
+   "People over-trusting automated or AI outputs without proper checking"
+  ],
+  "a": 3,
+  "e": "Public-sector AI should keep meaningful human review to counter automation bias.",
+  "m": "13.3"
+ },
+ {
+  "q": "Which safeguard is most important when governments use AI for decisions affecting citizens?",
+  "o": [
+   "Human review with audit trails and an appeal mechanism",
+   "Removing all human officers from the decision chain",
+   "Hiding the use of AI from citizens to avoid confusion",
+   "Always using the largest available model for accuracy"
+  ],
+  "a": 0,
+  "e": "Accountability requires humans in the loop, records and a way to contest decisions.",
+  "m": "13.3"
+ },
+ {
+  "q": "A deepfake is:",
+  "o": [
+   "Synthetic audio, image or video made to look real using AI",
+   "A secure encryption key used for deep packet inspection",
+   "A deep-sea communication cable carrying fake traffic",
+   "A firewall rule that blocks deep web addresses"
+  ],
+  "a": 0,
+  "e": "Deepfakes drive labelling and takedown rules such as India's 2026 IT Rules amendment.",
+  "m": "13.3"
+ },
+ {
+  "q": "In AI, 'inference' means:",
+  "o": [
+   "Collecting and labelling data for training",
+   "Using a trained model to produce outputs for new inputs",
+   "Writing the licence terms for a released model",
+   "Designing the GPU chips that run models"
+  ],
+  "a": 1,
+  "e": "Training builds the model; inference serves it to users.",
+  "m": "13.3"
+ },
+ {
+  "q": "In AI inference serving, 'batching' helps by:",
+  "o": [
+   "Encrypting every request separately with its own key",
+   "Deleting older requests so that new requests run faster",
+   "Grouping several requests together to use accelerators more efficiently",
+   "Reducing the model's vocabulary to speed up decoding"
+  ],
+  "a": 2,
+  "e": "Batching raises throughput, with a trade-off against latency.",
+  "m": "13.3"
+ },
+ {
+  "q": "Which is a key risk of AI-generated code in software engineering?",
+  "o": [
+   "It may contain security vulnerabilities and must be reviewed and tested",
+   "It can never be compiled or run without manual rewriting",
+   "It is always much slower than code written by humans",
+   "It cannot use any third-party libraries or frameworks"
+  ],
+  "a": 0,
+  "e": "Generated code needs the same review, testing and scanning as human code.",
+  "m": "13.3"
+ },
+ {
+  "q": "Which new core function did NIST Cybersecurity Framework 2.0 (February 2024) add?",
+  "o": [
+   "Recover",
+   "Identify",
+   "Govern",
+   "Detect"
+  ],
+  "a": 2,
+  "e": "CSF 2.0 added GOVERN to the earlier five functions.",
+  "m": "13.4"
+ },
+ {
+  "q": "How many core functions does NIST Cybersecurity Framework 2.0 (2024) have?",
+  "o": [
+   "Seven",
+   "Five",
+   "Six",
+   "Four"
+  ],
+  "a": 2,
+  "e": "Govern, Identify, Protect, Detect, Respond, Recover.",
+  "m": "13.4"
+ },
+ {
+  "q": "FIPS 203, published by NIST in August 2024, specifies:",
+  "o": [
+   "ML-DSA, a lattice-based digital signature",
+   "SLH-DSA, a stateless hash-based signature",
+   "ML-KEM, a key-encapsulation mechanism",
+   "AES-256, a symmetric block cipher standard"
+  ],
+  "a": 2,
+  "e": "FIPS 203 = ML-KEM (from CRYSTALS-Kyber), used to establish shared keys.",
+  "m": "13.4"
+ },
+ {
+  "q": "FIPS 204 (NIST, 2024) standardises which post-quantum algorithm?",
+  "o": [
+   "HQC-KEM",
+   "ML-DSA",
+   "ML-KEM",
+   "SLH-DSA"
+  ],
+  "a": 1,
+  "e": "FIPS 204 = Module-Lattice-Based Digital Signature Algorithm (from CRYSTALS-Dilithium).",
+  "m": "13.4"
+ },
+ {
+  "q": "SLH-DSA, standardised in FIPS 205 in 2024, is based on:",
+  "o": [
+   "Structured lattices (Kyber)",
+   "Hash functions (SPHINCS+)",
+   "Elliptic curves (ECDSA)",
+   "Error-correcting codes (HQC)"
+  ],
+  "a": 1,
+  "e": "SLH-DSA is a stateless hash-based signature, a backup to lattice-based ML-DSA.",
+  "m": "13.4"
+ },
+ {
+  "q": "On which date did NIST publish its first three finalised post-quantum cryptography standards (FIPS 203, 204, 205)?",
+  "o": [
+   "5 July 2022",
+   "13 August 2024",
+   "26 February 2024",
+   "11 March 2025"
+  ],
+  "a": 1,
+  "e": "NIST released the three PQC FIPS on 13 August 2024.",
+  "m": "13.4"
+ },
+ {
+  "q": "ML-KEM in FIPS 203 (2024) is derived from which submission to NIST's PQC process?",
+  "o": [
+   "FALCON",
+   "CRYSTALS-Kyber",
+   "CRYSTALS-Dilithium",
+   "SPHINCS+"
+  ],
+  "a": 1,
+  "e": "Kyber became ML-KEM; Dilithium became ML-DSA; SPHINCS+ became SLH-DSA.",
+  "m": "13.4"
+ },
+ {
+  "q": "In March 2025, NIST selected HQC. What is its intended role?",
+  "o": [
+   "A new symmetric block cipher designed to replace AES for classified data",
+   "A backup key-encapsulation algorithm based on error-correcting codes",
+   "A replacement for the SHA-2 hash functions in every government application",
+   "A lattice-based digital signature intended to replace ML-DSA completely"
+  ],
+  "a": 1,
+  "e": "HQC backs up ML-KEM using different mathematics (codes instead of lattices).",
+  "m": "13.4"
+ },
+ {
+  "q": "The 'harvest now, decrypt later' threat means:",
+  "o": [
+   "Ransomware gangs encrypting agricultural records during the busy harvest season",
+   "Attackers deleting server logs now and then quietly restoring them much later",
+   "Attackers store encrypted data now to decrypt it later with quantum computers",
+   "Phishing campaigns that are timed to coincide with harvest festivals and holidays"
+  ],
+  "a": 2,
+  "e": "This is why long-lived secrets need post-quantum protection now.",
+  "m": "13.4"
+ },
+ {
+  "q": "What is the key difference between post-quantum cryptography (PQC) and quantum key distribution (QKD)?",
+  "o": [
+   "QKD is a NIST software standard; PQC is an optical device",
+   "PQC and QKD are two names for the same technique",
+   "PQC needs a quantum computer; QKD runs on ordinary laptops",
+   "PQC is new maths on ordinary computers; QKD uses quantum physics hardware"
+  ],
+  "a": 3,
+  "e": "PQC is software-deployable; QKD needs dedicated optical links/devices.",
+  "m": "13.4"
+ },
+ {
+  "q": "'Crypto-agility' in an organisation means:",
+  "o": [
+   "Encrypting all data twice with two keys",
+   "Being able to swap cryptographic algorithms quickly",
+   "Using the fastest CPUs to run encryption",
+   "Forcing all users to change passwords daily"
+  ],
+  "a": 1,
+  "e": "Crypto-agility is essential for PQC migration.",
+  "m": "13.4"
+ },
+ {
+  "q": "What is usually the first step in a post-quantum migration plan?",
+  "o": [
+   "Buying a quantum computer for the IT department",
+   "Building an inventory of where cryptography is used",
+   "Deleting every old digital certificate immediately",
+   "Switching off all encryption until standards settle"
+  ],
+  "a": 1,
+  "e": "You cannot migrate what you have not found; inventory comes first.",
+  "m": "13.4"
+ },
+ {
+  "q": "Which category is ranked #1 in the OWASP Top 10:2025?",
+  "o": [
+   "Security Misconfiguration",
+   "Injection",
+   "Broken Access Control",
+   "Cryptographic Failures"
+  ],
+  "a": 2,
+  "e": "Broken Access Control kept the top position from 2021.",
+  "m": "13.4"
+ },
+ {
+  "q": "Which two categories were newly added in the OWASP Top 10:2025?",
+  "o": [
+   "Server-Side Request Forgery; Cross-Site Scripting and Clickjacking",
+   "Software Supply Chain Failures; Mishandling of Exceptional Conditions",
+   "Injection Failures; Insecure Design of Business Workflow Logic",
+   "Logging Failures; Broken Authentication and Session Management"
+  ],
+  "a": 1,
+  "e": "Supply-chain failures expanded the old 'vulnerable components' item; exceptional-condition handling is entirely new.",
+  "m": "13.4"
+ },
+ {
+  "q": "In OWASP Top 10:2025, Server-Side Request Forgery (SSRF) was merged into:",
+  "o": [
+   "Broken Access Control",
+   "Security Misconfiguration",
+   "Injection",
+   "Insecure Design"
+  ],
+  "a": 0,
+  "e": "SSRF, a separate 2021 category, was folded into A01 Broken Access Control.",
+  "m": "13.4"
+ },
+ {
+  "q": "Which category moved up to #2 in the OWASP Top 10:2025?",
+  "o": [
+   "Injection",
+   "Insecure Design",
+   "Security Misconfiguration",
+   "Cryptographic Failures"
+  ],
+  "a": 2,
+  "e": "Security Misconfiguration rose from #5 (2021) to #2 (2025).",
+  "m": "13.4"
+ },
+ {
+  "q": "The core principle of Zero Trust security is:",
+  "o": [
+   "Disable authentication for internal staff devices",
+   "Trust every user once they are inside the network",
+   "Verify every request using identity, device and context",
+   "Rely on one strong perimeter firewall for traffic"
+  ],
+  "a": 2,
+  "e": "Zero Trust removes implicit trust based on network location.",
+  "m": "13.4"
+ },
+ {
+  "q": "Passkeys are based on which standards?",
+  "o": [
+   "SMS-based one-time passwords (OTP) only",
+   "Shared static passwords with security hints",
+   "Kerberos tickets issued by a domain server",
+   "FIDO2 / WebAuthn public-key credentials"
+  ],
+  "a": 3,
+  "e": "A passkey uses a key pair; the private key stays on the user's device.",
+  "m": "13.4"
+ },
+ {
+  "q": "Why are passkeys considered phishing-resistant?",
+  "o": [
+   "They change every few seconds and are delivered to the user by SMS message",
+   "They are bound to the real site and the private key never leaves the device",
+   "They are simply very long passwords that contain many special characters",
+   "They are stored on the server in plain text so they can be checked quickly"
+  ],
+  "a": 1,
+  "e": "A fake site cannot obtain a usable credential because of origin binding.",
+  "m": "13.4"
+ },
+ {
+  "q": "The W3C Verifiable Credentials 2.0 family became a W3C Recommendation in May 2025. Its trust model has three roles:",
+  "o": [
+   "Client, server and proxy",
+   "Sender, router and receiver",
+   "Buyer, seller and broker",
+   "Issuer, holder and verifier"
+  ],
+  "a": 3,
+  "e": "An issuer signs a credential, a holder keeps it in a wallet, a verifier checks it.",
+  "m": "13.4"
+ }
+]

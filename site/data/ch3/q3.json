@@ -1,0 +1,602 @@
+[
+ {
+  "q": "Which pagination method is more reliable for large, frequently changing datasets?",
+  "o": [
+   "Returning all rows at once",
+   "Cursor-based pagination",
+   "Random sampling",
+   "Offset pagination with very large page numbers"
+  ],
+  "a": 1,
+  "e": "Cursors avoid skipped or duplicated items when rows are inserted, and avoid scanning large offsets.",
+  "m": "3.4"
+ },
+ {
+  "q": "Why must API secret keys never be embedded in a mobile app binary?",
+  "o": [
+   "Keys in the binary slow down rendering on low-end phones",
+   "App stores automatically delete all keys during app review",
+   "Apps can be decompiled and the keys extracted",
+   "Mobile apps cannot store long strings inside their compiled code"
+  ],
+  "a": 2,
+  "e": "Use a back-end proxy and user-specific tokens instead.",
+  "m": "3.8"
+ },
+ {
+  "q": "An attacker enters ' OR '1'='1 into a login field and bypasses authentication. The BEST defence is:",
+  "o": [
+   "Hiding the login page URL from search engines and users",
+   "Parameterised queries (prepared statements)",
+   "Using plain HTTP instead of HTTPS to reduce attack surface",
+   "Increasing the session timeout so users log in less often"
+  ],
+  "a": 1,
+  "e": "Parameters keep input as data, never executable SQL.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which file records the exact installed versions of npm dependencies for reproducible installs?",
+  "o": [
+   "package-lock.json",
+   "tsconfig.json",
+   ".babelrc",
+   "package.json"
+  ],
+  "a": 0,
+  "e": "package.json lists version ranges; the lock file pins exact versions.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which HTTP status best fits an API that accepts a long-running job for later processing?",
+  "o": [
+   "202 Accepted",
+   "200 OK",
+   "204 No Content",
+   "201 Created"
+  ],
+  "a": 0,
+  "e": "202 means the request is accepted but processing is not complete.",
+  "m": "3.3"
+ },
+ {
+  "q": "Flutter code calls platform-specific (Kotlin/Swift) code through:",
+  "o": [
+   "The React bridge",
+   "Service workers",
+   "Platform channels",
+   "CSS modules"
+  ],
+  "a": 2,
+  "e": "MethodChannel passes messages between Dart and native code.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which language is used to define and validate the structure of XML documents?",
+  "o": [
+   "JSON Schema",
+   "SDL",
+   "CSS",
+   "XSD (XML Schema Definition)"
+  ],
+  "a": 3,
+  "e": "JSON Schema validates JSON; XSD validates XML.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which DNS record is used to specify the mail server for a domain?",
+  "o": [
+   "NS",
+   "TXT",
+   "MX",
+   "PTR"
+  ],
+  "a": 2,
+  "e": "MX (Mail Exchange) records point to mail servers.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which practice respects user privacy for PWA push notifications?",
+  "o": [
+   "Request permission repeatedly on every page until the user accepts it",
+   "Request permission after a meaningful user action, not on first page load",
+   "Enable notifications automatically without asking, then allow opt-out",
+   "Hide the unsubscribe option so users keep receiving important updates"
+  ],
+  "a": 1,
+  "e": "Contextual permission requests have higher acceptance and better trust.",
+  "m": "3.9"
+ },
+ {
+  "q": "Generating a new session ID immediately after a successful login prevents:",
+  "o": [
+   "Clickjacking",
+   "Session fixation",
+   "SQL injection",
+   "DNS poisoning"
+  ],
+  "a": 1,
+  "e": "An attacker cannot reuse a session ID planted before login.",
+  "m": "3.5"
+ },
+ {
+  "q": "Deleting old cache versions is usually done in which service worker event?",
+  "o": [
+   "message",
+   "push",
+   "activate",
+   "install"
+  ],
+  "a": 2,
+  "e": "activate runs when the new worker takes control.",
+  "m": "3.9"
+ },
+ {
+  "q": "Which Linux kernel features provide container isolation and resource limits?",
+  "o": [
+   "Namespaces and cgroups",
+   "Hypervisor and BIOS",
+   "Cookies and sessions",
+   "DOM and CSSOM"
+  ],
+  "a": 0,
+  "e": "Namespaces isolate what a process sees; cgroups limit CPU/memory.",
+  "m": "3.7"
+ },
+ {
+  "q": "Microservice boundaries are best drawn around:",
+  "o": [
+   "Developer seniority, giving senior staff the core services",
+   "The number of lines of code, keeping each under 1,000",
+   "Business capabilities or bounded contexts",
+   "Database table names, with one service for each table"
+  ],
+  "a": 2,
+  "e": "Domain-Driven Design guides service boundaries.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which HTML element represents the dominant, unique content of a page and should appear only once (visible)?",
+  "o": [
+   "&lt;aside&gt;",
+   "&lt;section&gt;",
+   "&lt;article&gt;",
+   "&lt;main&gt;"
+  ],
+  "a": 3,
+  "e": "&lt;main&gt; holds the primary content; there should be only one visible main element.",
+  "m": "3.2"
+ },
+ {
+  "q": "Data stored in sessionStorage is removed when:",
+  "o": [
+   "The server sends a 401 response",
+   "The user logs out of the operating system only",
+   "It is never removed automatically",
+   "The browser tab or window is closed"
+  ],
+  "a": 3,
+  "e": "sessionStorage lives for the page session (the tab); localStorage persists until cleared.",
+  "m": "3.1"
+ },
+ {
+  "q": "Which observability signal follows a single request as it passes through many microservices?",
+  "o": [
+   "CPU temperature",
+   "Distributed traces",
+   "Static logs from the browser",
+   "Metrics only"
+  ],
+  "a": 1,
+  "e": "Tracing (e.g., OpenTelemetry, Jaeger) shows the full request path.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which method stops a form from submitting and reloading the page in a submit handler?",
+  "o": [
+   "form.reset()",
+   "event.stopImmediate()",
+   "event.stopPropagation()",
+   "event.preventDefault()"
+  ],
+  "a": 3,
+  "e": "preventDefault cancels the browser's default action; stopPropagation only stops travel.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which script attribute downloads in parallel and runs only after HTML parsing finishes, preserving script order?",
+  "o": [
+   "nomodule",
+   "defer",
+   "crossorigin",
+   "async"
+  ],
+  "a": 1,
+  "e": "defer keeps order and waits for parsing; async runs as soon as it downloads.",
+  "m": "3.1"
+ },
+ {
+  "q": "Calling DELETE /orders/7 three times leaves the server in the same state as calling it once. This property is:",
+  "o": [
+   "Idempotency",
+   "Statelessness",
+   "Atomicity",
+   "Cacheability"
+  ],
+  "a": 0,
+  "e": "DELETE, PUT and GET are idempotent; POST is not.",
+  "m": "3.4"
+ },
+ {
+  "q": "Spring Boot applications are written mainly in:",
+  "o": [
+   "Python, running on the CPython interpreter",
+   "Java (or Kotlin) on the JVM",
+   "C, compiled directly to native machine code",
+   "PHP, using the Zend engine and Composer packages"
+  ],
+  "a": 1,
+  "e": "Spring is the major Java enterprise framework, known for dependency injection.",
+  "m": "3.3"
+ },
+ {
+  "q": "In GraphQL, the function responsible for fetching the data of a particular field is called a:",
+  "o": [
+   "Reducer",
+   "Controller",
+   "Middleware",
+   "Resolver"
+  ],
+  "a": 3,
+  "e": "Each field in the schema can have a resolver.",
+  "m": "3.4"
+ },
+ {
+  "q": "Deciding whether a logged-in clerk may approve a payment is:",
+  "o": [
+   "Authorisation",
+   "Identification",
+   "Encryption",
+   "Authentication"
+  ],
+  "a": 0,
+  "e": "Authorisation decides permissions after identity is verified.",
+  "m": "3.5"
+ },
+ {
+  "q": "In the TLS certificate chain of trust, a browser ultimately trusts a site's certificate because it chains up to:",
+  "o": [
+   "The DNS MX record that lists the domain's trusted mail servers",
+   "The website's own homepage, which displays its certificate details",
+   "A root CA certificate in the browser/OS trust store",
+   "Any self-signed certificate that the server presents on connection"
+  ],
+  "a": 2,
+  "e": "Server cert &rarr; intermediate CA &rarr; trusted root CA.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which of the following is a breaking change to a public API?",
+  "o": [
+   "Adding a new optional response field",
+   "Adding a new endpoint",
+   "Renaming an existing response field",
+   "Adding an optional query parameter"
+  ],
+  "a": 2,
+  "e": "Clients depending on the old field name will break.",
+  "m": "3.4"
+ },
+ {
+  "q": "Which CSS selector has the HIGHEST specificity?",
+  "o": [
+   ".menu .item",
+   ".nav:hover",
+   "#menu",
+   "div ul li a"
+  ],
+  "a": 2,
+  "e": "An ID selector (1,0,0) beats any number of classes or elements.",
+  "m": "3.2"
+ },
+ {
+  "q": "Which is a typical serverless trigger?",
+  "o": [
+   "A DOM click event happening in another user's browser",
+   "A CSS media query matching a narrow screen width",
+   "A file uploaded to an object storage bucket",
+   "A compiler warning shown while building the source code"
+  ],
+  "a": 2,
+  "e": "Events include HTTP calls, uploads, queue messages and timers.",
+  "m": "3.7"
+ },
+ {
+  "q": "Can a Linux container image run natively on a Windows host kernel without any virtualisation layer?",
+  "o": [
+   "Yes, but only if the image is small enough to fit into the Windows page file",
+   "No, because containers can never run on Windows hosts in any form or mode",
+   "Yes, always, because Docker images are fully portable across all host kernels",
+   "No, because containers share the host kernel, so Linux containers need a Linux kernel"
+  ],
+  "a": 3,
+  "e": "Docker Desktop uses a lightweight Linux VM (WSL 2) on Windows.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which variable declaration is block-scoped AND cannot be reassigned?",
+  "o": [
+   "var",
+   "const",
+   "let",
+   "A global variable"
+  ],
+  "a": 1,
+  "e": "const is block-scoped and cannot be reassigned (object contents can still change).",
+  "m": "3.2"
+ },
+ {
+  "q": "Which Dockerfile instruction sets the base image?",
+  "o": [
+   "RUN",
+   "FROM",
+   "EXPOSE",
+   "CMD"
+  ],
+  "a": 1,
+  "e": "Every Dockerfile normally starts with FROM.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which statement about Flexbox and Grid is correct?",
+  "o": [
+   "Grid is one-dimensional, while Flexbox is two-dimensional",
+   "Flexbox works only with tables",
+   "Flexbox is one-dimensional, while Grid is two-dimensional",
+   "Both are only one-dimensional"
+  ],
+  "a": 2,
+  "e": "Grid controls rows and columns together; Flexbox lays out along one axis.",
+  "m": "3.2"
+ },
+ {
+  "q": "Using the same icon, colour and wording for 'Save' on every screen follows the principle of:",
+  "o": [
+   "Consistency and standards",
+   "Lazy loading",
+   "Defensive copying",
+   "Progressive enhancement"
+  ],
+  "a": 0,
+  "e": "Consistency reduces learning effort.",
+  "m": "3.6"
+ },
+ {
+  "q": "Which JWT claim identifies who issued the token?",
+  "o": [
+   "exp",
+   "iss",
+   "alg",
+   "aud"
+  ],
+  "a": 1,
+  "e": "Verifying iss ensures the token came from the trusted identity provider.",
+  "m": "3.5"
+ },
+ {
+  "q": "In Flutter, which statement is correct?",
+  "o": [
+   "UI is written in HTML templates",
+   "Everything in the UI is a widget",
+   "Layouts are defined in XML files",
+   "Only buttons are widgets"
+  ],
+  "a": 1,
+  "e": "Text, padding, rows and whole screens are all widgets.",
+  "m": "3.8"
+ },
+ {
+  "q": "Breaking a user goal into the individual steps a user must perform is called:",
+  "o": [
+   "Task analysis",
+   "Tree shaking",
+   "Affinity encoding",
+   "Load testing"
+  ],
+  "a": 0,
+  "e": "Task analysis identifies complexity and possible errors.",
+  "m": "3.6"
+ },
+ {
+  "q": "In MVC, which component handles user input and updates the model?",
+  "o": [
+   "Model",
+   "View",
+   "Template engine",
+   "Controller"
+  ],
+  "a": 3,
+  "e": "Model = data, View = presentation, Controller = input handling.",
+  "m": "3.3"
+ },
+ {
+  "q": "In a Single Page Application, client-side routing changes the view mainly by using:",
+  "o": [
+   "The History API without a full page reload",
+   "Server-side sessions only",
+   "FTP downloads",
+   "A new HTTP request for every full HTML page"
+  ],
+  "a": 0,
+  "e": "SPA routers update the URL via pushState and render components.",
+  "m": "3.2"
+ },
+ {
+  "q": "A button that looks raised and pressable, suggesting it can be clicked, demonstrates:",
+  "o": [
+   "Latency",
+   "Elasticity",
+   "Affordance",
+   "Recursion"
+  ],
+  "a": 2,
+  "e": "Affordance is a property that suggests how an object can be used.",
+  "m": "3.6"
+ },
+ {
+  "q": "Which statement about OAuth 2.0 and authentication is correct?",
+  "o": [
+   "OAuth 2.0 replaces TLS, so tokens can be safely sent over plain HTTP connections",
+   "OAuth 2.0 is the same as SAML and exchanges signed XML identity assertions",
+   "OAuth 2.0 always returns an ID token that proves who the user is to the client",
+   "OAuth 2.0 alone is not an authentication protocol; OpenID Connect adds authentication"
+  ],
+  "a": 3,
+  "e": "OIDC adds the ID token and openid scope on top of OAuth.",
+  "m": "3.5"
+ },
+ {
+  "q": "What is the name of the Government of India's cloud initiative?",
+  "o": [
+   "BharatNet",
+   "UMANG",
+   "MeghRaj",
+   "DigiLocker"
+  ],
+  "a": 2,
+  "e": "GI Cloud is branded MeghRaj.",
+  "m": "3.7"
+ },
+ {
+  "q": "What is the minimum contrast ratio for normal body text at WCAG level AA?",
+  "o": [
+   "7:1",
+   "2:1",
+   "4.5:1",
+   "3:1"
+  ],
+  "a": 2,
+  "e": "3:1 applies to large text; 7:1 is AAA for normal text.",
+  "m": "3.6"
+ },
+ {
+  "q": "In OAuth 2.0, which role issues access tokens?",
+  "o": [
+   "Resource server",
+   "Authorization server",
+   "Resource owner",
+   "Client"
+  ],
+  "a": 1,
+  "e": "The resource server hosts the protected API and accepts tokens.",
+  "m": "3.5"
+ },
+ {
+  "q": "Which list identifies the most critical API-specific security risks?",
+  "o": [
+   "Material Design",
+   "WCAG 2.2",
+   "ISO 9001",
+   "OWASP API Security Top 10"
+  ],
+  "a": 3,
+  "e": "OWASP publishes a separate Top 10 for APIs (latest 2023).",
+  "m": "3.4"
+ },
+ {
+  "q": "A team wants pixel-identical custom UI on Android and iOS from one codebase. Which fits best?",
+  "o": [
+   "Flutter, because it renders its own widgets",
+   "Two separate native apps",
+   "React Native, because it always looks identical",
+   "A hybrid WebView app with native widgets"
+  ],
+  "a": 0,
+  "e": "Flutter draws every pixel; React Native adopts each platform's native look.",
+  "m": "3.8"
+ },
+ {
+  "q": "Which specification is the event-driven/asynchronous counterpart of OpenAPI?",
+  "o": [
+   "AsyncAPI",
+   "GraphQL SDL",
+   "WSDL",
+   "JSON-LD"
+  ],
+  "a": 0,
+  "e": "AsyncAPI describes message-based APIs such as Kafka and MQTT.",
+  "m": "3.4"
+ },
+ {
+  "q": "An Availability Zone in cloud computing is:",
+  "o": [
+   "A browser storage area where the cloud provider caches static files for nearby users",
+   "One or more isolated data centres within a region, with independent power and networking",
+   "A single rack of servers inside one data centre, sharing one power supply and switch",
+   "A country-wide legal zone that decides which data protection law applies to stored data"
+  ],
+  "a": 1,
+  "e": "Spreading across AZs protects against a single data-centre failure.",
+  "m": "3.7"
+ },
+ {
+  "q": "Which caching strategy is MOST suitable for versioned static assets such as fonts and logos?",
+  "o": [
+   "Cache first",
+   "Network only",
+   "No caching",
+   "Network first"
+  ],
+  "a": 0,
+  "e": "Static assets rarely change, so serve them from cache.",
+  "m": "3.9"
+ },
+ {
+  "q": "Which array method returns a NEW array of the same length with each element transformed?",
+  "o": [
+   "reduce()",
+   "map()",
+   "forEach()",
+   "filter()"
+  ],
+  "a": 1,
+  "e": "map transforms; filter may shorten; forEach returns undefined; reduce returns one value.",
+  "m": "3.2"
+ },
+ {
+  "q": "A user is logged in but tries to open an admin page they have no rights to. The correct status code is:",
+  "o": [
+   "403 Forbidden",
+   "407 Proxy Authentication Required",
+   "401 Unauthorized",
+   "404 Not Found"
+  ],
+  "a": 0,
+  "e": "403 = identity known but access denied; 401 = authentication missing or failed.",
+  "m": "3.1"
+ },
+ {
+  "q": "In a typical 3-tier web architecture, which tier holds the business logic?",
+  "o": [
+   "Application tier",
+   "Data tier",
+   "Network tier",
+   "Presentation tier"
+  ],
+  "a": 0,
+  "e": "Presentation = UI, Application = logic, Data = database.",
+  "m": "3.1"
+ },
+ {
+  "q": "In the cache-aside pattern, on a cache miss the application:",
+  "o": [
+   "Reads from the database, then stores the result in the cache",
+   "Returns an error to the client and asks it to retry after some time",
+   "Deletes the entire cache and rebuilds it from the database in one go",
+   "Writes the request to the database first and then clears the cache"
+  ],
+  "a": 0,
+  "e": "The application manages the cache lazily.",
+  "m": "3.3"
+ }
+]

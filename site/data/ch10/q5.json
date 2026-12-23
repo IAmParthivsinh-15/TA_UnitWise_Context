@@ -1,0 +1,602 @@
+[
+ {
+  "q": "The COBIT 2019 goals cascade translates stakeholder needs in which order?",
+  "o": [
+   "Objectives → Enterprise goals → Stakeholder drivers → Alignment goals",
+   "Stakeholder drivers → Enterprise goals → Alignment goals → Objectives",
+   "Alignment goals → Stakeholder drivers → Objectives → Enterprise goals",
+   "Enterprise goals → Stakeholder drivers → Objectives → Alignment goals"
+  ],
+  "a": 1,
+  "e": "The cascade moves from stakeholder needs down to specific objectives.",
+  "m": "10.5"
+ },
+ {
+  "q": "Which statement about open data and personal data is correct?",
+  "o": [
+   "Open data means datasets are published without any metadata",
+   "Openness does not override privacy; personal data must be protected",
+   "All government data must be published, including personal details",
+   "Personal data automatically becomes open data after one year"
+  ],
+  "a": 1,
+  "e": "Open data policies exclude personal, sensitive and security-related information.",
+  "m": "10.8"
+ },
+ {
+  "q": "The 'once-only' principle in citizen-centric service delivery means:",
+  "o": [
+   "Each citizen may apply for any given service only once in life",
+   "Each online service is open for applications only once a year",
+   "Citizens should not re-submit data the government already holds",
+   "Each officer may handle a particular file only once before closure"
+  ],
+  "a": 2,
+  "e": "Data reuse through interoperability reduces the burden on citizens.",
+  "m": "10.6"
+ },
+ {
+  "q": "ABDM is implemented by:",
+  "o": [
+   "NITI Aayog",
+   "AIIMS New Delhi",
+   "NHA",
+   "ICMR"
+  ],
+  "a": 2,
+  "e": "The NHA implements ABDM.",
+  "m": "10.6"
+ },
+ {
+  "q": "Sharing crime records between police stations of different states through CCTNS/ICJS is:",
+  "o": [
+   "G2G",
+   "G2C",
+   "G2B",
+   "G2E"
+  ],
+  "a": 0,
+  "e": "Data exchange between government agencies is G2G.",
+  "m": "10.2"
+ },
+ {
+  "q": "Which statement best distinguishes e-Governance from e-Government?",
+  "o": [
+   "e-Governance refers only to internal office automation, never to citizen services",
+   "e-Government is the wider idea, while e-Governance covers only putting old forms online",
+   "Both terms mean exactly the same thing: uploading government forms to a website",
+   "e-Governance is the wider idea of transforming governing; e-Government mainly automates functions"
+  ],
+  "a": 3,
+  "e": "e-Government is about delivering existing functions through ICT, while e-Governance covers wider transformation of governing processes and relationships.",
+  "m": "10.1"
+ },
+ {
+  "q": "COBIT is published by:",
+  "o": [
+   "ISACA",
+   "AXELOS",
+   "ISO",
+   "NIST"
+  ],
+  "a": 0,
+  "e": "COBIT is developed by ISACA.",
+  "m": "10.5"
+ },
+ {
+  "q": "The first Aadhaar number was issued in 2010 in:",
+  "o": [
+   "Varanasi, Uttar Pradesh",
+   "Anand, Gujarat",
+   "Mysuru, Karnataka",
+   "Tembhli, Maharashtra"
+  ],
+  "a": 3,
+  "e": "The first Aadhaar was issued on 29 September 2010 at Tembhli.",
+  "m": "10.7"
+ },
+ {
+  "q": "In eSign, the private key used to sign is:",
+  "o": [
+   "Stored permanently on the user's USB token",
+   "Printed on the issued signature certificate",
+   "Created for one transaction, then discarded",
+   "Shared with the requesting organisation"
+  ],
+  "a": 2,
+  "e": "eSign uses one-time keys managed by the eSign Service Provider.",
+  "m": "10.7"
+ },
+ {
+  "q": "ICEGATE, India's customs e-commerce gateway, is an example of:",
+  "o": [
+   "EDI-based G2B data exchange",
+   "An offline record room",
+   "A social media platform",
+   "A G2E payroll system"
+  ],
+  "a": 0,
+  "e": "ICEGATE (CBIC) lets traders file customs documents electronically through EDI.",
+  "m": "10.3"
+ },
+ {
+  "q": "Gartner's four-phase e-Government model, in correct order, is:",
+  "o": [
+   "Presence, Transaction, Interaction, Integration",
+   "Catalogue, Transaction, Vertical, Horizontal",
+   "Interaction, Presence, Transaction, Transformation",
+   "Presence, Interaction, Transaction, Transformation"
+  ],
+  "a": 3,
+  "e": "Gartner (2000) defined Presence → Interaction → Transaction → Transformation.",
+  "m": "10.1"
+ },
+ {
+  "q": "In a publish-subscribe messaging model:",
+  "o": [
+   "Only one receiver can be attached to a message channel at any time",
+   "Each sender must know and directly call the IP address of every receiver",
+   "Publishers send messages to a topic and all subscribers to that topic receive them",
+   "Messages are printed and delivered to subscribers by postal mail"
+  ],
+  "a": 2,
+  "e": "Pub-sub decouples senders and receivers through topics or channels.",
+  "m": "10.3"
+ },
+ {
+  "q": "Entity Locker is meant for:",
+  "o": [
+   "Organisations such as companies and trusts",
+   "Foreign tourists needing visa documents in India",
+   "Individual school students and their parents",
+   "Storing personal photos, videos and contacts"
+  ],
+  "a": 0,
+  "e": "Entity Locker is the organisational counterpart of DigiLocker.",
+  "m": "10.7"
+ },
+ {
+  "q": "e-District, a State Mission Mode Project, primarily aims to:",
+  "o": [
+   "Building smart city command centres",
+   "Issuing passports to citizens abroad",
+   "Delivering district-level citizen services online",
+   "Computerising Supreme Court case files"
+  ],
+  "a": 2,
+  "e": "e-District digitises district-level citizen services.",
+  "m": "10.4"
+ },
+ {
+  "q": "'Equity and inclusiveness' as a good-governance principle implies that:",
+  "o": [
+   "Decisions are taken by a simple majority vote of officials only",
+   "All groups, especially the vulnerable, can improve their well-being",
+   "Services are reserved for taxpayers who file returns regularly",
+   "Rules and benefits are applied only to registered businesses"
+  ],
+  "a": 1,
+  "e": "Equity means no group feels excluded from the mainstream.",
+  "m": "10.1"
+ },
+ {
+  "q": "A single application that combines services of the revenue, health and transport departments represents which stage of Layne and Lee's model?",
+  "o": [
+   "Vertical integration",
+   "Horizontal integration",
+   "Transaction",
+   "Catalogue"
+  ],
+  "a": 1,
+  "e": "Horizontal integration connects different functions/departments into one service.",
+  "m": "10.1"
+ },
+ {
+  "q": "The specific URL at which an API can be accessed is called its:",
+  "o": [
+   "Endpoint",
+   "Schema",
+   "Payload",
+   "Token"
+  ],
+  "a": 0,
+  "e": "An endpoint is the network address where the API receives requests.",
+  "m": "10.3"
+ },
+ {
+  "q": "Old-age pension under a social welfare scheme paid to an elderly villager is:",
+  "o": [
+   "G2C",
+   "G2G",
+   "B2C",
+   "G2E"
+  ],
+  "a": 0,
+  "e": "A welfare benefit to a citizen who is not a government employee is G2C.",
+  "m": "10.2"
+ },
+ {
+  "q": "Collecting only the data strictly necessary for the stated purpose is the principle of:",
+  "o": [
+   "Data minimisation",
+   "Data replication",
+   "Data monetisation",
+   "Data maximisation"
+  ],
+  "a": 0,
+  "e": "Data minimisation limits collection to what is needed.",
+  "m": "10.8"
+ },
+ {
+  "q": "UPI's real-time fund transfer is built on which existing NPCI infrastructure?",
+  "o": [
+   "IMPS",
+   "NEFT",
+   "RTGS",
+   "SWIFT"
+  ],
+  "a": 0,
+  "e": "UPI is built on the Immediate Payment Service (IMPS).",
+  "m": "10.7"
+ },
+ {
+  "q": "Under NeGP, NSDG and SSDG were developed mainly as:",
+  "o": [
+   "State data centre buildings",
+   "Biometric enrolment devices",
+   "Wide area network cable routes",
+   "Integration middleware gateways"
+  ],
+  "a": 3,
+  "e": "National and State Services Delivery Gateways act as integration middleware.",
+  "m": "10.3"
+ },
+ {
+  "q": "Which statement about e-Governance maturity models is correct?",
+  "o": [
+   "Frameworks use different stage names, so identify the source framework",
+   "Gartner's model starts with Transformation and ends with Presence",
+   "All maturity models have exactly five stages with identical names",
+   "Maturity models apply only to private companies, not to government"
+  ],
+  "a": 0,
+  "e": "Gartner, Layne and Lee, and UN/ASPA all use different stages and names.",
+  "m": "10.1"
+ },
+ {
+  "q": "Which COBIT 2019 domain contains the largest number of objectives?",
+  "o": [
+   "MEA",
+   "EDM",
+   "APO",
+   "DSS"
+  ],
+  "a": 2,
+  "e": "APO has 14 objectives. BAI has 11, DSS 6, EDM 5 and MEA 4.",
+  "m": "10.5"
+ },
+ {
+  "q": "In creating a digital signature, the hash of the document is encrypted with the signer's:",
+  "o": [
+   "Aadhaar number",
+   "Session password",
+   "Private key",
+   "Public key"
+  ],
+  "a": 2,
+  "e": "Signing uses the private key. Anyone can verify with the matching public key.",
+  "m": "10.7"
+ },
+ {
+  "q": "CPGRAMS stands for:",
+  "o": [
+   "Central Public Grievance Registration and Management Service",
+   "Central Portal for Grievance Resolution and Management System",
+   "Centralized Public Grievance Redress and Monitoring System",
+   "Citizen Public Grievance Recording and Monitoring Software"
+  ],
+  "a": 2,
+  "e": "CPGRAMS = Centralized Public Grievance Redress and Monitoring System.",
+  "m": "10.4"
+ },
+ {
+  "q": "In the Layne and Lee model, linking a district land-records system with the state land-records system for the same function is an example of:",
+  "o": [
+   "Presence stage",
+   "Catalogue stage",
+   "Horizontal integration",
+   "Vertical integration"
+  ],
+  "a": 3,
+  "e": "Vertical integration connects the same function across different levels of government.",
+  "m": "10.1"
+ },
+ {
+  "q": "Which of these is the BEST example of lower transaction friction for a citizen?",
+  "o": [
+   "Getting a certificate online without an office visit",
+   "Submitting the same document at three counters",
+   "Paying fees only by demand draft",
+   "Standing in a queue to collect a form"
+  ],
+  "a": 0,
+  "e": "Fewer visits, fewer documents and online delivery lower friction.",
+  "m": "10.1"
+ },
+ {
+  "q": "Good Governance Day in India is observed on:",
+  "o": [
+   "26 November",
+   "25 December",
+   "1 July",
+   "2 October"
+  ],
+  "a": 1,
+  "e": "Since 2014, Good Governance Day has been observed on 25 December, the birth anniversary of Atal Bihari Vajpayee.",
+  "m": "10.1"
+ },
+ {
+  "q": "SOAP-based web services describe their interface contract using:",
+  "o": [
+   "WSDL",
+   "CSS",
+   "HTML",
+   "SMTP"
+  ],
+  "a": 0,
+  "e": "Web Services Description Language (WSDL) describes SOAP services.",
+  "m": "10.3"
+ },
+ {
+  "q": "Which feature is typically provided by ServicePlus?",
+  "o": [
+   "Satellite imaging of village land",
+   "Stock trading and portfolio management",
+   "Weather forecasting for districts",
+   "Form designer, workflow and online payment"
+  ],
+  "a": 3,
+  "e": "ServicePlus covers the full service-delivery workflow.",
+  "m": "10.9"
+ },
+ {
+  "q": "Which process verifies 'who you are' for the first time, before issuing credentials, by checking documents or Aadhaar e-KYC?",
+  "o": [
+   "Throttling",
+   "Authorisation",
+   "Identity proofing",
+   "Escalation"
+  ],
+  "a": 2,
+  "e": "Identity proofing establishes identity. Later logins are authentication.",
+  "m": "10.4"
+ },
+ {
+  "q": "NETC stands for:",
+  "o": [
+   "National Electronic Toll Collection",
+   "National Electronic Transaction Clearing",
+   "National E-Transport Corporation",
+   "New Electronic Tax Collection"
+  ],
+  "a": 0,
+  "e": "NETC = National Electronic Toll Collection (NPCI).",
+  "m": "10.7"
+ },
+ {
+  "q": "Which is NOT an example of DPI in India?",
+  "o": [
+   "A district's static website",
+   "Aadhaar identity layer",
+   "DigiLocker document platform",
+   "UPI payment network"
+  ],
+  "a": 0,
+  "e": "A static website is just a service channel. The other three are reusable building blocks.",
+  "m": "10.6"
+ },
+ {
+  "q": "iKhedut portal of Gujarat is used for:",
+  "o": [
+   "Registration of urban flats",
+   "Electricity bill payment only",
+   "Vehicle registration and permits",
+   "Farmers' online scheme applications"
+  ],
+  "a": 3,
+  "e": "iKhedut lets Gujarat farmers apply online for scheme benefits.",
+  "m": "10.6"
+ },
+ {
+  "q": "The main objective of G2G e-Governance is:",
+  "o": [
+   "Collecting product reviews from buyers",
+   "Online retail of consumer goods",
+   "Advertising private sector services",
+   "Better inter-departmental coordination"
+  ],
+  "a": 3,
+  "e": "G2G streamlines inter-departmental and Centre-State operations.",
+  "m": "10.2"
+ },
+ {
+  "q": "Which framework is primarily about governance and management of enterprise I&T, as opposed to detailed IT service operations?",
+  "o": [
+   "TCP/IP",
+   "ITIL",
+   "COBIT",
+   "Scrum"
+  ],
+  "a": 2,
+  "e": "COBIT covers governance and management of enterprise I&T. ITIL focuses on service management practices.",
+  "m": "10.5"
+ },
+ {
+  "q": "Which of the following is a component of digital transformation in government rather than mere digitisation?",
+  "o": [
+   "Scanning old paper files into PDF without changing any procedure",
+   "Organisational and cultural change along with process redesign",
+   "Converting typed letters into e-mails while keeping the same steps",
+   "Buying more computers for every section of the office"
+  ],
+  "a": 1,
+  "e": "Transformation involves process redesign, service integration, data use and organisational change.",
+  "m": "10.1"
+ },
+ {
+  "q": "MCA21 for company registration and filings with the Ministry of Corporate Affairs is an example of:",
+  "o": [
+   "C2C",
+   "G2G",
+   "G2E",
+   "G2B"
+  ],
+  "a": 3,
+  "e": "Company law compliance is a government-to-business service.",
+  "m": "10.2"
+ },
+ {
+  "q": "An API 'contract' refers to:",
+  "o": [
+   "A purchase order for the API server",
+   "The licence of the operating system",
+   "The agreed request/response specification",
+   "The login password of the API user"
+  ],
+  "a": 2,
+  "e": "An API contract (often an OpenAPI/Swagger specification) defines how to call the API and what it returns.",
+  "m": "10.3"
+ },
+ {
+  "q": "The four-stage model 'Catalogue, Transaction, Vertical integration, Horizontal integration' was proposed by:",
+  "o": [
+   "The World Bank",
+   "UNESCAP",
+   "Gartner (2000)",
+   "Layne and Lee (2001)"
+  ],
+  "a": 3,
+  "e": "Layne and Lee's 2001 model ends with vertical and then horizontal integration.",
+  "m": "10.1"
+ },
+ {
+  "q": "Under the DPDP Act, 2023, a registered entity that helps Data Principals give, manage, review and withdraw consent through an accessible platform is called a:",
+  "o": [
+   "Data Fiduciary",
+   "Data Auditor",
+   "Consent Manager",
+   "Data Processor"
+  ],
+  "a": 2,
+  "e": "Consent Managers act on behalf of Data Principals and are registered with the Board.",
+  "m": "10.8"
+ },
+ {
+  "q": "Assisted service channels such as CSCs mainly help:",
+  "o": [
+   "Only serving government employees",
+   "Only foreign tourists visiting India",
+   "People lacking devices or digital skills",
+   "Only large listed corporations"
+  ],
+  "a": 2,
+  "e": "Assisted channels give access to people who cannot use services online themselves.",
+  "m": "10.4"
+ },
+ {
+  "q": "Bharatkosh is the Government of India portal for:",
+  "o": [
+   "Filing public grievances online",
+   "Reading digitised library books",
+   "Paying non-tax receipts online",
+   "Online training of employees"
+  ],
+  "a": 2,
+  "e": "Bharatkosh (Controller General of Accounts) handles non-tax receipts.",
+  "m": "10.4"
+ },
+ {
+  "q": "The ABHA number under ABDM has how many digits?",
+  "o": [
+   "10",
+   "14",
+   "16",
+   "12"
+  ],
+  "a": 1,
+  "e": "ABHA (Ayushman Bharat Health Account) is a 14-digit number.",
+  "m": "10.6"
+ },
+ {
+  "q": "Citizen consultation on draft policies through an online platform like MyGov mainly supports which principle?",
+  "o": [
+   "Participation",
+   "Equity",
+   "Efficiency",
+   "Rule of law"
+  ],
+  "a": 0,
+  "e": "Online consultations let citizens take part in decision-making.",
+  "m": "10.1"
+ },
+ {
+  "q": "Digital Public Infrastructure (DPI) is BEST described as:",
+  "o": [
+   "A privately owned social media app",
+   "A single department's government website",
+   "Reusable, interoperable digital building blocks",
+   "The office computers of a department"
+  ],
+  "a": 2,
+  "e": "DPI consists of reusable platforms, not one app or portal.",
+  "m": "10.6"
+ },
+ {
+  "q": "Which of the following is a typical data element standardised by MDDS – Demographic?",
+  "o": [
+   "Router model",
+   "Website colour scheme",
+   "Person name and gender",
+   "CPU clock speed"
+  ],
+  "a": 2,
+  "e": "MDDS covers common demographic elements such as name, gender, address and date.",
+  "m": "10.9"
+ },
+ {
+  "q": "A data-sharing agreement backed by law that authorises one department to use another's data relates to:",
+  "o": [
+   "Semantic interoperability",
+   "Technical interoperability",
+   "Legal interoperability",
+   "Network interoperability"
+  ],
+  "a": 2,
+  "e": "Legal interoperability ensures that laws and policies permit the exchange.",
+  "m": "10.3"
+ },
+ {
+  "q": "An online leave-application and payroll system for government staff is an example of:",
+  "o": [
+   "G2G",
+   "G2E",
+   "G2B",
+   "G2C"
+  ],
+  "a": 1,
+  "e": "Services from government to its own employees are G2E.",
+  "m": "10.2"
+ },
+ {
+  "q": "Which of the following is a major benefit of open standards in e-Governance?",
+  "o": [
+   "Avoiding vendor lock-in and aiding interoperability",
+   "Requiring a licence fee from every user of a format",
+   "Restricting government software to a single vendor",
+   "Hiding interface specifications from other departments"
+  ],
+  "a": 0,
+  "e": "Open, royalty-free standards allow multiple vendors and reuse.",
+  "m": "10.3"
+ }
+]

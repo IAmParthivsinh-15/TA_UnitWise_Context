@@ -1,0 +1,602 @@
+[
+ {
+  "q": "What is printed by f(3)?<pre>void f(int n) { if (n == 0) return; printf(\"%d\", n); f(n - 1); }</pre>",
+  "o": [
+   "123",
+   "321",
+   "3210",
+   "0123"
+  ],
+  "a": 1,
+  "e": "Each call prints before recursing, so values appear in decreasing order.",
+  "m": "1.6"
+ },
+ {
+  "q": "Which translator converts an entire high-level program into machine code before it is executed?",
+  "o": [
+   "Loader",
+   "Interpreter",
+   "Debugger",
+   "Compiler"
+  ],
+  "a": 3,
+  "e": "A compiler translates the whole source program at once into object/machine code; an interpreter translates and executes statement by statement.",
+  "m": "1.1"
+ },
+ {
+  "q": "What is printed?<pre>int x = 5;\nint y = ++x * 2;\nprintf(\"%d %d\", x, y);</pre>",
+  "o": [
+   "6 12",
+   "5 12",
+   "6 10",
+   "5 10"
+  ],
+  "a": 0,
+  "e": "Pre-increment makes x 6 first, then y = 6 * 2 = 12.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which system program places an executable file into main memory and starts its execution?",
+  "o": [
+   "Assembler",
+   "Loader",
+   "Preprocessor",
+   "Linker"
+  ],
+  "a": 1,
+  "e": "The loader loads the executable into RAM, sets up memory and transfers control to its entry point.",
+  "m": "1.1"
+ },
+ {
+  "q": "An 'Undo' feature in a text editor is most naturally implemented with a:",
+  "o": [
+   "Hash table",
+   "Graph",
+   "Stack",
+   "Queue"
+  ],
+  "a": 2,
+  "e": "The most recent action is undone first (LIFO).",
+  "m": "1.6"
+ },
+ {
+  "q": "What is printed?<pre>for (i = 1; i &lt;= 10; i += 3)\n    printf(\"%d \", i);</pre>",
+  "o": [
+   "1 3 6 9",
+   "1 4 7 10 13",
+   "1 4 7",
+   "1 4 7 10"
+  ],
+  "a": 3,
+  "e": "i takes 1, 4, 7, 10; the next value 13 fails i &lt;= 10.",
+  "m": "1.2"
+ },
+ {
+  "q": "Which technique checks whether a string is a palindrome in O(n) time with O(1) extra space?",
+  "o": [
+   "Prefix sums",
+   "Sorting the string first",
+   "Two pointers moving inward from both ends",
+   "Nested loops comparing all pairs"
+  ],
+  "a": 2,
+  "e": "Compare s[i] and s[n−1−i] while moving i forward and the right pointer backward.",
+  "m": "1.4"
+ },
+ {
+  "q": "What is the value of s after the loop?<pre>s = 0;\nfor (i = 1; i &lt;= 4; i++)\n    s += i * i;</pre>",
+  "o": [
+   "16",
+   "30",
+   "20",
+   "10"
+  ],
+  "a": 1,
+  "e": "1 + 4 + 9 + 16 = 30.",
+  "m": "1.2"
+ },
+ {
+  "q": "What is the value of the C expression 10 - 4 - 2 ?",
+  "o": [
+   "12",
+   "8",
+   "0",
+   "4"
+  ],
+  "a": 3,
+  "e": "Subtraction is left-associative: (10 - 4) - 2 = 4.",
+  "m": "1.1"
+ },
+ {
+  "q": "In Java, why is StringBuilder preferred over String when building a string in a loop with many appends?",
+  "o": [
+   "String cannot hold more than 255 characters",
+   "StringBuilder is thread-safe and String is not",
+   "String is immutable, so each concatenation creates a new object",
+   "StringBuilder stores characters in ASCII only"
+  ],
+  "a": 2,
+  "e": "Each String concatenation allocates a new object; StringBuilder modifies one mutable buffer.",
+  "m": "1.4"
+ },
+ {
+  "q": "A tree with n nodes has how many edges?",
+  "o": [
+   "n",
+   "n − 1",
+   "n + 1",
+   "2n"
+  ],
+  "a": 1,
+  "e": "Every node except the root has exactly one incoming edge from its parent.",
+  "m": "1.8"
+ },
+ {
+  "q": "Floyd's slow-and-fast pointer technique is used on linked lists to:",
+  "o": [
+   "Detect a cycle",
+   "Reverse the list in O(1)",
+   "Sort the list",
+   "Insert at the tail in O(1)"
+  ],
+  "a": 0,
+  "e": "If the fast pointer (2 steps) ever meets the slow pointer (1 step), a cycle exists; it also finds the middle.",
+  "m": "1.7"
+ },
+ {
+  "q": "Which of the following is a valid identifier in C?",
+  "o": [
+   "1total",
+   "int",
+   "total-amount",
+   "_total1"
+  ],
+  "a": 3,
+  "e": "Identifiers may contain letters, digits and underscores, cannot begin with a digit and cannot be keywords; '-' is not allowed.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which application is best suited to a queue?",
+  "o": [
+   "Evaluating recursion",
+   "Printer spooling of documents in arrival order",
+   "Checking balanced parentheses",
+   "Undo in a word processor"
+  ],
+  "a": 1,
+  "e": "Print jobs are served first-come-first-served.",
+  "m": "1.7"
+ },
+ {
+  "q": "How many edges does the complete graph K₅ have?",
+  "o": [
+   "5",
+   "20",
+   "10",
+   "25"
+  ],
+  "a": 2,
+  "e": "K_n has n(n − 1)/2 edges: 5 × 4 / 2 = 10.",
+  "m": "1.9"
+ },
+ {
+  "q": "The adjacency matrix of an undirected graph is always:",
+  "o": [
+   "An identity matrix",
+   "Upper triangular",
+   "Diagonal",
+   "Symmetric"
+  ],
+  "a": 3,
+  "e": "Edge (u, v) implies edge (v, u), so M[u][v] = M[v][u].",
+  "m": "1.9"
+ },
+ {
+  "q": "Which statement correctly distinguishes abstraction from encapsulation?",
+  "o": [
+   "Encapsulation exists only in C++ and abstraction only in Java",
+   "Abstraction decides what to expose; encapsulation hides and protects how data is stored",
+   "Abstraction is implemented with private fields; encapsulation with interfaces only",
+   "They are identical concepts"
+  ],
+  "a": 1,
+  "e": "Abstraction is design-level (what), encapsulation is implementation-level (hiding data).",
+  "m": "1.5"
+ },
+ {
+  "q": "Compared with Red-Black trees, AVL trees generally:",
+  "o": [
+   "Never require rotations",
+   "Allow unbalanced heights of up to 3",
+   "Cannot store duplicate-free keys",
+   "Are more strictly balanced, giving faster lookups but more rotations on updates"
+  ],
+  "a": 3,
+  "e": "Red-Black trees rebalance less aggressively, so inserts/deletes are cheaper; Java TreeMap uses one.",
+  "m": "1.8"
+ },
+ {
+  "q": "The space required by an adjacency matrix for a graph with V vertices and E edges is:",
+  "o": [
+   "O(V²)",
+   "O(V log V)",
+   "O(V + E)",
+   "O(E)"
+  ],
+  "a": 0,
+  "e": "The V × V matrix is stored regardless of how many edges exist.",
+  "m": "1.9"
+ },
+ {
+  "q": "Which statement about bytes, code points and displayed characters is TRUE?",
+  "o": [
+   "One displayed character (e.g., é) can be made of more than one code point",
+   "UTF-8 encodes every character in 2 bytes",
+   "One code point always equals exactly one byte",
+   "The number of bytes always equals the number of displayed characters"
+  ],
+  "a": 0,
+  "e": "'é' may be precomposed U+00E9 or 'e' + combining accent U+0301; byte counts differ again under UTF-8.",
+  "m": "1.4"
+ },
+ {
+  "q": "In C, what is the value of 5 ^ 3 ?",
+  "o": [
+   "15",
+   "125",
+   "2",
+   "6"
+  ],
+  "a": 3,
+  "e": "^ is bitwise XOR: 101 XOR 011 = 110 = 6. It is not exponentiation.",
+  "m": "1.1"
+ },
+ {
+  "q": "Which sorting algorithm is NOT stable in its standard form?",
+  "o": [
+   "Bubble sort",
+   "Merge sort",
+   "Heap sort",
+   "Insertion sort"
+  ],
+  "a": 2,
+  "e": "Heap sort's long-distance swaps can reorder equal keys.",
+  "m": "1.10"
+ },
+ {
+  "q": "What does this Python code print?<pre>def f(x, L=[]):\n    L.append(x)\n    return L\nf(1)\nprint(f(2))</pre>",
+  "o": [
+   "[]",
+   "[1]",
+   "[2]",
+   "[1, 2]"
+  ],
+  "a": 3,
+  "e": "The default list is created once when the function is defined and is shared across calls.",
+  "m": "1.3"
+ },
+ {
+  "q": "Which is NOT a benefit of modular programming?",
+  "o": [
+   "Easier testing of individual units",
+   "Reuse of code across programs",
+   "Guaranteed faster execution of the program",
+   "Easier maintenance and team work"
+  ],
+  "a": 2,
+  "e": "Modularity improves structure, reuse and maintainability, but adds no speed guarantee (calls can even add overhead).",
+  "m": "1.3"
+ },
+ {
+  "q": "You can climb 1 or 2 steps at a time. Using DP (ways(n) = ways(n−1) + ways(n−2)), how many distinct ways are there to climb 5 steps?",
+  "o": [
+   "8",
+   "13",
+   "5",
+   "10"
+  ],
+  "a": 0,
+  "e": "ways(1)=1, ways(2)=2, 3, 5, 8.",
+  "m": "1.10"
+ },
+ {
+  "q": "Starting with an empty stack: push 1, push 2, push 3, pop, push 4, pop, pop. In what order were elements popped?",
+  "o": [
+   "3, 4, 2",
+   "4, 3, 2",
+   "3, 2, 1",
+   "1, 2, 3"
+  ],
+  "a": 0,
+  "e": "Pop 3 → stack [1,2]; push 4; pop 4; pop 2. Element 1 remains.",
+  "m": "1.7"
+ },
+ {
+  "q": "Splitting a large interface so that clients are not forced to implement methods they don't use follows the:",
+  "o": [
+   "Open/Closed Principle",
+   "Single Responsibility Principle",
+   "Interface Segregation Principle",
+   "Liskov Substitution Principle"
+  ],
+  "a": 2,
+  "e": "Prefer several small, client-specific interfaces over one fat interface.",
+  "m": "1.5"
+ },
+ {
+  "q": "What does strcmp(\"apple\", \"banana\") return in C?",
+  "o": [
+   "0",
+   "A negative value",
+   "A positive value",
+   "The length difference, always 1"
+  ],
+  "a": 1,
+  "e": "'a' &lt; 'b' at the first differing character, so the result is negative.",
+  "m": "1.4"
+ },
+ {
+  "q": "What is printed?<pre>class A { static void f() { System.out.print(\"A\"); } }\nclass B extends A { static void f() { System.out.print(\"B\"); } }\nA o = new B();\no.f();</pre>",
+  "o": [
+   "Runtime error",
+   "A",
+   "AB",
+   "B"
+  ],
+  "a": 1,
+  "e": "Static methods are hidden, not overridden; the call is bound to the reference type A at compile time.",
+  "m": "1.5"
+ },
+ {
+  "q": "In C++, a destructor:",
+  "o": [
+   "Returns an int status code",
+   "Has the class name prefixed with ~ and takes no arguments",
+   "Must be called explicitly in every case",
+   "Can be overloaded with different parameters"
+  ],
+  "a": 1,
+  "e": "~ClassName() runs automatically when an object is destroyed; it cannot be overloaded.",
+  "m": "1.5"
+ },
+ {
+  "q": "Inheritance models which relationship?",
+  "o": [
+   "has-a",
+   "part-of",
+   "is-a",
+   "uses-a"
+  ],
+  "a": 2,
+  "e": "A Dog is an Animal; has-a relationships are modelled by composition/aggregation.",
+  "m": "1.5"
+ },
+ {
+  "q": "Method overriding provides which kind of polymorphism?",
+  "o": [
+   "Parametric polymorphism only",
+   "Compile-time (static) polymorphism",
+   "Runtime (dynamic) polymorphism",
+   "No polymorphism"
+  ],
+  "a": 2,
+  "e": "The JVM selects the overridden method using the actual object type at run time.",
+  "m": "1.5"
+ },
+ {
+  "q": "Checking whether the brackets in an expression like {[()]} are balanced is typically done using a:",
+  "o": [
+   "Binary search tree",
+   "Stack",
+   "Queue",
+   "Heap"
+  ],
+  "a": 1,
+  "e": "Push opening brackets and pop/match on each closing bracket.",
+  "m": "1.7"
+ },
+ {
+  "q": "The time complexity of BFS on a graph stored as an adjacency list is:",
+  "o": [
+   "O(E log V)",
+   "O(V + E)",
+   "O(V²)",
+   "O(V × E)"
+  ],
+  "a": 1,
+  "e": "Each vertex is enqueued once and each edge examined a constant number of times.",
+  "m": "1.9"
+ },
+ {
+  "q": "Delete the minimum from the min-heap [10, 20, 15, 40, 50, 30]. What is the resulting array?",
+  "o": [
+   "[20, 15, 30, 40, 50]",
+   "[15, 30, 20, 40, 50]",
+   "[15, 20, 30, 40, 50]",
+   "[20, 30, 15, 40, 50]"
+  ],
+  "a": 2,
+  "e": "Move last (30) to the root, then sift down by swapping with the smaller child 15.",
+  "m": "1.8"
+ },
+ {
+  "q": "How many bytes does the C string literal \"HELLO\" occupy?",
+  "o": [
+   "6",
+   "4",
+   "7",
+   "5"
+  ],
+  "a": 0,
+  "e": "5 characters plus the terminating null character '\\0'.",
+  "m": "1.4"
+ },
+ {
+  "q": "A minimum spanning tree of a connected graph with V vertices contains exactly:",
+  "o": [
+   "V + 1 edges",
+   "V edges",
+   "E − 1 edges",
+   "V − 1 edges"
+  ],
+  "a": 3,
+  "e": "Any spanning tree on V vertices has V − 1 edges.",
+  "m": "1.9"
+ },
+ {
+  "q": "The time to insert an element into a binary heap of n elements is:",
+  "o": [
+   "O(1)",
+   "O(n log n)",
+   "O(log n)",
+   "O(n)"
+  ],
+  "a": 2,
+  "e": "The new element sifts up at most the height of the tree.",
+  "m": "1.8"
+ },
+ {
+  "q": "In Java, a protected member is accessible:",
+  "o": [
+   "Only within the same package",
+   "In the same package and in subclasses (even in other packages)",
+   "Everywhere",
+   "Only within the same class"
+  ],
+  "a": 1,
+  "e": "protected = package access + subclass access.",
+  "m": "1.5"
+ },
+ {
+  "q": "What does fact(5) return?<pre>int fact(int n) { if (n &lt;= 1) return 1; return n * fact(n - 1); }</pre>",
+  "o": [
+   "120",
+   "24",
+   "15",
+   "720"
+  ],
+  "a": 0,
+  "e": "5 × 4 × 3 × 2 × 1 = 120.",
+  "m": "1.6"
+ },
+ {
+  "q": "What does this function return for n = 4?<pre>int f(int n) { if (n &lt;= 1) return n; return f(n - 1) + f(n - 2); }</pre>",
+  "o": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "a": 1,
+  "e": "This is Fibonacci with f(0)=0, f(1)=1: f(2)=1, f(3)=2, f(4)=3.",
+  "m": "1.6"
+ },
+ {
+  "q": "What is the final value of count?<pre>count = 0;\nfor (i = 0; i &lt; 5; i++)\n    for (j = 0; j &lt; i; j++)\n        count++;</pre>",
+  "o": [
+   "15",
+   "5",
+   "25",
+   "10"
+  ],
+  "a": 3,
+  "e": "Inner loop runs 0+1+2+3+4 = 10 times.",
+  "m": "1.2"
+ },
+ {
+  "q": "A program compiles and runs without crashing but prints a wrong total. This is a:",
+  "o": [
+   "Compile-time error",
+   "Logical error",
+   "Syntax error",
+   "Linker error"
+  ],
+  "a": 1,
+  "e": "Logical errors produce incorrect results without any error message; they are found by testing and debugging.",
+  "m": "1.1"
+ },
+ {
+  "q": "The main job of a linker is to:",
+  "o": [
+   "Combine object files and library code into one executable, resolving external references",
+   "Copy the executable from disk into main memory",
+   "Check the source code for syntax errors",
+   "Translate bytecode into machine code at run time"
+  ],
+  "a": 0,
+  "e": "The linker resolves references between object modules and libraries and produces the executable; loading into memory is the loader's job.",
+  "m": "1.1"
+ },
+ {
+  "q": "What is printed when f() is called three times?<pre>void f() { static int c = 0; c++; printf(\"%d\", c); }</pre>",
+  "o": [
+   "321",
+   "111",
+   "123",
+   "000"
+  ],
+  "a": 2,
+  "e": "A static local is initialised once and keeps its value between calls.",
+  "m": "1.3"
+ },
+ {
+  "q": "Which type of cohesion is considered the best?",
+  "o": [
+   "Functional cohesion",
+   "Temporal cohesion",
+   "Coincidental cohesion",
+   "Logical cohesion"
+  ],
+  "a": 0,
+  "e": "Functional cohesion: every element of the module contributes to one well-defined task.",
+  "m": "1.3"
+ },
+ {
+  "q": "Inside two nested loops, a break statement in the inner loop:",
+  "o": [
+   "Exits only the inner loop",
+   "Exits the entire function",
+   "Restarts the outer loop from the beginning",
+   "Exits both loops"
+  ],
+  "a": 0,
+  "e": "break affects only the innermost enclosing loop or switch.",
+  "m": "1.2"
+ },
+ {
+  "q": "To reverse an array of n elements in place, the elements swapped are:",
+  "o": [
+   "a[0] and a[n−1] only",
+   "a[i] and a[i+1] for every i",
+   "a[i] and a[n−i] for i from 0 to n",
+   "a[i] and a[n−1−i] for i from 0 while i &lt; n/2"
+  ],
+  "a": 3,
+  "e": "Swapping mirrored positions up to the middle reverses the array in O(n).",
+  "m": "1.4"
+ },
+ {
+  "q": "What is the maximum number of edges in a simple undirected graph with 6 vertices?",
+  "o": [
+   "15",
+   "12",
+   "30",
+   "36"
+  ],
+  "a": 0,
+  "e": "n(n − 1)/2 = 6 × 5 / 2 = 15.",
+  "m": "1.9"
+ },
+ {
+  "q": "In any undirected graph, the number of vertices with odd degree is always:",
+  "o": [
+   "Even",
+   "Odd",
+   "Equal to the number of edges",
+   "Zero"
+  ],
+  "a": 0,
+  "e": "Since Σ degree = 2|E| is even, odd-degree vertices must come in pairs.",
+  "m": "1.9"
+ }
+]
